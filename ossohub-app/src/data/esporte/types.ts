@@ -43,7 +43,7 @@ export type FonteEsp =
   | "CUT" | "REHAB" | "PTR" | "GARD" | "HODLER" | "WINNICK" | "BODYW" | "MORAN"
   | "ACL5" | "MOVBODY" | "PTRAIN" | "BIOBAS" | "WHITING" | "FANWANG" | "MCGINNIS" | "SPINESTAB" | "CORE50"
   | "WOMEN" | "EXSCI" | "SWIM" | "RUSIN" | "NUTSCI" | "SUPPAZ" | "PSM" | "BANDS" | "SPINJ" | "KAPOOR"
-  | "SRIP" | "READ";
+  | "SRIP" | "READ" | "BRUKNER" | "COOK";
 
 export const FONTES_ESP: Record<FonteEsp, string> = {
   HAFF: "Haff & Triplett — Essentials of Strength Training and Conditioning (NSCA)",
@@ -84,6 +84,8 @@ export const FONTES_ESP: Record<FonteEsp, string> = {
   KAPOOR: "Kapoor — Textbook of Orthopedic Physiotherapy (2021)",
   SRIP: "Comfort & Abrahamson (eds.) — Sports Rehabilitation and Injury Prevention",
   READ: "Read & Wade — Sports Injuries: A Unique Guide to Self-Diagnosis and Rehabilitation (3ª ed., 2009)",
+  BRUKNER: "Brukner & Khan — Clinical Sports Medicine (6ª ed.)",
+  COOK: "Cook & Hegedus — Orthopedic Physical Examination Tests: An Evidence-Based Approach (2ª ed., 2013)",
 };
 
 export const AREAS_ESP: { id: AreaEsp; titulo: string; desc: string }[] = [
