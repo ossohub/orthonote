@@ -153,6 +153,28 @@
     return /^\/img\/(cl|va|pe)\/[^/\\?#"'<>]+\.(jpe?g|png|webp)$/i.test(src);
   }
 
+  /* permission-denied (regras publicadas, até para doc inexistente) segue em frente.
+     Não é migração concluída e não autoriza apagar. Rede continua erro. */
+  function classificarFalhaLegada(erro) {
+    const code = String((erro && erro.code) || "").replace(/^firestore\//, "");
+    const msg = String((erro && erro.message) || "");
+    if (code === "permission-denied" || /insufficient permissions|permission-denied/i.test(msg)) return "negado";
+    if (
+      code === "unavailable" ||
+      code === "deadline-exceeded" ||
+      code === "cancelled" ||
+      /network|offline|failed to fetch|unavailable/i.test(msg)
+    ) return "erro-rede";
+    return "erro";
+  }
+
+  function seguirAposLeituraLegada(status) {
+    if (status === "negado") return { abrir: true, gravarVazia: false, apagar: false, migrado: false };
+    if (status === "erro" || status === "erro-rede") return { abrir: false, gravarVazia: false, apagar: false, migrado: false };
+    if (status === "ok") return { abrir: true, gravarVazia: false, apagar: false, migrado: true };
+    return { abrir: true, gravarVazia: true, apagar: false, migrado: false };
+  }
+
   return {
     PBKDF2_ITERATIONS,
     encryptWithKey,
@@ -161,5 +183,7 @@
     decryptWithPassword,
     decryptV2,
     figuraPermitida,
+    classificarFalhaLegada,
+    seguirAposLeituraLegada,
   };
 });

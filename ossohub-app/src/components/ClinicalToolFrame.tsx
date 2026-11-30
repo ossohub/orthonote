@@ -51,6 +51,16 @@ export function ClinicalToolFrame() {
     return (SLUG_TO_TOOL_CODE as Record<string, string>)[s] ?? s;
   }
 
+  async function legacyBrowserMigration(): Promise<boolean> {
+    try {
+      const res = await fetch("/clinical-config.js", { cache: "no-store" });
+      if (!res.ok) return false;
+      return /OSSOHUB_LEGACY_BROWSER_MIGRATION\s*=\s*true\b/.test(await res.text());
+    } catch {
+      return false;
+    }
+  }
+
   async function postAutoLogin() {
     const win = iframeRef.current?.contentWindow;
     if (!user || !win) return;
@@ -63,12 +73,14 @@ export function ClinicalToolFrame() {
       if (res.ok) {
         const body = await res.json();
         if (typeof body.key === "string" && body.key.length > 0) {
+          const legacy = await legacyBrowserMigration();
           payload = {
             type: "ossohub-auto-login",
             mode: "session",
             key: body.key,
             ciphertext: typeof body.ciphertext === "string" ? body.ciphertext : null,
-            legacyRoomId: user.id,
+            legacyMigration: legacy,
+            ...(legacy ? { legacyRoomId: user.id } : {}),
             tool,
           };
         }

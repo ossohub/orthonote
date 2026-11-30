@@ -1912,6 +1912,7 @@ footer.app-footer{text-align:center;padding:1rem 1rem calc(1rem + env(safe-area-
 <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js" integrity="sha384-M481iNZJtbpypKgvlvZ+78Giq0BsewFLk5r2k+MOcGXlwKCc27DQRZ+WCV/zpmpC" crossorigin="anonymous"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js" integrity="sha384-EkqK+ezBWJuvO3hfrSx2iVqr3YQbhmnzn8kPhOpBZ+0GMVU5oGSgptwIu8D84HjE" crossorigin="anonymous"></script>
 <script src="/clinical-crypto.js"></script>
+<script src="/clinical-config.js"></script>
 <script>
 'use strict';
 
@@ -2053,15 +2054,23 @@ function limparSessaoSala() {
   useLocalMode = false;
 }
 
-/* Lê a sala v2 uma vez. Erro de leitura não é "documento ausente":
-   não grava sala vazia e não apaga a antiga. A antiga só sai depois
+function migracaoLegadaLigada() {
+  return window.OSSOHUB_LEGACY_BROWSER_MIGRATION === true;
+}
+
+/* Lê a sala v2 só com a flag ligada. permission-denied (regras já
+   publicadas) segue em frente: não grava sala vazia, não marca migração
+   e não apaga. Rede de verdade continua erro. A antiga só sai depois
    de gravar a nova e reler o ciphertext para conferir. */
 async function migrarFirestoreLegado(roomId, keyB64) {
+  if (!migracaoLegadaLigada()) return { status: 'desligada' };
   let snap;
   try {
     snap = await db.collection('rooms').doc(roomId).get();
   } catch (e) {
-    throw new Error('Não foi possível ler a sala antiga (rede ou permissão). Nada foi gravado nem apagado. Tente de novo.');
+    const classe = OssoCrypto.classificarFalhaLegada(e);
+    if (classe === 'negado') return { status: 'negado' };
+    throw new Error('Não foi possível ler a sala antiga (rede). Nada foi gravado nem apagado. Tente de novo.');
   }
   if (!snap.exists) return { status: 'absent' };
   const enc = snap.data() && snap.data().enc;
@@ -2095,9 +2104,21 @@ async function _autoEntrarSessao(msg) {
     if (typeof msg.ciphertext === 'string' && msg.ciphertext.startsWith('v3:')) {
       data = await OssoCrypto.decryptWithKey(msg.ciphertext, msg.key);
       if (!data) throw new Error('Não foi possível abrir a sala da sua conta. Tente de novo.');
-    } else if (msg.legacyRoomId) {
+    } else if (msg.legacyRoomId && (msg.legacyMigration === true || migracaoLegadaLigada())) {
       const migrated = await migrarFirestoreLegado(String(msg.legacyRoomId), msg.key);
+      const seguir = OssoCrypto.seguirAposLeituraLegada(migrated.status);
+      if (!seguir.abrir) throw new Error('Não foi possível ler a sala antiga. Nada foi gravado nem apagado.');
       if (migrated.status === 'ok') data = migrated.data;
+      if (migrated.status === 'negado') {
+        currentRoom = 'conta';
+        currentKeyB64 = msg.key;
+        currentPassword = null;
+        sessionMode = true;
+        useLocalMode = false;
+        abrirApp('Minha sala', false);
+        _autoLoginPendente = false;
+        return true;
+      }
     }
     currentRoom = 'conta';
     currentKeyB64 = msg.key;
@@ -2186,15 +2207,20 @@ async function entrarSala() {
   const existing = localStorage.getItem(lsKey);
   let cloud = null;
   let cloudExists = false;
-  try {
-    const snap = await db.collection('rooms').doc(roomId).get();
-    const enc = snap.exists && snap.data() ? snap.data().enc : null;
-    cloudExists = typeof enc === 'string';
-    if (cloudExists) cloud = await decryptData(enc, pwd);
-  } catch (e) {
-    showRoomErr('Não foi possível ler a sala antiga. Nada foi apagado. Tente de novo.');
-    btnTxt.textContent = 'Entrar / Criar Sala';
-    return;
+  if (migracaoLegadaLigada()) {
+    try {
+      const snap = await db.collection('rooms').doc(roomId).get();
+      const enc = snap.exists && snap.data() ? snap.data().enc : null;
+      cloudExists = typeof enc === 'string';
+      if (cloudExists) cloud = await decryptData(enc, pwd);
+    } catch (e) {
+      const classe = OssoCrypto.classificarFalhaLegada(e);
+      if (classe !== 'negado') {
+        showRoomErr('Não foi possível ler a sala antiga (rede). Nada foi apagado. Tente de novo.');
+        btnTxt.textContent = 'Entrar / Criar Sala';
+        return;
+      }
+    }
   }
   if (cloud) {
     _loginAttempts = 0; _loginLockUntil = 0;

@@ -171,6 +171,18 @@ create trigger profiles_guard_privileged_columns
 -- Convite: mensagem genérica e preceptor verificado
 -- ============================================================
 
+create table if not exists public.team_invite_attempts (
+  id            uuid primary key default gen_random_uuid(),
+  preceptor_id  uuid not null,
+  created_at    timestamptz not null default now()
+);
+
+alter table public.team_invite_attempts enable row level security;
+revoke all on table public.team_invite_attempts from public, anon, authenticated;
+
+create index if not exists team_invite_attempts_preceptor_recent_idx
+  on public.team_invite_attempts (preceptor_id, created_at desc);
+
 create or replace function public.invite_resident_to_team(p_team_id uuid, p_identifier text)
 returns uuid
 language plpgsql
@@ -189,16 +201,17 @@ begin
   end if;
 
   select count(*) into v_recentes
-  from public.team_members tm
-  join public.teams t on t.id = tm.team_id
-  where t.preceptor_id = auth.uid()
-    and tm.invited_at > now() - interval '1 hour';
+  from public.team_invite_attempts
+  where preceptor_id = auth.uid()
+    and created_at > now() - interval '1 hour';
   if v_recentes >= 10 then
     raise exception 'Muitas tentativas de convite. Aguarde um pouco e tente de novo.';
   end if;
 
+  insert into public.team_invite_attempts (preceptor_id) values (auth.uid());
+
   if p_identifier is null or trim(p_identifier) = '' then
-    raise exception 'Informe o CRM ou e-mail do residente';
+    return null;
   end if;
 
   if not exists (
@@ -220,12 +233,8 @@ begin
   end if;
 
   -- A mesma frase para CRM/e-mail inexistente. Não confirma se a conta existe.
-  if v_resident_id is null then
-    raise exception 'Não foi possível enviar o convite. Confira o CRM ou o e-mail.';
-  end if;
-
-  if v_resident_id = auth.uid() then
-    raise exception 'Você não pode se convidar para a própria equipe';
+  if v_resident_id is null or v_resident_id = auth.uid() then
+    return null;
   end if;
 
   insert into public.team_members (team_id, resident_id, status)

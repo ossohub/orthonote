@@ -41,6 +41,25 @@ test("v2 do CryptoJS ainda é lido e v1 EVP/MD5 não é", async () => {
   assert.equal(await Osso.decryptV2(v1, password), null);
 });
 
+test("permission-denied na sala antiga segue sem gravar vazio e sem apagar", () => {
+  assert.equal(Osso.classificarFalhaLegada({ code: "permission-denied" }), "negado");
+  assert.equal(Osso.classificarFalhaLegada({ message: "Missing or insufficient permissions." }), "negado");
+  assert.equal(Osso.classificarFalhaLegada({ code: "unavailable" }), "erro-rede");
+  assert.equal(Osso.classificarFalhaLegada({ code: "deadline-exceeded" }), "erro-rede");
+  const negado = Osso.seguirAposLeituraLegada("negado");
+  assert.equal(negado.abrir, true);
+  assert.equal(negado.gravarVazia, false);
+  assert.equal(negado.apagar, false);
+  assert.equal(negado.migrado, false);
+  const rede = Osso.seguirAposLeituraLegada("erro-rede");
+  assert.equal(rede.abrir, false);
+  assert.equal(rede.apagar, false);
+  const ausente = Osso.seguirAposLeituraLegada("ausente");
+  assert.equal(ausente.gravarVazia, true);
+  assert.equal(ausente.apagar, false);
+  assert.equal(Osso.seguirAposLeituraLegada("ok").apagar, false);
+});
+
 test("figuraPermitida recusa javascript, SVG e path traversal", () => {
   assert.equal(Osso.figuraPermitida("/img/cl/garden_cb.jpg"), true);
   assert.equal(Osso.figuraPermitida("/img/va/va-joelho.jpg"), true);

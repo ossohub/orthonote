@@ -101,6 +101,7 @@ async function main() {
   console.log(aplicar ? "Modo: aplicar" : "Modo: dry-run (nada será gravado nem apagado)");
   const salas = await firestore.collection("rooms").get();
   const resultados = [];
+  const lidosEm = new Map();
 
   for (const doc of salas.docs) {
     const userId = doc.id;
@@ -110,6 +111,7 @@ async function main() {
       continue;
     }
 
+    lidosEm.set(userId, doc.updateTime);
     const enc = doc.get("enc");
     if (typeof enc !== "string" || !enc.startsWith("v2:")) {
       log(userId, "erro: documento sem ciphertext v2; não será apagado");
@@ -220,8 +222,18 @@ async function main() {
 
   for (const item of resultados) {
     if (!item.apagar) continue;
-    await firestore.collection("rooms").doc(item.userId).delete();
-    log(item.userId, "sala antiga apagada");
+    const lido = lidosEm.get(item.userId);
+    try {
+      await firestore.collection("rooms").doc(item.userId).delete(
+        lido ? { lastUpdateTime: lido } : undefined
+      );
+      log(item.userId, "sala antiga apagada");
+    } catch (erro) {
+      const codigo = erro && (erro.code === 9 || /failed-precondition|ABORTED/i.test(String(erro.message || "")));
+      log(item.userId, codigo
+        ? "não apaguei: o documento mudou depois da leitura"
+        : "não apaguei: a exclusão condicional falhou");
+    }
   }
   console.log("Migração concluída.");
 }
