@@ -1,6 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  outputFileTracingIncludes: {
+    "/img/cl/[file]": ["./private/clinical-figures/cl/**/*"],
+  },
   images: {
     remotePatterns: [
       {

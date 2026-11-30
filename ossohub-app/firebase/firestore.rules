@@ -1,0 +1,42 @@
+rules_version = '2';
+// Versão 1 — 2026-11-30
+// Salas clínicas (anamnese, receituário, notas) não ficam mais no Firestore.
+// O ciphertext novo mora no Supabase, com RLS, cifrado por uma chave aleatória.
+// Publicar este arquivo SUBSTITUI todas as regras do projeto. Confira no console
+// se não há outra coleção em uso antes de publicar.
+//
+// O admin das imagens/sugestões passa a ser o custom claim Firebase `admin: true`
+// (não um e-mail fixo no cliente). Sem esse claim, a leitura pública continua
+// e a escrita de admin passa a ser negada.
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isAdmin() {
+      return request.auth != null && request.auth.token.admin == true;
+    }
+
+    match /rooms/{roomId} {
+      allow read, write: if false;
+    }
+
+    match /global_images/{id} {
+      allow read: if true;
+      allow create, update, delete: if isAdmin();
+    }
+
+    match /custom_classificacoes/{id} {
+      allow read: if true;
+      allow create, update, delete: if isAdmin();
+    }
+
+    match /suggestions/{id} {
+      allow create: if request.resource.data.keys().hasOnly(['room', 'section', 'tipo', 'text', 'status', 'createdAt'])
+        && request.resource.data.text is string
+        && request.resource.data.text.size() > 0
+        && request.resource.data.text.size() <= 2000
+        && request.resource.data.status == 'pendente'
+        && request.resource.data.tipo in ['sugestao', 'erro'];
+      allow read, update, delete: if isAdmin();
+    }
+  }
+}

@@ -13,6 +13,7 @@ import { createClient } from "@/lib/supabase/client";
 import { awardSelfXP } from "@/lib/xp";
 import { QUESTION_AREAS } from "@/lib/types";
 import type { QuestionOption } from "@/lib/types";
+import { imageExtension, prepareImageFile } from "@/lib/prepareImageFile";
 
 const schema = z.object({
   area:        z.string().min(1, "Selecione uma área"),
@@ -46,21 +47,18 @@ export default function NewQuestionPage() {
     formState: { errors, isSubmitting },
   } = useForm<FormData>({ resolver: zodResolver(schema) });
 
-  function handleImageSelect(e: ChangeEvent<HTMLInputElement>) {
+  async function handleImageSelect(e: ChangeEvent<HTMLInputElement>) {
     const file = e.target.files?.[0];
     if (!file) return;
 
-    if (!file.type.startsWith("image/")) {
-      toast.error("Selecione um arquivo de imagem");
-      return;
+    try {
+      const prepared = await prepareImageFile(file, 5 * 1024 * 1024);
+      setImageFile(prepared);
+      setImagePreview(URL.createObjectURL(prepared));
+    } catch (err) {
+      toast.error(err instanceof Error ? err.message : "Não foi possível processar a imagem");
+      if (fileInputRef.current) fileInputRef.current.value = "";
     }
-    if (file.size > 8 * 1024 * 1024) {
-      toast.error("A imagem deve ter no máximo 8MB");
-      return;
-    }
-
-    setImageFile(file);
-    setImagePreview(URL.createObjectURL(file));
   }
 
   function removeImage() {
@@ -82,12 +80,11 @@ export default function NewQuestionPage() {
 
     if (imageFile) {
       setUploadingImage(true);
-      const ext = imageFile.name.split(".").pop() ?? "jpg";
-      const path = `${user.id}/${Date.now()}.${ext}`;
+      const path = `${user.id}/${Date.now()}.${imageExtension(imageFile)}`;
 
       const { error: uploadError } = await supabase
         .storage.from("question-images")
-        .upload(path, imageFile, { cacheControl: "3600", upsert: true });
+        .upload(path, imageFile, { cacheControl: "3600", upsert: false, contentType: imageFile.type });
 
       setUploadingImage(false);
 
@@ -192,7 +189,7 @@ export default function NewQuestionPage() {
                 <ImageIcon className="h-5 w-5" /> Enviar imagem (raio-X, RM, foto clínica...)
               </button>
             )}
-            <input ref={fileInputRef} type="file" accept="image/*" className="hidden" onChange={handleImageSelect} />
+            <input ref={fileInputRef} type="file" accept="image/jpeg,image/png,image/webp" className="hidden" onChange={handleImageSelect} />
             <p className="text-xs text-ossohub-slate mt-1.5">JPG ou PNG, até 8MB</p>
           </div>
 

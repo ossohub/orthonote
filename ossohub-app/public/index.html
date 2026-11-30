@@ -764,7 +764,7 @@ footer.app-footer{text-align:center;padding:1rem 1rem calc(1rem + env(safe-area-
     </div>
     <div class="room-field">
       <label for="room-pwd">Senha</label>
-      <input type="password" id="room-pwd" placeholder="Sua senha de acesso" autocomplete="current-password" minlength="4" onkeydown="if(event.key==='Enter')entrarSala()"/>
+      <input type="password" id="room-pwd" placeholder="Mínimo 12 caracteres em sala nova" autocomplete="current-password" minlength="12" onkeydown="if(event.key==='Enter')entrarSala()"/>
     </div>
     <button class="btn-room" onclick="entrarSala()">
       <span id="btn-room-txt">Entrar / Criar Sala</span>
@@ -1765,7 +1765,7 @@ footer.app-footer{text-align:center;padding:1rem 1rem calc(1rem + env(safe-area-
     <div id="pwd-step2" style="display:none">
       <div class="pwd-field">
         <label>Nova senha</label>
-        <input type="password" id="pwd-nova" placeholder="Mínimo 8 caracteres" minlength="8"
+        <input type="password" id="pwd-nova" placeholder="Mínimo 12 caracteres" minlength="12"
           oninput="avaliarForcaSenha(this.value)" autocomplete="new-password"/>
         <div class="pwd-strength" id="pwd-strength-bar"></div>
         <div class="pwd-strength-txt" id="pwd-strength-txt"></div>
@@ -1908,12 +1908,10 @@ footer.app-footer{text-align:center;padding:1rem 1rem calc(1rem + env(safe-area-
 <div id="toast"></div>
 <footer class="app-footer" id="app-footer" style="display:none">OssoHub · Fontes: Campbell's Operative Orthopaedics 15ª ed. 2026, CLASSIFICAÇÕES de TUDO 2, Manual de Trauma Ortopédico SBOT 2011, DOT-UNIFESP · Uso clínico educacional</footer>
 
-<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js" crossorigin="anonymous"></script>
-<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js" crossorigin="anonymous"></script>
-<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js" crossorigin="anonymous"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.2.0/crypto-js.min.js"
-  integrity="sha512-a+SUDuwNzXDvz4XrIcXHuCf089/iJAoN4lmrXJg18XnduKK6YlDHNRalv4yd1N40OKI80tFidF+rqTFKGPoWFQ=="
-  crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js" integrity="sha384-sEVIly94UBRLKWdkYoPpSG7GD/e79YHMrxVyZaOk712Ga7+EAw6w1EFi+xBzBdd+" crossorigin="anonymous"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js" integrity="sha384-M481iNZJtbpypKgvlvZ+78Giq0BsewFLk5r2k+MOcGXlwKCc27DQRZ+WCV/zpmpC" crossorigin="anonymous"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js" integrity="sha384-EkqK+ezBWJuvO3hfrSx2iVqr3YQbhmnzn8kPhOpBZ+0GMVU5oGSgptwIu8D84HjE" crossorigin="anonymous"></script>
+<script src="/clinical-crypto.js"></script>
 <script>
 'use strict';
 
@@ -1935,7 +1933,9 @@ let currentRoom = null;
 let currentPassword = null;
 let saveTimer = null;
 let selectedMed = null;
-let useLocalMode = false; // fallback quando Firebase não está acessível
+let useLocalMode = false; // sala manual: só neste navegador
+let sessionMode = false;   // sala da conta: chave aleatória, gravada no Supabase
+let currentKeyB64 = null;
 
 /* ── SEGURANÇA ── */
 let _loginAttempts  = 0;
@@ -1951,60 +1951,18 @@ const SESSION_TIMEOUT_MS = 30 * 60 * 1000; // 30 minutos de inatividade
 let _lastActivity = Date.now();
 let _autoLogout = false;
 
-/* ── CRYPTO — AES-256-CBC + PBKDF2-SHA256 (10 000 iter) ── */
-// Formato v2: "v2:" + saltHex(32) + ivHex(32) + ":" + ciphertextBase64
-// Formato v1 (legado): string base64 direta do CryptoJS (usa MD5 interno — leitura retrocompat)
-const _KDF = { iter: 10000, keySize: 256/32, hasher: undefined }; // hasher resolvido após carregamento
-
-function _initHasher() {
-  if (!_KDF.hasher && typeof CryptoJS !== 'undefined') {
-    _KDF.hasher = CryptoJS.algo.SHA256;
-  }
-}
-
-function _pbkdf2(password, salt) {
-  _initHasher();
-  return CryptoJS.PBKDF2(password, salt, { keySize: _KDF.keySize, iterations: _KDF.iter, hasher: _KDF.hasher });
-}
-
+/* ── CRYPTO — WebCrypto AES-256-GCM ──
+   Sala da conta: chave aleatória (v3), guardada no Supabase sob RLS.
+   Sala manual: PBKDF2-SHA256 com 600 000 iterações (v3p).
+   v2 ainda é lido uma vez para migrar. v1 (EVP/MD5) não é mais lido. */
 function encryptData(data, password) {
-  _initHasher();
-  const json = JSON.stringify({ _v: 'ossohub-2', ...data });
-  const salt = CryptoJS.lib.WordArray.random(16);  // 128-bit salt
-  const iv   = CryptoJS.lib.WordArray.random(16);  // 128-bit IV
-  const key  = _pbkdf2(password, salt);
-  const enc  = CryptoJS.AES.encrypt(json, key, { iv });
-  return 'v2:' + salt.toString() + iv.toString() + ':' + enc.ciphertext.toString(CryptoJS.enc.Base64);
+  return OssoCrypto.encryptWithPassword(data, password);
 }
-
 function decryptData(str, password) {
-  try {
-    if (typeof str === 'string' && str.startsWith('v2:')) {
-      // Formato seguro v2 (PBKDF2)
-      const rest      = str.slice(3);
-      const colonIdx  = rest.indexOf(':');
-      const header    = rest.slice(0, colonIdx);       // 64 hex chars = 32 salt + 32 iv
-      const cipherB64 = rest.slice(colonIdx + 1);
-      const salt = CryptoJS.enc.Hex.parse(header.slice(0, 32));
-      const iv   = CryptoJS.enc.Hex.parse(header.slice(32, 64));
-      const key  = _pbkdf2(password, salt);
-      const cp   = CryptoJS.lib.CipherParams.create({ ciphertext: CryptoJS.enc.Base64.parse(cipherB64) });
-      const dec  = CryptoJS.AES.decrypt(cp, key, { iv });
-      const plain = dec.toString(CryptoJS.enc.Utf8);
-      if (!plain) return null;
-      const obj = JSON.parse(plain);
-      return obj._v === 'ossohub-2' ? obj : null;
-    } else {
-      // Legado v1 — leitura retrocompatível (MD5 interno do CryptoJS)
-      const bytes = CryptoJS.AES.decrypt(str, password);
-      const plain = bytes.toString(CryptoJS.enc.Utf8);
-      if (!plain) return null;
-      const obj = JSON.parse(plain);
-      if (obj._v !== 'ossohub-1') return null;
-      // Migra: na próxima gravação já usará v2 automaticamente
-      return obj;
-    }
-  } catch { return null; }
+  if (typeof str !== 'string') return null;
+  if (str.startsWith('v3p:')) return OssoCrypto.decryptWithPassword(str, password);
+  if (str.startsWith('v2:')) return OssoCrypto.decryptV2(str, password);
+  return null;
 }
 
 /* ── ROOM AUTH ── *//* ── AUTO-LOGIN (embutido via iframe no app do OssoHub) ──
@@ -2030,37 +1988,70 @@ function decryptData(str, password) {
   setTimeout(() => { if (!currentRoom) overlay.remove(); }, 6000);
 })();
 
-async function _autoEntrarSala(roomId, pwd) {
-  try {
-    const docRef = db.collection('rooms').doc(roomId);
-    const snap = await docRef.get();
-    if (!snap.exists) {
-      currentRoom = roomId; currentPassword = pwd; useLocalMode = false;
-      await saveAll(true);
-      abrirApp(roomId, false);
-    } else {
-      const data = decryptData(snap.data().enc, pwd);
-      if (!data) return false;
-      currentRoom = roomId; currentPassword = pwd; useLocalMode = false;
-      carregarDados(data);
-      abrirApp(roomId, false);
+function salvarSessao(ciphertext) {
+  return new Promise((resolve, reject) => {
+    const id = Math.random().toString(36).slice(2);
+    const timer = setTimeout(() => {
+      window.removeEventListener('message', onMsg);
+      reject(new Error('timeout'));
+    }, 8000);
+    function onMsg(ev) {
+      if (ev.origin !== window.location.origin) return;
+      const msg = ev.data;
+      if (!msg || msg.type !== 'ossohub-room-saved' || msg.id !== id) return;
+      clearTimeout(timer);
+      window.removeEventListener('message', onMsg);
+      if (msg.ok) resolve();
+      else reject(new Error('save'));
     }
-    return true;
+    window.addEventListener('message', onMsg);
+    window.parent.postMessage({ type: 'ossohub-room-save', id, ciphertext }, window.location.origin);
+  });
+}
+
+/* Lê a sala v2 (senha derivada do user id) uma única vez, grava v3 e apaga o documento. */
+async function migrarFirestoreLegado(roomId, keyB64) {
+  let snap;
+  try {
+    snap = await db.collection('rooms').doc(roomId).get();
   } catch (e) {
-    console.warn('Auto-login: Firebase indisponível, tentando modo local:', e.code || e.message);
+    return null;
   }
-  const lsKey = 'ossohub_' + roomId;
-  const existing = localStorage.getItem(lsKey);
-  if (existing) {
-    const data = decryptData(existing, pwd);
+  if (!snap.exists) return null;
+  const enc = snap.data() && snap.data().enc;
+  if (typeof enc !== 'string' || !enc.startsWith('v2:')) return null;
+  const data = await OssoCrypto.decryptV2(enc, 'ossohub-clinical-' + roomId);
+  if (!data) return null;
+  const v3 = await OssoCrypto.encryptWithKey(data, keyB64);
+  await salvarSessao(v3);
+  try { await db.collection('rooms').doc(roomId).delete(); }
+  catch (e) { console.warn('Sala legada ainda no Firestore até a publicação das regras.'); }
+  return data;
+}
+
+async function apagarSalaLegada(roomId) {
+  try { await db.collection('rooms').doc(roomId).delete(); }
+  catch (e) { /* as regras novas negam a sala; o ciphertext v3 já está no Supabase */ }
+}
+
+async function _autoEntrarSessao(msg) {
+  if (!msg || typeof msg.key !== 'string') return false;
+  let data = null;
+  if (typeof msg.ciphertext === 'string' && msg.ciphertext.startsWith('v3:')) {
+    data = await OssoCrypto.decryptWithKey(msg.ciphertext, msg.key);
     if (!data) return false;
-    currentRoom = roomId; currentPassword = pwd; useLocalMode = true;
-    carregarDados(data);
-  } else {
-    currentRoom = roomId; currentPassword = pwd; useLocalMode = true;
-    saveLocalMode();
+  } else if (msg.legacyRoomId) {
+    data = await migrarFirestoreLegado(String(msg.legacyRoomId), msg.key);
   }
-  abrirApp(roomId, true);
+  currentRoom = 'conta';
+  currentKeyB64 = msg.key;
+  currentPassword = null;
+  sessionMode = true;
+  useLocalMode = false;
+  if (data) carregarDados(data);
+  abrirApp('Minha sala', false);
+  if (msg.legacyRoomId && data && msg.ciphertext) await apagarSalaLegada(String(msg.legacyRoomId));
+  if (!data) await saveAll(true);
   return true;
 }
 
@@ -2069,16 +2060,23 @@ window.addEventListener('message', (ev) => {
   const data = ev.data;
   if (!data || typeof data !== 'object') return;
 
-  if (data.type === 'ossohub-auto-login' && data.room && data.pwd) {
+  if (data.type === 'ossohub-auto-login' && data.mode === 'unavailable') {
     const overlay = document.getElementById('auto-login-overlay');
-    if (currentRoom === String(data.room)) {
+    if (overlay) overlay.textContent = 'Não foi possível abrir a sala da sua conta.';
+    return;
+  }
+
+  if (data.type === 'ossohub-auto-login' && data.mode === 'session' && data.key) {
+    const overlay = document.getElementById('auto-login-overlay');
+    if (sessionMode && currentKeyB64 === data.key) {
       if (data.tool) showTab(data.tool);
       if (overlay) overlay.remove();
       return;
     }
-    _autoEntrarSala(String(data.room), String(data.pwd)).then((ok) => {
+    _autoEntrarSessao(data).then((ok) => {
       if (ok && data.tool) showTab(data.tool);
       if (overlay) overlay.remove();
+      if (!ok && overlay) overlay.textContent = 'Não foi possível abrir a sala da sua conta.';
     });
     return;
   }
@@ -2108,55 +2106,74 @@ async function entrarSala() {
   }
 
   if (!roomId || roomId.length < 2) { showRoomErr('Nome da sala muito curto (mín. 2 caracteres).'); return; }
-  if (!pwd || pwd.length < 4) { showRoomErr('Senha muito curta (mínimo 4 caracteres).'); return; }
+  if (/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(roomId)) {
+    showRoomErr('A sala da conta abre pelo login do OssoHub, não por este identificador.');
+    return;
+  }
 
   btnTxt.textContent = 'Carregando…';
 
-  // Tenta Firebase; cai para localStorage se não estiver acessível
+  // Sala manual não é mais gravada no Firestore. Se ainda existir uma
+  // cópia v2, ela é lida uma vez, copiada para este navegador e apagada.
+  useLocalMode = true;
+  sessionMode = false;
+  currentKeyB64 = null;
+  const lsKey = 'ossohub_' + roomId;
+  const existing = localStorage.getItem(lsKey);
+  let cloud = null;
+  let cloudExists = false;
   try {
-    const docRef = db.collection('rooms').doc(roomId);
-    const snap = await docRef.get();
-
-    if (!snap.exists) {
-      currentRoom = roomId; currentPassword = pwd; useLocalMode = false;
-      await saveAll(true);
-      abrirApp(roomId, false);
+    const snap = await db.collection('rooms').doc(roomId).get();
+    const enc = snap.exists && snap.data() ? snap.data().enc : null;
+    cloudExists = typeof enc === 'string';
+    if (cloudExists) cloud = await decryptData(enc, pwd);
+  } catch (e) { /* regras do Firestore podem já negar a leitura */ }
+  if (cloud) {
+    _loginAttempts = 0; _loginLockUntil = 0;
+    currentRoom = roomId; currentPassword = pwd;
+    carregarDados(cloud);
+    await saveLocalMode();
+    try { await db.collection('rooms').doc(roomId).delete(); }
+    catch (e) { console.warn('Sala manual legada ainda no Firestore até a publicação das regras.'); }
+    abrirApp(roomId, true);
+    btnTxt.textContent = 'Entrar / Criar Sala';
+    return;
+  }
+  if (cloudExists && !existing) {
+    _loginAttempts++;
+    if (_loginAttempts >= LOGIN_MAX_ATTEMPTS) {
+      _loginLockUntil = Date.now() + LOGIN_LOCKOUT_MS;
+      showRoomErr(`Bloqueado por ${LOGIN_LOCKOUT_MS/1000}s após ${LOGIN_MAX_ATTEMPTS} tentativas incorretas.`);
     } else {
-      const data = decryptData(snap.data().enc, pwd);
-      if (!data) {
-        _loginAttempts++;
-        if (_loginAttempts >= LOGIN_MAX_ATTEMPTS) {
-          _loginLockUntil = Date.now() + LOGIN_LOCKOUT_MS;
-          showRoomErr(`Bloqueado por ${LOGIN_LOCKOUT_MS/1000}s após ${LOGIN_MAX_ATTEMPTS} tentativas incorretas.`);
-        } else {
-          showRoomErr(`Senha incorreta. (${LOGIN_MAX_ATTEMPTS - _loginAttempts} tentativa(s) restante(s))`);
-        }
-        btnTxt.textContent = 'Entrar / Criar Sala';
-        return;
-      }
-      _loginAttempts = 0; _loginLockUntil = 0;
-      currentRoom = roomId; currentPassword = pwd; useLocalMode = false;
-      carregarDados(data);
-      abrirApp(roomId, false);
+      showRoomErr(`Senha incorreta. (${LOGIN_MAX_ATTEMPTS - _loginAttempts} tentativa(s) restante(s))`);
     }
     btnTxt.textContent = 'Entrar / Criar Sala';
     return;
-  } catch (e) {
-    console.warn('Firebase indisponível, usando armazenamento local:', e.code || e.message);
   }
-
-  // ── MODO LOCAL (localStorage) ──
-  useLocalMode = true;
-  const lsKey = 'ossohub_' + roomId;
-  const existing = localStorage.getItem(lsKey);
   if (existing) {
-    const data = decryptData(existing, pwd);
-    if (!data) { showRoomErr('Senha incorreta. Tente novamente.'); btnTxt.textContent = 'Entrar / Criar Sala'; return; }
+    const data = await decryptData(existing, pwd);
+    if (!data) {
+      _loginAttempts++;
+      if (_loginAttempts >= LOGIN_MAX_ATTEMPTS) {
+        _loginLockUntil = Date.now() + LOGIN_LOCKOUT_MS;
+        showRoomErr(`Bloqueado por ${LOGIN_LOCKOUT_MS/1000}s após ${LOGIN_MAX_ATTEMPTS} tentativas incorretas.`);
+      } else {
+        showRoomErr(`Senha incorreta. (${LOGIN_MAX_ATTEMPTS - _loginAttempts} tentativa(s) restante(s))`);
+      }
+      btnTxt.textContent = 'Entrar / Criar Sala';
+      return;
+    }
+    _loginAttempts = 0; _loginLockUntil = 0;
     currentRoom = roomId; currentPassword = pwd;
     carregarDados(data);
   } else {
+    if (!pwd || pwd.length < 12) {
+      showRoomErr('Senha muito curta (mínimo 12 caracteres).');
+      btnTxt.textContent = 'Entrar / Criar Sala';
+      return;
+    }
     currentRoom = roomId; currentPassword = pwd;
-    saveLocalMode();
+    await saveLocalMode();
   }
   abrirApp(roomId, true);
   btnTxt.textContent = 'Entrar / Criar Sala';
@@ -2201,6 +2218,7 @@ function _initSessionTimeout() {
 function sairSala(force = false) {
   if (!force && !confirm('Sair da sala "' + currentRoom + '"?')) return;
   currentRoom = null; currentPassword = null; useLocalMode = false;
+  sessionMode = false; currentKeyB64 = null;
   todasSugestoes = [];
   notaTabs = [{ id: 'ntab_1', titulo: 'Nota 1', texto: '' }];
   notaActiveId = 'ntab_1'; notaDirty = false; _notaCounter = 1;
@@ -2315,31 +2333,31 @@ function scheduleSave() {
   saveTimer = setTimeout(() => saveAll(), 2000);
 }
 
-function saveLocalMode() {
+async function saveLocalMode() {
   if (!currentRoom || !currentPassword) return;
   try {
-    const enc = encryptData(coletarDados(), currentPassword);
+    const enc = await encryptData(coletarDados(), currentPassword);
     localStorage.setItem('ossohub_' + currentRoom, enc);
     setSyncStatus('local');
   } catch (e) { console.error(e); }
 }
 
 async function saveAll(silent) {
-  if (!currentRoom || !currentPassword) return;
-  if (useLocalMode) { saveLocalMode(); return; }
-  try {
-    const enc = encryptData(coletarDados(), currentPassword);
-    await db.collection('rooms').doc(currentRoom).set({
-      enc,
-      updatedAt: firebase.firestore.FieldValue.serverTimestamp()
-    });
-    if (!silent) setSyncStatus('ok');
-  } catch (e) {
-    // Se Firebase falhar durante uso, cai para local
-    console.warn('Fallback para modo local:', e.message);
-    useLocalMode = true;
-    saveLocalMode();
+  if (sessionMode) {
+    if (!currentKeyB64) return;
+    try {
+      const enc = await OssoCrypto.encryptWithKey(coletarDados(), currentKeyB64);
+      await salvarSessao(enc);
+      if (!silent) setSyncStatus('ok');
+    } catch (e) {
+      console.warn('Falha ao salvar a sala da conta.');
+      setSyncStatus('err');
+    }
+    return;
   }
+  if (!currentRoom || !currentPassword) return;
+  useLocalMode = true;
+  await saveLocalMode();
 }
 
 function setSyncStatus(state) {
@@ -2730,7 +2748,7 @@ async function salvarImagemGlobal(ns, id, dataUrl) {
   } catch (e) {
     console.error('salvarImagemGlobal falhou:', e.code, e.message);
     const msgs = {
-      'permission-denied': 'Sem permissão de admin para alterar esta imagem (verifique se a regra global_images foi publicada no Firestore e se está logado com robertoflopesjr@gmail.com).',
+      'permission-denied': 'Sem permissão de admin para alterar esta imagem (verifique se a regra global_images foi publicada e se a conta tem o claim admin).',
       'invalid-argument': 'Imagem grande demais para o Firestore.',
       'unavailable': 'Sem conexão com o servidor — tente de novo.'
     };
@@ -3641,6 +3659,10 @@ async function deletarSugestao(id) {
 
 /* ── MODAL ALTERAR SENHA ── */
 function abrirModalSenha() {
+  if (sessionMode) {
+    mostrarToast('Esta sala está vinculada à sua conta OssoHub. Não há senha separada.', 4000);
+    return;
+  }
   document.getElementById('modal-senha').style.display = 'flex';
   document.getElementById('pwd-step1').style.display = 'block';
   document.getElementById('pwd-step2').style.display = 'none';
@@ -3711,8 +3733,8 @@ async function salvarNovaSenha() {
   const errEl = document.getElementById('pwd-err2');
   errEl.style.display = 'none';
 
-  if (nova.length < 8) {
-    errEl.textContent = 'Nova senha deve ter pelo menos 8 caracteres.';
+  if (nova.length < 12) {
+    errEl.textContent = 'Nova senha deve ter pelo menos 12 caracteres.';
     errEl.style.display = 'block'; return;
   }
   if (nova !== nova2) {
@@ -3970,7 +3992,9 @@ function exportarNotaAtual() {
 }
 
 function escHtml(s) {
-  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  return String(s == null ? '' : s)
+    .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
+    .replace(/"/g,'&quot;').replace(/'/g,'&#39;');
 }
 
 /* ── UTILS ── */
@@ -12448,7 +12472,38 @@ function ocReset(id) {
   document.getElementById('oc-body-' + id).innerHTML = ocFormHtml(o);
 }
 let _figCurr = {cb: '', rw: '', active: 'campbell'};
+document.addEventListener('click', function (ev) {
+  const t = ev.target;
+  if (!t || !t.closest) return;
+  const fonteBtn = t.closest('[data-fonte-ns]');
+  if (fonteBtn) {
+    ev.stopPropagation();
+    abrirModalFonte(fonteBtn.getAttribute('data-fonte-ns'), fonteBtn.getAttribute('data-fonte-id'), fonteBtn.getAttribute('data-fonte-atual') || '');
+    return;
+  }
+  const editBtn = t.closest('[data-edit-cl]');
+  if (editBtn) {
+    ev.stopPropagation();
+    abrirModalNovaCl(editBtn.getAttribute('data-edit-cl'));
+    return;
+  }
+  const delBtn = t.closest('[data-del-cl]');
+  if (delBtn) {
+    ev.stopPropagation();
+    excluirClassificacaoCustom(delBtn.getAttribute('data-del-cl'));
+    return;
+  }
+  const figEl = t.closest('[data-figura]');
+  if (!figEl) return;
+  const src = figEl.getAttribute('data-figura');
+  const rw = figEl.getAttribute('data-figura-rw');
+  if (!OssoCrypto.figuraPermitida(src)) return;
+  ev.stopPropagation();
+  abrirFigura(src, figEl.getAttribute('data-figura-titulo') || '', rw && OssoCrypto.figuraPermitida(rw) ? rw : undefined);
+});
 function abrirFigura(srcCb, titulo, srcRw) {
+  if (srcCb && srcCb !== 'undefined' && !OssoCrypto.figuraPermitida(srcCb)) srcCb = '';
+  if (srcRw && srcRw !== 'undefined' && !OssoCrypto.figuraPermitida(srcRw)) srcRw = '';
   const hasCb = srcCb && srcCb !== 'undefined';
   const hasRw = srcRw && srcRw !== 'undefined';
   _figCurr = {cb: hasCb ? srcCb : '', rw: hasRw ? srcRw : '', active: hasCb ? 'campbell' : 'rockwood'};
@@ -12504,22 +12559,23 @@ function renderVias() {
       const notaHtml = v.nota ? `<div class="va-nota">${escHtml(v.nota)}</div>` : '';
       const disclaimerHtml = v.disclaimer ? `<div class="va-disclaimer"><div class="va-disclaimer-label"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2.5"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>⚠ Divergência entre fontes (Campbell's × Hoppenfeld)</div><div class="va-disclaimer-body">${escHtml(v.disclaimer)}</div></div>` : '';
       const admin = isAdminLoggedIn();
-      const override = GLOBAL_IMG['va_' + v.id];
-      const hasImg = !!override || VA_IMG_MAP.has(v.id);
-      const hasRW = !override && VA_RW_MAP.has(v.id);
+      const overrideOk = GLOBAL_IMG['va_' + v.id] && OssoCrypto.figuraPermitida(GLOBAL_IMG['va_' + v.id]) ? GLOBAL_IMG['va_' + v.id] : '';
+      const hasImg = !!overrideOk || VA_IMG_MAP.has(v.id);
+      const hasRW = !overrideOk && VA_RW_MAP.has(v.id);
       const rwSrc = hasRW ? `'/img/va/${v.id}_rw.jpg'` : 'undefined';
-      const imgSrc = override || `/img/va/${v.id}.jpg`;
+      const imgSrc = overrideOk || `/img/va/${v.id}.jpg`;
       const figIco = hasImg ? `<svg class="va-fig-ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--og)" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>` : '';
-      const figBtn = hasImg ? `<button class="va-fig-btn" onclick="abrirFigura('${imgSrc}','${escHtml(v.nome)}',${rwSrc});event.stopPropagation()">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-            ${override ? 'Ver Figura (atualizada)' : ('Ver Figuras' + (hasRW ? ' (CB + RW)' : ' do Campbell\'s'))}
-          </button>` : '';
+      const figLabel = overrideOk ? 'Ver Figura (atualizada)' : ('Ver Figuras' + (hasRW ? ' (CB + RW)' : ' do Campbell\'s'));
+      const figSvg = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>`;
+      const figBtn = !hasImg ? '' : overrideOk
+        ? `<button type="button" class="va-fig-btn" data-figura="${escHtml(overrideOk)}" data-figura-titulo="${escHtml(v.nome)}">${figSvg}${figLabel}</button>`
+        : `<button class="va-fig-btn" onclick="abrirFigura('${imgSrc}','${escHtml(v.nome)}',${rwSrc});event.stopPropagation()">${figSvg}${figLabel}</button>`;
       const adminImgCtrls = admin ? `
           <button class="va-fig-btn" onclick="triggerUpload('va','${v.id}');event.stopPropagation()">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
-            ${override ? 'Trocar imagem (admin)' : 'Adicionar imagem (admin)'}
+            ${overrideOk ? 'Trocar imagem (admin)' : 'Adicionar imagem (admin)'}
           </button>
-          ${override ? `<button class="va-fig-btn" onclick="removerImagemGlobal('va','${v.id}');event.stopPropagation()">✕ Remover imagem</button>` : ''}
+          ${overrideOk ? `<button class="va-fig-btn" onclick="removerImagemGlobal('va','${v.id}');event.stopPropagation()">✕ Remover imagem</button>` : ''}
           <input type="file" id="file-va-${v.id}" accept="image/*" style="display:none" onchange="loadImg('va','${v.id}', this)"/>` : '';
       cardsHtml += `
       <div class="va-card" id="vacard-${v.id}">
@@ -12527,7 +12583,7 @@ function renderVias() {
           <div style="flex:1;min-width:0">
             <div class="va-nome">${escHtml(v.nome)}</div>
             <div class="va-fonte">${escHtml(GLOBAL_FONTE['va_' + v.id] || v.fonte)}</div>
-            ${admin ? `<button class="fonte-edit-btn-below" onclick="event.stopPropagation();abrirModalFonte('va','${v.id}','${(GLOBAL_FONTE['va_' + v.id] || v.fonte || '').replace(/'/g,"\\'")}')" title="Editar fonte">✎ editar fonte</button>` : ''}
+            ${admin ? `<button type="button" class="fonte-edit-btn-below" data-fonte-ns="va" data-fonte-id="${escHtml(v.id)}" data-fonte-atual="${escHtml(GLOBAL_FONTE['va_' + v.id] || v.fonte || '')}" title="Editar fonte">✎ editar fonte</button>` : ''}
           </div>
           ${figIco}
           <svg class="va-chevron" width="18" height="18"><use href="#i-chev"/></svg>
@@ -12568,15 +12624,15 @@ function renderVias() {
 function imgSlot(id, nome) {
   const tit = (nome || id).replace(/'/g, "\\'");
   const admin = isAdminLoggedIn();
-  const override = GLOBAL_IMG['cl_' + id];
+  const override = GLOBAL_IMG['cl_' + id] && OssoCrypto.figuraPermitida(GLOBAL_IMG['cl_' + id]) ? GLOBAL_IMG['cl_' + id] : '';
   const fileInput = `<input type="file" id="file-cl-${id}" accept="image/*" style="display:none" onchange="loadImg('cl','${id}', this)"/>`;
 
   // Admin já substituiu a imagem padrão — vale para todos os usuários.
   if (override) {
     return `<div class="img-slot" id="img-${id}">
     <div class="cl-fig-wrap" id="clfig-${id}">
-      <div class="cl-fig-thumb" onclick="abrirFigura('${override}','${tit}',undefined)">
-        <img src="${override}" alt="${tit}" loading="lazy"/>
+      <div class="cl-fig-thumb" data-figura="${escHtml(override)}" data-figura-titulo="${escHtml(nome || id)}">
+        <img src="${escHtml(override)}" alt="${escHtml(nome || id)}" loading="lazy"/>
         <div class="cl-fig-overlay">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
           <span>Imagem atualizada</span>
@@ -12668,18 +12724,17 @@ function imgSlot(id, nome) {
 
 function renderCustomClCard(cc) {
   const admin = isAdminLoggedIn();
-  const idJs = cc.id.replace(/'/g, "\\'");
-  const titSafe = (cc.titulo || '').replace(/'/g, "\\'");
-  const figHtml = cc.figura ? `
+  const figOk = OssoCrypto.figuraPermitida(cc.figura) ? cc.figura : '';
+  const figHtml = figOk ? `
       <div class="cl-fig-wrap">
-        <div class="cl-fig-thumb" onclick="abrirFigura('${cc.figura}','${titSafe}',undefined)">
-          <img src="${cc.figura}" alt="${escHtml(cc.titulo)}" loading="lazy"/>
+        <div class="cl-fig-thumb" data-figura="${escHtml(figOk)}" data-figura-titulo="${escHtml(cc.titulo || '')}">
+          <img src="${escHtml(figOk)}" alt="${escHtml(cc.titulo || '')}" loading="lazy"/>
         </div>
       </div>` : '';
   const adminCtrls = admin ? `
       <div style="display:flex;gap:.5rem;margin-top:.6rem;flex-wrap:wrap">
-        <button class="cl-upload-alt" onclick="event.stopPropagation();abrirModalNovaCl('${idJs}')">✎ Editar</button>
-        <button class="img-remove" onclick="event.stopPropagation();excluirClassificacaoCustom('${idJs}')">✕ Excluir</button>
+        <button type="button" class="cl-upload-alt" data-edit-cl="${escHtml(cc.id || '')}">✎ Editar</button>
+        <button type="button" class="img-remove" data-del-cl="${escHtml(cc.id || '')}">✕ Excluir</button>
       </div>` : '';
   return `
       <div class="cl-card" id="ccard-${escHtml(cc.id)}">
@@ -12714,7 +12769,7 @@ function renderClassificacoes() {
       <div class="cl-card${c.open ? ' open' : ''}" id="card-${c.id}">
         <div class="cl-hdr" onclick="toggleCard(this)">
           <span class="cl-sigla">${c.sigla}</span>
-          <div class="cl-hdr-mid"><span class="cl-nome">${c.nome}</span><span class="cl-fonte">${escHtml(GLOBAL_FONTE['cl_' + c.id] || c.fonte)}</span>${isAdminLoggedIn() ? `<button class="fonte-edit-btn-below" onclick="event.stopPropagation();abrirModalFonte('cl','${c.id}','${(GLOBAL_FONTE['cl_' + c.id] || c.fonte || '').replace(/'/g,"\\'")}')" title="Editar fonte">✎ editar fonte</button>` : ''}</div>
+          <div class="cl-hdr-mid"><span class="cl-nome">${c.nome}</span><span class="cl-fonte">${escHtml(GLOBAL_FONTE['cl_' + c.id] || c.fonte)}</span>${isAdminLoggedIn() ? `<button type="button" class="fonte-edit-btn-below" data-fonte-ns="cl" data-fonte-id="${escHtml(c.id)}" data-fonte-atual="${escHtml(GLOBAL_FONTE['cl_' + c.id] || c.fonte || '')}" title="Editar fonte">✎ editar fonte</button>` : ''}</div>
           ${discBadge}
           <svg class="cl-chevron" width="18" height="18"><use href="#i-chev"/></svg>
         </div>
@@ -12766,7 +12821,7 @@ function renderPediatria() {
       <div class="cl-card${c.open ? ' open' : ''}" id="card-${c.id}">
         <div class="cl-hdr" onclick="toggleCard(this)">
           <span class="cl-sigla">${c.sigla}</span>
-          <div class="cl-hdr-mid"><span class="cl-nome">${c.nome}</span><span class="cl-fonte">${escHtml(GLOBAL_FONTE['cl_' + c.id] || c.fonte)}</span>${isAdminLoggedIn() ? `<button class="fonte-edit-btn-below" onclick="event.stopPropagation();abrirModalFonte('cl','${c.id}','${(GLOBAL_FONTE['cl_' + c.id] || c.fonte || '').replace(/'/g,"\\'")}')" title="Editar fonte">✎ editar fonte</button>` : ''}</div>
+          <div class="cl-hdr-mid"><span class="cl-nome">${c.nome}</span><span class="cl-fonte">${escHtml(GLOBAL_FONTE['cl_' + c.id] || c.fonte)}</span>${isAdminLoggedIn() ? `<button type="button" class="fonte-edit-btn-below" data-fonte-ns="cl" data-fonte-id="${escHtml(c.id)}" data-fonte-atual="${escHtml(GLOBAL_FONTE['cl_' + c.id] || c.fonte || '')}" title="Editar fonte">✎ editar fonte</button>` : ''}</div>
           ${discBadge}
           <svg class="cl-chevron" width="18" height="18"><use href="#i-chev"/></svg>
         </div>

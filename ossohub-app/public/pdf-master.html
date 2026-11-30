@@ -6,7 +6,7 @@
     <title>PDF Master • Ferramentas PDF</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha384-t1nt8BQoYMLFN5p42tRAtuAAFQaCQODekUVeKKZrEnEyp4H2R0RHFz0KWpmj7i8g" crossorigin="anonymous">
     <style>
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -763,12 +763,14 @@
 </div>
 
 <!-- SCRIPTS -->
-<!-- PDF.js via unpkg (versão compatível com workerSrc CDN) -->
-<script src="https://unpkg.com/pdfjs-dist@3.11.174/build/pdf.min.js"></script>
-<!-- pdf-lib via unpkg (expõe window.PDFLib corretamente) -->
-<script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
-<!-- JSZip -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<!-- PDF.js 4.10.38 (acima de 4.2.67) servido localmente. isEvalSupported fica false. -->
+<script type="module">
+import * as pdfjsLib from '/vendor/pdf.min.mjs';
+pdfjsLib.GlobalWorkerOptions.workerSrc = '/vendor/pdf.worker.min.mjs';
+globalThis.pdfjsLib = pdfjsLib;
+</script>
+<script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js" integrity="sha384-weMABwrltA6jWR8DDe9Jp5blk+tZQh7ugpCsF3JwSA53WZM9/14PjS5LAJNHNjAI" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js" integrity="sha384-+mbV2IY1Zk/X1p/nWllGySJSUN8uMs+gUAN10Or95UBH0fpj6GfKgPmgC5EXieXG" crossorigin="anonymous"></script>
 
 <script>
 'use strict';
@@ -846,7 +848,7 @@ async function loadPDF(file) {
         const pdfjsBuf  = buf.slice(0);
         const pdflibBuf = buf.slice(0);
 
-        pdfjsDoc   = await pdfjsLib.getDocument({ data: pdfjsBuf }).promise;
+        pdfjsDoc   = await pdfjsLib.getDocument({ data: pdfjsBuf, isEvalSupported: false }).promise;
         totalPages = pdfjsDoc.numPages;
         pdfDoc     = await PDFLib.PDFDocument.load(pdflibBuf);
 
@@ -1517,7 +1519,7 @@ async function translateGoogle() {
     try {
         const text = await getFirstPageText();
         const url  = `https://translate.google.com/?sl=en&tl=pt&text=${encodeURIComponent(text)}&op=translate`;
-        window.open(url, '_blank');
+        window.open(url, '_blank', 'noopener,noreferrer');
         hideLoading();
         showToast('Google Tradutor aberto em nova aba!', 'success');
     } catch (e) { hideLoading(); showToast('Erro ao extrair texto.', 'error'); }
@@ -1528,7 +1530,7 @@ async function openDeepL() {
     try {
         const text = await getFirstPageText();
         const url  = `https://www.deepl.com/translator#en/pt/${encodeURIComponent(text)}`;
-        window.open(url, '_blank');
+        window.open(url, '_blank', 'noopener,noreferrer');
         hideLoading();
         showToast('DeepL aberto em nova aba!', 'success');
     } catch (e) { hideLoading(); showToast('Erro ao extrair texto.', 'error'); }
@@ -1570,7 +1572,7 @@ function sanitize(str, max = 60) {
 function pad(n) { return String(n).padStart(4, '0'); }
 
 function escHtml(s) {
-    return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+    return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
 }
 
 // ── KEYBOARD ──
@@ -1606,8 +1608,7 @@ window.addEventListener('load', () => {
     }
 
     // Configura worker PDF.js
-    pdfjsLib.GlobalWorkerOptions.workerSrc =
-        'https://unpkg.com/pdfjs-dist@3.11.174/build/pdf.worker.min.js';
+    pdfjsLib.GlobalWorkerOptions.workerSrc = '/vendor/pdf.worker.min.mjs';
 
     addRange();
     console.log('%c[PDF Master v3] Todas as libs carregadas. Pronto.', 'color:#10B981;font-weight:bold');

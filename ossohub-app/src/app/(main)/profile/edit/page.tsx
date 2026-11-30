@@ -150,7 +150,6 @@ function EditProfileForm() {
       .from("profiles")
       .update({
         full_name:   data.full_name,
-        crm:         data.crm,
         bio:         data.bio || null,
         city_state:  data.city_state || null,
         rqe:         data.rqe || null,
@@ -246,10 +245,10 @@ function EditProfileForm() {
           {/* CRM + RQE */}
           <div className="ossohub-card p-5 grid grid-cols-2 gap-4">
             <div>
-              <label className="block text-sm font-medium text-ossohub-navy mb-1.5">CRM *</label>
-              <input {...register("crm")} placeholder="12345/SP"
-                className="w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm outline-none focus:border-ossohub-green-dark focus:ring-4 focus:ring-ossohub-green/10 transition" />
-              {errors.crm && <p className="mt-1 text-xs text-red-500">{errors.crm.message}</p>}
+              <label className="block text-sm font-medium text-ossohub-navy mb-1.5">CRM</label>
+              <input {...register("crm")} readOnly aria-readonly="true" placeholder="12345/SP"
+                className="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-2.5 text-sm text-ossohub-slate outline-none" />
+              <p className="mt-1 text-xs text-ossohub-slate">O CRM não pode ser alterado por aqui. A verificação é feita pela equipe OssoHub.</p>
             </div>
             <div>
               <label className="block text-sm font-medium text-ossohub-navy mb-1.5">RQE</label>

@@ -20,7 +20,7 @@ CREATE TABLE public.profiles (
   city_state      TEXT,
   current_level   INT         NOT NULL DEFAULT 1 CHECK (current_level BETWEEN 1 AND 5),
   total_xp        INT         NOT NULL DEFAULT 0 CHECK (total_xp >= 0),
-  verified        BOOLEAN     NOT NULL DEFAULT TRUE,
+  verified        BOOLEAN     NOT NULL DEFAULT FALSE,
   created_at      TIMESTAMPTZ NOT NULL DEFAULT NOW(),
   updated_at      TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );

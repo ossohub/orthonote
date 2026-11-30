@@ -25,7 +25,7 @@ const schema = z.object({
     .min(8, "Senha deve ter pelo menos 8 caracteres")
     .regex(/[a-zA-Z]/, "A senha precisa ter pelo menos uma letra")
     .regex(/[0-9]/, "A senha precisa ter pelo menos um número"),
-  crm: z.string().min(4, "CRM inválido"),
+  crm: z.string().regex(/^[0-9]{4,10}(\/[A-Za-z]{2})?$/, "Informe o CRM numérico, com UF opcional (ex.: 123456/SP)"),
   rqe: z.string().optional(),
   specialties: z.array(z.string()).min(1, "Selecione pelo menos uma especialidade"),
   city_state: z.string().optional(),

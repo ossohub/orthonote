@@ -62,6 +62,16 @@ export async function proxy(request: NextRequest) {
   } = await supabase.auth.getUser();
   const pathname = request.nextUrl.pathname;
 
+  // Fluxogramas do Rockwood em /algoritmos.html só para quem está logado.
+  // As figuras /img/cl/ são servidas pela rota autenticada (o matcher
+  // deste proxy não enxerga jpg).
+  if (!user && pathname === "/algoritmos.html") {
+    const url = request.nextUrl.clone();
+    url.pathname = "/login";
+    url.searchParams.set("redirect", pathname);
+    return NextResponse.redirect(url);
+  }
+
   const isProtected = PROTECTED.some((root) => matchesPath(pathname, root));
   if (!user && isProtected) {
     const url = request.nextUrl.clone();

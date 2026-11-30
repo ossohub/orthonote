@@ -756,6 +756,8 @@ export interface Database {
       procedure_images: { Row: Loose<ProcedureImage>; Insert: Partial<Loose<ProcedureImage>>; Update: Partial<Loose<ProcedureImage>>; Relationships: [] };
       rx_images: { Row: Loose<RxImage>; Insert: Partial<Loose<RxImage>>; Update: Partial<Loose<RxImage>>; Relationships: [] };
       injection_images: { Row: Loose<InjectionImage>; Insert: Partial<Loose<InjectionImage>>; Update: Partial<Loose<InjectionImage>>; Relationships: [] };
+      clinical_room_keys: { Row: { user_id: string; key_b64: string; created_at: string }; Insert: { user_id: string; key_b64: string; created_at?: string }; Update: { key_b64?: string }; Relationships: [] };
+      clinical_rooms: { Row: { user_id: string; ciphertext: string; updated_at: string }; Insert: { user_id: string; ciphertext: string; updated_at?: string }; Update: { ciphertext?: string; updated_at?: string }; Relationships: [] };
     };
     Views: Record<string, never>;
     Functions: {
