@@ -19,7 +19,7 @@ frat_tibia_diafise:{
       yes:"r1", no:"r2"},
     r1:{type:"r",cls:"surgical-major",title:"IIIB/C — Desbridamento + Fixador Externo (Ilizarov) + Cobertura",
       txt:"Grau IIIB/C: desbridamento serial + fixador externo de Ilizarov para definitivo (ou ponte para HIM após cobertura). Retalho microvascular precoce.",
-      details:[["Desbridamento","< 8h; irrigação 9L soro fisiológico"],["Ilizarov","Definitivo em IIIB refratário a HIM"],["Retalho","Microvascular (gastrocnêmio, sóleo, fibula livre) em 5-7 dias"],["IIIC","Reparo vascular em < 6h; HIM após cobertura"]]},
+      details:[["Desbridamento","Imediato se contaminação grosseira (agrícola, aquática/marinha, esgoto) ou comprometimento vascular (isquemia ou síndrome compartimental); nos demais casos, até 12 h (alta energia) (BOAST 2017 / NICE NG37 1.2.28); irrigação 9L soro fisiológico"],["Ilizarov","Definitivo em IIIB refratário a HIM"],["Retalho","Microvascular (gastrocnêmio, sóleo, fibula livre); cobertura definitiva em até 72 h (BOAST/NICE 1.2.29)"],["IIIC","Reparo vascular em < 6h; HIM após cobertura"]]},
     r2:{type:"r",cls:"surgical",title:"Gustilo I/II/IIIA — Desbridamento + HIM",
       txt:"Desbridamento rigoroso + haste intramedular bloqueada. ATB profilático. Alargamento da HIM não aumenta infecção em graus I-IIIA.",
       details:[["ATB","Cefazolina 2g IV; aminoglicosídeo em grau III"],["HIM","Não alargada em IIIB (controverso); alargada em I-IIIA"],["Curativo","VAC (pressão negativa) em feridas > 2 cm"],["Antissepsia","Soro fisiológico; não usar iodopovidona na ferida"]]},

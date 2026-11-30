@@ -188,7 +188,7 @@ amputacao:{
       yes:"r4", no:"r2"},
     r4:{type:"r",cls:"surgical-major",title:"Salvamento do Membro — Protocolo Sistemático",
       txt:"Membro salvável: sequência ABCDE — vascular primeiro, depois ósseo, depois partes moles. Desbridamento agressivo. Antibiótico profilático.",
-      details:[["A Vascular","Revascularização prioritária — shunt provisório se necessário"],["B Ósseo","Fixador externo — definitivo em 2º tempo"],["C Cobertura","Retalho cutâneo ou muscular em 5-7 dias"],["D Déficit","Avaliar função nervosa e tendínea"],["E Estabilidade","Conversão para fixação definitiva quando partes moles estáveis"]]}}
+      details:[["A Vascular","Revascularização prioritária — shunt provisório se necessário"],["B Ósseo","Fixador externo — definitivo em 2º tempo"],["C Cobertura","Retalho cutâneo ou muscular; cobertura definitiva em até 72 h (BOAST/NICE 1.2.29)"],["D Déficit","Avaliar função nervosa e tendínea"],["E Estabilidade","Conversão para fixação definitiva quando partes moles estáveis"]]}}
 },
 
 frat_estresse:{

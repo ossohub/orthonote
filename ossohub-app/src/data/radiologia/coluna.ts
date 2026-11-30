@@ -334,11 +334,11 @@ export const COLUNA_TORACOLOMBAR: Medida[] = [
     tabela: {
       cab: ["Coluna", "Estruturas"],
       linhas: [
-        ["Anterior", "Ligamento longitudinal anterior, metade anterior do corpo e do ânulo"],
-        ["Média", "Metade posterior do corpo e do ânulo, ligamento longitudinal posterior"],
+        ["Anterior", "Ligamento longitudinal anterior, dois terços anteriores do corpo e do ânulo"],
+        ["Média", "Terço posterior do corpo e do ânulo, ligamento longitudinal posterior"],
         ["Posterior", "Arco neural (pedículos, facetas, lâminas) e complexo ligamentar posterior"],
       ],
-      nota: "Lesão de duas colunas = instável. A estabilidade segue a coluna média: se ela está íntegra, em geral a lesão é estável.",
+      nota: "Lesão de duas colunas = instável. A fratura em explosão (burst) compromete as colunas anterior e média. A estabilidade segue a coluna média: se ela está íntegra, em geral a lesão é estável.",
     },
     valores: [
       { r: "1º grau — mecânica", v: "compressão grave, lesão do cinto de segurança (risco de cifose tardia)", t: "l" },
