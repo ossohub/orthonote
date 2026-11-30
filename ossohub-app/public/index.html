@@ -2785,13 +2785,11 @@ const TEMPLATES = {
   dor: `1. IBUPROFENO 600mg — 1cp VO de 8/8h com alimento por 7 dias
 2. PARACETAMOL 750mg — 1cp VO de 6/6h (se dor intensa)
 3. CICLOBENZAPRINA 5mg — 1cp VO de 8/8h por 5 dias (se contratura muscular)
-4. OMEPRAZOL 20mg — 1cp VO em jejum por 7 dias
-5. Aplicar gelo local 20min, 3–4×/dia nos primeiros 2 dias`,
+4. Aplicar gelo local 20min, 3–4×/dia nos primeiros 2 dias`,
 
   aine: `1. MELOXICAM 15mg — 1cp VO 1×/dia por ___ dias
 2. NIMESULIDA 100mg — 1cp VO de 12/12h por até 7 dias (máx)
-3. IBUPROFENO 600mg — 1cp VO de 8/8h com alimento por ___ dias
-4. OMEPRAZOL 20mg — 1cp VO em jejum durante uso de AINE`,
+3. IBUPROFENO 600mg — 1cp VO de 8/8h com alimento por ___ dias`,
 
   atb: `PROFILAXIA CIRÚRGICA (em geral dose única; redose só no intraoperatório):
 1. CEFAZOLINA 2g IV — administrar 30–60 min antes da incisão
@@ -2832,6 +2830,8 @@ const TEMPLATES_CONTROLADO = {
 
 const DICAS_TEMPLATE = {
   posop: 'Sem antibiótico de rotina na alta. Profilaxia cirúrgica: dose única ou, no máximo, 24 h — não prolongar por 7 dias. A dipirona pode substituir o ibuprofeno se houver contraindicação. Se houver fator de risco GI (≥65 anos, história de úlcera/sangramento, uso de corticoide, anticoagulante ou AAS), considerar acrescentar omeprazol 20 mg 1x/dia em jejum pelo mesmo tempo do AINE.',
+  dor: 'Se houver fator de risco GI (≥65 anos, história de úlcera/sangramento, uso de corticoide, anticoagulante ou AAS), considerar acrescentar omeprazol 20 mg 1x/dia em jejum pelo mesmo tempo do AINE.',
+  aine: 'Se houver fator de risco GI (≥65 anos, história de úlcera/sangramento, uso de corticoide, anticoagulante ou AAS), considerar acrescentar omeprazol 20 mg 1x/dia em jejum pelo mesmo tempo do AINE.',
   atb: 'Na insuficiência renal, a redose pode não ser necessária; conferir com a farmácia. Clindamicina 900 mg (criança 10 mg/kg, máx. 900 mg) com redose em 6 h, e vancomicina 15 mg/kg iniciada até 120 min antes: ASHP/IDSA/SIS/SHEA 2013, Tabela 1. Infundir em ≥ 30 min (bula: até 30 mg/min).',
   tramadol: 'Portaria SVS/MS 344/98, Anexo I, atualização vigente, lista A2, adendo 3: até 100 mg de tramadol por unidade posológica exige Receita de Controle Especial em 2 vias. Acima de 100 mg, Notificação de Receita A.',
   codeina: 'Portaria SVS/MS 344/98, Anexo I, atualização vigente, lista A2, adendo 2: até 100 mg de codeína por unidade posológica exige Receita de Controle Especial em 2 vias. Acima de 100 mg, Notificação de Receita A.',
