@@ -76,14 +76,12 @@ function LoginForm() {
     // user_metadata nunca é usado para permissões, verificação ou papéis administrativos.
     const metadata = authData.user?.user_metadata ?? {};
     const profilePatch: {
-      crm?: string;
       rqe?: string;
       specialties?: string[];
       city_state?: string;
       bio?: string;
     } = {};
 
-    if (typeof metadata.crm === "string") profilePatch.crm = metadata.crm.trim();
     if (typeof metadata.rqe === "string") profilePatch.rqe = metadata.rqe.trim();
     if (Array.isArray(metadata.specialties)) {
       profilePatch.specialties = metadata.specialties.filter(

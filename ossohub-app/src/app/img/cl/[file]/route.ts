@@ -50,7 +50,7 @@ export async function GET(
     status: 200,
     headers: {
       "Content-Type": resolved.contentType,
-      "Cache-Control": "private, no-store",
+      "Cache-Control": "private, max-age=86400",
       "X-Content-Type-Options": "nosniff",
     },
   });

@@ -72,6 +72,31 @@ grant select, insert on table public.clinical_room_keys to authenticated;
 grant select, insert, update on table public.clinical_rooms to authenticated;
 grant select, insert, update, delete on table public.clinical_room_keys to service_role;
 grant select, insert, update, delete on table public.clinical_rooms to service_role;
+grant update, delete on table public.clinical_room_keys to authenticated;
+grant delete on table public.clinical_rooms to authenticated;
+
+-- O dono pode apagar a própria sala (LGPD) e trocar a chave (rotação).
+drop policy if exists clinical_rooms_delete on public.clinical_rooms;
+create policy clinical_rooms_delete
+  on public.clinical_rooms
+  for delete
+  to authenticated
+  using ((select auth.uid()) = user_id);
+
+drop policy if exists clinical_room_keys_update on public.clinical_room_keys;
+create policy clinical_room_keys_update
+  on public.clinical_room_keys
+  for update
+  to authenticated
+  using ((select auth.uid()) = user_id)
+  with check ((select auth.uid()) = user_id);
+
+drop policy if exists clinical_room_keys_delete on public.clinical_room_keys;
+create policy clinical_room_keys_delete
+  on public.clinical_room_keys
+  for delete
+  to authenticated
+  using ((select auth.uid()) = user_id);
 
 -- ============================================================
 -- Perfil: verified nasce falso; CRM/XP/papel não se alteram pelo cliente
@@ -116,10 +141,20 @@ begin
     if new.verified is distinct from old.verified
        or new.total_xp is distinct from old.total_xp
        or new.current_level is distinct from old.current_level
-       or new.crm is distinct from old.crm
        or to_jsonb(new)->'app_role' is distinct from to_jsonb(old)->'app_role'
     then
-      raise exception 'Não é permitido alterar CRM, verificação, XP, nível ou papel da conta';
+      raise exception 'Não é permitido alterar verificação, XP, nível ou papel da conta';
+    end if;
+
+    -- O CRM pode ser definido uma única vez, quando ainda está vazio
+    -- (cadastro e primeiro acesso com Google). Depois disso, não muda.
+    if new.crm is distinct from old.crm then
+      if old.crm is not null and btrim(old.crm) <> '' then
+        raise exception 'Não é permitido alterar o CRM depois de definido';
+      end if;
+      if new.crm is null or btrim(new.crm) = '' or new.crm !~ '^[0-9]{4,10}(/[A-Za-z]{2})?$' then
+        raise exception 'CRM inválido. Use o número, com UF opcional (ex.: 123456/SP).';
+      end if;
     end if;
   end if;
 
@@ -140,16 +175,26 @@ create or replace function public.invite_resident_to_team(p_team_id uuid, p_iden
 returns uuid
 language plpgsql
 security definer
-set search_path = public
+set search_path = pg_catalog, public
 as $$
 declare
   v_resident_id    uuid;
   v_membership_id  uuid;
   v_team_name      text;
   v_preceptor_name text;
+  v_recentes       integer;
 begin
   if auth.uid() is null then
     raise exception 'Não autenticado';
+  end if;
+
+  select count(*) into v_recentes
+  from public.team_members tm
+  join public.teams t on t.id = tm.team_id
+  where t.preceptor_id = auth.uid()
+    and tm.invited_at > now() - interval '1 hour';
+  if v_recentes >= 10 then
+    raise exception 'Muitas tentativas de convite. Aguarde um pouco e tente de novo.';
   end if;
 
   if p_identifier is null or trim(p_identifier) = '' then

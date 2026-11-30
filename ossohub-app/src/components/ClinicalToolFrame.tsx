@@ -38,6 +38,7 @@ export function ClinicalToolFrame() {
   const iframeRef = useRef<HTMLIFrameElement>(null);
   const iframeLoaded = useRef(false);
   const loginSeq = useRef(0);
+  const retryLogin = useRef<() => void>(() => {});
 
   const match = pathname.match(/^\/tools\/([^/]+)/);
   const slug = match?.[1] as ToolSlug | undefined;
@@ -80,20 +81,43 @@ export function ClinicalToolFrame() {
   }
 
   useEffect(() => {
+    retryLogin.current = () => {
+      void postAutoLogin();
+    };
+  });
+
+  useEffect(() => {
     function onMessage(ev: MessageEvent) {
       if (ev.origin !== window.location.origin) return;
+      if (ev.source !== iframeRef.current?.contentWindow) return;
       const data = ev.data;
-      if (!data || data.type !== "ossohub-room-save" || typeof data.ciphertext !== "string") return;
+      if (!data) return;
+      if (data.type === "ossohub-room-retry") {
+        retryLogin.current();
+        return;
+      }
+      if (data.type !== "ossohub-room-save" || typeof data.ciphertext !== "string") return;
       const id = typeof data.id === "string" ? data.id : "";
+      const enviado = data.ciphertext;
       const source = ev.source as Window | null;
       fetch("/api/clinical/room", {
         method: "PUT",
         credentials: "same-origin",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ciphertext: data.ciphertext }),
+        body: JSON.stringify({ ciphertext: enviado }),
       })
-        .then((res) => {
-          source?.postMessage({ type: "ossohub-room-saved", id, ok: res.ok }, window.location.origin);
+        .then(async (res) => {
+          if (!res.ok) {
+            source?.postMessage({ type: "ossohub-room-saved", id, ok: false }, window.location.origin);
+            return;
+          }
+          const again = await fetch("/api/clinical/room", { credentials: "same-origin" });
+          const body = again.ok ? await again.json() : null;
+          const gravado = body && typeof body.ciphertext === "string" ? body.ciphertext : "";
+          source?.postMessage(
+            { type: "ossohub-room-saved", id, ok: gravado === enviado, ciphertext: gravado },
+            window.location.origin
+          );
         })
         .catch(() => {
           source?.postMessage({ type: "ossohub-room-saved", id, ok: false }, window.location.origin);

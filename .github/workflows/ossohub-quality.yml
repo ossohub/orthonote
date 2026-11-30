@@ -8,6 +8,7 @@ on:
   pull_request:
     branches:
       - develop/ossohub-modernization
+      - main
 
 jobs:
   quality:
@@ -30,5 +31,13 @@ jobs:
         continue-on-error: true
       - name: Type check
         run: npm run typecheck
+      - name: Testes da sala clínica e das figuras
+        run: |
+          node --test src/lib/clinicalCrypto.test.mjs src/lib/migrarSalas.test.mjs
+          node --experimental-strip-types --test src/lib/clinicalFigures.test.ts
       - name: Production build
+        env:
+          NEXT_PUBLIC_SUPABASE_URL: https://example.supabase.co
+          NEXT_PUBLIC_SUPABASE_ANON_KEY: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYW5vbiJ9.signature
+          NEXT_PUBLIC_APP_URL: http://localhost:3000
         run: npm run build

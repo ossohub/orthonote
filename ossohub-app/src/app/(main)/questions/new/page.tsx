@@ -190,7 +190,7 @@ export default function NewQuestionPage() {
               </button>
             )}
             <input ref={fileInputRef} type="file" accept="image/jpeg,image/png,image/webp" className="hidden" onChange={handleImageSelect} />
-            <p className="text-xs text-ossohub-slate mt-1.5">JPG ou PNG, até 8MB</p>
+            <p className="text-xs text-ossohub-slate mt-1.5">JPEG, PNG ou WebP, até 5MB</p>
           </div>
 
           {/* Alternativas */}

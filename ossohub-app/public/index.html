@@ -1936,6 +1936,8 @@ let selectedMed = null;
 let useLocalMode = false; // sala manual: só neste navegador
 let sessionMode = false;   // sala da conta: chave aleatória, gravada no Supabase
 let currentKeyB64 = null;
+let _salaErro = false;
+let _autoLoginPendente = false;
 
 /* ── SEGURANÇA ── */
 let _loginAttempts  = 0;
@@ -1985,7 +1987,7 @@ function decryptData(str, password) {
   roomScreen.appendChild(overlay);
   // Se o app-pai não conseguir logar em 6s (ex.: sessão do OssoHub ainda
   // carregando), revela a tela manual de sala/senha como último recurso.
-  setTimeout(() => { if (!currentRoom) overlay.remove(); }, 6000);
+  setTimeout(() => { if (!currentRoom && !_salaErro && !_autoLoginPendente) overlay.remove(); }, 20000);
 })();
 
 function salvarSessao(ciphertext) {
@@ -1993,7 +1995,7 @@ function salvarSessao(ciphertext) {
     const id = Math.random().toString(36).slice(2);
     const timer = setTimeout(() => {
       window.removeEventListener('message', onMsg);
-      reject(new Error('timeout'));
+      reject(new Error('Não foi possível gravar a sala. Nada foi apagado.'));
     }, 8000);
     function onMsg(ev) {
       if (ev.origin !== window.location.origin) return;
@@ -2001,58 +2003,121 @@ function salvarSessao(ciphertext) {
       if (!msg || msg.type !== 'ossohub-room-saved' || msg.id !== id) return;
       clearTimeout(timer);
       window.removeEventListener('message', onMsg);
-      if (msg.ok) resolve();
-      else reject(new Error('save'));
+      if (msg.ok && typeof msg.ciphertext === 'string') resolve(msg.ciphertext);
+      else reject(new Error('Não foi possível gravar a sala. Nada foi apagado.'));
     }
     window.addEventListener('message', onMsg);
     window.parent.postMessage({ type: 'ossohub-room-save', id, ciphertext }, window.location.origin);
   });
 }
 
-/* Lê a sala v2 (senha derivada do user id) uma única vez, grava v3 e apaga o documento. */
+function conteudoSalaIgual(a, b) {
+  const limpo = (obj) => {
+    if (!obj || typeof obj !== 'object') return '';
+    const copia = Object.assign({}, obj);
+    delete copia._v;
+    return JSON.stringify(copia);
+  };
+  return limpo(a) === limpo(b);
+}
+
+function mostrarErroSala(texto) {
+  _salaErro = true;
+  _autoLoginPendente = false;
+  const overlay = document.getElementById('auto-login-overlay');
+  if (!overlay) { mostrarToast(texto, 5000); return; }
+  overlay.style.flexDirection = 'column';
+  overlay.style.gap = '12px';
+  overlay.textContent = '';
+  const p = document.createElement('p');
+  p.style.cssText = 'margin:0;text-align:center;max-width:28rem;line-height:1.45';
+  p.textContent = texto;
+  const btn = document.createElement('button');
+  btn.type = 'button';
+  btn.textContent = 'Tentar de novo';
+  btn.style.cssText = 'background:#059669;color:#fff;border:0;border-radius:8px;padding:8px 16px;cursor:pointer';
+  btn.onclick = () => {
+    _salaErro = false;
+    overlay.style.flexDirection = '';
+    overlay.textContent = 'Carregando ferramenta…';
+    window.parent.postMessage({ type: 'ossohub-room-retry' }, window.location.origin);
+  };
+  overlay.append(p, btn);
+}
+
+function limparSessaoSala() {
+  currentRoom = null;
+  currentPassword = null;
+  currentKeyB64 = null;
+  sessionMode = false;
+  useLocalMode = false;
+}
+
+/* Lê a sala v2 uma vez. Erro de leitura não é "documento ausente":
+   não grava sala vazia e não apaga a antiga. A antiga só sai depois
+   de gravar a nova e reler o ciphertext para conferir. */
 async function migrarFirestoreLegado(roomId, keyB64) {
   let snap;
   try {
     snap = await db.collection('rooms').doc(roomId).get();
   } catch (e) {
-    return null;
+    throw new Error('Não foi possível ler a sala antiga (rede ou permissão). Nada foi gravado nem apagado. Tente de novo.');
   }
-  if (!snap.exists) return null;
+  if (!snap.exists) return { status: 'absent' };
   const enc = snap.data() && snap.data().enc;
-  if (typeof enc !== 'string' || !enc.startsWith('v2:')) return null;
+  if (typeof enc !== 'string' || !enc.startsWith('v2:')) {
+    throw new Error('A sala antiga não está no formato esperado. Ela foi mantida. Tente de novo ou avise o suporte.');
+  }
   const data = await OssoCrypto.decryptV2(enc, 'ossohub-clinical-' + roomId);
-  if (!data) return null;
+  if (!data) {
+    throw new Error('Não foi possível ler os dados da sala antiga. Ela foi mantida.');
+  }
   const v3 = await OssoCrypto.encryptWithKey(data, keyB64);
-  await salvarSessao(v3);
-  try { await db.collection('rooms').doc(roomId).delete(); }
-  catch (e) { console.warn('Sala legada ainda no Firestore até a publicação das regras.'); }
-  return data;
-}
-
-async function apagarSalaLegada(roomId) {
-  try { await db.collection('rooms').doc(roomId).delete(); }
-  catch (e) { /* as regras novas negam a sala; o ciphertext v3 já está no Supabase */ }
+  const stored = await salvarSessao(v3);
+  const conferido = await OssoCrypto.decryptWithKey(stored, keyB64);
+  if (!conferido || !conteudoSalaIgual(data, conferido)) {
+    throw new Error('A sala nova não conferiu com a antiga. A sala antiga foi mantida.');
+  }
+  try {
+    await db.collection('rooms').doc(roomId).delete();
+  } catch (e) {
+    console.warn('Sala nova conferida, mas a antiga ainda está no Firestore.');
+  }
+  return { status: 'ok', data };
 }
 
 async function _autoEntrarSessao(msg) {
   if (!msg || typeof msg.key !== 'string') return false;
-  let data = null;
-  if (typeof msg.ciphertext === 'string' && msg.ciphertext.startsWith('v3:')) {
-    data = await OssoCrypto.decryptWithKey(msg.ciphertext, msg.key);
-    if (!data) return false;
-  } else if (msg.legacyRoomId) {
-    data = await migrarFirestoreLegado(String(msg.legacyRoomId), msg.key);
+  _autoLoginPendente = true;
+  _salaErro = false;
+  try {
+    let data = null;
+    if (typeof msg.ciphertext === 'string' && msg.ciphertext.startsWith('v3:')) {
+      data = await OssoCrypto.decryptWithKey(msg.ciphertext, msg.key);
+      if (!data) throw new Error('Não foi possível abrir a sala da sua conta. Tente de novo.');
+    } else if (msg.legacyRoomId) {
+      const migrated = await migrarFirestoreLegado(String(msg.legacyRoomId), msg.key);
+      if (migrated.status === 'ok') data = migrated.data;
+    }
+    currentRoom = 'conta';
+    currentKeyB64 = msg.key;
+    currentPassword = null;
+    sessionMode = true;
+    useLocalMode = false;
+    if (!data) {
+      const enc = await OssoCrypto.encryptWithKey(coletarDados(), msg.key);
+      await salvarSessao(enc);
+    } else {
+      carregarDados(data);
+    }
+    abrirApp('Minha sala', false);
+    _autoLoginPendente = false;
+    return true;
+  } catch (e) {
+    limparSessaoSala();
+    mostrarErroSala(e && e.message ? e.message : 'Não foi possível abrir a sala. Nada foi apagado. Tente de novo.');
+    return false;
   }
-  currentRoom = 'conta';
-  currentKeyB64 = msg.key;
-  currentPassword = null;
-  sessionMode = true;
-  useLocalMode = false;
-  if (data) carregarDados(data);
-  abrirApp('Minha sala', false);
-  if (msg.legacyRoomId && data && msg.ciphertext) await apagarSalaLegada(String(msg.legacyRoomId));
-  if (!data) await saveAll(true);
-  return true;
 }
 
 window.addEventListener('message', (ev) => {
@@ -2075,8 +2140,7 @@ window.addEventListener('message', (ev) => {
     }
     _autoEntrarSessao(data).then((ok) => {
       if (ok && data.tool) showTab(data.tool);
-      if (overlay) overlay.remove();
-      if (!ok && overlay) overlay.textContent = 'Não foi possível abrir a sala da sua conta.';
+      if (ok && overlay) overlay.remove();
     });
     return;
   }
@@ -2127,14 +2191,24 @@ async function entrarSala() {
     const enc = snap.exists && snap.data() ? snap.data().enc : null;
     cloudExists = typeof enc === 'string';
     if (cloudExists) cloud = await decryptData(enc, pwd);
-  } catch (e) { /* regras do Firestore podem já negar a leitura */ }
+  } catch (e) {
+    showRoomErr('Não foi possível ler a sala antiga. Nada foi apagado. Tente de novo.');
+    btnTxt.textContent = 'Entrar / Criar Sala';
+    return;
+  }
   if (cloud) {
     _loginAttempts = 0; _loginLockUntil = 0;
     currentRoom = roomId; currentPassword = pwd;
     carregarDados(cloud);
     await saveLocalMode();
+    const conferido = await decryptData(localStorage.getItem(lsKey), pwd);
+    if (!conferido || !conteudoSalaIgual(cloud, conferido)) {
+      showRoomErr('A cópia local não conferiu. A sala antiga foi mantida.');
+      btnTxt.textContent = 'Entrar / Criar Sala';
+      return;
+    }
     try { await db.collection('rooms').doc(roomId).delete(); }
-    catch (e) { console.warn('Sala manual legada ainda no Firestore até a publicação das regras.'); }
+    catch (e) { console.warn('Cópia local conferida, mas a sala antiga ainda está no Firestore.'); }
     abrirApp(roomId, true);
     btnTxt.textContent = 'Entrar / Criar Sala';
     return;
@@ -3630,8 +3704,8 @@ function renderizarSugestoes() {
         </div>
         <div class="sug-text">${escHtml(s.text||'')}</div>
         <div class="sug-actions">
-          ${!reviewed ? `<button class="sug-btn-rev" onclick="marcarRevisado('${s.id}')">✓ Marcar revisado</button>` : '<span style="font-size:.7rem;color:#555">✓ Revisado</span>'}
-          <button class="sug-btn-del" onclick="deletarSugestao('${s.id}')">✕ Excluir</button>
+          ${!reviewed ? `<button type="button" class="sug-btn-rev" data-sug-rev="${escHtml(s.id)}">✓ Marcar revisado</button>` : '<span style="font-size:.7rem;color:#555">✓ Revisado</span>'}
+          <button type="button" class="sug-btn-del" data-sug-del="${escHtml(s.id)}">✕ Excluir</button>
         </div>
       </div>`;
     }).join('');
@@ -12475,6 +12549,20 @@ let _figCurr = {cb: '', rw: '', active: 'campbell'};
 document.addEventListener('click', function (ev) {
   const t = ev.target;
   if (!t || !t.closest) return;
+  const sugRev = t.closest('[data-sug-rev]');
+  if (sugRev) {
+    ev.stopPropagation();
+    const sugId = sugRev.getAttribute('data-sug-rev') || '';
+    if (/^[A-Za-z0-9]{20}$/.test(sugId)) marcarRevisado(sugId);
+    return;
+  }
+  const sugDel = t.closest('[data-sug-del]');
+  if (sugDel) {
+    ev.stopPropagation();
+    const sugId = sugDel.getAttribute('data-sug-del') || '';
+    if (/^[A-Za-z0-9]{20}$/.test(sugId)) deletarSugestao(sugId);
+    return;
+  }
   const fonteBtn = t.closest('[data-fonte-ns]');
   if (fonteBtn) {
     ev.stopPropagation();

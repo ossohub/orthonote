@@ -2,6 +2,8 @@ import { NextResponse } from "next/server";
 import { randomBytes } from "crypto";
 import { createClient } from "@/lib/supabase/server";
 
+// Cifra em repouso: a chave volta para o dono autenticado. Não é ponta a ponta.
+
 export const dynamic = "force-dynamic";
 
 const CIPHER_RE = /^v3:[A-Za-z0-9+/]+=*:[A-Za-z0-9+/]+=*$/;

@@ -1,4 +1,6 @@
 /* Cifra da sala clínica (OssoHub).
+   Isto é criptografia em repouso: a chave aleatória fica em clinical_room_keys,
+   no mesmo banco, legível pela sessão do dono. Não é ponta a ponta.
    v3  — AES-256-GCM com chave aleatória de 32 bytes (sala da conta).
    v3p — AES-256-GCM + PBKDF2-SHA256 (senha manual, 600 000 iterações).
    v2  — só leitura, para migrar o formato antigo (AES-CBC + PBKDF2 10 000).
