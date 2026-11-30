@@ -1113,7 +1113,6 @@ footer.app-footer{text-align:center;padding:1rem 1rem calc(1rem + env(safe-area-
               <button class="tpl-btn" onclick="aplicarTemplate('dor')">Dor Aguda</button>
               <button class="tpl-btn" onclick="aplicarTemplate('aine')">AINEs</button>
               <button class="tpl-btn" onclick="aplicarTemplate('atb')">Antibiótico Profilático</button>
-              <button class="tpl-btn" onclick="aplicarTemplate('opioide')">Opioides</button>
               <button class="tpl-btn" onclick="document.getElementById('rx-text').value='';atualizarPreviewDoc()">Limpar</button>
             </div>
             <div class="doc-modelo-row no-print">
@@ -1202,6 +1201,7 @@ footer.app-footer{text-align:center;padding:1rem 1rem calc(1rem + env(safe-area-
               <button class="tpl-btn" onclick="aplicarTemplate('opioideForte','rxc-text',TEMPLATES_CONTROLADO)">Opioide Forte</button>
               <button class="tpl-btn" onclick="aplicarTemplate('metilfenidato','rxc-text',TEMPLATES_CONTROLADO)">Metilfenidato</button>
               <button class="tpl-btn" onclick="aplicarTemplate('zolpidem','rxc-text',TEMPLATES_CONTROLADO)">Zolpidem</button>
+              <button class="tpl-btn" onclick="aplicarTemplate('tramadolCodeina','rxc-text',TEMPLATES_CONTROLADO)">Tramadol / codeína</button>
               <button class="tpl-btn" onclick="document.getElementById('rxc-text').value='';atualizarPreviewDoc()">Limpar</button>
             </div>
             <div class="doc-modelo-row no-print">
@@ -2776,8 +2776,8 @@ const TEMPLATES = {
 2. PARACETAMOL 750mg — 1cp VO de 6/6h alternado com dipirona
 3. IBUPROFENO 600mg — 1cp VO de 8/8h com alimento por 5 dias
 4. OMEPRAZOL 20mg — 1cp VO em jejum por 14 dias
-5. AMOXICILINA 500mg + Ácido Clavulânico 125mg — 1cp VO de 8/8h por 7 dias
-6. REPOUSO relativo conforme orientação médica`,
+5. REPOUSO relativo conforme orientação médica
+   * Sem antibiótico de rotina. Profilaxia cirúrgica: dose única ou, no máximo, 24 h — não prolongar por 7 dias.`,
 
   dor: `1. IBUPROFENO 600mg — 1cp VO de 8/8h com alimento por 7 dias
 2. PARACETAMOL 750mg — 1cp VO de 6/6h (se dor intensa)
@@ -2790,20 +2790,13 @@ const TEMPLATES = {
 3. IBUPROFENO 600mg — 1cp VO de 8/8h com alimento por ___ dias
 4. OMEPRAZOL 20mg — 1cp VO em jejum durante uso de AINE`,
 
-  atb: `PROFILAXIA CIRÚRGICA (DOSE ÚNICA):
+  atb: `PROFILAXIA CIRÚRGICA (em geral dose única; redose só no intraoperatório):
 1. CEFAZOLINA 2g IV — administrar 30–60 min antes da incisão
-   • Repetir 1g a cada 4h em cirurgias prolongadas (> 4h)
-   • Repetir se sangramento > 1,5L
+   • Peso ≥ 120 kg: 3g
+   • Redose: repetir a dose inteira (2g, ou 3g se ≥ 120 kg) a cada 4h se a cirurgia se prolongar
+   • Repetir também se sangramento > 1,5L
    Alternativa (alergia a cefalosporina):
-   CLINDAMICINA 600mg IV — 30–60 min antes da incisão`,
-
-  opioide: `1. TRAMADOL 50mg — 1cp VO de 6/6h por ___ dias (dor moderada–intensa)
-   * Não exceder 400mg/dia
-2. CODEÍNA 30mg + PARACETAMOL 500mg — 1cp VO de 6/6h (alternativa)
-3. PARACETAMOL 750mg — 1cp VO de 6/6h
-4. ONDANSETRONA 4mg — 1cp VO de 8/8h (se náusea)
-5. OMEPRAZOL 20mg — 1cp VO em jejum
-   * Reavaliar necessidade de opioide em 5–7 dias`
+   CLINDAMICINA 600mg IV — 30–60 min antes da incisão`
 };
 
 /* Templates para o Receituário de Controle Especial (Portaria SVS/MS 344/98) */
@@ -2823,7 +2816,16 @@ const TEMPLATES_CONTROLADO = {
 
   zolpidem: `1. ZOLPIDEM 10mg — 1 comprimido VO ao deitar, por ___ dias (uso pontual)
    * Não associar a bebida alcoólica
-   * Notificação de Receita B — Lista B1 (Portaria SVS/MS 344/98)`
+   * Notificação de Receita B — Lista B1 (Portaria SVS/MS 344/98)`,
+
+  tramadolCodeina: `1. TRAMADOL 50mg — 1cp VO de 6/6h por ___ dias (dor moderada–intensa)
+   * Não exceder 400mg/dia
+2. CODEÍNA 30mg + PARACETAMOL 500mg — 1cp VO de 6/6h (alternativa)
+   * Lista A2 da Portaria SVS/MS 344/98 (RDC Anvisa nº 877/2024)
+   * Até 100 mg por unidade posológica: Receita de Controle Especial em 2 vias — não usar receita simples
+   * Acima de 100 mg por unidade posológica: Notificação de Receita A
+   * Paracetamol, antiemético e protetor gástrico, se necessários, vão no receituário simples
+   * Reavaliar necessidade de opioide em 5–7 dias`
 };
 
 /* Templates de conclusão para o Laudo Médico */
@@ -3215,15 +3217,15 @@ function excluirModeloSalvo(tipo) {
 /* ── MEDICAMENTOS PEDIÁTRICOS ── */
 const MEDS = [
   { id:'dipirona', nome:'Dipirona (Metamizol)', cat:'analg', grupo:'Analgésico / Antitérmico',
-    doseMin:10, doseMax:15, unidade:'mg/kg/dose', intervalo:'6/6h', maxDose:1000, maxUnit:'mg/dose',
+    doseMin:15, doseMax:15, unidade:'mg/kg/dose', intervalo:'6/6h', maxDose:1000, maxUnit:'mg/dose',
     formulas:[{label:'Gotas 500mg/mL (1mL=500mg)',mgML:500},{label:'Comprimido 500mg',mgML:null},{label:'Sol. inj. 500mg/mL (hospital)',mgML:500}],
-    obs:'Contraindicado < 3 meses. Máx 5 doses/dia. Máx 6g/dia adulto.',cor:'#2E9B7A',
+    obs:'Dose padrão 15 mg/kg/dose de 6/6 h (máx. 1 g/dose). Contraindicado < 3 meses ou < 5 kg. SBP 2025: faixa 10–16 mg/kg/dose. Não usar 1 gota/kg (1 gota da solução 500 mg/mL = 25 mg).',cor:'#2E9B7A',
     diluicao:[
       {via:'VO (gotas)',inst:'Diluir a dose calculada em 10–20 mL de água, suco ou leite antes de administrar.'},
       {via:'IV (hospitalar)',inst:'Diluir 1 ampola (2 mL = 1 g) em 100 mL SF 0,9% ou SG 5%. Infundir em 15–20 min. ⚠️ NUNCA administrar em bolus direto — risco de hipotensão grave.'},
       {via:'IM',inst:'Uso direto da ampola. Aplicar em músculo volumoso (vasto lateral em lactentes).'}
     ],
-    fonte:'Taketomo CK et al. Pediatric & Neonatal Dosage Handbook, 30ª ed. Lexicomp/Wolters Kluwer; Bula Dipirona Sódica — ANVISA; Formulário Terapêutico Nacional, MS 2022.' },
+    fonte:'Sociedade Brasileira de Pediatria. Documento Científico nº 206 — Abordagem da febre aguda em pediatria, 15 mai 2025 (dipirona 10–16 mg/kg/dose; dose padrão adotada 15 mg/kg/dose); Bula Novalgina® — ANVISA.' },
 
   { id:'paracetamol', nome:'Paracetamol (Acetaminofeno)', cat:'analg', grupo:'Analgésico / Antitérmico',
     doseMin:10, doseMax:15, unidade:'mg/kg/dose', intervalo:'6/6h', maxDose:750, maxUnit:'mg/dose',
@@ -3267,13 +3269,23 @@ const MEDS = [
 
   { id:'amoxiclav', nome:'Amoxicilina + Clavulanato', cat:'antibi', grupo:'Antibiótico (penicilina + inibidor β-lactamase)',
     doseMin:40, doseMax:45, unidade:'mg/kg/dia (amox)', intervalo:'8/8h (÷ 3 doses)', maxDose:2625, maxUnit:'mg/dia (amox)',
-    formulas:[{label:'Suspensão 250mg+62,5mg/5mL (50mg/mL amox) — Clavulin®',mgML:50},{label:'Suspensão 400mg+57mg/5mL (80mg/mL amox) — Clavulin BD®',mgML:80},{label:'Comprimido 500mg+125mg',mgML:null},{label:'Comprimido 875mg+125mg',mgML:null}],
-    obs:'Baseado na dose de amoxicilina. Máx 875mg amox/dose em adultos. Útil em infecções por anaeróbios.',cor:'#22C58F',
+    formulas:[{label:'Suspensão 250mg+62,5mg/5mL (50mg/mL amox) — Clavulin® — 8/8h',mgML:50},{label:'Comprimido 500mg+125mg — 8/8h',mgML:null}],
+    obs:'Baseado na dose de amoxicilina, de 8/8 h. Vale só para a suspensão 250+62,5 mg/5 mL e o comprimido 500+125 mg. Clavulin BD (suspensão 400+57 e comprimido 875+125) é 12/12 h — ficha própria. Máx 875 mg de amox por dose.',cor:'#22C58F',
     diluicao:[
       {via:'VO (suspensão)',inst:'Reconstituição: adicionar água até a marca do frasco; agitar vigorosamente. Conservar sob refrigeração (2–8°C); validade 7 dias. Não congelar — a clavulanato perde atividade. Administrar preferencialmente com alimento (reduz diarreia e náuseas).'},
       {via:'VO (comprimidos)',inst:'Administrar sempre com alimento ou no início das refeições — reduz efeitos gastrointestinais. Não triturar comprimidos.'}
     ],
     fonte:'Bula Amoxicilina + Clavulanato (Clavulin®, Clavutec®) — ANVISA; Taketomo CK et al. Pediatric & Neonatal Dosage Handbook, 30ª ed.; FTN — Ministério da Saúde, 2022.' },
+
+  { id:'amoxiclav-bd', nome:'Amoxicilina + Clavulanato (Clavulin BD®)', cat:'antibi', grupo:'Antibiótico (penicilina + inibidor β-lactamase) — 12/12 h',
+    doseMin:40, doseMax:45, unidade:'mg/kg/dia (amox)', intervalo:'12/12h (÷ 2 doses)', maxDose:1750, maxUnit:'mg/dia (amox)',
+    formulas:[{label:'Suspensão 400mg+57mg/5mL (80mg/mL amox) — Clavulin BD® — 12/12h',mgML:80},{label:'Comprimido 875mg+125mg — Clavulin BD® — 12/12h',mgML:null}],
+    obs:'Suspensão BD e comprimido 875+125 mg: somente de 12/12 h. Não usar de 8/8 h. Dose em amoxicilina. Máx 875 mg de amox por dose.',cor:'#22C58F',
+    diluicao:[
+      {via:'VO (suspensão BD)',inst:'Reconstituição: adicionar água até a marca do frasco; agitar vigorosamente. Conservar sob refrigeração (2–8°C); validade 7 dias. Não congelar — a clavulanato perde atividade. Administrar no início da refeição, de 12/12 h.'},
+      {via:'VO (comprimido 875+125 mg)',inst:'Administrar de 12/12 h, no início da refeição. Não triturar.'}
+    ],
+    fonte:'Bula Clavulin® BD suspensão oral — GSK, aprovada pela ANVISA em 05/02/2026 (12/12 h; não é esquema de 8/8 h).' },
 
   { id:'clindamicina', nome:'Clindamicina', cat:'antibi', grupo:'Antibiótico (lincosamida)',
     doseMin:25, doseMax:40, unidade:'mg/kg/dia', intervalo:'6/6h ou 8/8h', maxDose:2700, maxUnit:'mg/dia',
@@ -3378,7 +3390,7 @@ function selecionarMed(id) {
   catBadge.className = 'med-cat-badge ' + cfg.cls;
   // info grid
   document.getElementById('med-info').innerHTML = `
-    <div class="med-info-item"><div class="med-info-label">Dose</div><div class="med-info-value">${selectedMed.doseMin}–${selectedMed.doseMax} ${selectedMed.unidade}</div></div>
+    <div class="med-info-item"><div class="med-info-label">Dose</div><div class="med-info-value">${selectedMed.doseMin === selectedMed.doseMax ? selectedMed.doseMin : selectedMed.doseMin + '–' + selectedMed.doseMax} ${selectedMed.unidade}</div></div>
     <div class="med-info-item"><div class="med-info-label">Intervalo</div><div class="med-info-value">${selectedMed.intervalo}</div></div>
     <div class="med-info-item"><div class="med-info-label">Dose máxima</div><div class="med-info-value">${selectedMed.maxDose} ${selectedMed.maxUnit}</div></div>
     <div class="med-info-item"><div class="med-info-label">Grupo</div><div class="med-info-value" style="font-size:.8rem;font-weight:600">${selectedMed.grupo}</div></div>
@@ -3463,7 +3475,8 @@ function calcularDose() {
   }
 
   const interval = selectedMed.intervalo;
-  let formulas = `<span>Cálculo:</span> ${peso} kg × ${selectedMed.doseMin}–${selectedMed.doseMax} ${selectedMed.unidade}`;
+  const faixaMg = selectedMed.doseMin === selectedMed.doseMax ? selectedMed.doseMin : selectedMed.doseMin + '–' + selectedMed.doseMax;
+  let formulas = `<span>Cálculo:</span> ${peso} kg × ${faixaMg} ${selectedMed.unidade}`;
   if (isDiario) {
     formulas += `<br><span>Por administração:</span> ${(doseMinLim / calcDoses(interval)).toFixed(0)}–${(doseMaxLim / calcDoses(interval)).toFixed(0)} mg a cada ${interval}`;
   }
