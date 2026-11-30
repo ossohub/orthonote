@@ -391,7 +391,7 @@ const REGIOES: Regiao[] = [
               "B1: Oblíqua distal (instável)",
               "B2: Colo (instável — mais comum, 70%)",
               "B3: Pólo proximal (instável, alto risco NAO)",
-              "B4: Com luxação perisescafóide / trans-escafoide-perilunado",
+              "B4: Com luxação perisescafoide / trans-escafoide-perilunado",
               "C: Cominuição (grave instabilidade)",
               "D1: Pseudartrose fibrosa",
               "D2: Pseudartrose com reabsorção",

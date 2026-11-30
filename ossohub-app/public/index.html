@@ -34,8 +34,8 @@ if (window.self !== window.top) {
   --vd:#10B981;          /* sucesso → verde */
   --vd-l:#A7E8CD;
   --vm:#FF5C5C;          /* vermelho (perigo) */
-  --am:var(--og-2);      /* âmbar → verde claro */
-  --am-l:#A7E8CD;
+  --am:#FBBF24;          /* âmbar — 10,6:1 sobre o card #0D192C */
+  --am-l:#FEF3C7;
 
   --wh:#0D192C;          /* superfície de card */
   --bg:#050A14;          /* fundo geral — escuro */
@@ -44,8 +44,8 @@ if (window.self !== window.top) {
   --sx:#A3B1C6;          /* texto secundário */
   --r:10px;
 
-  --warn:var(--og-2);
-  --warn-l:#A7E8CD;
+  --warn:#FBBF24;        /* aviso — 10,6:1 sobre o card #0D192C */
+  --warn-l:#FEF3C7;
   --sb-w:220px;
 }
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
@@ -174,7 +174,7 @@ textarea.flash{border-color:var(--og)!important;box-shadow:0 0 0 3px rgba(16,185
 .med-info-item{background:#132239;border-radius:8px;padding:.6rem .8rem;border:1px solid rgba(56,213,224,.12)}
 .med-info-label{font-size:.68rem;font-weight:700;color:#7C8AA0;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.2rem}
 .med-info-value{font-size:.88rem;font-weight:700;color:var(--tx)}
-.med-warn{background:#DFF6EC;border:1.5px solid #CBD5E1;border-radius:8px;padding:.55rem .85rem;font-size:.78rem;color:#0F7A57;margin-bottom:1rem;display:flex;align-items:flex-start;gap:.4rem;line-height:1.45}
+.med-warn{background:#FEF3C7;border:1.5px solid #F59E0B;border-radius:8px;padding:.55rem .85rem;font-size:.78rem;color:#78350F;margin-bottom:1rem;display:flex;align-items:flex-start;gap:.4rem;line-height:1.45}
 .calc-section{border-top:1px solid #CBD5E1;padding-top:1rem;margin-top:.25rem}
 .calc-title{font-size:.8rem;font-weight:800;color:var(--og);text-transform:uppercase;letter-spacing:.04em;margin-bottom:.75rem;display:flex;align-items:center;gap:.4rem}
 .calc-row{display:flex;gap:.65rem;align-items:flex-end;flex-wrap:wrap;margin-bottom:.75rem}
@@ -189,7 +189,7 @@ textarea.flash{border-color:var(--og)!important;box-shadow:0 0 0 3px rgba(16,185
 .calc-dose-label{font-size:.68rem;color:#8C9AB0;font-weight:700;text-transform:uppercase;letter-spacing:.03em;margin-bottom:.2rem}
 .calc-dose-value{font-size:1.25rem;font-weight:900;color:var(--og)}
 .calc-dose-sub{font-size:.72rem;color:#8C9AB0;margin-top:.15rem}
-.calc-max-warn{background:#DFF6EC;border:1.5px solid #CBD5E1;border-radius:8px;padding:.5rem .75rem;font-size:.78rem;color:#0F7A57;margin-top:.6rem;display:flex;align-items:center;gap:.4rem}
+.calc-max-warn{background:#FEE2E2;border:1.5px solid #F87171;border-radius:8px;padding:.5rem .75rem;font-size:.78rem;color:#7F1D1D;margin-top:.6rem;display:flex;align-items:center;gap:.4rem}
 .calc-formulas{margin-top:.6rem;font-size:.76rem;color:#8C9AB0;line-height:1.7}
 .calc-formulas span{font-weight:700;color:var(--tx)}
 
@@ -341,11 +341,12 @@ textarea.flash{border-color:var(--og)!important;box-shadow:0 0 0 3px rgba(16,185
 .cl-table td:first-child{font-weight:700;white-space:nowrap;width:32%;min-width:120px}
 .cl-table tr:last-child td{border-bottom:none}
 .r0 td:first-child{color:#8C9AB0}
-.r1 td:first-child{color:#34D399}
-.r2 td:first-child{color:var(--og)}
-.r3 td:first-child{color:var(--og-2)}
-.r4 td:first-child{color:#F87171}
+.r1 td:first-child{color:#4ADE80} /* leve — verde, 10,1:1 em #0D192C */
+.r2 td:first-child{color:#FBBF24} /* moderado — âmbar, 10,6:1 */
+.r3 td:first-child{color:#FB923C} /* grave — laranja, 7,8:1 */
+.r4 td:first-child{color:#FCA5A5} /* crítico — vermelho, 9,3:1 */
 .cl-nota{font-size:.76rem;color:#A3B1C6;background:rgba(56,213,224,.08);border-left:3px solid var(--og);padding:.5rem .75rem;border-radius:0 6px 6px 0;margin-top:.5rem;line-height:1.5}
+.cl-nota-warn{color:#FDE68A;background:rgba(251,191,36,.12);border-left-color:#FBBF24}
 /* ── VIAS DE ACESSO ── */
 .va-card{background:#0D192C;border-radius:var(--r);border:1px solid rgba(56,213,224,.15);overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.4);transition:box-shadow .2s,border-color .2s,transform .15s}
 .va-card:hover{box-shadow:0 4px 14px rgba(0,0,0,.6);border-color:rgba(56,213,224,.4);transform:translateY(-1px)}
@@ -385,11 +386,11 @@ textarea.flash{border-color:var(--og)!important;box-shadow:0 0 0 3px rgba(16,185
 .pe-section{margin-bottom:.65rem}
 .pe-section-label{font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--sx);margin-bottom:.3rem;display:flex;align-items:center;gap:.35rem}
 .pe-section-text{font-size:.82rem;color:#33465C;line-height:1.55;white-space:pre-wrap}
-.pe-alerta{font-size:.82rem;color:#9A5B00;line-height:1.55;background:rgba(255,140,0,.08);padding:.5rem .65rem;border-radius:6px;border-left:3px solid #FF9800;margin-bottom:.65rem}
+.pe-alerta{font-size:.82rem;color:#FDE68A;line-height:1.55;background:rgba(251,191,36,.12);padding:.5rem .65rem;border-radius:6px;border-left:3px solid #FBBF24;margin-bottom:.65rem}
 .pe-resultado-grid{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-bottom:.65rem}
 @media (max-width:560px){.pe-resultado-grid{grid-template-columns:1fr}}
-.pe-positivo{font-size:.8rem;color:#B91C1C;line-height:1.5;background:rgba(220,38,38,.08);padding:.5rem .65rem;border-radius:6px;border-left:3px solid #E53935}
-.pe-negativo{font-size:.8rem;color:#15803D;line-height:1.5;background:rgba(16,185,129,.08);padding:.5rem .65rem;border-radius:6px;border-left:3px solid #22C55E}
+.pe-positivo{font-size:.8rem;color:#FCA5A5;line-height:1.5;background:rgba(248,113,113,.12);padding:.5rem .65rem;border-radius:6px;border-left:3px solid #F87171}
+.pe-negativo{font-size:.8rem;color:#4ADE80;line-height:1.5;background:rgba(74,222,128,.10);padding:.5rem .65rem;border-radius:6px;border-left:3px solid #4ADE80}
 .pe-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:.85rem}
 /* ── LIGHTBOX ── */
 .fig-overlay{position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:9995;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:calc(1rem + env(safe-area-inset-top)) calc(1rem + env(safe-area-inset-right)) calc(1rem + env(safe-area-inset-bottom)) calc(1rem + env(safe-area-inset-left));overflow-y:auto}
@@ -404,7 +405,7 @@ textarea.flash{border-color:var(--og)!important;box-shadow:0 0 0 3px rgba(16,185
 .fig-nav-btn:hover{background:#A7E8CD;border-color:var(--og);color:var(--og)}
 .fig-nav-btn.active{background:#A7E8CD;border-color:var(--og);color:var(--og)}
 .fig-nav-btn:disabled{opacity:.3;cursor:not-allowed}
-.disc-box{background:#DFF6EC;border:1.5px solid #CBD5E1;border-radius:8px;padding:.6rem .85rem;margin-bottom:.75rem;font-size:.78rem;color:#0F7A57;display:flex;align-items:flex-start;gap:.5rem;line-height:1.45}
+.disc-box{background:#FEF3C7;border:1.5px solid #F59E0B;border-radius:8px;padding:.6rem .85rem;margin-bottom:.75rem;font-size:.78rem;color:#78350F;display:flex;align-items:flex-start;gap:.5rem;line-height:1.45}
 .cl-search-bar{display:flex;align-items:center;gap:.6rem;background:#0A1527;border:1.5px solid rgba(56,213,224,.18);border-radius:8px;padding:.5rem .85rem;margin-bottom:.85rem}
 .cl-search-bar input{border:none;background:none;font-size:.88rem;color:var(--tx);width:100%;outline:none}
 .img-slot{margin-top:.75rem;border-top:1px dashed #CBD5E1;padding-top:.75rem}
@@ -2403,6 +2404,11 @@ function adicionarChip(targetId, texto) {
 }
 function toggleCard(hdr) { hdr.parentElement.classList.toggle('open'); }
 
+/* Busca sem acento: NFD + remoção de diacríticos, nos dois lados da comparação. */
+function semAcento(s) {
+  return (s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+}
+
 /* ── CLASSIFICAÇÕES ── */
 let currentRegion = 'geral';
 function selectRegion(region) {
@@ -2413,11 +2419,11 @@ function selectRegion(region) {
   document.querySelectorAll('#region-' + region + ' .cl-card').forEach(c => c.style.display = '');
 }
 function filtrarClassif() {
-  const q = document.getElementById('cl-filter').value.toLowerCase().trim();
+  const q = semAcento(document.getElementById('cl-filter').value.trim());
   if (!q) { selectRegion(currentRegion); return; }
   document.querySelectorAll('#cl-regions .region-section').forEach(s => s.style.display = 'block');
   document.querySelectorAll('#region-nav .region-btn').forEach(b => b.classList.remove('active'));
-  document.querySelectorAll('#cl-regions .cl-card').forEach(c => { c.style.display = c.textContent.toLowerCase().includes(q) ? '' : 'none'; });
+  document.querySelectorAll('#cl-regions .cl-card').forEach(c => { c.style.display = semAcento(c.textContent).includes(q) ? '' : 'none'; });
   document.querySelectorAll('#cl-regions .region-section').forEach(s => {
     s.style.display = [...s.querySelectorAll('.cl-card')].some(c => c.style.display !== 'none') ? 'block' : 'none';
   });
@@ -2433,11 +2439,11 @@ function selectPedRegion(region) {
   document.querySelectorAll('#ped-region-' + region + ' .cl-card').forEach(c => c.style.display = '');
 }
 function filtrarPed() {
-  const q = document.getElementById('ped-filter').value.toLowerCase().trim();
+  const q = semAcento(document.getElementById('ped-filter').value.trim());
   if (!q) { selectPedRegion(currentPedRegion); return; }
   document.querySelectorAll('#ped-regions .ped-section-wrap').forEach(s => s.style.display = 'block');
   document.querySelectorAll('#ped-region-nav .region-btn').forEach(b => b.classList.remove('active'));
-  document.querySelectorAll('#ped-regions .cl-card').forEach(c => { c.style.display = c.textContent.toLowerCase().includes(q) ? '' : 'none'; });
+  document.querySelectorAll('#ped-regions .cl-card').forEach(c => { c.style.display = semAcento(c.textContent).includes(q) ? '' : 'none'; });
   document.querySelectorAll('#ped-regions .ped-section-wrap').forEach(s => {
     s.style.display = [...s.querySelectorAll('.cl-card')].some(c => c.style.display !== 'none') ? 'block' : 'none';
   });
@@ -3344,7 +3350,7 @@ function buildMedList(filter) {
   const body = document.getElementById('med-list-body');
   body.innerHTML = '';
   const groups = {};
-  MEDS.filter(m => !filter || m.nome.toLowerCase().includes(filter.toLowerCase()) || m.grupo.toLowerCase().includes(filter.toLowerCase()))
+  MEDS.filter(m => !filter || semAcento(m.nome).includes(semAcento(filter)) || semAcento(m.grupo).includes(semAcento(filter)))
       .forEach(m => { if (!groups[m.cat]) groups[m.cat] = []; groups[m.cat].push(m); });
   ['analg','antiinfl','antibi','opioide','outros'].forEach(cat => {
     if (!groups[cat]) return;
@@ -4075,7 +4081,7 @@ const CL_DATA = [
    rows:[{r:'r1',l:'A — Estável',d:'A1: tuberosidade; A2: incompleta do terço médio. Gesso 6–12 semanas.'},{r:'r3',l:'B — Instável',d:'B1: oblíqua distal; B2: completa terço médio; B3: polo proximal; B4: trans-escafossemilunar. Cirurgia.'},{r:'r3',l:'C — Retardo de consolidação',d:'Consolidação retardada. Enxerto + fixação.'},{r:'r4',l:'D — Pseudartrose',d:'D1: fibrose; D2: pseudartrose estabelecida. Enxerto vascularizado.'}],
    nota:'Concordância entre "Classificações de Tudo" e Manual SBOT.'},
   {id:'kienboeck', sigla:'LICHTMAN', nome:'Lichtman-Stahl — Doença de Kienböck (Semilunar)', fonte:'Lichtman DM, J Hand Surg 1977', regiao:'mao',
-   rows:[{r:'r1',l:'Estágio I',d:'Esclerose leve ou fratura linear (RX normal; RM positiva). Descarga + imobilização.'},{r:'r2',l:'Estágio II',d:'Esclerose e fragmentação sem colapso. Procedimentos de equalização ulnar.'},{r:'r3',l:'Estágio IIIA',d:'Fragmentação com colapso; escafóide alinhado. Procedimentos de encurtamento ou vascularização.'},{r:'r3',l:'Estágio IIIB',d:'Colapso + desalinhamento do escafóide (mais vertical). Artrodese limitada.'},{r:'r4',l:'Estágio IV',d:'Fragmentação, colapso e artrite generalizada. Artrodese total ou ressecção.'}]},
+   rows:[{r:'r1',l:'Estágio I',d:'Esclerose leve ou fratura linear (RX normal; RM positiva). Descarga + imobilização.'},{r:'r2',l:'Estágio II',d:'Esclerose e fragmentação sem colapso. Procedimentos de equalização ulnar.'},{r:'r3',l:'Estágio IIIA',d:'Fragmentação com colapso; escafoide alinhado. Procedimentos de encurtamento ou vascularização.'},{r:'r3',l:'Estágio IIIB',d:'Colapso + desalinhamento do escafoide (mais vertical). Artrodese limitada.'},{r:'r4',l:'Estágio IV',d:'Fragmentação, colapso e artrite generalizada. Artrodese total ou ressecção.'}]},
   {id:'bennett-green', sigla:'GREEN-BENNETT', nome:'Green — Fratura da Base do 1º Metacarpal', fonte:'Green DP, Hand Surgery 1982', regiao:'mao',
    rows:[{r:'r3',l:'Tipo I — Bennett',d:'Fratura-luxação: fragmento volar + luxação do metacarpal. RAFI/redução fechada + fixação.'},{r:'r4',l:'Tipo II — Rolando',d:'Fratura em Y/T articular cominutiva. RAFI ou fixador externo.'},{r:'r1',l:'Tipo IIIA',d:'Fratura epibasal transversa. Gesso + redução fechada.'},{r:'r2',l:'Tipo IIIB',d:'Fratura epibasal oblíqua. RAFI se desvio.'},{r:'r2',l:'Tipo IV',d:'Fratura epifisária (crianças). Salter-Harris.'}],
    nota:'⚠️ Divergência: Anwar/Tuson/Khan destacam que grandes cirurgias nessas fraturas têm resultados ruins (infecção, lesão do nervo radial superficial) e preferem redução fechada + fixação percutânea com fio-K sempre que possível, reservando RAFI aberta para casos selecionados.'},
@@ -4460,7 +4466,7 @@ const CL_DATA = [
      {r:'r2',l:'Transversa',d:'Orientação intermediária.'},
      {r:'r3',l:'Vertical-oblíqua',d:'Linha menos estável, maior força de cisalhamento — maior risco de pseudartrose e retardo de consolidação.'}
    ],
-   nota:'Complementa Herbert-Fisher; a localização (proximal/médio/distal) também influencia o risco de necrose avascular — o polo proximal tem pior suprimento vascular (retrógrado). Tratamento segue os mesmos princípios de Herbert-Fisher: gesso escafóideo se não desviada; parafuso percutâneo (Herbert/Acutrak) se desviada.'},
+   nota:'Complementa Herbert-Fisher; a localização (proximal/médio/distal) também influencia o risco de necrose avascular — o polo proximal tem pior suprimento vascular (retrógrado). Tratamento segue os mesmos princípios de Herbert-Fisher: gesso escafoideo se não desviada; parafuso percutâneo (Herbert/Acutrak) se desviada.'},
   {id:'semilunar-teisen-hjarkbaek', sigla:'TEISEN-HJARKBAEK', nome:'Teisen e Hjarkbaek — Fratura Isolada do Semilunar', fonte:'Teisen H, Hjarkbaek J, J Hand Surg Br 1988', regiao:'punho',
    rows:[
      {r:'r1',l:'Tipo I',d:'Fratura do polo palmar.'},
@@ -4915,14 +4921,7 @@ const CL_DATA = [
  nota:'Valores dentro de 2 desvios-padrão da média = "variações rotacionais" fisiológicas; fora disso = "deformidades torcionais". Útil como registro seriado para documentar correção espontânea com o crescimento.'},
 
 // p.307-313
-{id:'ortolani-barlow-galeazzi', sigla:'ORTOLANI/BARLOW', nome:'Manobras de Ortolani e Barlow (+ Sinal de Galeazzi) — Exame do Quadril no RN/Lactente (DDH)', fonte:"Ortolani M; Barlow TG, J Bone Joint Surg Br 1962;44B(2):292-301; Tachdjian's Pediatric Orthopaedics, Cap. 4", regiao:'ped-quadril',
- rows:[
-   {r:'r1',l:'Manobra de Ortolani ("sinal de entrada")',d:'Quadril e joelho fletidos a 90°; abduz-se o quadril com pressão anterior sobre o trocânter maior. Um "clunk" de redução do quadril luxado = teste positivo.'},
-   {r:'r2',l:'Teste provocativo de Barlow ("sinal de saída")',d:'Com o quadril aduzido, aplica-se pressão posterolateral sobre a face medial da coxa. "Clunk" ou deslizamento posterior do fêmur = quadril instável/subluxável.'},
-   {r:'r3',l:'Sinal de Galeazzi',d:'Quadris e joelhos fletidos a 90°; joelho mais baixo do lado acometido indica discrepância de comprimento femoral por DDH unilateral.'},
-   {r:'r4',l:'Janela de validade',d:'Ortolani/Barlow tornam-se negativos após ~3 meses de vida (contraturas de adutores/flexores já instaladas); a partir daí, achado mais comum passa a ser abdução limitada do quadril.'}
- ],
- nota:'Exame deve ser feito com a criança calma, em superfície firme, avaliando cada quadril individualmente. Ortolani positivo = quadril luxado redutível → indicação de suspensório de Pavlik.'},
+{id:'ortolani-barlow-galeazzi', aliasOf:'ortolani-barlow-sinais-ddh', regiao:'ped-quadril'},
 
 // p.352 (também referenciado em 1659, 1919-1928)
 {id:'teste-sinal-trendelenburg', sigla:'TRENDELENBURG', nome:'Teste (Sinal) de Trendelenburg — Insuficiência dos Abdutores do Quadril', fonte:"Trendelenburg F, 1895; Tachdjian's Pediatric Orthopaedics, Cap. 4", regiao:'ped-quadril',
@@ -4944,14 +4943,8 @@ const CL_DATA = [
  ],
  nota:'Diferenciar de pé torto congênito, que tem retropé em equinovaro associado — no metatarso aduzido isolado o retropé é neutro. Associado a DDH e torcicolo: sempre examinar quadril e pescoço.'},
 
-// p.349
-{id:'criterios-kocher-artrite-septica', sigla:'KOCHER', nome:'Critérios de Kocher — Artrite Séptica x Sinovite Transitória do Quadril', fonte:'Kocher MS, Zurakowski D, Kasser JR, J Bone Joint Surg Am 1999;81(12):1662-1670', regiao:'ped-quadril',
- rows:[
-   {r:'r1',l:'1 ponto para cada preditor presente',d:'Incapacidade de sustentar peso; febre >38,5°C; VHS >40 mm/h; leucocitose >12.000/mm³.'},
-   {r:'r2',l:'Probabilidade de artrite séptica',d:'0 preditor ≈ <2%; 1 ≈ 3%; 2 ≈ 40%; 3 ≈ 93%; 4 ≈ ~99%.'},
-   {r:'r3',l:'Uso clínico',d:'Auxilia a decisão de puncionar o quadril sob guia fluoroscópica/USG quando a suspeita clínica de artrite séptica é intermediária ou alta.'}
- ],
- nota:'Sinovite transitória tende a cursar com dor insidiosa e criança "menos toxemiada"; artrite séptica costuma ter quadro agudo (1-2 dias) e sinais de toxemia. O escore complementa, mas nunca substitui, o julgamento clínico.'},
+// p.349 — texto fundido em kocher-quadril-septico (fonte única)
+{id:'criterios-kocher-artrite-septica', aliasOf:'kocher-quadril-septico', regiao:'ped-quadril'},
 
 // p.432 (Table 4-8)
 {id:'escala-mrc-forca-muscular', sigla:'MRC 0-5', nome:'Medical Research Council — Escala de Graduação de Força Muscular', fonte:"Medical Research Council (Reino Unido), Memorandum No. 45, 1943; Tachdjian's Pediatric Orthopaedics, Cap. 4, Tabela 4-8", regiao:'ped-geral',
@@ -4977,13 +4970,7 @@ const CL_DATA = [
  nota:'Aplicado a crianças ≥12 meses ainda sem marcha independente (estudo original com 73 crianças); orienta expectativas familiares e indicação de órteses/dispositivos de mobilidade.'},
 
 // p.418
-{id:'teste-bloco-coleman', sigla:'COLEMAN', nome:'Teste do Bloco de Coleman — Flexibilidade do Retropé Varo no Pé Cavo', fonte:'Coleman SS, Chesnut WJ, Clin Orthop Relat Res 1977;123:60-62', regiao:'ped-pe-tornozelo',
- rows:[
-   {r:'r1',l:'Técnica',d:'Paciente em pé, de costas para o examinador; observa-se o grau de varo do retropé. Coloca-se um bloco de 2–3 cm sob a face lateral do antepé e o calcanhar, deixando o 1º metatarso "pendurado" fora do bloco medialmente (anula o efeito tripé).'},
-   {r:'r2',l:'Retropé flexível',d:'O varo do retropé se corrige ao ficar sobre o bloco — varo secundário ao antepé pronado/1º raio plantarfletido.'},
-   {r:'r3',l:'Retropé rígido',d:'O varo do retropé persiste apesar do bloco — deformidade estrutural fixa da articulação subtalar.'}
- ],
- nota:'Determinante no planejamento cirúrgico do pé cavovaro (ex.: doença de Charcot-Marie-Tooth): retropé flexível permite correção apenas com cirurgia no antepé; retropé rígido geralmente exige osteotomia do calcâneo.'},
+{id:'teste-bloco-coleman', aliasOf:'coleman-block-test-cavovaro', regiao:'ped-pe-tornozelo'},
 
 // p.398-401
 {id:'adams-escoliometro-atr', sigla:'ADAMS/ATR', nome:'Manobra de Adams + Escoliômetro — Ângulo de Rotação do Tronco (ATR)', fonte:"Adams W, 1865; Bunnell WP, J Bone Joint Surg Am 1984;66(9):1381-1387; Tachdjian's Pediatric Orthopaedics, Cap. 4", regiao:'ped-geral',
@@ -5666,9 +5653,13 @@ const CL_DATA = [
    {r:'r2',l:'Probabilidade de artrite séptica (estudo original de Boston)',d:'1 preditor ≈3,0%; 2 preditores ≈40,0%; 3 preditores ≈93,1%; 4 preditores ≈99,6%.'},
    {r:'r3',l:'Validação prospectiva (mesma instituição)',d:'1 preditor ≈9,5%; 2 ≈35,0%; 3 ≈72,8%; 4 ≈93,0% — desempenho diagnóstico bom, porém inferior ao estudo original.'},
    {r:'r4',l:'Validação externa (Luhmann et al.)',d:'Com os 4 preditores presentes, probabilidade de artrite séptica de apenas ≈59% (versus 99,6% no estudo original) — reforça a necessidade de julgamento clínico local.'},
-   {r:'r5',l:'Critérios adicionais (CHOP)',d:'Cinco fatores — temperatura oral >38,5°C, PCR elevada, VHS elevada, leucocitose e recusa de carga — associados a ≈98% de chance com 5 fatores e ≈93% com 4 fatores.'}
+   {r:'r5',l:'Critérios adicionais (CHOP)',d:'Cinco fatores — temperatura oral >38,5°C, PCR elevada, VHS elevada, leucocitose e recusa de carga — associados a ≈98% de chance com 5 fatores e ≈93% com 4 fatores.'},
+   {r:'r1',l:'Formulação com limiar térmico (JBJS 1999)',d:'Incapacidade de sustentar peso; febre >38,5°C; VHS >40 mm/h; leucocitose >12.000/mm³.'},
+   {r:'r2',l:'Probabilidade incluindo zero preditor (mesma série)',d:'0 preditor ≈ <2%; 1 ≈ 3%; 2 ≈ 40%; 3 ≈ 93%; 4 ≈ ~99%.'},
+   {r:'r3',l:'Uso clínico',d:'Auxilia a decisão de puncionar o quadril sob guia fluoroscópica/USG quando a suspeita clínica de artrite séptica é intermediária ou alta.'},
+   {r:'r3',l:'Preditores adicionais (Taylor e Clarke)',d:'Temperatura acima de 37°C, PCR maior que 1 mg/dL e espaço articular do quadril aumentado em mais de 2 mm.'}
  ],
- nota:'Alta especificidade com 3-4 critérios positivos, porém sensibilidade limitada (baixa quando poucos critérios estão presentes). Complementa, mas nunca substitui, o julgamento clínico e a punção articular quando a suspeita é significativa.'},
+ nota:'Alta especificidade com 3-4 critérios positivos, porém sensibilidade limitada (baixa quando poucos critérios estão presentes). Complementa, mas nunca substitui, o julgamento clínico e a punção articular quando a suspeita é significativa. Sinovite transitória tende a cursar com dor insidiosa e criança "menos toxemiada"; artrite séptica costuma ter quadro agudo (1-2 dias) e sinais de toxemia. O escore complementa, mas nunca substitui, o julgamento clínico. A validade do algoritmo de Kocher não se replicou em todas as instituições (Luhmann et al.); dado o efeito devastador de uma artrite séptica não diagnosticada, o limiar para punção articular deve ser sempre baixo.'},
 
 // p.1202
 {id:'criterios-diagnosticos-osteomielite-ped', sigla:'Morrey/Peltola', nome:'Critérios Diagnósticos de Osteomielite (Morrey-Peterson e Peltola-Vahvanen)', fonte:'Morrey BF, Peterson HA; Peltola H, Vahvanen V (citados em Lovell & Winter, Cap. 12)', regiao:'ped-pe-tornozelo',
@@ -6334,9 +6325,13 @@ const CL_DATA = [
    {r:'r2',l:'Manobra de Barlow',d:'Manobra provocativa: com o quadril fletido e aduzido, a cabeça femoral é levada a sair parcial ou totalmente do acetábulo (o "clique de saída"). O quadril Barlow-positivo é considerado mais instável, porém tende a se estabilizar espontaneamente com maior frequência.'},
    {r:'r3',l:'Conduta prática',d:'O autor não distingue tratamento entre quadril Ortolani-positivo e Barlow-positivo; ambos representam o mesmo espectro de instabilidade e devem ser tratados.'},
    {r:'r4',l:'Cliques inócuos',d:'Cliques de partes moles de alta frequência (origem trocantérica ou do joelho) não têm significado diagnóstico e não devem ser confundidos com o sinal de Ortolani.'},
-   {r:'r5',l:'Incidência',d:'Cerca de 1 em cada 100 recém-nascidos apresenta algum grau de instabilidade (Ortolani/Barlow positivo), mas a luxação verdadeira ocorre em 1 a 1,5 por 1000 nascidos vivos.'}
+   {r:'r5',l:'Incidência',d:'Cerca de 1 em cada 100 recém-nascidos apresenta algum grau de instabilidade (Ortolani/Barlow positivo), mas a luxação verdadeira ocorre em 1 a 1,5 por 1000 nascidos vivos.'},
+   {r:'r1',l:'Manobra de Ortolani ("sinal de entrada")',d:'Quadril e joelho fletidos a 90°; abduz-se o quadril com pressão anterior sobre o trocânter maior. Um "clunk" de redução do quadril luxado = teste positivo.'},
+   {r:'r2',l:'Teste provocativo de Barlow ("sinal de saída")',d:'Com o quadril aduzido, aplica-se pressão posterolateral sobre a face medial da coxa. "Clunk" ou deslizamento posterior do fêmur = quadril instável/subluxável.'},
+   {r:'r3',l:'Sinal de Galeazzi',d:'Quadris e joelhos fletidos a 90°; joelho mais baixo do lado acometido indica discrepância de comprimento femoral por DDH unilateral.'},
+   {r:'r4',l:'Janela de validade',d:'Ortolani/Barlow tornam-se negativos após ~3 meses de vida (contraturas de adutores/flexores já instaladas); a partir daí, achado mais comum passa a ser abdução limitada do quadril.'}
  ],
- nota:'Após o período neonatal (4-6 semanas), o sinal de Ortolani desaparece pois se instalam contraturas secundárias; a partir daí, o achado mais confiável passa a ser a limitação da abdução do quadril.'},
+ nota:'Após o período neonatal (4-6 semanas), o sinal de Ortolani desaparece pois se instalam contraturas secundárias; a partir daí, o achado mais confiável passa a ser a limitação da abdução do quadril. Exame deve ser feito com a criança calma, em superfície firme, avaliando cada quadril individualmente. Ortolani positivo = quadril luxado redutível → indicação de suspensório de Pavlik.'},
 
 {id:'ddh-fatores-risco', sigla:'Fatores DDH', nome:'Fatores de risco para displasia/luxação do desenvolvimento do quadril (DDH)', fonte:'Stuart L. Weinstein, Cap.22 Developmental Hip Dysplasia and Dislocation, In: Lovell and Winter\'s Pediatric Orthopaedics — p.3101-3104',regiao:'ped-quadril',
  rows:[
@@ -6684,16 +6679,7 @@ const CL_DATA = [
  ],
  nota:'O ângulo H-E é mais confiável como preditor de progressão do que o ângulo cervicodiafisário ou o ângulo cabeça-diáfise isoladamente.'},
 
-{id:'kocher-criterios-artrite-septica', sigla:'KOCHER', nome:'Critérios preditivos de Kocher para diferenciar artrite séptica de sinovite transitória do quadril', fonte:'Sankar WN, Castañeda P, Joseph B, Cap.23 Legg-Calvé-Perthes Disease and Other Conditions, In: Lovell and Winter\'s Pediatric Orthopaedics — p.3624-3625',
- regiao:'ped-quadril',
- rows:[
-   {r:'r1',l:'Critério 1',d:'História de febre.'},
-   {r:'r2',l:'Critério 2',d:'Recusa de carga de peso (não deambulação / não weight-bearing).'},
-   {r:'r3',l:'Critério 3',d:'VHS (velocidade de hemossedimentação) maior que 40 mm/hora.'},
-   {r:'r4',l:'Critério 4',d:'Leucócitos séricos maiores que 12.000 células/mL.'},
-   {r:'r5',l:'Aplicação',d:'Quatro preditores clínicos multivariados independentes; outros autores (Taylor e Clarke) descreveram preditores adicionais, incluindo temperatura acima de 37°C, PCR maior que 1 mg/dL e espaço articular do quadril aumentado em mais de 2 mm.'}
- ],
- nota:'A validade do algoritmo de Kocher não se replicou em todas as instituições (Luhmann et al.); dado o efeito devastador de uma artrite séptica não diagnosticada, o limiar para punção articular deve ser sempre baixo.'},
+{id:'kocher-criterios-artrite-septica', aliasOf:'kocher-quadril-septico', regiao:'ped-quadril'},
 
 {id:'diferencial-sinovite-transitoria-perthes', sigla:'DIFERENCIAL SINOVITE', nome:'Diagnóstico diferencial da sinovite transitória do quadril na criança', fonte:'Sankar WN, Castañeda P, Joseph B, Cap.23 Legg-Calvé-Perthes Disease and Other Conditions, In: Lovell and Winter\'s Pediatric Orthopaedics — p.3617-3627',
  regiao:'ped-quadril',
@@ -7594,9 +7580,10 @@ const CL_DATA = [
    {r:'r2',l:'Interpretação — flexível',d:'O varo do retropé corrige para valgo quando o primeiro metatarsal cai livremente fora da borda do bloco.'},
    {r:'r3',l:'Interpretação — rígido',d:'O varo do retropé não corrige, indicando contratura fixa dos tecidos moles plantar-mediais da subtalar.'},
    {r:'r4',l:'Variante radiográfica de Mosca',d:'Bloco de Plexiglas sob as cabeças do 2º-3º metatarsais (mantendo o calcanhar no chão/filme) documenta radiograficamente a flexibilidade pelo ângulo tálus-1º metatarsal (foot-CORA) na incidência AP em carga.'},
-   {r:'r5',l:'Implicação cirúrgica',d:'Retropé flexível → cirurgia confinada ao antepé; retropé rígido → necessário associar procedimentos de correção do retropé (osteotomia/liberação).'}
+   {r:'r5',l:'Implicação cirúrgica',d:'Retropé flexível → cirurgia confinada ao antepé; retropé rígido → necessário associar procedimentos de correção do retropé (osteotomia/liberação).'},
+   {r:'r1',l:'Altura do bloco (Coleman e Chesnut)',d:'Paciente em pé, de costas para o examinador; observa-se o grau de varo do retropé. Coloca-se um bloco de 2–3 cm sob a face lateral do antepé e o calcanhar, deixando o 1º metatarso "pendurado" fora do bloco medialmente (anula o efeito tripé).'}
  ],
- nota:'A determinação da flexibilidade/rigidez de cada deformidade é essencial ao planejamento cirúrgico do pé cavovaro.'},
+ nota:'A determinação da flexibilidade/rigidez de cada deformidade é essencial ao planejamento cirúrgico do pé cavovaro (ex.: doença de Charcot-Marie-Tooth): retropé flexível permite correção apenas com cirurgia no antepé; retropé rígido geralmente exige osteotomia do calcâneo.'},
 
 {id:'foot-cora-meary-cavus', sigla:'FOOT-CORA/MEARY', nome:'Ângulo de Meary (Tálus–1º Metatarsal) e Conceito de Foot-CORA na Avaliação do Pé Cavo e do Pé Plano', fonte:'Mosca VS, Bouchard M, Cap.28 The Foot, In: Lovell and Winter\'s Pediatric Orthopaedics — p.4283-4286, 4447-4448',
  regiao:'ped-pe-tornozelo',
@@ -10115,11 +10102,11 @@ function selectViaRegion(region) {
   document.querySelectorAll('.va-section-wrap').forEach(s => { s.style.display = s.id === 'va-region-' + region ? 'block' : 'none'; });
 }
 function filtrarVias() {
-  const q = document.getElementById('va-filter').value.toLowerCase().trim();
+  const q = semAcento(document.getElementById('va-filter').value.trim());
   if (!q) { selectViaRegion(currentViaRegion); return; }
   document.querySelectorAll('.region-btn[data-vregion]').forEach(b => b.classList.remove('active'));
   document.querySelectorAll('.va-section-wrap').forEach(s => s.style.display = 'block');
-  document.querySelectorAll('.va-card').forEach(c => { c.style.display = c.textContent.toLowerCase().includes(q) ? '' : 'none'; });
+  document.querySelectorAll('.va-card').forEach(c => { c.style.display = semAcento(c.textContent).includes(q) ? '' : 'none'; });
   document.querySelectorAll('.va-section-wrap').forEach(s => {
     s.style.display = [...s.querySelectorAll('.va-card')].some(c => c.style.display !== 'none') ? 'block' : 'none';
   });
@@ -11297,11 +11284,11 @@ function selectPeRegion(region) {
   document.querySelectorAll('#pe-regions .va-section-wrap').forEach(s => { s.style.display = s.id === 'pe-region-' + region ? 'block' : 'none'; });
 }
 function filtrarPe() {
-  const q = document.getElementById('pe-filter').value.toLowerCase().trim();
+  const q = semAcento(document.getElementById('pe-filter').value.trim());
   if (!q) { selectPeRegion(currentPeRegion); return; }
   document.querySelectorAll('.region-btn[data-pregion]').forEach(b => b.classList.remove('active'));
   document.querySelectorAll('#pe-regions .va-section-wrap').forEach(s => s.style.display = 'block');
-  document.querySelectorAll('.pe-card').forEach(c => { c.style.display = c.textContent.toLowerCase().includes(q) ? '' : 'none'; });
+  document.querySelectorAll('.pe-card').forEach(c => { c.style.display = semAcento(c.textContent).includes(q) ? '' : 'none'; });
   document.querySelectorAll('#pe-regions .va-section-wrap').forEach(s => {
     s.style.display = [...s.querySelectorAll('.pe-card')].some(c => c.style.display !== 'none') ? 'block' : 'none';
   });
@@ -12201,10 +12188,10 @@ function selectOCCat(cat) {
   renderOCList(OC_DATA.filter(o => o.categoria === cat));
 }
 function filtrarOC() {
-  const q = document.getElementById('oc-filter').value.toLowerCase().trim();
+  const q = semAcento(document.getElementById('oc-filter').value.trim());
   if (!q) { renderOCList(OC_DATA.filter(o => o.categoria === currentOCCat)); return; }
   document.querySelectorAll('.region-btn[data-occat]').forEach(b => b.classList.remove('active'));
-  renderOCList(OC_DATA.filter(o => (o.nome + ' ' + o.resumo).toLowerCase().includes(q)));
+  renderOCList(OC_DATA.filter(o => semAcento(o.nome + ' ' + o.resumo).includes(q)));
 }
 function renderOCList(list) {
   const wrap = document.getElementById('oc-regions');
@@ -12701,14 +12688,14 @@ function renderClassificacoes() {
   let html = '';
   const contagens = {};
   REGIOES.forEach(reg => {
-    const cards = CL_DATA.filter(c => c.regiao === reg.id);
+    const cards = CL_DATA.filter(c => c.regiao === reg.id && !c.aliasOf);
     const customCards = CUSTOM_CL.filter(cc => cc.regiao === reg.id);
     contagens[reg.id] = cards.length + customCards.length;
     let cardsHtml = '';
     cards.forEach(c => {
       const rows = c.rows.map(r => `<tr class="${r.r}"><td>${r.l}</td><td>${r.d}</td></tr>`).join('');
       const discHtml = c.disc ? `<div class="disc-box"><svg width="14" height="14"><use href="#i-warn"/></svg><span><strong>Discrepância entre fontes:</strong> ${c.discMsg}</span></div>` : '';
-      const notaHtml = c.nota ? `<p class="cl-nota">${c.nota}</p>` : '';
+      const notaHtml = c.nota ? `<p class="cl-nota${String(c.nota).includes('⚠') ? ' cl-nota-warn' : ''}">${c.nota}</p>` : '';
       const discBadge = c.disc ? `<span class="disc-badge">⚠️ Discrepância</span>` : '';
       cardsHtml += `
       <div class="cl-card${c.open ? ' open' : ''}" id="card-${c.id}">
@@ -12753,14 +12740,14 @@ function renderPediatria() {
   let html = '';
   const contagens = {};
   PED_REGIOES.forEach(reg => {
-    const cards = CL_DATA.filter(c => c.regiao === reg.id);
+    const cards = CL_DATA.filter(c => c.regiao === reg.id && !c.aliasOf);
     const customCards = CUSTOM_CL.filter(cc => cc.regiao === reg.id);
     contagens[reg.id] = cards.length + customCards.length;
     let cardsHtml = '';
     cards.forEach(c => {
       const rows = c.rows.map(r => `<tr class="${r.r}"><td>${r.l}</td><td>${r.d}</td></tr>`).join('');
       const discHtml = c.disc ? `<div class="disc-box"><svg width="14" height="14"><use href="#i-warn"/></svg><span><strong>Discrepância entre fontes:</strong> ${c.discMsg}</span></div>` : '';
-      const notaHtml = c.nota ? `<p class="cl-nota">${c.nota}</p>` : '';
+      const notaHtml = c.nota ? `<p class="cl-nota${String(c.nota).includes('⚠') ? ' cl-nota-warn' : ''}">${c.nota}</p>` : '';
       const discBadge = c.disc ? `<span class="disc-badge">⚠️ Discrepância</span>` : '';
       cardsHtml += `
       <div class="cl-card${c.open ? ' open' : ''}" id="card-${c.id}">
