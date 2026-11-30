@@ -97,7 +97,7 @@ export const ADULTO_3: Condicao[] = [
       "Curativo estéril úmido, fotografar a ferida e não reexplorar no PS; alinhar e imobilizar.",
       "Classificação de Gustilo-Anderson (I: < 1 cm; II: 1–10 cm; III: > 10 cm, alta energia/contaminação).",
       "Cefazolina para todos; acrescentar gentamicina em Gustilo III; penicilina/metronidazol se contaminação fecal/rural.",
-      "Desbridamento e lavagem cirúrgica precoces; checar pulsos e neurológico antes e depois da imobilização.",
+      "Desbridamento e lavagem cirúrgica: imediatos se contaminação grosseira, isquemia ou síndrome compartimental; em até 12 h na alta energia; em até 24 h nas demais (BOAST/NICE). Checar pulsos e neurológico antes e depois da imobilização.",
       "Profilaxia antitetânica conforme vacinação (ver Tétano).",
     ],
     rx: [
