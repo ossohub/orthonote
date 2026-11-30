@@ -10,8 +10,10 @@ Não coloque a service account nem a `service_role` no repositório.
 
 `public/clinical-config.js` tem `OSSOHUB_LEGACY_BROWSER_MIGRATION`.
 
-- `true` (padrão deste PR): o app ainda tenta ler a sala v2 no Firestore e copiar para o Supabase.
-- `false`: o app não lê mais o Firestore para a sala. É o valor certo **depois** do `--apply`, no deploy que acompanha as regras.
+- `true` (valor neste PR, até o dia das regras): o app ainda tenta ler a sala v2 no Firestore e copiar para o Supabase.
+- `false`: o app não lê mais o Firestore para a sala.
+
+No dia em que as regras forem publicadas, `OSSOHUB_LEGACY_BROWSER_MIGRATION` passa para `false`, com commit e deploy nesse mesmo dia, junto da publicação das regras. Não há janela depois disso para o navegador ler salas antigas.
 
 `permission-denied` não trava a sala: o app segue em frente, não grava sala vazia, não marca migração e não apaga nada. Erro de rede continua sendo erro, com “Tentar de novo”.
 
@@ -31,7 +33,7 @@ Se a CLI não tiver esse comando, copie as regras atuais no console (Firestore �
 
 ## 1. Merge e deploy
 
-Faça o merge e o deploy na Vercel com a flag ainda `true`. Rode antes, no SQL Editor:
+O merge e o deploy na Vercel ficam com o Roberto. Nesse deploy a flag ainda está `true`. Rode antes, no SQL Editor:
 
 1. `supabase/migrations/20261130120000_seguranca_sala_perfil_storage.sql`
 2. `supabase/migrations/20261130183000_sala_crm_uma_vez_e_lgpd.sql`
@@ -57,21 +59,52 @@ O padrão é dry-run. O `--apply` decifra cada `rooms/{userId}` v2, grava, relê
 
 Publique as regras no mesmo dia, **também se o `--apply` tiver falhado** em alguma sala. O backup do passo 0 existe. Uma sala v1 ou um conflito não pode deixar todas as salas antigas legíveis.
 
-```bash
-# public/clinical-config.js → OSSOHUB_LEGACY_BROWSER_MIGRATION = false
-# deploy desse arquivo junto com as regras
+No mesmo commit do dia das regras, em `public/clinical-config.js`:
 
+```javascript
+var OSSOHUB_LEGACY_BROWSER_MIGRATION = false;
+```
+
+Faça o commit, o deploy desse arquivo e a publicação das regras no mesmo dia. Não deixe a flag `true` depois que `rooms` estiver negado.
+
+```bash
 cd firebase
 firebase deploy --only firestore:rules
 ```
 
 Dê o custom claim `admin: true` ao admin do Firebase antes, e peça para ele entrar de novo. Sem o claim, a escrita de imagens globais e a leitura das sugestões passam a ser negadas.
 
-O que sobrar no Firestore (v1, conflito, sala que mudou no meio da exclusão) se trata a partir do export, com o Admin SDK, não deixando a coleção aberta.
+O que sobrar no Firestore (v1, conflito, sala que mudou no meio da exclusão, sala manual) se trata a partir do export, com o Admin SDK, não deixando a coleção aberta.
 
 ## Salas manuais
 
-O script não migra sala manual. Ela não usa a senha derivada do `userId`; sem a senha do médico o servidor não decifra com segurança. Depois das regras, essas salas ficam inacessíveis no app. Quem ainda precisar delas usa o export do passo 0, fora do app. Enquanto a flag estiver `true` e as regras ainda não negarem `rooms`, abrir a sala manual no navegador copia o v2 para o `localStorage` e só então apaga a cópia na nuvem, depois de conferir.
+Não há janela de migração para sala manual. O `firestore.rules` final é publicado direto. O script não migra essas salas: o id não é o `userId` e a senha foi escolhida pelo médico, então o servidor não decifra. Depois das regras elas ficam inacessíveis no app. Se um médico pedir a sala, recupere do backup do passo 0. Não reabra as regras de produção para isso.
+
+### Recuperar uma sala manual a partir do export
+
+1. Importe o export num projeto Firestore separado, não por cima da produção:
+
+```bash
+gcloud firestore import gs://SEU_BUCKET/ossohub-salas-DATA --project=PROJETO_TEMPORARIO
+```
+
+2. No console desse projeto, abra `rooms/{nomeDaSala}`. O nome é o que o médico digitava (não o UUID da conta). O campo é `enc`.
+
+3. Se `enc` começa com `v2:`, a senha é a que o médico usava na sala, não `ossohub-clinical-...`. O formato é `v2:` + salt em hex (32 caracteres) + iv em hex (32 caracteres) + `:` + ciphertext em base64. A cifra é AES-256-CBC com PBKDF2-SHA256 e 10 000 iterações. Numa máquina local, com a senha que ele informar:
+
+```bash
+node --input-type=module -e '
+import { createRequire } from "node:module";
+const Osso = createRequire(import.meta.url)("./public/clinical-crypto.js");
+const enc = process.env.ENC;
+const senha = process.env.SENHA;
+console.log(JSON.stringify(await Osso.decryptV2(enc, senha), null, 2));
+'
+```
+
+Rode isso na pasta `ossohub-app`, com `ENC` e `SENHA` só no ambiente. O JSON tem anamnese, prescrição, receituário, laudo, atestado e notas. Entregue esse conteúdo ao médico. Não grave de volta no Firestore de produção.
+
+4. Se `enc` não começa com `v2:`, é o formato v1, que este app não decifra mais. Guarde o export e trate esse caso à parte. Não publique de novo as regras abertas por causa disso.
 
 ## Rollback
 
