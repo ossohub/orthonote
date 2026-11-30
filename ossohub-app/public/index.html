@@ -2219,7 +2219,9 @@ function sairSala(force = false) {
     const el = document.getElementById(id); if (el) el.value = '';
   });
   document.getElementById('rx-text').value = '';
+  mostrarDicaTemplate(null, 'rx-text');
   const rxcText = document.getElementById('rxc-text'); if (rxcText) rxcText.value = '';
+  mostrarDicaTemplate(null, 'rxc-text');
   ['ld-hist','ld-exame','ld-compl','ld-concl'].forEach(id => { const el = document.getElementById(id); if (el) el.value = ''; });
   const atText = document.getElementById('at-text'); if (atText) atText.value = '';
   document.getElementById('app').style.display = 'none';
@@ -2777,7 +2779,7 @@ function exportar() {
 const TEMPLATES = {
   posop: `1. PARACETAMOL 750mg — 1cp VO de 6/6h por 3–5 dias
 2. IBUPROFENO 600mg — 1cp VO de 8/8h com alimento por 3–5 dias
-3. DIPIRONA 500mg–1g — só se não puder usar ibuprofeno, ou como resgate se dor (EVA ≥ 4), de 6/6h; máx. 4 g/dia. Não alternar com paracetamol
+3. DIPIRONA 500mg — 2cp (1 g) VO se dor (EVA ≥ 4) apesar dos itens 1 e 2, no mínimo 6/6h; máx. 4 g/dia
 4. OMEPRAZOL 20mg — 1cp VO em jejum pelo mesmo tempo do ibuprofeno
 5. REPOUSO relativo conforme orientação médica`,
 
@@ -2795,7 +2797,7 @@ const TEMPLATES = {
   atb: `PROFILAXIA CIRÚRGICA (em geral dose única; redose só no intraoperatório):
 1. CEFAZOLINA 2g IV — administrar 30–60 min antes da incisão
    • Peso ≥ 120 kg: 3g
-   • Redose: repetir a dose inteira (2g, ou 3g se ≥ 120 kg) a cada 4h, contada do início da 1ª dose; não redosar se houver insuficiência renal; conferir com a farmácia
+   • Redose: repetir a dose inteira (2g, ou 3g se ≥ 120 kg) a cada 4h, contada do início da 1ª dose
    • Repetir também se sangramento > 1,5L
    Alternativa (alergia a betalactâmico):
    CLINDAMICINA 900mg IV — 30–60 min antes da incisão; infundir em ≥ 30 min
@@ -2808,21 +2810,17 @@ const TEMPLATES = {
 /* Templates para o Receituário de Controle Especial (Portaria SVS/MS 344/98) */
 const TEMPLATES_CONTROLADO = {
   benzo: `1. CLONAZEPAM 2mg — 1 comprimido VO à noite, por ___ dias
-   * Uso contínuo somente sob reavaliação médica periódica
-   * Notificação de Receita B — Lista B1 (Portaria SVS/MS 344/98)`,
+   * Uso contínuo somente sob reavaliação médica periódica`,
 
   opioideForte: `1. MORFINA (sulfato) 10mg — 1 comprimido VO de 12/12h, por ___ dias
    * Ajustar dose conforme escala de dor (EVA)
-   * Orientar sobre risco de sonolência e constipação
-   * Notificação de Receita A — Lista A1 (Portaria SVS/MS 344/98)`,
+   * Orientar sobre risco de sonolência e constipação`,
 
   metilfenidato: `1. METILFENIDATO 10mg — 1 comprimido VO pela manhã, por ___ dias
-   * Reavaliação em 30 dias
-   * Notificação de Receita A — Lista A3 (Portaria SVS/MS 344/98)`,
+   * Reavaliação em 30 dias`,
 
   zolpidem: `1. ZOLPIDEM 10mg — 1 comprimido VO ao deitar, por ___ dias (uso pontual)
-   * Não associar a bebida alcoólica
-   * Notificação de Receita B — Lista B1 (Portaria SVS/MS 344/98)`,
+   * Não associar a bebida alcoólica`,
 
   tramadol: `1. TRAMADOL 50mg — 1cp VO de 6/6h por ___ dias (dor moderada–intensa)
    * Não exceder 400 mg/dia
@@ -2834,10 +2832,14 @@ const TEMPLATES_CONTROLADO = {
 };
 
 const DICAS_TEMPLATE = {
-  posop: 'Sem antibiótico de rotina na alta. Profilaxia cirúrgica: dose única ou, no máximo, 24 h — não prolongar por 7 dias.',
-  atb: 'Clindamicina 900 mg (criança 10 mg/kg, máx. 900 mg) com redose em 6 h, e vancomicina 15 mg/kg iniciada até 120 min antes: ASHP/IDSA/SIS/SHEA 2013, Tabela 1. Infundir a clindamicina em ≥ 30 min.',
+  posop: 'Sem antibiótico de rotina na alta. Profilaxia cirúrgica: dose única ou, no máximo, 24 h — não prolongar por 7 dias. A dipirona pode substituir o ibuprofeno se houver contraindicação. IBP só se houver fator de risco GI.',
+  atb: 'Na insuficiência renal, a redose pode não ser necessária; conferir com a farmácia. Clindamicina 900 mg (criança 10 mg/kg, máx. 900 mg) com redose em 6 h, e vancomicina 15 mg/kg iniciada até 120 min antes: ASHP/IDSA/SIS/SHEA 2013, Tabela 1. Infundir em ≥ 30 min (bula: até 30 mg/min).',
   tramadol: 'Portaria SVS/MS 344/98, Anexo I, atualização vigente, lista A2, adendo 3: até 100 mg de tramadol por unidade posológica exige Receita de Controle Especial em 2 vias. Acima de 100 mg, Notificação de Receita A.',
-  codeina: 'Portaria SVS/MS 344/98, Anexo I, atualização vigente, lista A2, adendo 2: até 100 mg de codeína por unidade posológica exige Receita de Controle Especial em 2 vias. Acima de 100 mg, Notificação de Receita A.'
+  codeina: 'Portaria SVS/MS 344/98, Anexo I, atualização vigente, lista A2, adendo 2: até 100 mg de codeína por unidade posológica exige Receita de Controle Especial em 2 vias. Acima de 100 mg, Notificação de Receita A.',
+  benzo: 'Notificação de Receita B — Lista B1 (Portaria SVS/MS 344/98).',
+  opioideForte: 'Notificação de Receita A — Lista A1 (Portaria SVS/MS 344/98).',
+  metilfenidato: 'Notificação de Receita A — Lista A3 (Portaria SVS/MS 344/98).',
+  zolpidem: 'Notificação de Receita B — Lista B1 (Portaria SVS/MS 344/98).'
 };
 
 /* Templates de conclusão para o Laudo Médico */
@@ -3216,8 +3218,8 @@ function aplicarModeloSalvo(tipo) {
   const conteudoAtual = _conteudoModeloAtual(tipo);
   if (!_modeloEstaVazio(conteudoAtual) && !confirm('Substituir o conteúdo atual pelo modelo selecionado?')) return;
   const c = modelo.conteudo || {};
-  if (tipo === 'simples') { document.getElementById('rx-text').value = c.texto || ''; }
-  else if (tipo === 'controlado') { document.getElementById('rxc-text').value = c.texto || ''; }
+  if (tipo === 'simples') { document.getElementById('rx-text').value = c.texto || ''; mostrarDicaTemplate(null, 'rx-text'); }
+  else if (tipo === 'controlado') { document.getElementById('rxc-text').value = c.texto || ''; mostrarDicaTemplate(null, 'rxc-text'); }
   else if (tipo === 'atestado') { document.getElementById('at-text').value = c.texto || ''; }
   else if (tipo === 'laudo') {
     document.getElementById('ld-hist').value = c.hist || '';
@@ -3476,12 +3478,12 @@ function calcularDose() {
   const volTxt = (mg) => {
     if (!formula?.mgML) return '';
     const ml = mg / formula.mgML;
-    const casas = ml < 1 ? 2 : 1;
+    const casas = (ml < 1 || formula.mgML === 500) ? 2 : 1;
     const fator = Math.pow(10, casas);
     const arred = Math.round((ml + Number.EPSILON) * fator) / fator;
     let txt = arred.toFixed(casas) + ' mL';
     if (formula.gotasMl) {
-      const gotas = Math.round(arred * formula.gotasMl + 1e-9);
+      const gotas = Math.round(mg / (formula.mgML / formula.gotasMl));
       txt += ' (' + gotas + (gotas === 1 ? ' gota' : ' gotas') + ', ' + formula.gotasMl + '/mL)';
     }
     return txt;
