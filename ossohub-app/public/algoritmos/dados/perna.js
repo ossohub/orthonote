@@ -1,0 +1,103 @@
+/* Dados clínicos dos algoritmos — região: perna. Texto idêntico ao que estava em algoritmos.html. */
+var ALGS = ALGS || {};
+Object.assign(ALGS, {
+
+// ═══════════════════════════════════════
+// PERNA, TORNOZELO E PÉ
+// ═══════════════════════════════════════
+frat_tibia_diafise:{
+  region:"perna", num:"RWA Alg.63-1",
+  title:"Fratura Diafisária da Tíbia",
+  src:"Rockwood Adults 10ª ed. · Cap. 63",
+  icon:"🦶", tags:["c","s"],
+  start:"q1",
+  nodes:{
+    q1:{type:"q",text:"Fratura exposta (aberta)?",
+      ctx:"Tíbia: osso subcutâneo, mais suscetível a exposição e infecção.",
+      yes:"q2", no:"q4"},
+    q2:{type:"q",text:"Gustilo IIIB ou IIIC?",
+      yes:"r1", no:"r2"},
+    r1:{type:"r",cls:"surgical-major",title:"IIIB/C — Desbridamento + Fixador Externo (Ilizarov) + Cobertura",
+      txt:"Grau IIIB/C: desbridamento serial + fixador externo de Ilizarov para definitivo (ou ponte para HIM após cobertura). Retalho microvascular precoce.",
+      details:[["Desbridamento","< 8h; irrigação 9L soro fisiológico"],["Ilizarov","Definitivo em IIIB refratário a HIM"],["Retalho","Microvascular (gastrocnêmio, sóleo, fibula livre) em 5-7 dias"],["IIIC","Reparo vascular em < 6h; HIM após cobertura"]]},
+    r2:{type:"r",cls:"surgical",title:"Gustilo I/II/IIIA — Desbridamento + HIM",
+      txt:"Desbridamento rigoroso + haste intramedular bloqueada. ATB profilático. Alargamento da HIM não aumenta infecção em graus I-IIIA.",
+      details:[["ATB","Cefazolina 2g IV; aminoglicosídeo em grau III"],["HIM","Não alargada em IIIB (controverso); alargada em I-IIIA"],["Curativo","VAC (pressão negativa) em feridas > 2 cm"],["Antissepsia","Soro fisiológico; não usar iodopovidona na ferida"]]},
+    q4:{type:"q",text:"Fratura fechada não deslocada (< 5° angulação, < 1 cm de encurtamento)?",
+      yes:"r3", no:"q5"},
+    r3:{type:"r",cls:"conservative",title:"Gesso Suropodálico Funcional (Sarmiento)",
+      txt:"Fratura estável não deslocada: gesso longo inicial 3 semanas → conversão para órtese funcional de Sarmiento. Carga progressiva.",
+      details:[["Inicial","Gesso acima do joelho por 3 semanas"],["Sarmiento","Órtese funcional com carga imediata após 3 semanas"],["Critérios","< 5° varo/valgo, < 10° recurvatum, < 1 cm encurtamento"],["Consolidação","12-16 semanas"]]},
+    q5:{type:"q",text:"Fratura deslocada ou instável (> 5° angulação, > 50% deslocamento)?",
+      yes:"r4", no:"r3"},
+    r4:{type:"r",cls:"surgical",title:"Haste Intramedular Bloqueada (HIM) — Padrão-Ouro",
+      txt:"HIM anterógrada bloqueada: abordagem infrapatelar ou suprapatelar (preferida em fraturas proximais para evitar malalinhamento).",
+      details:[["Suprapatelar","Evita malalinhamento proximal; menor dor no joelho"],["Infrapatelar","Clássica; maior risco de varo proximal"],["Alargamento","Até 1 mm acima do diâmetro da haste"],["Bloqueio","Proximal + 2 distais em fraturas instáveis"],["Carga","Imediata com muletas; total quando tolerado"]]}}
+},
+
+frat_tornozelo:{
+  region:"perna", num:"RWA Alg.65-1/65-2",
+  title:"Fratura do Tornozelo",
+  src:"Rockwood Adults 10ª ed. · Cap. 65",
+  icon:"🦶", tags:["c","s"],
+  start:"q1",
+  nodes:{
+    q1:{type:"q",text:"Fratura isolada do maléolo lateral com mortíça congruente no RX?",
+      ctx:"Maléolo lateral isolado + mortíça congruente: provável que o ligamento deltoide esteja íntegro.",
+      yes:"q2", no:"q3"},
+    q2:{type:"q",text:"Maléolo lateral: desvio < 2 mm E sem alargamento da mortíça?",
+      yes:"r1", no:"q3"},
+    r1:{type:"r",cls:"conservative",title:"Bota Walker com Carga Total",
+      txt:"Fratura estável do maléolo lateral: bota walker com carga total imediata. RX controle em 1 e 6 semanas.",
+      details:[["Bota walker","Carga total imediata"],["RX","1 semana (verificar mortíça) e 6 semanas"],["Fisio","Após remoção da bota (6 semanas)"],["Sem stress view","Rotina não recomendada"]]},
+    q3:{type:"q",text:"Fratura bimaleolar ou maléolo lateral com mortíça alargada (mortíça incongruente)?",
+      ctx:"Bimaleolar: instável por definição. Mortíça alargada > 4 mm: equivale à fratura bimaleolar funcionalmente.",
+      yes:"q4", no:"q5"},
+    q4:{type:"q",text:"Paciente sem condições cirúrgicas (comorbidades severas, isquemia do pé, úlceras)?",
+      yes:"r2", no:"r3"},
+    r2:{type:"r",cls:"conservative",title:"Gesso Curto com Vigilância Rigorosa",
+      txt:"Fratura bimaleolar em paciente de alto risco cirúrgico: gesso bota bem moldado, sem carga, RX semanal.",
+      details:[["Gesso","Curto (suropodálico), sem carga, bem moldado"],["RX","Semanal × 4 semanas — detectar desvio"],["Complicações","Infecção, úlcera de decúbito, mau alinhamento"]]},
+    r3:{type:"r",cls:"surgical",title:"RAFI — Fixação do Maléolo Lateral + Medial",
+      txt:"Fratura bimaleolar: fixação lateral primeiro (placa tubular ou de 1/3 cânula) + fixação medial (parafuso ou TBW).",
+      details:[["Lateral","Placa tubular posterior ou lateral; 6+ furos"],["Medial","Parafuso esponjoso 4 mm ou TBW"],["Sindesmose","Testar intraop com hook test — se instável: parafuso sindesmótico"],["Maléolo posterior","Bartonicek tipo 3-4: fixação com parafuso A/P ou placa posterior"],["Carga","Sem carga 6 semanas; com carga após RX consolidação"]]},
+    q5:{type:"q",text:"Fratura isolada do maléolo medial com desvio > 2 mm?",
+      yes:"r4", no:"r1"},
+    r4:{type:"r",cls:"surgical",title:"Fixação do Maléolo Medial",
+      txt:"Maléolo medial deslocado: 2 parafusos esponjosos paralelos ou tensão-banda com fios K. Evitar aprisionamento do nervo safeno.",
+      details:[["Parafusos","2 × 4 mm esponjosos paralelos perpendiculares ao traço"],["TBW","Alternativa em fraturas avulsão pura"],["Nervo safeno","Identificar e proteger — medial ao maléolo"],["Carga","Sem apoio 6 semanas"]]}}
+},
+
+frat_calcaneo:{
+  region:"perna", num:"RWA Alg.67-1",
+  title:"Fratura do Calcâneo",
+  src:"Rockwood Adults 10ª ed. · Cap. 67",
+  icon:"🦶", tags:["c","s","sm"],
+  start:"q1",
+  nodes:{
+    q1:{type:"q",text:"Fratura extrarticular (não envolve a faceta posterior da subtalar)?",
+      ctx:"Fratura do tubérculo, do sustentáculo, ou avulsão do tendão de Aquiles: geralmente tratamento diferente das intraarticulares.",
+      yes:"q2", no:"q3"},
+    q2:{type:"q",text:"Avulsão do tendão de Aquiles ('bico de pato') ou fratura do tubérculo com desvio > 1 cm?",
+      yes:"r1", no:"r2"},
+    r1:{type:"r",cls:"surgical",title:"Fixação da Avulsão do Tubérculo Posterior",
+      txt:"Avulsão do tubérculo posterior com desvio: RAFI com parafuso ou TBW. Risco de necrose cutânea na incisão posterior.",
+      details:[["Parafuso","Esponjoso 6,5 mm ou HLS no tubérculo"],["TBW","Alternativa com fios K + cerclagem"],["Cuidado","Partes moles posteriores frágeis — incisão cuidadosa"],["Gesso","Equinismo 4 semanas + neutro 4 semanas"]]},
+    r2:{type:"r",cls:"conservative",title:"Extrarticular Não Deslocada — Imobilização",
+      txt:"Fratura extrarticular sem desvio significativo: imobilização em gesso ou bota walker, sem carga por 4-6 semanas.",
+      details:[["Bota walker","4-6 semanas sem carga"],["Mobilização","Subtalar assim que tolerado (sem calça)"],["Carga","Progressiva após 6 semanas"]]},
+    q3:{type:"q",text:"Partes moles comprometidas (flictenas hemorrágicas, edema severo 'sinal do pé de elefante')?",
+      yes:"r3", no:"q4"},
+    r3:{type:"r",cls:"conservative",title:"Aguardar Condição de Partes Moles — 10-21 Dias",
+      txt:"Edema severo ou flictenas: elevar o membro, não operar. Aguardar wrinkle sign (retorno das dobras da pele). Cirurgia com partes moles comprometidas → infecção de 20-40%.",
+      details:[["Elevação","Membro acima do coração"],["Flictena","Flictenas hemorrágicas: desepitelizar + curativo"],["Timing","Operar apenas com wrinkle sign presente"],["Tabagismo","Risco 10× maior de infecção — considerar conservador"]]},
+    q4:{type:"q",text:"Fratura intra-articular com depressão da faceta > 2 mm E paciente jovem ativo (< 65 anos)?",
+      ctx:"Indicação cirúrgica para restaurar congruência da articulação subtalar e prevenir artrose.",
+      yes:"r4", no:"r5"},
+    r4:{type:"r",cls:"surgical-major",title:"RAFI via Abordagem Extensível Lateral (ELA) ou Sinus Tarsi",
+      txt:"Fratura intra-articular deslocada: RAFI com placas de calcâneo via ELA (padrão) ou abordagem minimamente invasiva via sinus tarsi (MIPO). TC obrigatória.",
+      details:[["ELA","Abordagem extensível lateral (padrão histórico) — risco de infecção 10-25%"],["Sinus tarsi","Minimamente invasiva — menor infecção, menor exposição"],["Indicação sinus tarsi","Fraturas Sanders II e III com boa redução percutânea"],["Placas","Placa de calcâneo bloqueada em 'H'"],["Sem carga","10-12 semanas"]]},
+    r5:{type:"r",cls:"conservative",title:"Fratura Intraarticular — Conservador em Casos Selecionados",
+      txt:"Idoso, diabético, imunossuprimido, tabagista pesado ou fratura não deslocada: conservador com bota walker, elevação, mobilização precoce da subtalar.",
+      details:[["Bota walker","Sem carga 8-10 semanas"],["Subtalar","Mobilização precoce para evitar rigidez"],["Artrodese","Opção de resgate secundário se artrose sintomática"],["Tabagismo","Suspender fumo antes de qualquer cirurgia"]]}}
+},});

@@ -231,7 +231,7 @@ function ItemEdicao({ im, recarregar }: { im: RxImagem; recarregar: () => Promis
   return (
     <li className="flex gap-3 rounded-lg border border-[#A78BFA]/30 bg-[#A78BFA]/[0.04] p-2.5">
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={im.url} alt="" className="h-20 w-20 shrink-0 rounded border border-[var(--line)] bg-black object-contain" />
+      <img src={im.url} alt="" className="h-20 w-20 shrink-0 rounded border border-[var(--line)] bg-black object-contain" loading="lazy" decoding="async" />
       <div className="min-w-0 flex-1 space-y-2">
         <input value={legenda} onChange={(e) => setLegenda(e.target.value)} placeholder="Legenda (opcional)"
           className="w-full rounded-lg border border-[var(--line)] bg-[var(--film-3)] px-2.5 py-1.5 text-[13.5px] text-white outline-none focus:border-[#A78BFA]" />
