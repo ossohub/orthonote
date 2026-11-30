@@ -389,6 +389,7 @@ function regrasIdade(lista, m, origem) {
 function checarRestricoes(med, reg, ap, peso, m) {
   var r = [].concat(regrasIdade(med.idade, m, 'medicamento'), regrasIdade(reg.idade, m, 'esquema'), regrasIdade(ap.idade, m, 'apresentação'));
   if (med.pesoMin && peso < med.pesoMin.kg) r.push({ tipo: 'bloqueio', msg: med.pesoMin.msg, origem: 'peso' });
+  if (ap && ap.pesoMin && peso < ap.pesoMin.kg) r.push({ tipo: 'bloqueio', msg: ap.pesoMin.msg, origem: 'peso' });
   return r;
 }
 
@@ -628,8 +629,10 @@ var MEDS = [
     { id: 'gt', via: 'VO', forma: 'gotas', rotulo: 'Gotas 500 mg/mL', rx: '500 mg/mL, solução oral em gotas', conc: 500, gotasMl: 20, marca: 'Novalgina®', nota: '1 mL = 20 gotas (1 gota = 25 mg).' },
     { id: 'sol', via: 'VO', forma: 'liquido', rotulo: 'Solução oral 50 mg/mL', rx: '50 mg/mL, solução oral', conc: 50, marca: 'Novalgina® infantil' },
     { id: 'ev', via: 'EV', forma: 'amp', rotulo: 'Ampola 500 mg/mL', rx: '500 mg/mL, ampola de 2 mL', conc: 500, marca: 'Novalgina®',
-      idade: [{ ate: 12, tipo: 'bloqueio', msg: 'Bula: não usar EV em lactentes de 3 a 11 meses. Use a via IM.' }],
-      prep: { tipo: 'diluir', diluente: 'SF 0,9%', concAlvo: 50, concMax: 50, volMin: 10, tempo: 5 } },
+      idade: [{ ate: 12, tipo: 'bloqueio', msg: 'Bula: não usar EV antes de 1 ano. Abaixo disso, use a via IM.' }],
+      pesoMin: { kg: 9, msg: 'Bula: não usar EV com menos de 9 kg. Abaixo disso, use a via IM.' },
+      prep: { tipo: 'diluir', diluente: 'SF 0,9%', concAlvo: 50, concMax: 50, volMin: 10, tempo: 5,
+        obs: 'Paciente deitado. Diluir até no máximo 50 mg/mL e infundir em pelo menos 5 min, sem passar de 1 mL (500 mg)/min. No hospital, também pode ir em 50–100 mL em 15–30 min. Nunca em injeção rápida.' } },
     { id: 'im', via: 'IM', forma: 'amp', rotulo: 'Ampola 500 mg/mL', rx: '500 mg/mL, ampola de 2 mL', conc: 500, marca: 'Novalgina®',
       prep: { tipo: 'im', local: 'no glúteo (quadrante superolateral) ou no vasto lateral da coxa' } }
   ],
@@ -641,7 +644,7 @@ var MEDS = [
   ],
   riscos: [
     'Agranulocitose: rara e grave. Orientar retorno se surgir febre com dor de garganta ou aftas.',
-    'Hipotensão e choque, sobretudo na aplicação EV rápida. Administrar com o paciente deitado, em pelo menos 5 min.',
+    'Hipotensão se a EV for rápida. Paciente deitado. Diluir até no máximo 50 mg/mL e infundir em pelo menos 5 min, sem passar de 1 mL (500 mg)/min. No hospital, também pode ir em 50–100 mL em 15–30 min. Nunca em injeção rápida.',
     'Hipotermia intensa quando associada à clorpromazina.'
   ],
   comp: [{ t: 'diverge', x: 'O guia chega a 25 mg/kg/dose (1 gota/kg). Aqui a dose padrão é 15 mg/kg/dose, dentro de 10–16 mg/kg/dose (SBP, Documento Científico nº 206, 2025).' }, { t: 'acrescenta', x: 'Supositório 300 mg a partir de 18 kg; comprimido 500 mg a partir de 30 kg.' }],

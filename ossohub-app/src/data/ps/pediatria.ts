@@ -11,7 +11,7 @@ export const PEDIATRIA: Condicao[] = [
       "Lactente < 3 meses com febre ≥ 38 °C: avaliação completa (risco de infecção bacteriana grave).",
       "Alternar antitérmicos não é necessário; preferir um só, na dose certa.",
       "Ibuprofeno a partir de 6 meses; evitar em desidratação, dengue e varicela.",
-      "Dipirona a partir de 3 meses ou > 5 kg; paracetamol desde o nascimento.",
+      "Dipirona a partir de 3 meses e ≥ 5 kg; paracetamol desde o nascimento.",
       "Não usar AAS para febre ou dor na criança (risco de síndrome de Reye).",
       "Sinais de alerta: prostração entre picos, petéquias, rigidez de nuca, desconforto respiratório.",
     ],
@@ -24,7 +24,7 @@ export const PEDIATRIA: Condicao[] = [
         { m: "Ibuprofeno gotas 100 mg/mL (10 gotas/mL; 1 gota = 10 mg)", p: "5–10 mg/kg/dose VO 6/6–8/8 h (½–1 gota/kg).", k: { d: [5, 10], max: 400, c: 100, f: "gotas", gpm: 10 } },
       ]},
       { t: "Parenteral (PS)", itens: [
-        { m: "Dipirona 500 mg/mL — ampola 2 mL", p: "15 mg/kg EV diluída em 10 mL SF/AD ou IM (faixa SBP 10–16; máx. 1 g).", k: { d: 15, max: 1000, c: 500, f: "mL" } },
+        { m: "Dipirona 500 mg/mL — ampola 2 mL", p: "15 mg/kg (faixa SBP 10–16; máx. 1 g). EV só a partir de 1 ano e 9 kg; abaixo disso, IM. Paciente deitado; diluir até ≤ 50 mg/mL; infundir em ≥ 5 min, sem passar de 1 mL (500 mg)/min. No hospital, também 50–100 mL em 15–30 min.", k: { d: 15, max: 1000, c: 500, f: "mL" } },
       ]},
     ],
     fontes: ["GPP", "MPP", "PSZ", "HGWA"],
@@ -253,7 +253,7 @@ export const PEDIATRIA: Condicao[] = [
     rx: [
       { t: "Ambulatorial", itens: [
         { m: "Cefalexina 250 mg/5 mL", p: "50–100 mg/kg/dia VO ÷ 4 (6/6 h) por 7–10 dias.", k: { d: [50, 100], por: "dia", n: 4, max: 1000, c: 50, f: "mL" } },
-        { m: "Amoxicilina + clavulanato 250/62,5 mg/5 mL", p: "40–50 mg/kg/dia VO ÷ 3 (8/8 h).", k: { d: [40, 50], por: "dia", n: 3, max: 875, c: 50, f: "mL" } },
+        { m: "Amoxicilina + clavulanato 250/62,5 mg/5 mL", p: "20–40 mg/kg/dia VO ÷ 3 (8/8 h). Acima de 40 kg, dose adulta (máx. 500 mg/dose).", k: { d: [20, 40], por: "dia", n: 3, max: 500, c: 50, f: "mL" } },
         { m: "Cefuroxima 250 mg/5 mL", p: "30 mg/kg/dia VO ÷ 2.", k: { d: 30, por: "dia", n: 2, max: 500, c: 50, f: "mL" } },
       ]},
       { t: "Internação", itens: [
