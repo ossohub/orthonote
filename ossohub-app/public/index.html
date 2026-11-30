@@ -345,6 +345,10 @@ textarea.flash{border-color:var(--og)!important;box-shadow:0 0 0 3px rgba(16,185
 .r2 td:first-child{color:#FBBF24} /* moderado — âmbar, 10,6:1 */
 .r3 td:first-child{color:#FB923C} /* grave — laranja, 7,8:1 */
 .r4 td:first-child{color:#FCA5A5} /* crítico — vermelho, 9,3:1 */
+.r1 td:first-child::before{content:"leve · "}
+.r2 td:first-child::before{content:"moderado · "}
+.r3 td:first-child::before{content:"grave · "}
+.r4 td:first-child::before{content:"crítico · "}
 .cl-nota{font-size:.76rem;color:#A3B1C6;background:rgba(56,213,224,.08);border-left:3px solid var(--og);padding:.5rem .75rem;border-radius:0 6px 6px 0;margin-top:.5rem;line-height:1.5}
 .cl-nota-warn{color:#FDE68A;background:rgba(251,191,36,.12);border-left-color:#FBBF24}
 /* ── VIAS DE ACESSO ── */
@@ -5649,17 +5653,12 @@ const CL_DATA = [
 // p.1246-1247
 {id:'kocher-quadril-septico', sigla:'Kocher', nome:'Critérios de Kocher — Artrite Séptica x Sinovite Transitória do Quadril', fonte:'Kocher MS et al., JBJS 1999 (citado em Lovell & Winter, Cap. 12)', regiao:'ped-quadril',
  rows:[
-   {r:'r1',l:'4 preditores clínicos independentes',d:'História de febre; recusa de sustentar peso (não deambula); VHS ≥40mm/h; leucócitos séricos >12.000/mm³.'},
-   {r:'r2',l:'Probabilidade de artrite séptica (estudo original de Boston)',d:'1 preditor ≈3,0%; 2 preditores ≈40,0%; 3 preditores ≈93,1%; 4 preditores ≈99,6%.'},
-   {r:'r3',l:'Validação prospectiva (mesma instituição)',d:'1 preditor ≈9,5%; 2 ≈35,0%; 3 ≈72,8%; 4 ≈93,0% — desempenho diagnóstico bom, porém inferior ao estudo original.'},
-   {r:'r4',l:'Validação externa (Luhmann et al.)',d:'Com os 4 preditores presentes, probabilidade de artrite séptica de apenas ≈59% (versus 99,6% no estudo original) — reforça a necessidade de julgamento clínico local.'},
-   {r:'r5',l:'Critérios adicionais (CHOP)',d:'Cinco fatores — temperatura oral >38,5°C, PCR elevada, VHS elevada, leucocitose e recusa de carga — associados a ≈98% de chance com 5 fatores e ≈93% com 4 fatores.'},
-   {r:'r1',l:'Formulação com limiar térmico (JBJS 1999)',d:'Incapacidade de sustentar peso; febre >38,5°C; VHS >40 mm/h; leucocitose >12.000/mm³.'},
-   {r:'r2',l:'Probabilidade incluindo zero preditor (mesma série)',d:'0 preditor ≈ <2%; 1 ≈ 3%; 2 ≈ 40%; 3 ≈ 93%; 4 ≈ ~99%.'},
-   {r:'r3',l:'Uso clínico',d:'Auxilia a decisão de puncionar o quadril sob guia fluoroscópica/USG quando a suspeita clínica de artrite séptica é intermediária ou alta.'},
-   {r:'r3',l:'Preditores adicionais (Taylor e Clarke)',d:'Temperatura acima de 37°C, PCR maior que 1 mg/dL e espaço articular do quadril aumentado em mais de 2 mm.'}
+   {r:'r0',l:'Preditores',d:'Incapacidade de sustentar peso; febre (história de febre ou >38,5°C); VHS >40 mm/h (também citado como ≥40 mm/h); leucocitose >12.000/mm³.'},
+   {r:'r0',l:'Probabilidade de artrite séptica',d:'Kocher 1999 (Boston): 0 preditor ≈ <2%; 1 ≈ 3%; 2 ≈ 40%; 3 ≈ 93,1%; 4 ≈ 99,6%. Validação prospectiva na mesma instituição: 1 ≈ 9,5%; 2 ≈ 35%; 3 ≈ 72,8%; 4 ≈ 93%. Luhmann et al. (externa), com 4 preditores: ≈ 59%.'},
+   {r:'r0',l:'Critérios adicionais',d:'CHOP (temperatura oral >38,5°C, PCR elevada, VHS elevada, leucocitose e recusa de carga): ≈98% com 5 fatores e ≈93% com 4. Taylor e Clarke: temperatura acima de 37°C, PCR maior que 1 mg/dL e espaço articular do quadril aumentado em mais de 2 mm.'},
+   {r:'r0',l:'Uso clínico',d:'Auxilia a punção do quadril sob fluoroscopia ou USG quando a suspeita é intermediária ou alta. Alta especificidade com 3–4 critérios positivos e sensibilidade limitada quando poucos critérios estão presentes.'}
  ],
- nota:'Alta especificidade com 3-4 critérios positivos, porém sensibilidade limitada (baixa quando poucos critérios estão presentes). Complementa, mas nunca substitui, o julgamento clínico e a punção articular quando a suspeita é significativa. Sinovite transitória tende a cursar com dor insidiosa e criança "menos toxemiada"; artrite séptica costuma ter quadro agudo (1-2 dias) e sinais de toxemia. O escore complementa, mas nunca substitui, o julgamento clínico. A validade do algoritmo de Kocher não se replicou em todas as instituições (Luhmann et al.); dado o efeito devastador de uma artrite séptica não diagnosticada, o limiar para punção articular deve ser sempre baixo.'},
+ nota:'O escore complementa, mas nunca substitui, o julgamento clínico nem a punção quando a suspeita é significativa. Sinovite transitória tende a cursar com dor insidiosa e criança menos toxemiada; artrite séptica costuma ser aguda (1–2 dias). A validade não se replicou em todas as instituições (Luhmann et al.); o limiar para punção articular deve ser baixo.'},
 
 // p.1202
 {id:'criterios-diagnosticos-osteomielite-ped', sigla:'Morrey/Peltola', nome:'Critérios Diagnósticos de Osteomielite (Morrey-Peterson e Peltola-Vahvanen)', fonte:'Morrey BF, Peterson HA; Peltola H, Vahvanen V (citados em Lovell & Winter, Cap. 12)', regiao:'ped-pe-tornozelo',
@@ -6329,9 +6328,9 @@ const CL_DATA = [
    {r:'r1',l:'Manobra de Ortolani ("sinal de entrada")',d:'Quadril e joelho fletidos a 90°; abduz-se o quadril com pressão anterior sobre o trocânter maior. Um "clunk" de redução do quadril luxado = teste positivo.'},
    {r:'r2',l:'Teste provocativo de Barlow ("sinal de saída")',d:'Com o quadril aduzido, aplica-se pressão posterolateral sobre a face medial da coxa. "Clunk" ou deslizamento posterior do fêmur = quadril instável/subluxável.'},
    {r:'r3',l:'Sinal de Galeazzi',d:'Quadris e joelhos fletidos a 90°; joelho mais baixo do lado acometido indica discrepância de comprimento femoral por DDH unilateral.'},
-   {r:'r4',l:'Janela de validade',d:'Ortolani/Barlow tornam-se negativos após ~3 meses de vida (contraturas de adutores/flexores já instaladas); a partir daí, achado mais comum passa a ser abdução limitada do quadril.'}
+   {r:'r0',l:'Janela de validade',d:'Útil nas primeiras 8–12 semanas; depois, o achado principal passa a ser a abdução limitada.'}
  ],
- nota:'Após o período neonatal (4-6 semanas), o sinal de Ortolani desaparece pois se instalam contraturas secundárias; a partir daí, o achado mais confiável passa a ser a limitação da abdução do quadril. Exame deve ser feito com a criança calma, em superfície firme, avaliando cada quadril individualmente. Ortolani positivo = quadril luxado redutível → indicação de suspensório de Pavlik.'},
+ nota:'Exame deve ser feito com a criança calma, em superfície firme, avaliando cada quadril individualmente. Ortolani positivo = quadril luxado redutível → indicação de suspensório de Pavlik.'},
 
 {id:'ddh-fatores-risco', sigla:'Fatores DDH', nome:'Fatores de risco para displasia/luxação do desenvolvimento do quadril (DDH)', fonte:'Stuart L. Weinstein, Cap.22 Developmental Hip Dysplasia and Dislocation, In: Lovell and Winter\'s Pediatric Orthopaedics — p.3101-3104',regiao:'ped-quadril',
  rows:[
@@ -7573,15 +7572,14 @@ const CL_DATA = [
  ],
  nota:'Praticamente toda deformidade cavovara tem duas deformidades rotacionais opostas entre si — pronação do antepé e supinação/varo do retropé.'},
 
-{id:'coleman-block-test-cavovaro', sigla:'COLEMAN BLOCK TEST', nome:'Teste do Bloco de Coleman (e Variante Radiográfica de Mosca) para Flexibilidade do Retropé no Pé Cavovaro', fonte:'Mosca VS, Bouchard M, Cap.28 The Foot, In: Lovell and Winter\'s Pediatric Orthopaedics — p.4279-4286',
+{id:'coleman-block-test-cavovaro', sigla:'COLEMAN BLOCK TEST', nome:'Teste do Bloco de Coleman (e Variante Radiográfica de Mosca) para Flexibilidade do Retropé no Pé Cavovaro', fonte:'Coleman SS, Chesnut WJ, Clin Orthop Relat Res 1977;123:60-62; Mosca VS, Bouchard M, Cap.28 The Foot, In: Lovell and Winter\'s Pediatric Orthopaedics — p.4279-4286',
  regiao:'ped-pe-tornozelo',
  rows:[
-   {r:'r1',l:'Técnica original (Coleman e Chesnut)',d:'Paciente em pé sobre um bloco de madeira sob o calcanhar e a borda lateral do antepé, permitindo que o primeiro metatarsal "caia" em flexão plantar enquanto recria o tripé.'},
-   {r:'r2',l:'Interpretação — flexível',d:'O varo do retropé corrige para valgo quando o primeiro metatarsal cai livremente fora da borda do bloco.'},
-   {r:'r3',l:'Interpretação — rígido',d:'O varo do retropé não corrige, indicando contratura fixa dos tecidos moles plantar-mediais da subtalar.'},
-   {r:'r4',l:'Variante radiográfica de Mosca',d:'Bloco de Plexiglas sob as cabeças do 2º-3º metatarsais (mantendo o calcanhar no chão/filme) documenta radiograficamente a flexibilidade pelo ângulo tálus-1º metatarsal (foot-CORA) na incidência AP em carga.'},
-   {r:'r5',l:'Implicação cirúrgica',d:'Retropé flexível → cirurgia confinada ao antepé; retropé rígido → necessário associar procedimentos de correção do retropé (osteotomia/liberação).'},
-   {r:'r1',l:'Altura do bloco (Coleman e Chesnut)',d:'Paciente em pé, de costas para o examinador; observa-se o grau de varo do retropé. Coloca-se um bloco de 2–3 cm sob a face lateral do antepé e o calcanhar, deixando o 1º metatarso "pendurado" fora do bloco medialmente (anula o efeito tripé).'}
+   {r:'r0',l:'Técnica (Coleman e Chesnut)',d:'Paciente em pé, de costas para o examinador. Bloco de 2–3 cm sob o calcanhar e a borda lateral do antepé, deixando o 1º metatarso cair fora do bloco e anulando o efeito tripé.'},
+   {r:'r0',l:'Interpretação — flexível',d:'O varo do retropé corrige para valgo quando o primeiro metatarsal cai livremente fora da borda do bloco.'},
+   {r:'r0',l:'Interpretação — rígido',d:'O varo do retropé não corrige, indicando contratura fixa dos tecidos moles plantar-mediais da subtalar.'},
+   {r:'r0',l:'Variante radiográfica de Mosca',d:'Bloco de Plexiglas sob as cabeças do 2º-3º metatarsais (mantendo o calcanhar no chão/filme) documenta radiograficamente a flexibilidade pelo ângulo tálus-1º metatarsal (foot-CORA) na incidência AP em carga.'},
+   {r:'r0',l:'Implicação cirúrgica',d:'Retropé flexível → cirurgia confinada ao antepé; retropé rígido → necessário associar procedimentos de correção do retropé (osteotomia/liberação).'}
  ],
  nota:'A determinação da flexibilidade/rigidez de cada deformidade é essencial ao planejamento cirúrgico do pé cavovaro (ex.: doença de Charcot-Marie-Tooth): retropé flexível permite correção apenas com cirurgia no antepé; retropé rígido geralmente exige osteotomia do calcâneo.'},
 
@@ -12555,7 +12553,10 @@ function renderVias() {
 function imgSlot(id, nome) {
   const tit = (nome || id).replace(/'/g, "\\'");
   const admin = isAdminLoggedIn();
-  const override = GLOBAL_IMG['cl_' + id];
+  const aliasComImagem = (typeof CL_DATA !== 'undefined')
+    ? CL_DATA.find(x => x.aliasOf === id && GLOBAL_IMG['cl_' + x.id])
+    : null;
+  const override = GLOBAL_IMG['cl_' + id] || (aliasComImagem ? GLOBAL_IMG['cl_' + aliasComImagem.id] : undefined);
   const fileInput = `<input type="file" id="file-cl-${id}" accept="image/*" style="display:none" onchange="loadImg('cl','${id}', this)"/>`;
 
   // Admin já substituiu a imagem padrão — vale para todos os usuários.
