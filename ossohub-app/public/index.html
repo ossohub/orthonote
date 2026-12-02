@@ -4028,7 +4028,7 @@ const CL_DATA = [
   // ── GERAL ──
   {id:'gustilo-anderson', sigla:'GUSTILO', nome:'Gustilo-Anderson — Fraturas Expostas', fonte:'Gustilo RB, Anderson JT, JBJS 1976', regiao:'geral', open:true,
    rows:[{r:'r1',l:'Tipo I',d:'Ferida <1cm; limpa; fratura simples. Risco infecção <2%. Desbridamento + fixação.'},{r:'r2',l:'Tipo II',d:'Ferida 1–10cm; pouca contaminação; fratura moderada. Risco <7%.'},{r:'r3',l:'Tipo IIIA',d:'Fratura extensa; cobertura partes moles adequada pós-desbridamento. Risco 7%.'},{r:'r4',l:'Tipo IIIB',d:'Extenso desnudamento periosteal; necessita retalho de cobertura. Risco 10–50%.'},{r:'r4',l:'Tipo IIIC',d:'Lesão arterial necessitando reparo vascular. Risco amputação ~50%.'}],
-   nota:'⚠️ Antibiótico EV o mais cedo possível, idealmente <1 h. Desbridamento: imediato se contaminação grosseira (agrícola, aquática/marinha, esgoto), isquemia ou síndrome compartimental; em até 12 h na alta energia; em até 24 h nas demais (BOAST 2017 / NICE NG37 1.2.28). Classificar APÓS desbridamento.'},
+   nota:'⚠️ Antibiótico EV o mais cedo possível, idealmente <1 h. Desbridamento: imediato se contaminação grosseira (agrícola, aquática/marinha, esgoto), isquemia ou síndrome compartimental; em até 12 h na alta energia; em até 24 h nas demais (BOAST 2017 / NICE NG37 1.2.28). Classificar APÓS desbridamento. Em crianças, ver também a classificação de Gustilo-Anderson modificada por Mendoza.'},
   {id:'tscherne', sigla:'TSCHERNE', nome:'Tscherne — Lesão de Partes Moles em Fraturas', fonte:'Tscherne H, Oestern HJ, Unfallheilkunde 1982', regiao:'geral',
    rows:[{r:'r0',l:'C0 — Fechada grau 0',d:'Sem lesão de partes moles significativa.'},{r:'r1',l:'C1 — Fechada grau 1',d:'Escoriação superficial ou contusão leve (trauma indireto).'},{r:'r2',l:'C2 — Fechada grau 2',d:'Contusão profunda; síndrome compartimental iminente (trauma direto).'},{r:'r4',l:'C3 — Fechada grau 3',d:'Contusão maciça; síndrome compartimental estabelecida; desluvamento.'},{r:'r1',l:'O1 — Aberta grau 1',d:'Punção pequena; contaminação desprezível; baixa energia.'},{r:'r2',l:'O2 — Aberta grau 2',d:'Contusão pele/tecidos moles; contaminação moderada.'},{r:'r3',l:'O3 — Aberta grau 3',d:'Contaminação densa; dano extenso; lesões arteriais/nervosas.'},{r:'r4',l:'O4 — Aberta grau 4',d:'Amputações incompletas ou completas.'}],
    nota:'Complementa Gustilo-Anderson avaliando também fraturas fechadas com lesão grave de partes moles.'},
@@ -4038,9 +4038,7 @@ const CL_DATA = [
   {id:'pseudartrose-judet', sigla:'JUDET-PSEUDO', nome:'Judet-Müller-Weber-Cech — Pseudartrose', fonte:'Weber BG, Čech O, 1976', regiao:'geral',
    rows:[{r:'r2',l:'Hipertrófica — Pata de elefante',d:'Fixação insegura/imobilização inadequada. Calo abundante. Boa vascularização.'},{r:'r2',l:'Hipertrófica — Casco de cavalo',d:'Fixação moderadamente instável. Calo moderado.'},{r:'r3',l:'Oligotrófica',d:'Diástase; ausência de calo. Diástase funcional.'},{r:'r3',l:'Avascular — Cunha de torção',d:'Fragmento intermediário consolidou em um dos fragmentos principais.'},{r:'r3',l:'Avascular — Cominutiva',d:'1 ou mais fragmentos intermediários necrosados.'},{r:'r4',l:'Avascular — Com defeito',d:'Perda de um fragmento (fratura exposta, sequestrectomia, tumor).'},{r:'r4',l:'Avascular — Atrófica',d:'Resultado final sem fragmentos intermediários. Pior prognóstico.'}],
    nota:'Hipertrófica: tratamento = fixação estável (boa biologia). Avascular: necessita enxerto ósseo.'},
-  {id:'salter-harris', sigla:'SALTER-HARRIS', nome:'Salter-Harris — Lesões da Placa de Crescimento', fonte:'Salter RB, Harris WR, JBJS 1963', regiao:'geral',
-   rows:[{r:'r1',l:'Tipo I',d:'Fratura pela placa de crescimento. Bom prognóstico. Imobilização.'},{r:'r1',l:'Tipo II',d:'Placa + fragmento metafisário. Mais comum (75%). Boa evolução.'},{r:'r2',l:'Tipo III',d:'Placa + epífise (intra-articular). RAFI se desvio. Risco de distúrbio de crescimento.'},{r:'r3',l:'Tipo IV',d:'Epífise + placa + metáfise. RAFI obrigatória.'},{r:'r4',l:'Tipo V',d:'Esmagamento da placa. Diagnóstico retrospectivo. Pior prognóstico.'}],
-   nota:'⚠️ Rang adicionou Tipo VI (lesão do pericôndrio). Tipos III–V: seguimento radiográfico até fechamento da placa.'},
+  {id:'salter-harris', aliasOf:'salter-harris-classificacao-fisaria', regiao:'geral', sigla:'SALTER-HARRIS', nome:'Salter-Harris — Lesões da Placa de Crescimento'},
   {id:'cierny-mader', sigla:'CIERNY-MADER', nome:'Cierny-Mader — Osteomielite', fonte:'Cierny G, Mader JT, Clin Orthop 1985', regiao:'geral',
    rows:[{r:'r2',l:'Tipo I — Medular',d:'Canal medular. Hematogênica ou implante.'},{r:'r2',l:'Tipo II — Superficial',d:'Cortical superficial. Pós-traumática ou pós-cirúrgica.'},{r:'r3',l:'Tipo III — Localizada',d:'Cortical + medular; segmento estável. Ressecção + fixação.'},{r:'r4',l:'Tipo IV — Difusa',d:'Todo osso comprometido; instabilidade mecânica. Ressecção ampla ± rotação.'}],
    nota:'Hospedeiro: A (saudável), B (comprometido local/sistêmico), C (cirurgia pior que a doença → tratamento supressivo).'},
@@ -4063,9 +4061,7 @@ const CL_DATA = [
   {id:'cofield-manguito', sigla:'COFIELD', nome:'Cofield — Rotura do Manguito Rotador', fonte:'Cofield RH, Clin Orthop 1982', regiao:'ombro',
    rows:[{r:'r1',l:'Pequena (<1cm)',d:'Reparo artroscópico primário. Excelente prognóstico.'},{r:'r2',l:'Média (1–3cm)',d:'Reparo artroscópico; bons resultados.'},{r:'r3',l:'Grande (3–5cm)',d:'Reparo com técnica de dupla fileira. Resultado variável.'},{r:'r4',l:'Maciça (>5cm)',d:'Transferência tendinosa ou prótese reversa de ombro.'}]},
   // ── COTOVELO ──
-  {id:'gartland', sigla:'GARTLAND', nome:'Gartland — Fratura Supracondilar em Crianças', fonte:'Gartland JJ, Surg Gynecol Obstet 1959', regiao:'cotovelo', open:true, disc:true, discMsg:'Tipo IV: Leitch et al., JBJS Am 2006 (instabilidade multidirecional). "Classificações de Tudo" mantém apenas I–III de Gartland original.',
-   rows:[{r:'r1',l:'Tipo I',d:'Não deslocada. Gesso axilar 3–4 semanas.'},{r:'r2',l:'Tipo II',d:'Deslocada com cortical posterior intacta. Redução fechada + fixação percutânea.'},{r:'r4',l:'Tipo III',d:'Deslocada sem contato cortical. Redução fechada + fixação percutânea; redução aberta se a fechada falhar. Risco lesão n. mediano (póstero-lateral) e n. radial (póstero-medial).'}],
-   nota:'Tipo IV: Leitch et al., JBJS Am 2006 (instabilidade em flexão e extensão, sem dobradiça periosteal). Conduta do tipo III: redução fechada e fixação percutânea (AAOS CPG 2011); redução aberta se a fechada falhar.'},
+  {id:'gartland', aliasOf:'gartland-classificacao', regiao:'cotovelo', sigla:'GARTLAND', nome:'Gartland — Fratura Supracondilar em Crianças'},
   {id:'mason-radio', sigla:'MASON', nome:'Mason — Fratura da Cabeça do Rádio', fonte:'Mason ML, Br J Surg 1954 / Johnston 1962 / Hotchkiss 1997', regiao:'cotovelo', disc:true, discMsg:'Rockwood & Green 10ª ed. preconiza a modificação de Hotchkiss: I (<2mm, sem bloqueio ADM), II (>2mm ou bloqueio mecânico → RAFI), III (cominuída → prótese). Johnston adicionou Tipo IV (com luxação). Campbell\'s e SBOT: usar versão com 4 tipos (Johnston).',
    rows:[{r:'r1',l:'Tipo I',d:'Sem desvio (<2mm, <30° angulação, <30% superfície articular). Conservador.'},{r:'r2',l:'Tipo II',d:'Com desvio (impacção ou fragmento isolado >2mm). RAFI se bloquear ADM.'},{r:'r3',l:'Tipo III',d:'Cominutiva. Ressecção ou prótese de cabeça do rádio.'},{r:'r4',l:'Tipo IV',d:'(Johnston/Hotchkiss) Luxação do cotovelo associada. Emergência cirúrgica.'}],
    nota:'Versão com Tipo IV é a mais utilizada atualmente.'},
@@ -4090,9 +4086,23 @@ const CL_DATA = [
    rows:[{r:'r3',l:'Tipo I — Bennett',d:'Fratura-luxação: fragmento volar + luxação do metacarpal. RAFI/redução fechada + fixação.'},{r:'r4',l:'Tipo II — Rolando',d:'Fratura em Y/T articular cominutiva. RAFI ou fixador externo.'},{r:'r1',l:'Tipo IIIA',d:'Fratura epibasal transversa. Gesso + redução fechada.'},{r:'r2',l:'Tipo IIIB',d:'Fratura epibasal oblíqua. RAFI se desvio.'},{r:'r2',l:'Tipo IV',d:'Fratura epifisária (crianças). Salter-Harris.'}],
    nota:'⚠️ Divergência: Anwar/Tuson/Khan destacam que grandes cirurgias nessas fraturas têm resultados ruins (infecção, lesão do nervo radial superficial) e preferem redução fechada + fixação percutânea com fio-K sempre que possível, reservando RAFI aberta para casos selecionados.'},
   // ── COLUNA ──
-  {id:'denis-coluna', sigla:'DENIS', nome:'Denis — Teoria das 3 Colunas', fonte:'Denis F, Spine 1983', regiao:'coluna', open:true, disc:true, discMsg:'Manual SBOT prefere Magerl/AO para decisão terapêutica. Denis mais usado didaticamente. Para uso clínico atual: combinar Denis (diagnóstico) + Magerl (conduta).',
-   rows:[{r:'r0',l:'Coluna anterior',d:'2/3 anteriores do corpo + porção anterior do disco + lig. long. anterior. Lesão isolada (compressão) = estável.'},{r:'r2',l:'Coluna média',d:'1/3 posterior do corpo + porção posterior do disco + lig. long. posterior. Lesão = instabilidade.'},{r:'r0',l:'Coluna posterior',d:'Arco posterior + ligamentos posteriores.'},{r:'r3',l:'2 colunas (instável)',d:'Burst = anterior + média; flexão-distração/Chance = média + posterior.'},{r:'r4',l:'3 colunas (muito instável)',d:'Fratura-luxação: anterior, média e posterior.'}],
-   nota:'Para decisão cirúrgica, usar Magerl/AO como classificação primária. Denis (1983) não fixou a fração do corpo vertebral, falou em \'parte anterior\' e \'parede posterior\'. Alguns textos dividem o corpo ao meio, outros usam 2/3 anteriores e 1/3 posterior. A coluna média é a parede posterior do corpo, o ânulo posterior e o LLP.'},
+  {id:'denis-coluna', sigla:'DENIS',
+ nome:'Denis — Teoria das Três Colunas no Trauma Toracolombar',
+ fonte:'Denis F, Spine 1983. Também: Frick SL, Miyanji F, Cap. 33, Lovell and Winter\'s Pediatric Orthopaedics',
+ regiao:'coluna',
+ alsoShowIn:['ped-coluna'],
+ open:true,
+ rows:[
+  {r:'r0',l:'Coluna anterior',d:'Dois terços anteriores do corpo vertebral, porção anterior do disco e ligamento longitudinal anterior. Lesão isolada (compressão) é estável.'},
+  {r:'r2',l:'Coluna média',d:'Terço posterior do corpo (parede posterior), ânulo posterior e ligamento longitudinal posterior. A lesão desta coluna marca instabilidade.'},
+  {r:'r0',l:'Coluna posterior',d:'Arco posterior, facetas e ligamentos posteriores (complexo ligamentar posterior).'},
+  {r:'r3',l:'Dois tipos de instabilidade de duas colunas',d:'Burst = colunas anterior e média. Flexão-distração / Chance = colunas média e posterior.'},
+  {r:'r4',l:'Três colunas (muito instável)',d:'Fratura-luxação: anterior, média e posterior.'},
+  {r:'r0',l:'Quatro tipos de lesão',d:'A partir das colunas, Denis descreveu compressão, explosão (burst), flexão-distração e fratura-luxação. A lesão de duas colunas é classicamente instável, embora esse critério isolado se correlacione pouco com a decisão entre cirurgia e tratamento conservador.'},
+  {r:'r0',l:'Apófise em anel (criança)',d:'No esqueleto imaturo existe ainda a fratura da apófise em anel (ring apophysis), padrão que o artigo de 1983 não previa.'}
+ ],
+ nota:'Para a decisão cirúrgica, usar Magerl/AO como classificação primária. Denis (1983) falou em «parte anterior» e «parede posterior» e não fixou a fração do corpo. Alguns textos dividem o corpo ao meio; outros usam 2/3 anteriores e 1/3 posterior. Esta ficha adota 2/3 e 1/3 e reserva a coluna média à parede posterior, ao ânulo posterior e ao LLP.'
+},
   {id:'asia-frankel', sigla:'ASIA', nome:'ASIA / Frankel — Lesão Medular', fonte:'ASIA 2019 / Frankel 1969', regiao:'coluna', disc:true, discMsg:'Frankel (1969) e ASIA (2019) são equivalentes em graus A–E. ASIA adiciona dermátomos e miótomas padronizados. Usar ASIA para documentação.',
    rows:[{r:'r4',l:'A — Completa',d:'Sem função motora ou sensitiva abaixo do nível neurológico (S4–S5).'},{r:'r3',l:'B — Incompleta Sensitiva',d:'Sensitiva preservada; sem motora abaixo do nível.'},{r:'r3',l:'C — Incompleta Motora',d:'Motora presente; >50% músculos chave com força <3.'},{r:'r2',l:'D — Incompleta Motora',d:'Motora presente; ≥50% músculos chave com força ≥3.'},{r:'r1',l:'E — Normal',d:'Funções motoras e sensitivas normais.'}],
    nota:'Preferir ASIA 2019 para documentação clínica e científica.'},
@@ -4173,15 +4183,7 @@ const CL_DATA = [
    ],
    nota:'Fatores de risco: HO prévia, osteoartrose hipertrófica, espondilite anquilosante, DISH, sexo masculino. Profilaxia: indometacina 25mg 3×/d por 6 sem ou radioterapia 700cGy pré/pós-op.'},
 
-  {id:'stulberg', sigla:'STULBERG', nome:'Stulberg — Doença de Perthes (Resultado Final)', fonte:'Stulberg SD et al., JBJS 1981 · Campbell\'s Operative Orthopaedics 15ª ed. Cap.34', regiao:'quadril',
-   rows:[
-     {r:'r1',l:'Classe I',d:'Cabeça esférica normal, congruente. Sem artrose.'},
-     {r:'r1',l:'Classe II',d:'Cabeça esférica, concêntrica no acetábulo (AP e lateral). Colo encurtado ou acetábulo inclinado. Sem artrose.'},
-     {r:'r2',l:'Classe III',d:'Cabeça ovoide, em cogumelo ou em guarda-chuva (não plana). Artrose leve a moderada na vida adulta.'},
-     {r:'r3',l:'Classe IV',d:'Cabeça plana com acetábulo correspondentemente plano (congruência asférica). Artrose moderada a severa.'},
-     {r:'r4',l:'Classe V',d:'Cabeça plana; acetábulo normal (incongruência asférica). Artrose grave precoce.'}
-   ],
-   nota:'Usado para avaliar resultados após a fase de remodelação. Classes I–II: prognóstico bom sem artrose. Classes IV–V: artrose sintomática antes dos 50 anos. Correlaciona-se com a classificação de Herring (pilar lateral).'},
+  {id:'stulberg', aliasOf:'stulberg-classificacao-perthes', regiao:'quadril', sigla:'STULBERG', nome:'Stulberg — Doença de Perthes (Resultado Final)'},
 
   // JOELHO
   {id:'outerbridge', sigla:'OUTERBRIDGE', nome:'Outerbridge — Lesão da Cartilagem Articular', fonte:'Outerbridge RE, JBJS Br 1961 · Campbell\'s Operative Orthopaedics 15ª ed. Cap.50', regiao:'joelho',
@@ -4330,14 +4332,7 @@ const CL_DATA = [
      {r:'r3',l:'Tipo III',d:'Fratura da massa lateral. Potencialmente instável, sobretudo se bilateral.'}
    ],
    nota:'Regra de Spence: overhang combinado das massas laterais >6,9mm na incidência transoral sugere ruptura do ligamento transverso — instabilidade C1–C2. Tratamento: fratura isolada geralmente estável → colar rígido; instabilidade por ruptura do lig. transverso → fixação transarticular C1–C2 posterior ou artrodese C1–C2.'},
-  {id:'rotatoria-c1c2-fielding', sigla:'FIELDING-C1C2', nome:'Fielding — Subluxação/Luxação Rotatória Atlantoaxial', fonte:'Fielding JW, Hawkins RJ, JBJS 1977', regiao:'coluna',
-   rows:[
-     {r:'r1',l:'Tipo I',d:'Rotação simples sem desvio anterior; ligamento transverso íntegro (odontóide como pivô). Tração + colar.'},
-     {r:'r2',l:'Tipo II',d:'Desvio anterior de 3–5mm; uma massa articular atua como pivô. Redução seguida de imobilização.'},
-     {r:'r3',l:'Tipo III',d:'Desvio anterior >5mm; ambas as massas articulares deslocadas anteriormente. Redução + fusão se persistir instabilidade.'},
-     {r:'r4',l:'Tipo IV',d:'Desvio posterior — raro, geralmente associado à erosão do odontóide (artrite reumatoide). Instável, requer fusão.'}
-   ],
-   nota:'⚠️ Divergência: Anwar/Tuson/Khan recomendam fusão para TODOS os tipos II–IV (não apenas se a instabilidade persistir), reservando tração + halo apenas ao tipo I.'},
+  {id:'rotatoria-c1c2-fielding', aliasOf:'fielding-hawkins-aarf', regiao:'coluna', sigla:'FIELDING-C1C2', nome:'Fielding — Subluxação/Luxação Rotatória Atlantoaxial'},
   {id:'hangman-levine-edwards', sigla:'HANGMAN-LEVINE-EDWARDS', nome:'Levine e Edwards — Espondilolistese Traumática do Áxis (Fratura do Enforcado)', fonte:'Levine AM, Edwards CC, JBJS 1985', regiao:'coluna',
    rows:[
      {r:'r1',l:'Tipo I',d:'Desvio <3mm, sem angulação significativa. Estável. Colar rígido.'},
@@ -4447,14 +4442,7 @@ const CL_DATA = [
      {r:'r3',l:'Crônica/recidivante',d:'Instabilidade recorrente por insuficiência ligamentar. Reconstrução do ligamento colateral ulnar.'},
      {r:'r4',l:'Inveterada (não reduzida)',d:'>3 semanas sem redução. Redução aberta + liberação de partes moles.'}
    ]},
-  {id:'monteggia-bado', sigla:'BADO-MONTEGGIA', nome:'Bado — Fratura-Luxação de Monteggia', fonte:'Bado JL, Clin Orthop 1967', regiao:'cotovelo',
-   rows:[
-     {r:'r3',l:'Tipo I',d:'Luxação anterior da cabeça do rádio + fratura da diáfise ulnar com angulação anterior. Mais comum (~70%).'},
-     {r:'r3',l:'Tipo II',d:'Luxação posterior/posterolateral da cabeça do rádio + fratura ulnar com angulação posterior.'},
-     {r:'r2',l:'Tipo III',d:'Luxação lateral/anterolateral da cabeça do rádio + fratura da metáfise ulnar. Mais comum em crianças.'},
-     {r:'r4',l:'Tipo IV',d:'Luxação anterior da cabeça do rádio + fraturas do rádio e da ulna no mesmo nível.'}
-   ],
-   nota:'⚠️ Avaliar sempre o nervo interósseo posterior (ramo do radial) antes e após a redução da cabeça radial. Tratamento: em adultos, RAFI da ulna com placa de compressão dinâmica — a cabeça radial geralmente reduz espontaneamente ao restaurar o comprimento ulnar; em crianças (<10 anos), redução fechada + gesso costuma ser suficiente.'},
+  {id:'monteggia-bado', aliasOf:'monteggia-bado-ped', regiao:'cotovelo', sigla:'BADO-MONTEGGIA', nome:'Bado — Fratura-Luxação de Monteggia'},
 
   // ── PUNHO (novas) ──
   {id:'smith-thomas', sigla:'SMITH-THOMAS', nome:'Thomas (modificada) — Fratura de Smith do Rádio Distal', fonte:'Thomas FB, JBJS Br 1957', regiao:'punho',
@@ -4656,21 +4644,20 @@ const CL_DATA = [
      {r:'r3',l:'Tipo II',d:'Linha através do sulco troclear (equivale a Salter-Harris II); cotovelo pode luxar — mais instável.'}
    ],
    nota:'2ª fratura mais comum do cotovelo na infância; risco de pseudartrose e deformidade em valgo tardia se não tratada adequadamente.'},
-  {id:'condilo-medial-kilfoyle-pediatrico', sigla:'KILFOYLE', nome:'Kilfoyle — Fratura do Côndilo Medial do Cotovelo (Pediátrica)', fonte:'Kilfoyle RM, Clin Orthop 1965', regiao:'cotovelo',
+  {id:'condilo-medial-kilfoyle-pediatrico', sigla:'KILFOYLE', nome:'Kilfoyle — Fratura do Côndilo Medial do Cotovelo (Pediátrica)', fonte:'Kilfoyle RM, Clin Orthop 1965', regiao:'ped-ombro-cotovelo',
    rows:[
      {r:'r1',l:'Tipo I',d:'Fratura incompleta, sem desvio (linha metafisária).'},
      {r:'r2',l:'Tipo II',d:'Fratura completa, com desvio mínimo em rotação.'},
      {r:'r4',l:'Tipo III',d:'Fratura completa com desvio e rotação grave do fragmento condilar.'}
    ]},
-  {id:'transfisaria-delee-pediatrico', sigla:'DELEE', nome:'DeLee — Fratura Transfisária Distal do Úmero (Pediátrica)', fonte:'DeLee JC et al., JBJS 1980', regiao:'cotovelo',
+  {id:'transfisaria-delee-pediatrico', sigla:'DELEE', nome:'DeLee — Fratura Transfisária Distal do Úmero (Pediátrica)', fonte:'DeLee JC et al., JBJS 1980', regiao:'ped-ombro-cotovelo',
    rows:[
      {r:'r2',l:'Tipo A',d:'Sem centro de ossificação secundário visível (<2 anos) — diagnóstico difícil, frequentemente confundida com luxação do cotovelo.'},
      {r:'r2',l:'Tipo B',d:'Com centro de ossificação capitular visível, sem fragmento metafisário.'},
      {r:'r3',l:'Tipo C',d:'Com pequeno fragmento metafisário medial (sinal de Thurston-Holland).'},
-     {r:'r3',l:'Tipo D',d:'Com fragmento metafisário maior.'}
    ],
    nota:'Diferenciar de luxação do cotovelo — na fratura transfisária, o rádio permanece alinhado com o capítulo (mesmo quando desviado em bloco).'},
-  {id:'t-condilar-wilkins-beaty-pediatrico', sigla:'WILKINS-BEATY', nome:'Wilkins e Beaty — Fratura T-condilar do Úmero Distal (Pediátrica)', fonte:'Wilkins KE, Beaty JH, in Rockwood & Wilkins\' Fractures in Children', regiao:'cotovelo',
+  {id:'t-condilar-wilkins-beaty-pediatrico', sigla:'WILKINS-BEATY', nome:'Wilkins e Beaty — Fratura T-condilar do Úmero Distal (Pediátrica)', fonte:'Wilkins KE, Beaty JH, in Rockwood & Wilkins\' Fractures in Children', regiao:'ped-ombro-cotovelo',
    rows:[
      {r:'r1',l:'Sem desvio',d:'Tratamento com imobilização gessada.'},
      {r:'r3',l:'Com desvio, sem cominuição',d:'RAFI.'},
@@ -4701,14 +4688,7 @@ const CL_DATA = [
      {r:'r1',l:'Tipo IV — Intertrocantérica',d:'Menor risco de necrose avascular (<10%).'}
    ],
    nota:'Fixação urgente indicada na maioria dos tipos para reduzir o risco de necrose avascular; capsulotomia/descompressão associada é controversa mas frequentemente realizada.'},
-  {id:'eminencia-tibial-meyers-mckeever', sigla:'MEYERS-MCKEEVER', nome:'Meyers e McKeever — Fratura da Eminência Intercondilar da Tíbia', fonte:'Meyers MH, McKeever FM, JBJS 1959', regiao:'joelho',
-   rows:[
-     {r:'r1',l:'Tipo I',d:'Sem desvio ou desvio anterior mínimo.'},
-     {r:'r2',l:'Tipo II',d:'Desvio anterior parcial, com charneira posterior intacta ("boca de peixe"). Redução fechada + imobilização em extensão.'},
-     {r:'r3',l:'Tipo III',d:'Desvio completo, sem contato ósseo. RAFI/fixação artroscópica.'},
-     {r:'r4',l:'Tipo IV',d:'Cominutiva. RAFI.'}
-   ],
-   nota:'Equivalente pediátrico da avulsão do ligamento cruzado anterior; bloqueio de extensão sugere interposição do menisco ou do ligamento transverso.'},
+  {id:'eminencia-tibial-meyers-mckeever', aliasOf:'meyers-mckeever-fratura-espinha-tibial', regiao:'joelho', sigla:'MEYERS-MCKEEVER', nome:'Meyers e McKeever — Fratura da Eminência Intercondilar da Tíbia'},
   {id:'tuberosidade-tibial-watson-jones', sigla:'WATSON-JONES-TT', nome:'Watson-Jones — Fratura da Tuberosidade Anterior da Tíbia', fonte:'Watson-Jones R, Fractures and Joint Injuries', regiao:'joelho',
    rows:[
      {r:'r1',l:'Tipo I',d:'Pequeno fragmento distal à fise, mínimo desvio.'},
@@ -4814,7 +4794,7 @@ const CL_DATA = [
    rows:[
      {r:'r3',l:'Fratura + luxação da RUD',d:'Fratura do terço distal (raramente médio) da diáfise do rádio associada a luxação/subluxação da articulação radioulnar distal (RUD). Também chamada "fratura reversa de Monteggia" ou "fratura de necessidade" (fixação interna é essencial). Tratamento: RAFI obrigatória (placa de compressão dinâmica) — tratamento conservador tem alta taxa de falha; a RUD geralmente se estabiliza após a fixação do rádio.'}
    ],
-   nota:'Em crianças, pode ser tratada com redução fechada e imobilização (maior potencial de remodelação); considerar fratura supracondilar ipsilateral associada ("cotovelo flutuante").'},
+   nota:'Em crianças, pode ser tratada com redução fechada e imobilização (maior potencial de remodelação); considerar fratura supracondilar ipsilateral associada ("cotovelo flutuante"). O equivalente de Galeazzi, mais comum na criança, é a fratura do rádio associada a fratura fisária da ulna distal, e não à luxação isolada da RUD. Ver a ficha pediátrica «Lesão de Galeazzi e Equivalente de Galeazzi».'},
   {id:'instabilidade-carpal-disi-visi', sigla:'DISI/VISI', nome:'DISI/VISI — Instabilidade Carpal (Segmento Intercalado)', fonte:'Anwar R, Tuson KWR, Khan SA, Classification and Diagnosis in Orthopaedic Trauma', regiao:'punho',
    rows:[
      {r:'r3',l:'DISI (dorsal)',d:'Translação volar do semilunar com perda do ritmo escafo-semilunar (semilunar "estende" quando o escafoide "flete"). Mecanismo mais comum (força trans-escafoide ou trans-escafolunar). Ângulo escafolunar >70° (normal 30–60°). Tratamento: geralmente cirúrgico — redução + reparo ligamentar escafolunar + fixação com fios-K; artrodese limitada se instabilidade crônica.'},
@@ -6229,13 +6209,20 @@ const CL_DATA = [
 ], nota:'Tratamento conservador (alongamento + modificações posturais/ambientais) tem sucesso em 90-95% dos casos gerais. Liberação bipolar do ECM com plastia em Z do ramo esternal é a técnica preferida (até 92% de resultados satisfatórios), preservando o contorno em V do pescoço.'},
 
 // p.2703
-{id:'fielding-hawkins-aarf', sigla:'Fielding-Hawkins', nome:'Classificação de Fielding-Hawkins da Fixação/Subluxação Rotatória Atlantoaxial (AARF)', fonte:'El-Hawary R, Pahys JM, Cap.20 The Cervical Spine, In: Lovell and Winter\'s Pediatric Orthopaedics — p.2703', regiao:'ped-coluna', rows:[
-{r:'r1', l:'Tipo I', d:'Deslocamento rotatório simples, sem deslocamento anterior de C1. Tipo mais comum na infância; geralmente benigno e frequentemente resolve espontaneamente.'},
-{r:'r2', l:'Tipo II', d:'Deslocamento rotatório com deslocamento anterior de C1 de até 5 mm. Potencialmente mais perigoso, com comprometimento de uma massa lateral/ligamento transverso.'},
-{r:'r3', l:'Tipo III', d:'Deslocamento rotatório com deslocamento anterior maior que 5 mm. Raro, risco neurológico significativo.'},
-{r:'r4', l:'Tipo IV', d:'Deslocamento rotatório com deslocamento posterior de C1. Raríssimo, risco de morte súbita.'},
-{r:'r5', l:'Limiar de deslocamento anterior patológico', d:'Maior que 3 mm em crianças maiores/adultos; maior que 4 mm em crianças pequenas.'}
-], nota:'Diagnóstico é essencialmente clínico (torcicolo tipo «cocked-robin», resistência à mobilização). TC dinâmica com rotação bilateral máxima confirma perda de rotação normal entre C1-C2, mas seu uso rotineiro em apresentações agudas não complicadas tem sido desencorajado pela radiação e baixa reprodutibilidade.'},
+{id:'fielding-hawkins-aarf', sigla:'FIELDING-HAWKINS',
+ nome:'Classificação de Fielding-Hawkins — Fixação ou Subluxação Rotatória Atlantoaxial (AARF)',
+ fonte:'Fielding JW, Hawkins RJ, JBJS 1977. Também: El-Hawary R, Pahys JM, Cap. 20, Lovell and Winter\'s Pediatric Orthopaedics',
+ regiao:'ped-coluna',
+ alsoShowIn:['coluna'],
+ rows:[
+  {r:'r1',l:'Tipo I',d:'Rotação simples, sem desvio anterior de C1; o odontóide serve de pivô e o ligamento transverso está íntegro. É o tipo mais comum na infância e em geral tem bom curso. Tração e colar.'},
+  {r:'r2',l:'Tipo II',d:'Desvio anterior de 3–5 mm; uma massa articular atua como pivô, com comprometimento de um lado do ligamento transverso. Redução seguida de imobilização.'},
+  {r:'r3',l:'Tipo III',d:'Desvio anterior maior que 5 mm; as duas massas articulares deslocam-se para frente. Raro e com risco neurológico. Redução; fusão se a instabilidade persistir.'},
+  {r:'r4',l:'Tipo IV',d:'Desvio posterior de C1. Raríssimo; em adultos pode associar-se a erosão do odontóide (artrite reumatoide). Instável; requer fusão.'},
+  {r:'r0',l:'Limiar de desvio anterior patológico',d:'Maior que 3 mm em crianças maiores e adultos; maior que 4 mm em crianças pequenas (contexto clínico da distância atlanto-dental, distinto dos cortes 3–5 mm e >5 mm da classificação de Fielding).'}
+ ],
+ nota:'O diagnóstico é sobretudo clínico (torcicolo em «cocked-robin», resistência à mobilização). A TC dinâmica com rotação máxima para os dois lados confirma a perda da rotação entre C1 e C2, mas o uso rotineiro nas apresentações agudas não complicadas tem sido evitado por causa da radiação e da baixa reprodutibilidade. Há divergência na literatura sobre fundir de rotina todos os tipos II–IV, em vez de reservar a fusão à instabilidade que persiste.'
+},
 
 // p.2704, 2707-2708
 {id:'aarf-grisel-conduta', sigla:'CONDUTA', nome:'Conduta na Fixação Rotatória Atlantoaxial (AARF) e Síndrome de Grisel', fonte:'El-Hawary R, Pahys JM, Cap.20 The Cervical Spine, In: Lovell and Winter\'s Pediatric Orthopaedics — p.2704, 2707-2708', regiao:'ped-coluna', rows:[
@@ -6599,16 +6586,20 @@ const CL_DATA = [
  ],
  nota:'A adição do grupo borda B/C melhora a estratificação prognóstica em casos ambíguos, especialmente relevante para decisões de contenção cirúrgica em crianças mais velhas.'},
 
-{id:'stulberg-classificacao-perthes', sigla:'STULBERG', nome:'Classificação de Stulberg do resultado radiográfico final (congruência e esfericidade) na doença de Legg-Calvé-Perthes', fonte:'Sankar WN, Castañeda P, Joseph B, Cap.23 Legg-Calvé-Perthes Disease and Other Conditions, In: Lovell and Winter\'s Pediatric Orthopaedics — p.3479-3481, 3534-3535',
+{id:'stulberg-classificacao-perthes', sigla:'STULBERG',
+ nome:'Classificação de Stulberg do resultado radiográfico final na doença de Legg-Calvé-Perthes',
+ fonte:'Stulberg SD et al., JBJS 1981. Também: Sankar WN, Castañeda P, Joseph B, Cap. 23, Lovell and Winter\'s Pediatric Orthopaedics',
  regiao:'ped-quadril',
+ alsoShowIn:['quadril'],
  rows:[
-   {r:'r1',l:'Classe I',d:'Quadril radiograficamente normal, cabeça femoral esférica (congruência esférica).'},
-   {r:'r2',l:'Classe II',d:'Cabeça femoral esférica, porém com coxa magna, colo femoral curto ou acetábulo levemente displásico (congruência esférica).'},
-   {r:'r3',l:'Classe III',d:'Cabeça femoral não esférica (ovoide), mas não achatada (congruência asférica).'},
-   {r:'r4',l:'Classe IV',d:'Cabeça femoral achatada, congruente com acetábulo igualmente achatado (congruência asférica).'},
-   {r:'r5',l:'Classe V',d:'Cabeça femoral achatada, incongruente com acetábulo normal (não achatado); pior prognóstico (incongruência asférica).'}
+  {r:'r1',l:'Classe I',d:'Quadril radiograficamente normal, com cabeça femoral esférica (congruência esférica). Sem artrose esperada.'},
+  {r:'r1',l:'Classe II',d:'Cabeça femoral esférica, porém com coxa magna, colo curto ou acetábulo levemente displásico (congruência esférica). Sem artrose esperada.'},
+  {r:'r2',l:'Classe III',d:'Cabeça femoral não esférica (ovoide, em cogumelo ou em guarda-chuva), mas não achatada (congruência asférica). Artrose leve a moderada pode aparecer na vida adulta; muitos pacientes funcionam bem até a 5ª–6ª década.'},
+  {r:'r3',l:'Classe IV',d:'Cabeça femoral achatada, congruente com um acetábulo igualmente achatado (congruência asférica). Artrose moderada a grave; sintomas podem surgir antes dos 50 anos.'},
+  {r:'r4',l:'Classe V',d:'Cabeça femoral achatada e incongruente com um acetábulo de formato preservado (incongruência asférica). Pior prognóstico: artrose grave e precoce, em geral já na 4ª década.'}
  ],
- nota:'Apenas as classes I e II são consideradas aceitáveis; as classes III a V têm risco progressivamente maior de artrose precoce. A classe V deteriora mais cedo (sintomas significativos já na 4ª década), enquanto as classes III-IV podem funcionar bem até a 5ª-6ª década. A classificação original tem confiabilidade inter/intraobservador considerada fraca.'},
+ nota:'Só as classes I e II são consideradas aceitáveis. A classificação se aplica ao resultado após a fase de remodelação e se correlaciona com o pilar lateral de Herring. A confiabilidade interobservador da classificação original é fraca.'
+},
 
 {id:'fatores-prognosticos-perthes', sigla:'PROGNÓSTICO PERTHES', nome:'Fatores prognósticos na doença de Legg-Calvé-Perthes', fonte:'Sankar WN, Castañeda P, Joseph B, Cap.23 Legg-Calvé-Perthes Disease and Other Conditions, In: Lovell and Winter\'s Pediatric Orthopaedics — p.3495-3501',
  regiao:'ped-quadril',
@@ -8210,15 +8201,7 @@ const CL_DATA = [
 
 
 
-{id:'tibial-spine-meyers-mckeever', sigla:'M&M/Zaricznyj', nome:'Classificação de Meyers-McKeever (modificada por Zaricznyj) para fraturas da eminência (espinha) tibial', fonte:'Kocher MS, Ganley TJ, Cap.30 Sports Medicine in the Growing Child, In: Lovell and Winter\'s Pediatric Orthopaedics — p.4967-4968',
- regiao:'ped-joelho',
- rows:[
-   {r:'r1',l:'Tipo 1',d:'Deslocamento mínimo do fragmento da espinha tibial em relação à epífise tibial proximal.'},
-   {r:'r2',l:'Tipo 2',d:'Deslocamento do terço a metade anterior do fragmento avulsionado, que se eleva mas permanece em dobradiça (contato) com a epífise tibial em sua borda posterior.'},
-   {r:'r3',l:'Tipo 3',d:'Separação completa do fragmento em relação à epífise tibial proximal, geralmente com deslocamento superior e rotação; subdividido em 3A (envolve apenas a inserção do LCA) e 3B (envolve todo o entalhe intercondilar).'},
-   {r:'r4',l:'Tipo 4 (Zaricznyj)',d:'Fratura cominutiva da espinha tibial, adicionada como modificação posterior à classificação original.'}
- ],
- nota:'Confiabilidade interobservador é boa entre tipo 1 e tipo 2/3, mas a diferenciação entre tipo 2 e tipo 3 pode ser difícil. O encarceramento do menisco (corno anterior do menisco medial é o mais comum) sob o fragmento impede a redução fechada em cerca de 26% das fraturas tipo 2 e 65% das tipo 3 (série de Kocher et al.).'},
+{id:'tibial-spine-meyers-mckeever', aliasOf:'meyers-mckeever-fratura-espinha-tibial', regiao:'ped-joelho', sigla:'M&M/Zaricznyj', nome:'Classificação de Meyers-McKeever (modificada por Zaricznyj) para fraturas da eminência (espinha) tibial'},
 
 {id:'discoid-meniscus-watanabe', sigla:'Watanabe', nome:'Classificação de Watanabe para menisco discoide', fonte:'Kocher MS, Ganley TJ, Cap.30 Sports Medicine in the Growing Child, In: Lovell and Winter\'s Pediatric Orthopaedics — p.4953-4954',
  regiao:'ped-joelho',
@@ -8489,15 +8472,20 @@ const CL_DATA = [
 
 
 
-{id:'salter-harris-classificacao-fisaria', sigla:'SH', nome:'Classificação de Salter-Harris das Fraturas Fisárias', fonte:'Edmonds EW, Herman MJ, Cap.31 The Principles of Pediatric Fracture and Trauma, In: Lovell and Winter\'s Pediatric Orthopaedics — p.5129-5135', regiao:'ped-geral',
+{id:'salter-harris-classificacao-fisaria', sigla:'SALTER-HARRIS',
+ nome:'Classificação de Salter-Harris das Fraturas Fisárias',
+ fonte:'Salter RB, Harris WR, JBJS 1963; tipo VI: Rang. Também: Edmonds EW, Herman MJ, Cap. 31, Lovell and Winter\'s Pediatric Orthopaedics',
+ regiao:'ped-geral',
+ alsoShowIn:['geral'],
  rows:[
-   {r:'r1',l:'Tipo I', d:'Separação transepifisária completa através de toda a fise, sem fragmento metafisário. Comum em lactentes/crianças pequenas; pode ser não ou minimamente deslocada, dificultando o diagnóstico.'},
-   {r:'r2',l:'Tipo II', d:'Cerca de 75% das fraturas fisárias. A linha atravessa parte da fise e sai por um segmento da metáfise, formando o fragmento de Thurston-Holland (lado da compressão).'},
-   {r:'r3',l:'Tipo III', d:'Fratura vertical intra-articular: atravessa parte da fise e sai pela epífise até a superfície articular.'},
-   {r:'r4',l:'Tipo IV', d:'Linha vertical intra-articular que cruza todas as zonas: metáfise, fise e epífise/superfície articular. Maior risco de ponte óssea por lesão de condrócitos de repouso.'},
-   {r:'r5',l:'Tipo V', d:'Lesão de esmagamento (crush) da fise por carga axial; raramente visível nas radiografias iniciais. Diagnóstico frequentemente retrospectivo, ≥6 meses após o trauma, ao se identificar a parada de crescimento. Existência controversa.'}
+  {r:'r1',l:'Tipo I',d:'Separação transfisária completa, sem fragmento metafisário. Comum em lactentes e crianças pequenas; pode ser pouco desviada e de diagnóstico difícil. Em geral poupa a matriz germinativa; parada de crescimento é incomum.'},
+  {r:'r1',l:'Tipo II',d:'Cerca de 75% das fraturas fisárias. A linha atravessa parte da fise e sai pela metáfise, formando o fragmento de Thurston-Holland. Também costuma poupar a matriz germinativa.'},
+  {r:'r2',l:'Tipo III',d:'Fratura vertical intra-articular: atravessa parte da fise e sai pela epífise até a superfície articular.'},
+  {r:'r3',l:'Tipo IV',d:'Linha vertical que cruza metáfise, fise e epífise até a superfície articular. Maior risco de ponte óssea.'},
+  {r:'r4',l:'Tipo V',d:'Esmagamento da fise por carga axial; raramente visível no exame inicial. O diagnóstico costuma ser retrospectivo, meses depois, quando aparece a parada de crescimento. A existência desse tipo é controversa.'}
  ],
- nota:'Rang descreveu ainda o tipo VI: lesão periférica ao nível do anel pericondral (avulsão ligamentar, trauma direto ou queimadura), que pode causar parada assimétrica de crescimento com deformidade angular. Nos tipos I e II a lesão geralmente poupa a matriz germinativa, tornando a parada de crescimento incomum; já nos tipos III e IV recomenda-se redução anatômica com ≤2 mm de degrau/gap articular para reduzir risco de ponte fisária e artrose precoce.'},
+ nota:'Rang descreveu ainda o tipo VI: lesão periférica do anel pericondral (avulsão ligamentar, trauma direto ou queimadura), que pode causar parada assimétrica e deformidade angular. Nos tipos III e IV, recomenda-se redução anatômica com no máximo 2 mm de degrau ou gap articular, para reduzir o risco de ponte fisária e de artrose precoce. Tipos III–V pedem seguimento radiográfico até o fechamento da placa.'
+},
 
 {id:'peterson-tipo-i-fisaria', sigla:'Peterson I', nome:'Fratura Fisária Tipo Peterson I (variante metafisária paralela à fise)', fonte:'Edmonds EW, Herman MJ, Cap.31 The Principles of Pediatric Fracture and Trauma, In: Lovell and Winter\'s Pediatric Orthopaedics — p.5129-5131', regiao:'ped-geral',
  rows:[
@@ -8620,7 +8608,7 @@ const CL_DATA = [
    {r:'r4',l:'Critério de graduação', d:'O grau é determinado pelo tamanho absoluto da ferida e pelo grau de descolamento periosteal e de partes moles — mesmo feridas pequenas podem ter alta contaminação por serem de alta energia.'},
    {r:'r5',l:'Correlação com infecção', d:'Risco de infecção de até 3% nos graus 1 e 2, e de até 10% no grau 3, quando antibióticos são administrados imediatamente na emergência.'}
  ],
- nota:'A tíbia é o osso mais comumente acometido por fraturas expostas em crianças, seguida por fêmur, antebraço e úmero. Desbridamento operatório idealmente em até 24 horas; atraso >7 horas não aumentou a taxa de infecção em uma série de >500 fraturas expostas pediátricas, desde que antibióticos fossem administrados de imediato.'},
+ nota:'A tíbia é o osso mais comumente acometido por fraturas expostas em crianças, seguida por fêmur, antebraço e úmero. Desbridamento operatório idealmente em até 24 horas; atraso >7 horas não aumentou a taxa de infecção em uma série de >500 fraturas expostas pediátricas, desde que antibióticos fossem administrados de imediato. A classificação original de Gustilo-Anderson, com os prazos de desbridamento do BOAST 2017 / NICE NG37, está na ficha de trauma geral.'},
 
 {id:'classificacao-fraturas-patologicas', sigla:'Patológicas', nome:'Classificação das Fraturas Patológicas na Criança', fonte:'Edmonds EW, Herman MJ, Cap.31 The Principles of Pediatric Fracture and Trauma, In: Lovell and Winter\'s Pediatric Orthopaedics — p.5173-5174', regiao:'ped-geral',
  rows:[
@@ -8856,15 +8844,20 @@ const CL_DATA = [
    {r:'r5',l:'Uso da artrografia',d:'Auxilia a diferenciação entre fratura transfisária e fratura de côndilo lateral em crianças pequenas com cotovelo edemaciado.'}
  ]},
 
-{id:'gartland-classificacao', sigla:'GARTLAND', nome:'Classificação de Gartland — Fratura Supracondiliana do Úmero', fonte:'Shah AS, Caird MS, Cap.32 Upper Extremity Fractures, In: Lovell and Winter\'s Pediatric Orthopaedics — p.5302', regiao:'ped-ombro-cotovelo',
+{id:'gartland-classificacao', sigla:'GARTLAND',
+ nome:'Classificação de Gartland — Fratura Supracondiliana do Úmero',
+ fonte:'Gartland JJ, Surg Gynecol Obstet 1959; tipo IV: Leitch KK et al., JBJS Am 2006; conduta do tipo III: AAOS CPG 2011. Também: Shah AS, Caird MS, Cap. 32, Lovell and Winter\'s Pediatric Orthopaedics',
+ regiao:'ped-ombro-cotovelo',
+ alsoShowIn:['cotovelo'],
  rows:[
-   {r:'r1',l:'Tipo I',d:'Não desviada ou minimamente desviada.'},
-   {r:'r2',l:'Tipo II',d:'Angulada com disrupção moderada, mas com uma porção do córtex mantendo contato de extremidade a extremidade (córtex posterior íntegro).'},
-   {r:'r3',l:'Tipo III',d:'Completamente desviada, sem continuidade cortical.'},
-   {r:'r4',l:'Tipo IV',d:'Instabilidade multidirecional por dobradiça perióssea incompetente; o fragmento distal pode cair em flexão ou extensão, frequentemente determinado apenas sob anestesia no intraoperatório.'},
-   {r:'r5',l:'Variante em flexão',d:'Representa cerca de 2% das fraturas supracondilianas, por queda direta sobre o cotovelo; o capítulo fica anterior à LUA na radiografia lateral.'}
+  {r:'r1',l:'Tipo I',d:'Não desviada ou minimamente desviada. Gesso axilar 3–4 semanas.'},
+  {r:'r2',l:'Tipo II',d:'Angulada, com o córtex posterior ainda em contato. Redução fechada e fixação percutânea.'},
+  {r:'r3',l:'Tipo III',d:'Completamente desviada, sem continuidade cortical. Redução fechada e fixação percutânea (AAOS CPG 2011); redução aberta se a redução fechada falhar. Risco de lesão do nervo mediano no desvio póstero-lateral e do nervo radial no desvio póstero-medial.'},
+  {r:'r4',l:'Tipo IV',d:'Instabilidade em flexão e em extensão, por dobradiça periosteal incompetente; o fragmento distal pode cair para um lado ou para o outro, muitas vezes só reconhecido no intraoperatório sob anestesia (Leitch et al., JBJS Am 2006).'},
+  {r:'r0',l:'Variante em flexão',d:'Cerca de 2% das fraturas supracondilianas, em geral por queda direta sobre o cotovelo. Na radiografia de perfil, o capítulo fica anterior à linha umeral anterior.'}
  ],
- nota:'Impactação medial pode aparentar fratura não desviada, mas resultar em cúbito varo por angulação inaceitável — é uma "armadilha diagnóstica" clássica.'},
+ nota:'A impactação medial pode parecer uma fratura não desviada e ainda assim deixar cúbito varo — é uma armadilha diagnóstica clássica. O tipo IV não fazia parte do artigo original de Gartland (1959).'
+},
 
 {id:'supracondiliana-tratamento-tipo1-2', sigla:'SUPRA-I-II', nome:'Fratura Supracondiliana — Tratamento dos Tipos I e II', fonte:'Shah AS, Caird MS, Cap.32 Upper Extremity Fractures, In: Lovell and Winter\'s Pediatric Orthopaedics — p.5303-5306', regiao:'ped-ombro-cotovelo',
  rows:[
@@ -9037,14 +9030,20 @@ const CL_DATA = [
    {r:'r5',l:'Mobilização',d:'Iniciar movimento precoce em órtese articulada de cotovelo (5-10 dias) para minimizar o risco de contratura.'}
  ]},
 
-{id:'monteggia-bado-ped', sigla:'BADO', nome:'Classificação de Bado — Lesão de Monteggia (contexto pediátrico)', fonte:'Shah AS, Caird MS, Cap.32 Upper Extremity Fractures, In: Lovell and Winter\'s Pediatric Orthopaedics — p.5469-5470', regiao:'ped-ombro-cotovelo',
+{id:'monteggia-bado-ped', sigla:'BADO',
+ nome:'Classificação de Bado — Fratura-Luxação de Monteggia',
+ fonte:'Bado JL, Clin Orthop 1967. Também: Shah AS, Caird MS, Cap. 32, Lovell and Winter\'s Pediatric Orthopaedics',
+ regiao:'ped-ombro-cotovelo',
+ alsoShowIn:['cotovelo'],
  rows:[
-   {r:'r1',l:'Tipo I',d:'Fratura da ulna com ápice anterior e luxação anterior da cabeça do rádio; corresponde à maioria das lesões de Monteggia na infância.'},
-   {r:'r2',l:'Tipo II',d:'Luxação posterior ou posterolateral da cabeça do rádio; o tipo menos comum.'},
-   {r:'r3',l:'Tipo III',d:'Luxação lateral da cabeça do rádio com fratura de ápice lateral da ulna (geralmente metafisária proximal); corresponde a 25-30% das lesões pediátricas.'},
-   {r:'r4',l:'Tipo IV',d:'Luxação anterior da cabeça do rádio combinada com fratura de rádio e ulna.'},
-   {r:'r5',l:'Equivalentes de Monteggia',d:'Fratura ulnar combinada com fratura do colo do rádio, fraturas segmentares ou deformação plástica isolada da ulna.'}
- ]},
+  {r:'r2',l:'Tipo I',d:'Fratura da ulna com ápice anterior e luxação anterior da cabeça do rádio. É o padrão mais comum (~70% no conjunto; a maioria das lesões na infância).'},
+  {r:'r3',l:'Tipo II',d:'Luxação posterior ou posterolateral da cabeça do rádio, com angulação posterior da ulna. O menos comum.'},
+  {r:'r2',l:'Tipo III',d:'Luxação lateral ou anterolateral da cabeça do rádio, com fratura de ápice lateral da ulna, em geral metafisária proximal. Cerca de 25–30% das lesões pediátricas; é o tipo mais visto em crianças depois do tipo I.'},
+  {r:'r4',l:'Tipo IV',d:'Luxação anterior da cabeça do rádio com fraturas do rádio e da ulna no mesmo nível.'},
+  {r:'r0',l:'Equivalentes de Monteggia',d:'Fratura ulnar combinada com fratura do colo do rádio, fraturas segmentares ou deformação plástica isolada da ulna.'}
+ ],
+ nota:'Avaliar o nervo interósseo posterior (ramo do radial) antes e depois da redução da cabeça do rádio. Em crianças, sobretudo menores de 10 anos, a redução fechada com gesso costuma bastar quando a ulna é incompleta; em adultos, a regra é a fixação da ulna com placa — a cabeça do rádio em geral reduz quando o comprimento ulnar é restaurado. A conduta detalhada por padrão da ulna está na ficha «Lesão de Monteggia — Tratamento».'
+},
 
 {id:'monteggia-tratamento', sigla:'MONTEGGIA-TX', nome:'Lesão de Monteggia — Tratamento por Padrão de Fratura', fonte:'Shah AS, Caird MS, Cap.32 Upper Extremity Fractures, In: Lovell and Winter\'s Pediatric Orthopaedics — p.5476-5482', regiao:'ped-ombro-cotovelo',
  rows:[
@@ -9131,17 +9130,7 @@ const CL_DATA = [
 
 
 
-{id:'denis-three-column-toracolombar', sigla:'Denis', nome:'Teoria das Três Colunas de Denis para Trauma Toracolombar',
- fonte:'Frick SL, Miyanji F, Cap.33 Pediatric Thoracolumbar Spine and Lower Extremity Fractures, In: Lovell and Winter\'s Pediatric Orthopaedics — p.5561',
- regiao:'ped-coluna',
- rows:[
-   {r:'r1',l:'Coluna anterior',d:'Ligamento longitudinal anterior e metade anterior do corpo vertebral/anel fibroso.'},
-   {r:'r2',l:'Coluna média',d:'Metade posterior do corpo vertebral/anel fibroso e ligamento longitudinal posterior.'},
-   {r:'r3',l:'Coluna posterior',d:'Complexo ligamentar posterior, arcos neurais e articulações facetárias.'},
-   {r:'r4',l:'Quatro tipos de lesão',d:'A partir do conceito de coluna, Denis descreveu quatro tipos principais: compressão, explosão (burst), flexão-distração e fratura-luxação.'},
-   {r:'r5',l:'Instabilidade',d:'A lesão é considerada instável quando duas das três colunas estão envolvidas, embora esse critério isolado tenha correlação fraca com a decisão cirúrgica versus conservadora.'}
- ],
- nota:'Na criança, deve-se ainda considerar a fratura da apófise em anel (ring apophysis), padrão específico do esqueleto imaturo não previsto originalmente por Denis. Denis (1983) não fixou a fração do corpo vertebral, falou em \'parte anterior\' e \'parede posterior\'. Alguns textos dividem o corpo ao meio, outros usam 2/3 anteriores e 1/3 posterior. A coluna média é a parede posterior do corpo, o ânulo posterior e o LLP.'},
+{id:'denis-three-column-toracolombar', aliasOf:'denis-coluna', regiao:'ped-coluna', sigla:'Denis', nome:'Teoria das Três Colunas de Denis para Trauma Toracolombar'},
 
 {id:'tlics-pediatrica', sigla:'TLICS', nome:'Thoracolumbar Injury Classification and Severity Score aplicado à criança',
  fonte:'Frick SL, Miyanji F, Cap.33 Pediatric Thoracolumbar Spine and Lower Extremity Fractures, In: Lovell and Winter\'s Pediatric Orthopaedics — p.5561-5562',
@@ -9345,16 +9334,21 @@ const CL_DATA = [
    {r:'r5',l:'Indicação de redução aberta',d:'Interposição de periósteo/músculo bloqueando a redução, fraturas tipo III e IV desviadas, fraturas expostas e lesão neurovascular associada.'}
  ]},
 
-{id:'meyers-mckeever-fratura-espinha-tibial', sigla:'Meyers-McKeever', nome:'Classificação de Meyers e McKeever para Fratura da Espinha Tibial (Eminência Tibial)',
- fonte:'Frick SL, Miyanji F, Cap.33 Pediatric Thoracolumbar Spine and Lower Extremity Fractures, In: Lovell and Winter\'s Pediatric Orthopaedics — p.5699-5700',
+{id:'meyers-mckeever-fratura-espinha-tibial', sigla:'MEYERS-MCKEEVER',
+ nome:'Classificação de Meyers e McKeever (modificada por Zaricznyj) — Fratura da Espinha (Eminência) Tibial',
+ fonte:'Meyers MH, McKeever FM, JBJS 1959; tipo IV: Zaricznyj. Também: Frick SL, Miyanji F, Cap. 33, e Kocher MS, Ganley TJ, Cap. 30, Lovell and Winter\'s Pediatric Orthopaedics',
  regiao:'ped-joelho',
+ alsoShowIn:['joelho'],
  rows:[
-   {r:'r1',l:'Tipo I',d:'Minimamente desviada, com discreta elevação da margem anterior.'},
-   {r:'r2',l:'Tipo II',d:'Dobrada posteriormente, produzindo aparência de "bico" (beak-like) na radiografia em perfil.'},
-   {r:'r3',l:'Tipo III',d:'Completamente desviada e elevada do seu leito.'},
-   {r:'r4',l:'Conduta',d:'Tipo I: imobilização em gesso cilíndrico ou órtese em extensão por 4-6 semanas; tipo II: tentativa de redução fechada em extensão, com aspiração articular auxiliar; tipo III: redução aberta ou artroscópica com fixação interna.'},
-   {r:'r5',l:'Complicação típica',d:'Perda de extensão completa do joelho é mais problemática que a frouxidão residual do ligamento cruzado anterior; 60% dos pacientes perdem mais de 10 graus de extensão, mais comum em fraturas tipo III.'}
- ]},
+  {r:'r1',l:'Tipo I',d:'Desvio mínimo, com discreta elevação da margem anterior. Imobilização em gesso cilíndrico ou órtese em extensão por 4–6 semanas.'},
+  {r:'r2',l:'Tipo II',d:'O terço ou a metade anterior do fragmento se eleva e permanece em dobradiça posterior (aspecto de bico no perfil). Tentar redução fechada em extensão; a aspiração articular pode ajudar.'},
+  {r:'r3',l:'Tipo III',d:'Separação completa do fragmento em relação à epífise. Subtipos: 3A, só a inserção do LCA; 3B, todo o entalhe intercondilar. Redução aberta ou artroscópica com fixação.'},
+  {r:'r4',l:'Tipo IV (Zaricznyj)',d:'Fratura cominutiva da espinha tibial, acrescentada depois à classificação original. Em regra, redução e fixação.'},
+  {r:'r0',l:'Encarceramento meniscal',d:'O corno anterior do menisco medial é o mais envolvido. O menisco ou o ligamento transverso sob o fragmento impede a redução fechada em cerca de um quarto dos tipos II e na maioria dos tipos III.'},
+  {r:'r0',l:'Complicação típica',d:'A perda de extensão completa costuma incomodar mais do que a frouxidão residual do LCA. Em uma série, 60% dos pacientes perderam mais de 10° de extensão, sobretudo no tipo III.'}
+ ],
+ nota:'É o equivalente pediátrico da avulsão do LCA. A distinção entre tipo I e os demais é confiável; a diferenciação entre II e III pode ser difícil.'
+},
 
 {id:'ogden-watson-jones-fratura-tuberosidade-tibial', sigla:'Ogden/Watson-Jones', nome:'Classificação de Watson-Jones Modificada por Ogden para Fratura da Tuberosidade Tibial',
  fonte:'Frick SL, Miyanji F, Cap.33 Pediatric Thoracolumbar Spine and Lower Extremity Fractures, In: Lovell and Winter\'s Pediatric Orthopaedics — p.5704',
@@ -12548,19 +12542,34 @@ function renderVias() {
   selectViaRegion('pe');
 }
 
-function imgSlot(id, nome) {
+function clVisivelNaRegiao(c, regId) {
+  if (!c || c.aliasOf) return false;
+  if (c.regiao === regId) return true;
+  return Array.isArray(c.alsoShowIn) && c.alsoShowIn.indexOf(regId) !== -1;
+}
+function clAliasBusca(c) {
+  return CL_DATA.filter(x => x.aliasOf === c.id)
+    .map(x => [x.id, x.sigla, x.nome].filter(Boolean).join(' '))
+    .join(' ');
+}
+function clImgId(id) {
+  const tem = (i) => CL_IMG_MAP.has(i) || CL_RW_MAP.has(i) || CL_WEB_MAP.has(i) || CL_LW_MAP.has(i) || !!GLOBAL_IMG['cl_' + i];
+  if (tem(id)) return id;
+  const dono = CL_DATA.find(x => x.aliasOf === id && tem(x.id));
+  return dono ? dono.id : id;
+}
+function imgSlot(id, nome, domKey) {
+  const key = domKey || id;
   const tit = (nome || id).replace(/'/g, "\\'");
   const admin = isAdminLoggedIn();
-  const aliasComImagem = (typeof CL_DATA !== 'undefined')
-    ? CL_DATA.find(x => x.aliasOf === id && GLOBAL_IMG['cl_' + x.id])
-    : null;
+  const aliasComImagem = CL_DATA.find(x => (x.aliasOf === id || x.id === id) && GLOBAL_IMG['cl_' + x.id] && x.id !== id);
   const override = GLOBAL_IMG['cl_' + id] || (aliasComImagem ? GLOBAL_IMG['cl_' + aliasComImagem.id] : undefined);
-  const fileInput = `<input type="file" id="file-cl-${id}" accept="image/*" style="display:none" onchange="loadImg('cl','${id}', this)"/>`;
+  const fileInput = `<input type="file" id="file-cl-${key}" accept="image/*" style="display:none" onchange="loadImg('cl','${id}', this)"/>`;
 
   // Admin já substituiu a imagem padrão — vale para todos os usuários.
   if (override) {
-    return `<div class="img-slot" id="img-${id}">
-    <div class="cl-fig-wrap" id="clfig-${id}">
+    return `<div class="img-slot" id="img-${key}">
+    <div class="cl-fig-wrap" id="clfig-${key}">
       <div class="cl-fig-thumb" onclick="abrirFigura('${override}','${tit}',undefined)">
         <img src="${override}" alt="${tit}" loading="lazy"/>
         <div class="cl-fig-overlay">
@@ -12568,7 +12577,7 @@ function imgSlot(id, nome) {
           <span>Imagem atualizada</span>
         </div>
       </div>
-      ${admin ? `<button class="cl-upload-alt" onclick="triggerUpload('cl','${id}')">Trocar imagem</button>
+      ${admin ? `<button class="cl-upload-alt" onclick="document.getElementById('file-cl-${key}').click()">Trocar imagem</button>
       <button class="img-remove" onclick="removerImagemGlobal('cl','${id}')">✕ Remover, voltar ao padrão</button>` : ''}
     </div>
     ${admin ? fileInput : ''}
@@ -12579,7 +12588,7 @@ function imgSlot(id, nome) {
   const hasRW = CL_RW_MAP.has(id);
   const hasWEB = CL_WEB_MAP.has(id);
   const hasLW = CL_LW_MAP.has(id);
-  const adminUploadBtn = admin ? `<button class="cl-upload-alt" onclick="triggerUpload('cl','${id}')">
+  const adminUploadBtn = admin ? `<button class="cl-upload-alt" onclick="document.getElementById('file-cl-${key}').click()">
         <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
         Substituir imagem (admin)
       </button>` : '';
@@ -12588,8 +12597,8 @@ function imgSlot(id, nome) {
     const cbSrc = `/img/cl/${id}_cb.jpg`;
     const rwSrc = hasRW ? `'/img/cl/${id}_rw.jpg'` : 'undefined';
     const label = hasRW ? "Campbell's + Rockwood" : "Campbell's 15ª ed";
-    return `<div class="img-slot" id="img-${id}">
-    <div class="cl-fig-wrap" id="clfig-${id}">
+    return `<div class="img-slot" id="img-${key}">
+    <div class="cl-fig-wrap" id="clfig-${key}">
       <div class="cl-fig-thumb" onclick="abrirFigura('${cbSrc}','${tit}',${rwSrc})">
         <img src="${cbSrc}" alt="${tit}" loading="lazy"/>
         <div class="cl-fig-overlay">
@@ -12607,8 +12616,8 @@ function imgSlot(id, nome) {
     const webSrc = `/img/cl/${id}_web.jpg`;
     const rwSrc = hasRW ? `'/img/cl/${id}_rw.jpg'` : 'undefined';
     const label = hasRW ? "Literatura + Rockwood" : "Literatura científica";
-    return `<div class="img-slot" id="img-${id}">
-    <div class="cl-fig-wrap" id="clfig-${id}">
+    return `<div class="img-slot" id="img-${key}">
+    <div class="cl-fig-wrap" id="clfig-${key}">
       <div class="cl-fig-thumb" onclick="abrirFigura('${webSrc}','${tit}',${rwSrc})">
         <img src="${webSrc}" alt="${tit}" loading="lazy"/>
         <div class="cl-fig-overlay">
@@ -12626,8 +12635,8 @@ function imgSlot(id, nome) {
     const lwSrc = `/img/cl/${id}_lw.jpg`;
     const rwSrc = hasRW ? `'/img/cl/${id}_rw.jpg'` : 'undefined';
     const label = hasRW ? "Lovell & Winter's + Rockwood" : "Lovell & Winter's";
-    return `<div class="img-slot" id="img-${id}">
-    <div class="cl-fig-wrap" id="clfig-${id}">
+    return `<div class="img-slot" id="img-${key}">
+    <div class="cl-fig-wrap" id="clfig-${key}">
       <div class="cl-fig-thumb" onclick="abrirFigura('${lwSrc}','${tit}',${rwSrc})">
         <img src="${lwSrc}" alt="${tit}" loading="lazy"/>
         <div class="cl-fig-overlay">
@@ -12643,8 +12652,8 @@ function imgSlot(id, nome) {
 
   if (!admin) return ''; // sem imagem padrão e usuário não é admin: nada pra mostrar
 
-  return `<div class="img-slot" id="img-${id}">
-    <div class="img-placeholder" onclick="triggerUpload('cl','${id}')">
+  return `<div class="img-slot" id="img-${key}">
+    <div class="img-placeholder" onclick="document.getElementById('file-cl-${key}').click()">
       <svg width="28" height="28" style="color:#90A4AE"><use href="#i-img"/></svg>
       <span>Clique para adicionar imagem (admin)</span><span class="img-hint">JPEG/PNG · Imagem da classificação</span>
     </div>
@@ -12687,7 +12696,7 @@ function renderClassificacoes() {
   let html = '';
   const contagens = {};
   REGIOES.forEach(reg => {
-    const cards = CL_DATA.filter(c => c.regiao === reg.id && !c.aliasOf);
+    const cards = CL_DATA.filter(c => clVisivelNaRegiao(c, reg.id));
     const customCards = CUSTOM_CL.filter(cc => cc.regiao === reg.id);
     contagens[reg.id] = cards.length + customCards.length;
     let cardsHtml = '';
@@ -12696,8 +12705,11 @@ function renderClassificacoes() {
       const discHtml = c.disc ? `<div class="disc-box"><svg width="14" height="14"><use href="#i-warn"/></svg><span><strong>Discrepância entre fontes:</strong> ${c.discMsg}</span></div>` : '';
       const notaHtml = c.nota ? `<p class="cl-nota${String(c.nota).includes('⚠') ? ' cl-nota-warn' : ''}">${c.nota}</p>` : '';
       const discBadge = c.disc ? `<span class="disc-badge">⚠️ Discrepância</span>` : '';
+      const domId = c.regiao === reg.id ? c.id : (c.id + '--' + reg.id);
+      const imgId = clImgId(c.id);
       cardsHtml += `
-      <div class="cl-card${c.open ? ' open' : ''}" id="card-${c.id}">
+      <div class="cl-card${c.open && c.regiao === reg.id ? ' open' : ''}" id="card-${domId}">
+        <span hidden>${escHtml(clAliasBusca(c))}</span>
         <div class="cl-hdr" onclick="toggleCard(this)">
           <span class="cl-sigla">${c.sigla}</span>
           <div class="cl-hdr-mid"><span class="cl-nome">${c.nome}</span><span class="cl-fonte">${escHtml(GLOBAL_FONTE['cl_' + c.id] || c.fonte)}</span>${isAdminLoggedIn() ? `<button class="fonte-edit-btn-below" onclick="event.stopPropagation();abrirModalFonte('cl','${c.id}','${(GLOBAL_FONTE['cl_' + c.id] || c.fonte || '').replace(/'/g,"\\'")}')" title="Editar fonte">✎ editar fonte</button>` : ''}</div>
@@ -12708,8 +12720,8 @@ function renderClassificacoes() {
           ${discHtml}
           <table class="cl-table"><tbody>${rows}</tbody></table>
           ${notaHtml}
-          ${imgSlot(c.id, c.nome)}
-          ${!GLOBAL_IMG['cl_' + c.id] && !CL_IMG_MAP.has(c.id) && !CL_WEB_MAP.has(c.id) && CL_RW_MAP.has(c.id) ? `<button class="va-fig-btn" style="margin-top:8px" onclick="abrirFigura(undefined,'${(c.nome||c.id).replace(/'/g,"\\'")}','/img/cl/${c.id}_rw.jpg')">
+          ${imgSlot(imgId, c.nome, domId)}
+          ${!GLOBAL_IMG['cl_' + imgId] && !CL_IMG_MAP.has(imgId) && !CL_WEB_MAP.has(imgId) && CL_RW_MAP.has(imgId) ? `<button class="va-fig-btn" style="margin-top:8px" onclick="abrirFigura(undefined,'${(c.nome||imgId).replace(/'/g,"\\'")}','/img/cl/${imgId}_rw.jpg')">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
             Ver Figura (Rockwood)
           </button>` : ''}
@@ -12739,7 +12751,7 @@ function renderPediatria() {
   let html = '';
   const contagens = {};
   PED_REGIOES.forEach(reg => {
-    const cards = CL_DATA.filter(c => c.regiao === reg.id && !c.aliasOf);
+    const cards = CL_DATA.filter(c => clVisivelNaRegiao(c, reg.id));
     const customCards = CUSTOM_CL.filter(cc => cc.regiao === reg.id);
     contagens[reg.id] = cards.length + customCards.length;
     let cardsHtml = '';
@@ -12748,8 +12760,11 @@ function renderPediatria() {
       const discHtml = c.disc ? `<div class="disc-box"><svg width="14" height="14"><use href="#i-warn"/></svg><span><strong>Discrepância entre fontes:</strong> ${c.discMsg}</span></div>` : '';
       const notaHtml = c.nota ? `<p class="cl-nota${String(c.nota).includes('⚠') ? ' cl-nota-warn' : ''}">${c.nota}</p>` : '';
       const discBadge = c.disc ? `<span class="disc-badge">⚠️ Discrepância</span>` : '';
+      const domId = c.regiao === reg.id ? c.id : (c.id + '--' + reg.id);
+      const imgId = clImgId(c.id);
       cardsHtml += `
-      <div class="cl-card${c.open ? ' open' : ''}" id="card-${c.id}">
+      <div class="cl-card${c.open && c.regiao === reg.id ? ' open' : ''}" id="card-${domId}">
+        <span hidden>${escHtml(clAliasBusca(c))}</span>
         <div class="cl-hdr" onclick="toggleCard(this)">
           <span class="cl-sigla">${c.sigla}</span>
           <div class="cl-hdr-mid"><span class="cl-nome">${c.nome}</span><span class="cl-fonte">${escHtml(GLOBAL_FONTE['cl_' + c.id] || c.fonte)}</span>${isAdminLoggedIn() ? `<button class="fonte-edit-btn-below" onclick="event.stopPropagation();abrirModalFonte('cl','${c.id}','${(GLOBAL_FONTE['cl_' + c.id] || c.fonte || '').replace(/'/g,"\\'")}')" title="Editar fonte">✎ editar fonte</button>` : ''}</div>
@@ -12760,8 +12775,8 @@ function renderPediatria() {
           ${discHtml}
           <table class="cl-table"><tbody>${rows}</tbody></table>
           ${notaHtml}
-          ${imgSlot(c.id, c.nome)}
-          ${!GLOBAL_IMG['cl_' + c.id] && !CL_IMG_MAP.has(c.id) && !CL_WEB_MAP.has(c.id) && CL_RW_MAP.has(c.id) ? `<button class="va-fig-btn" style="margin-top:8px" onclick="abrirFigura(undefined,'${(c.nome||c.id).replace(/'/g,"\\'")}','/img/cl/${c.id}_rw.jpg')">
+          ${imgSlot(imgId, c.nome, domId)}
+          ${!GLOBAL_IMG['cl_' + imgId] && !CL_IMG_MAP.has(imgId) && !CL_WEB_MAP.has(imgId) && CL_RW_MAP.has(imgId) ? `<button class="va-fig-btn" style="margin-top:8px" onclick="abrirFigura(undefined,'${(c.nome||imgId).replace(/'/g,"\\'")}','/img/cl/${imgId}_rw.jpg')">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
             Ver Figura (Rockwood)
           </button>` : ''}
