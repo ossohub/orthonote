@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { createClient } from "@/lib/supabase/client";
+import { clearClinicalOfflineCache } from "@/lib/pwaClient";
 import type { User } from "@supabase/supabase-js";
 import type { Profile } from "@/lib/types";
 
@@ -27,6 +28,9 @@ export function useUser() {
     loadUser();
 
     const { data: { subscription } } = supabase.auth.onAuthStateChange(async (event, session) => {
+      if (event === "SIGNED_OUT") {
+        void clearClinicalOfflineCache();
+      }
       setUser(session?.user ?? null);
       if (session?.user) {
         const { data: profile } = await supabase
@@ -41,6 +45,7 @@ export function useUser() {
   }, [supabase]);
 
   async function signOut() {
+    await clearClinicalOfflineCache();
     await supabase.auth.signOut();
     window.location.href = "/";
   }

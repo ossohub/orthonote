@@ -4,6 +4,7 @@ import "./globals.css";
 import { Toaster } from "sonner";
 import { Analytics } from "@vercel/analytics/next";
 import { Navbar } from "@/components/Navbar";
+import { PwaRegistrar } from "@/components/PwaRegistrar";
 
 // Fontes servidas pelo próprio site (sem pedir ao Google na hora de abrir):
 // Inter = texto, Archivo = títulos, JetBrains Mono = rótulos/números.
@@ -39,6 +40,19 @@ export const metadata: Metadata = {
     "A rede social profissional para ortopedistas brasileiros. Compartilhe casos clínicos, artigos e experiências com colegas de todo o Brasil.",
   keywords: ["ortopedia", "ortopedista", "casos clínicos", "medicina", "brasil"],
   authors: [{ name: "OssoHub" }],
+  manifest: "/manifest.webmanifest",
+  icons: {
+    icon: [
+      { url: "/icons/icon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/icons/icon-512.png", sizes: "512x512", type: "image/png" },
+    ],
+    apple: [{ url: "/icons/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+  },
+  appleWebApp: {
+    capable: true,
+    title: "OssoHub",
+    statusBarStyle: "black-translucent",
+  },
   openGraph: {
     type: "website",
     locale: "pt_BR",
@@ -58,6 +72,7 @@ export default function RootLayout({
   return (
     <html lang="pt-BR" suppressHydrationWarning>
       <body className={`${inter.variable} ${archivo.variable} ${mono.variable} font-sans antialiased`}>
+        <PwaRegistrar />
         <Navbar />
         <main className="min-h-screen">{children}</main>
         <Toaster
