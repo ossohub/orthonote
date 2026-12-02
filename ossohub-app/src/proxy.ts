@@ -12,6 +12,7 @@ const PROTECTED = [
   "/profile",
   "/post",
   "/desempenho",
+  "/dicom",
   "/esporte",
   "/estudos",
   "/flashcards",
