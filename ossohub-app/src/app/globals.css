@@ -423,3 +423,116 @@ body .ring-ossohub-green-dark\/10 { --tw-ring-color: rgba(16,185,129,0.1); }
 @media (prefers-reduced-motion: reduce) {
   .martelada-swing { animation: none; }
 }
+
+/* =========================================
+   DOCUMENTOS CLÍNICOS — FOLHA A4 BRANCA E IMPRESSÃO
+   Sobrepõe o Dark Theme Enforcer dentro de .oh-a4-sheet
+   ========================================= */
+.oh-a4-wrap {
+  background: #050A14;
+  border: 1px solid rgba(56, 213, 224, 0.18);
+  border-radius: 16px;
+  padding: 1.25rem;
+  overflow-x: auto;
+}
+
+.oh-a4-sheet,
+body .oh-a4-sheet {
+  background-color: #ffffff !important;
+  color: #1A2230 !important;
+  width: 100%;
+  max-width: 794px;
+  min-height: 1020px;
+  margin: 0 auto;
+  padding: 2.25rem 2.5rem 2rem;
+  border-radius: 6px;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.55);
+  font-family: var(--font-inter), Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  color-scheme: light;
+}
+
+body .oh-a4-sheet * {
+  border-color: #CBD5E1;
+}
+
+body .oh-a4-sheet h1,
+body .oh-a4-sheet h2,
+body .oh-a4-sheet h3,
+body .oh-a4-sheet strong,
+body .oh-a4-sheet .oh-a4-ink {
+  color: #0F172A !important;
+}
+
+body .oh-a4-sheet .oh-a4-muted {
+  color: #475569 !important;
+}
+
+body .oh-a4-sheet .oh-a4-box {
+  background-color: #F8FAFC !important;
+  border: 1px solid #CBD5E1 !important;
+  color: #1E293B !important;
+}
+
+body .oh-a4-sheet .oh-a4-review-pill {
+  background-color: #FEF3C7 !important;
+  border: 1px solid #F59E0B !important;
+  color: #92400E !important;
+}
+
+.oh-a4-sign-block {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+@page {
+  size: A4 portrait;
+  margin: 12mm 14mm;
+}
+
+@media print {
+  html,
+  body {
+    background: #ffffff !important;
+    background-image: none !important;
+    color: #0F172A !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  header.oh-header,
+  aside.oh-sidebar,
+  nav.oh-tabbar,
+  iframe.oh-tool-frame,
+  .no-print,
+  [data-sonner-toaster] {
+    display: none !important;
+  }
+
+  .ossohub-shell {
+    display: block !important;
+    max-width: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .oh-a4-wrap {
+    background: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow: visible !important;
+  }
+
+  .oh-a4-sheet,
+  body .oh-a4-sheet {
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    max-width: none !important;
+    width: 100% !important;
+    min-height: auto !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+}
+
