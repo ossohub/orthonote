@@ -9,6 +9,7 @@ import { useUser } from "@/hooks/useUser";
 import {
   NAV_SECTIONS, TONES, isActive, sectionForPath, type NavSection,
 } from "@/lib/navigation";
+import { SidebarOfflineWidget } from "@/components/SidebarOfflineWidget";
 
 const STORAGE_KEY = "ossohub.sidebar.abertas";
 
@@ -130,6 +131,8 @@ export function Sidebar() {
             </div>
           );
         })}
+
+        <SidebarOfflineWidget />
       </nav>
     </aside>
   );
