@@ -30,9 +30,11 @@ const PROFESSIONAL_ROLE_OPTIONS: { value: ProfessionalRole; label: string }[] = 
   { value: "outro_profissional_saude",  label: "Outro profissional de saúde" },
 ];
 
+const CRM_RE = /^[0-9]{4,10}(\/[A-Za-z]{2})?$/;
+
 const schema = z.object({
   full_name:  z.string().min(3),
-  crm:        z.string().min(4, "Informe seu CRM (ex: 12345/SP)"),
+  crm:        z.string(),
   bio:        z.string().max(280).optional(),
   city_state: z.string().optional(),
   rqe:        z.string().optional(),
@@ -63,6 +65,7 @@ function EditProfileForm() {
   const [avatarFile, setAvatarFile] = useState<File | null>(null);
   const [avatarPreview, setAvatarPreview] = useState<string | null>(null);
   const [uploadingAvatar, setUploadingAvatar] = useState(false);
+  const [crmDefinido, setCrmDefinido] = useState(true);
   const fileInputRef = useRef<HTMLInputElement>(null);
 
   const {
@@ -94,6 +97,7 @@ function EditProfileForm() {
         setProfessionalRole((profile.professional_role as ProfessionalRole) ?? "outro_profissional_saude");
         setFullName(profile.full_name);
         setPhotoUrl(profile.photo_url ?? null);
+        setCrmDefinido(Boolean(profile.crm && profile.crm.trim()));
       }
       setLoading(false);
     }
@@ -124,6 +128,12 @@ function EditProfileForm() {
   }
 
   async function onSubmit(data: FormData) {
+    const crmInformado = data.crm.trim();
+    if (!crmDefinido && !CRM_RE.test(crmInformado)) {
+      toast.error("Informe o CRM numérico, com UF opcional (ex.: 123456/SP).");
+      return;
+    }
+
     let newPhotoUrl = photoUrl;
 
     if (avatarFile) {
@@ -146,19 +156,31 @@ function EditProfileForm() {
       newPhotoUrl = publicUrlData.publicUrl;
     }
 
+    const perfil: {
+      full_name: string;
+      bio: string | null;
+      city_state: string | null;
+      rqe: string | null;
+      photo_url: string | null;
+      specialties: string[];
+      residency_year: ResidencyYear | null;
+      professional_role: ProfessionalRole;
+      crm?: string;
+    } = {
+      full_name:   data.full_name,
+      bio:         data.bio || null,
+      city_state:  data.city_state || null,
+      rqe:         data.rqe || null,
+      photo_url:   newPhotoUrl,
+      specialties,
+      residency_year: residencyYear || null,
+      professional_role: professionalRole,
+    };
+    if (!crmDefinido) perfil.crm = crmInformado;
+
     const { error } = await supabase
       .from("profiles")
-      .update({
-        full_name:   data.full_name,
-        crm:         data.crm,
-        bio:         data.bio || null,
-        city_state:  data.city_state || null,
-        rqe:         data.rqe || null,
-        photo_url:   newPhotoUrl,
-        specialties,
-        residency_year: residencyYear || null,
-        professional_role: professionalRole,
-      })
+      .update(perfil)
       .eq("id", userId);
 
     if (error) { toast.error("Erro ao salvar perfil"); return; }
@@ -246,10 +268,14 @@ function EditProfileForm() {
           {/* CRM + RQE */}
           <div className="ossohub-card p-5 grid grid-cols-2 gap-4">
             <div>
-              <label className="block text-sm font-medium text-ossohub-navy mb-1.5">CRM *</label>
-              <input {...register("crm")} placeholder="12345/SP"
-                className="w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm outline-none focus:border-ossohub-green-dark focus:ring-4 focus:ring-ossohub-green/10 transition" />
-              {errors.crm && <p className="mt-1 text-xs text-red-500">{errors.crm.message}</p>}
+              <label className="block text-sm font-medium text-ossohub-navy mb-1.5">CRM{crmDefinido ? "" : " *"}</label>
+              <input {...register("crm")} readOnly={crmDefinido} aria-readonly={crmDefinido} placeholder="12345/SP"
+                className={`w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm outline-none ${crmDefinido ? "bg-slate-50 text-ossohub-slate" : "bg-white focus:border-ossohub-green-dark focus:ring-4 focus:ring-ossohub-green/10"}`} />
+              <p className="mt-1 text-xs text-ossohub-slate">
+                {crmDefinido
+                  ? "O CRM não pode ser alterado por aqui. A verificação é feita pela equipe OssoHub."
+                  : "Informe o CRM uma vez. Depois de salvo, ele não pode ser trocado por aqui."}
+              </p>
             </div>
             <div>
               <label className="block text-sm font-medium text-ossohub-navy mb-1.5">RQE</label>

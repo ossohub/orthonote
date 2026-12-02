@@ -139,6 +139,7 @@ export async function inviteResidentToTeam(teamId: string, identifier: string): 
     p_identifier: identifier,
   });
   if (error) throw new Error(error.message);
+  if (!data) throw new Error("Não foi possível enviar o convite. Confira o CRM ou o e-mail.");
   return data as string;
 }
 

@@ -25,7 +25,7 @@ const schema = z.object({
     .min(8, "Senha deve ter pelo menos 8 caracteres")
     .regex(/[a-zA-Z]/, "A senha precisa ter pelo menos uma letra")
     .regex(/[0-9]/, "A senha precisa ter pelo menos um número"),
-  crm: z.string().min(4, "CRM inválido"),
+  crm: z.string().regex(/^[0-9]{4,10}(\/[A-Za-z]{2})?$/, "Informe o CRM numérico, com UF opcional (ex.: 123456/SP)"),
   rqe: z.string().optional(),
   specialties: z.array(z.string()).min(1, "Selecione pelo menos uma especialidade"),
   city_state: z.string().optional(),
@@ -109,7 +109,6 @@ export default function SignupPage() {
       const { error: profileError } = await supabase
         .from("profiles")
         .update({
-          crm: data.crm.trim(),
           rqe: data.rqe?.trim() || null,
           specialties: data.specialties,
           city_state: data.city_state?.trim() || null,
@@ -120,6 +119,17 @@ export default function SignupPage() {
       if (profileError) {
         console.error("Erro ao atualizar perfil:", profileError);
         toast.error("Conta criada, mas alguns dados profissionais ainda precisam ser sincronizados no perfil.");
+      }
+
+      // CRM entra num update separado: o banco só aceita preencher quando está vazio.
+      const { error: crmError } = await supabase
+        .from("profiles")
+        .update({ crm: data.crm.trim() })
+        .eq("id", authData.user.id);
+
+      if (crmError) {
+        console.error("Erro ao gravar o CRM inicial:", crmError);
+        toast.error("Conta criada. Informe o CRM em Editar perfil se ele ainda estiver vazio.");
       }
     }
 

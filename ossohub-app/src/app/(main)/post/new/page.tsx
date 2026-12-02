@@ -14,6 +14,7 @@ import { Button } from "@/components/ui/button";
 import { createClient } from "@/lib/supabase/client";
 import { awardSelfXP, checkPostBadges } from "@/lib/xp";
 import type { PostType, ClinicalCaseData } from "@/lib/types";
+import { imageExtension, prepareImageFile } from "@/lib/prepareImageFile";
 
 const TAGS_SUGGESTIONS = [
   "Fratura", "Ombro", "Joelho", "Coluna", "Quadril", "Pé",
@@ -105,7 +106,7 @@ export default function NewPostPage() {
     setTagInput("");
   }
 
-  function handleImageSelect(e: ChangeEvent<HTMLInputElement>) {
+  async function handleImageSelect(e: ChangeEvent<HTMLInputElement>) {
     const files = Array.from(e.target.files ?? []);
     if (files.length === 0) return;
 
@@ -116,15 +117,11 @@ export default function NewPostPage() {
 
     const valid: File[] = [];
     for (const file of files) {
-      if (!file.type.startsWith("image/")) {
-        toast.error(`${file.name} não é uma imagem`);
-        continue;
+      try {
+        valid.push(await prepareImageFile(file, MAX_IMAGE_MB * 1024 * 1024));
+      } catch (err) {
+        toast.error(err instanceof Error ? err.message : "Não foi possível processar a imagem");
       }
-      if (file.size > MAX_IMAGE_MB * 1024 * 1024) {
-        toast.error(`${file.name} passa de ${MAX_IMAGE_MB}MB`);
-        continue;
-      }
-      valid.push(file);
     }
 
     setImages((prev) => [...prev, ...valid]);
@@ -198,9 +195,8 @@ export default function NewPostPage() {
       try {
         for (let i = 0; i < images.length; i++) {
           const file = images[i];
-          const ext = file.name.split(".").pop() ?? "jpg";
-          const path = `${user.id}/${stamp}-${i}.${ext}`;
-          const { error } = await supabase.storage.from("post-images").upload(path, file, { cacheControl: "3600", upsert: true });
+          const path = `${user.id}/${stamp}-${i}.${imageExtension(file)}`;
+          const { error } = await supabase.storage.from("post-images").upload(path, file, { cacheControl: "3600", upsert: false, contentType: file.type });
           if (error) throw error;
           const { data: pub } = supabase.storage.from("post-images").getPublicUrl(path);
           image_urls.push(pub.publicUrl);
@@ -439,7 +435,7 @@ export default function NewPostPage() {
                     <ImageIcon className="h-4 w-4" /> Adicionar foto(s)
                   </button>
                 )}
-                <input ref={imageInputRef} type="file" accept="image/*" multiple className="hidden" onChange={handleImageSelect} />
+                <input ref={imageInputRef} type="file" accept="image/jpeg,image/png,image/webp" multiple className="hidden" onChange={handleImageSelect} />
               </div>
 
               {/* Vídeo */}

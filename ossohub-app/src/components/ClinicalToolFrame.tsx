@@ -28,15 +28,6 @@ const SLUG_TO_TOOL_CODE: Record<ToolSlug, string> = {
   pdf: "pdf",
 };
 
-// Senha da "sala" derivada automaticamente do usuário logado no OssoHub —
-// assim o médico só precisa de UM login (o do OssoHub) e nunca vê uma tela
-// pedindo sala/senha separada. Os dados continuam criptografados no
-// Firestore como antes, só que a chave passa a vir da conta autenticada em
-// vez de ser digitada toda vez.
-function derivedRoomPassword(userId: string) {
-  return `ossohub-clinical-${userId}`;
-}
-
 // Mantém a ferramenta clínica (index.html) montada em UM único iframe
 // durante toda a navegação dentro do app — ele só fica escondido (não
 // desmontado) quando o usuário sai de /tools/*. Isso evita que trocar de
@@ -46,6 +37,8 @@ export function ClinicalToolFrame() {
   const { user } = useUser();
   const iframeRef = useRef<HTMLIFrameElement>(null);
   const iframeLoaded = useRef(false);
+  const loginSeq = useRef(0);
+  const retryLogin = useRef<() => void>(() => {});
 
   const match = pathname.match(/^\/tools\/([^/]+)/);
   const slug = match?.[1] as ToolSlug | undefined;
@@ -58,19 +51,93 @@ export function ClinicalToolFrame() {
     return (SLUG_TO_TOOL_CODE as Record<string, string>)[s] ?? s;
   }
 
-  function postAutoLogin() {
+  async function legacyBrowserMigration(): Promise<boolean> {
+    try {
+      const res = await fetch("/clinical-config.js", { cache: "no-store" });
+      if (!res.ok) return false;
+      return /OSSOHUB_LEGACY_BROWSER_MIGRATION\s*=\s*true\b/.test(await res.text());
+    } catch {
+      return false;
+    }
+  }
+
+  async function postAutoLogin() {
     const win = iframeRef.current?.contentWindow;
     if (!user || !win) return;
-    win.postMessage(
-      {
-        type: "ossohub-auto-login",
-        room: user.id,
-        pwd: derivedRoomPassword(user.id),
-        tool: isToolsRoute && slug ? toolCodeFor(slug) : undefined,
-      },
-      window.location.origin
-    );
+    const seq = ++loginSeq.current;
+    const tool = isToolsRoute && slug ? toolCodeFor(slug) : undefined;
+    let payload: Record<string, unknown> = { type: "ossohub-auto-login", mode: "unavailable", tool };
+    try {
+      const res = await fetch("/api/clinical/room", { credentials: "same-origin" });
+      if (seq !== loginSeq.current) return;
+      if (res.ok) {
+        const body = await res.json();
+        if (typeof body.key === "string" && body.key.length > 0) {
+          const legacy = await legacyBrowserMigration();
+          payload = {
+            type: "ossohub-auto-login",
+            mode: "session",
+            key: body.key,
+            ciphertext: typeof body.ciphertext === "string" ? body.ciphertext : null,
+            legacyMigration: legacy,
+            ...(legacy ? { legacyRoomId: user.id } : {}),
+            tool,
+          };
+        }
+      }
+    } catch {
+      // A sala não abre no Firestore com senha derivada do user id.
+    }
+    if (seq !== loginSeq.current) return;
+    win.postMessage(payload, window.location.origin);
   }
+
+  useEffect(() => {
+    retryLogin.current = () => {
+      void postAutoLogin();
+    };
+  });
+
+  useEffect(() => {
+    function onMessage(ev: MessageEvent) {
+      if (ev.origin !== window.location.origin) return;
+      if (ev.source !== iframeRef.current?.contentWindow) return;
+      const data = ev.data;
+      if (!data) return;
+      if (data.type === "ossohub-room-retry") {
+        retryLogin.current();
+        return;
+      }
+      if (data.type !== "ossohub-room-save" || typeof data.ciphertext !== "string") return;
+      const id = typeof data.id === "string" ? data.id : "";
+      const enviado = data.ciphertext;
+      const source = ev.source as Window | null;
+      fetch("/api/clinical/room", {
+        method: "PUT",
+        credentials: "same-origin",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ciphertext: enviado }),
+      })
+        .then(async (res) => {
+          if (!res.ok) {
+            source?.postMessage({ type: "ossohub-room-saved", id, ok: false }, window.location.origin);
+            return;
+          }
+          const again = await fetch("/api/clinical/room", { credentials: "same-origin" });
+          const body = again.ok ? await again.json() : null;
+          const gravado = body && typeof body.ciphertext === "string" ? body.ciphertext : "";
+          source?.postMessage(
+            { type: "ossohub-room-saved", id, ok: gravado === enviado, ciphertext: gravado },
+            window.location.origin
+          );
+        })
+        .catch(() => {
+          source?.postMessage({ type: "ossohub-room-saved", id, ok: false }, window.location.origin);
+        });
+    }
+    window.addEventListener("message", onMessage);
+    return () => window.removeEventListener("message", onMessage);
+  }, []);
 
   // Dispara o auto-login assim que (a) o iframe já carregou e (b) o usuário
   // do Supabase já foi resolvido — o que acontecer por último dispara aqui.
@@ -87,7 +154,6 @@ export function ClinicalToolFrame() {
       { type: "ossohub-show-tool", tool: toolCodeFor(slug) },
       window.location.origin
     );
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [slug, isToolsRoute]);
 
   function handleLoad() {
@@ -109,6 +175,10 @@ export function ClinicalToolFrame() {
       // 4rem = h-16 do Navbar. dvh (dynamic viewport height) desconta
       // automaticamente a barra de endereços/tabs do Safari.
       style={isToolsRoute ? { display: "block" } : { height: 0, display: "none" }}
+      // allow-same-origin fica. Sem ele o iframe tem origem opaca: o cookie
+      // de sessão não vai nas figuras /img/cl/, o localStorage (perfil,
+      // modelos, sala local) não persiste, o login admin do Firebase não
+      // persiste, e o postMessage precisaria de targetOrigin "*".
       sandbox="allow-scripts allow-same-origin allow-popups allow-forms allow-modals allow-popups-to-escape-sandbox allow-downloads"
     />
   );
