@@ -6,7 +6,7 @@
 // ============================================================
 import {
   Home, Compass, Users, Bell,
-  Pencil, Pill, FileText, StickyNote, FileType,
+  Pencil, Pill, FileText, StickyNote, FileType, ClipboardCheck,
   LayoutGrid, Route, HandMetal, Calculator, GitBranch, BookOpen, Bone, Ruler, Scissors,
   Baby, BookText, ClipboardList, Layers, CalendarClock, PieChart, Brain,
   MessagesSquare, Users2, ShieldCheck, Wrench, Stethoscope, GraduationCap, Siren, Calculator as CalcIcon, Activity, Apple, HeartPulse, Dumbbell, Footprints, Syringe,
@@ -64,10 +64,11 @@ export const NAV_SECTIONS: NavSection[] = [
     icon: Stethoscope,
     tone: "sky",
     items: [
-      { href: "/tools/anamnese",    label: "Anamnese",           icon: Pencil,     desc: "Roteiro de anamnese ortopédica para o atendimento." },
-      { href: "/tools/documentos",  label: "Documentos Médicos", icon: FileText,   desc: "Atestados, laudos, receitas e pedidos prontos." },
-      { href: "/tools/texto-salvo", label: "Texto Salvo",        icon: StickyNote, desc: "Seus textos e modelos pessoais guardados." },
-      { href: "/tools/pdf",         label: "PDF",                icon: FileType,   desc: "Junte, recorte e edite arquivos PDF." },
+      { href: "/tools/anamnese",        label: "Anamnese",            icon: Pencil,         desc: "Roteiro de anamnese ortopédica para o atendimento." },
+      { href: "/tools/documentos",      label: "Documentos Médicos",  icon: FileText,       desc: "Atestados, laudos, receitas e pedidos prontos." },
+      { href: "/documentos-clinicos",   label: "Documentos Clínicos", icon: ClipboardCheck, desc: "Orientações de alta, TCLE e checklist pré-operatório (ATB + TEV)." },
+      { href: "/tools/texto-salvo",     label: "Texto Salvo",         icon: StickyNote,     desc: "Seus textos e modelos pessoais guardados." },
+      { href: "/tools/pdf",             label: "PDF",                 icon: FileType,       desc: "Junte, recorte e edite arquivos PDF." },
     ],
   },
   {
