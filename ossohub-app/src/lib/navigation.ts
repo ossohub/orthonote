@@ -7,7 +7,7 @@
 import {
   Home, Compass, Users, Bell,
   Pencil, Pill, FileText, StickyNote, FileType, ClipboardCheck,
-  LayoutGrid, Route, HandMetal, Calculator, GitBranch, BookOpen, Bone, Ruler, Scissors,
+  LayoutGrid, Route, HandMetal, Calculator, GitBranch, BookOpen, Bone, Ruler, Scissors, Scan,
   Baby, BookText, ClipboardList, Layers, CalendarClock, PieChart, Brain,
   MessagesSquare, Users2, ShieldCheck, Wrench, Stethoscope, GraduationCap, Siren, Calculator as CalcIcon, Activity, Apple, HeartPulse, Dumbbell, Footprints, Syringe,
   type LucideIcon,
@@ -83,6 +83,7 @@ export const NAV_SECTIONS: NavSection[] = [
       { href: "/tools/vias-acesso",             label: "Vias de Acesso",         icon: Route,      desc: "Vias cirúrgicas passo a passo." },
       { href: "/tools/exame-fisico",            label: "Exame Físico",           icon: HandMetal,  desc: "Manobras e testes especiais por região." },
       { href: "/mensuracao",                    label: "Mensuração Radiográfica", icon: Ruler,     desc: "Linhas, ângulos e índices radiográficos por região." },
+      { href: "/dicom",                         label: "Visualizador DICOM",     icon: Scan,       desc: "RX e séries de TC 100% locais com W/L, régua, ângulo e Cobb." },
       { href: "/procedimentos",                 label: "Procedimentos Cirúrgicos", icon: Scissors, desc: "Técnica cirúrgica passo a passo, com roteiro e modelo de descrição." },
       { href: "/infiltracoes",                  label: "Infiltrações",           icon: Syringe,    desc: "Infiltrações e procedimentos minimamente invasivos: dose, técnica e cuidados." },
       { href: "/tools/calculadora",             label: "Calculadora Ortopédica", icon: Calculator, desc: "Escores e cálculos do dia a dia." },
