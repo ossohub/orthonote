@@ -6881,6 +6881,1726 @@
    "alvo": "joelho",
    "arquivo": "JOE-01-4.txt",
    "status": "pendente"
+  },
+  {
+   "id": "OMB-01-001",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 1 (pp. 21–37)",
+   "paginas": "21–37",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-02-001",
+   "livro": "Porcellini et al. — The Elbow (Springer 2018)",
+   "titulo": "Cap. 1 — History of Elbow Diseases at Rizzoli Orthopaedic Institute Roberto Rotini, Mauri (pp. 12–36)",
+   "paginas": "12–36",
+   "fonte": "ELBOW18",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-03-001",
+   "livro": "Ring (ed.) — AAOS Advanced Reconstruction: Elbow 2",
+   "titulo": "Cap. 1 (pp. 23–40)",
+   "paginas": "23–40",
+   "fonte": "AAOSCOT16",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-04-001",
+   "livro": "Funk et al. — Sports Injuries of the Shoulder",
+   "titulo": "Cap. 1 — Clinical Anatomy and Biomechanics of the Sporting Shoulder (pp. 7–41)",
+   "paginas": "7–41",
+   "fonte": "SPRSH",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-04.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-05-001",
+   "livro": "Warth & Millett — Physical Examination of the Shoulder",
+   "titulo": "Cap. 1 — About This Book The primary purpose of this book is to provide a comprehensive g (pp. 9–30)",
+   "paginas": "9–30",
+   "fonte": "EXAMSH",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-05.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-002",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 1 — Developmental Anatomy of the Shoulder and Anatomy of the Glenohumeral Joint (pp. 38–57)",
+   "paginas": "38–57",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-02-002",
+   "livro": "Porcellini et al. — The Elbow (Springer 2018)",
+   "titulo": "Cap. 2 — Anatomy and Specimens Alessandro Crosio, Lorenzo Mattei, Davide Blonna, and Fili (pp. 37–54)",
+   "paginas": "37–54",
+   "fonte": "ELBOW18",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-03-002",
+   "livro": "Ring (ed.) — AAOS Advanced Reconstruction: Elbow 2",
+   "titulo": "Cap. 3 (pp. 41–60)",
+   "paginas": "41–60",
+   "fonte": "AAOSCOT16",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-04-002",
+   "livro": "Funk et al. — Sports Injuries of the Shoulder",
+   "titulo": "Cap. 2 — Shoulder Injuries in Overhead Athletes Teruhisa Mihata (pp. 42–74)",
+   "paginas": "42–74",
+   "fonte": "SPRSH",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-04.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-05-002",
+   "livro": "Warth & Millett — Physical Examination of the Shoulder",
+   "titulo": "Cap. 2 — Range of Motion Introduction (pp. 31–46)",
+   "paginas": "31–46",
+   "fonte": "EXAMSH",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-05.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-003",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 1 — Developmental Anatomy of the Shoulder and Anatomy of the Glenohumeral Joint 33.e (pp. 58–69)",
+   "paginas": "58–69",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-02-003",
+   "livro": "Porcellini et al. — The Elbow (Springer 2018)",
+   "titulo": "Cap. 4 — Clinical Examination and Scores Davide Blonna and Filippo Castoldi The physical  (pp. 55–74)",
+   "paginas": "55–74",
+   "fonte": "ELBOW18",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-03-003",
+   "livro": "Ring (ed.) — AAOS Advanced Reconstruction: Elbow 2",
+   "titulo": "Cap. 6 (pp. 61–79)",
+   "paginas": "61–79",
+   "fonte": "AAOSCOT16",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-04-003",
+   "livro": "Funk et al. — Sports Injuries of the Shoulder",
+   "titulo": "Cap. 4 — Scapular Dyskinesis in Athletes W. Ben Kibler and Aaron Sciascia (pp. 75–107)",
+   "paginas": "75–107",
+   "fonte": "SPRSH",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-04.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-05-003",
+   "livro": "Warth & Millett — Physical Examination of the Shoulder",
+   "titulo": "Cap. 3 — Strength Testing Introduction (pp. 47–69)",
+   "paginas": "47–69",
+   "fonte": "EXAMSH",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-05.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-004",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 2 — Gross Anatomy of the Shoulder (pp. 70–85)",
+   "paginas": "70–85",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-02-004",
+   "livro": "Porcellini et al. — The Elbow (Springer 2018)",
+   "titulo": "Cap. 6 — The Role of Ultrasonographic Evaluation in the Elbow Pathology Giuseppe Monetti (pp. 75–96)",
+   "paginas": "75–96",
+   "fonte": "ELBOW18",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-03-004",
+   "livro": "Ring (ed.) — AAOS Advanced Reconstruction: Elbow 2",
+   "titulo": "Cap. 8 (pp. 80–97)",
+   "paginas": "80–97",
+   "fonte": "AAOSCOT16",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-04-004",
+   "livro": "Funk et al. — Sports Injuries of the Shoulder",
+   "titulo": "Cap. 5 — Rotator Cuff Disorders in Athletes Joshua A. Greenspoon, Maximilian Petri, (pp. 108–145)",
+   "paginas": "108–145",
+   "fonte": "SPRSH",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-04.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-05-004",
+   "livro": "Warth & Millett — Physical Examination of the Shoulder",
+   "titulo": "Cap. 3 — Strength Testing Introduction (pp. 70–87)",
+   "paginas": "70–87",
+   "fonte": "EXAMSH",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-05.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-005",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 2 — Gross Anatomy of the Shoulder (pp. 86–99)",
+   "paginas": "86–99",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-02-005",
+   "livro": "Porcellini et al. — The Elbow (Springer 2018)",
+   "titulo": "Cap. 8 — Giancarlo Facchini, Alberto Bazzocchi, Paolo Spinnato, and Ugo Albisinni (pp. 97–110)",
+   "paginas": "97–110",
+   "fonte": "ELBOW18",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-03-005",
+   "livro": "Ring (ed.) — AAOS Advanced Reconstruction: Elbow 2",
+   "titulo": "Cap. 9 (pp. 98–113)",
+   "paginas": "98–113",
+   "fonte": "AAOSCOT16",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-04-005",
+   "livro": "Funk et al. — Sports Injuries of the Shoulder",
+   "titulo": "Cap. 7 — Glenoid Bone Loss in Athletes Deepak N. Bhatia and Joe F. De Beer (pp. 146–180)",
+   "paginas": "146–180",
+   "fonte": "SPRSH",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-04.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-05-005",
+   "livro": "Warth & Millett — Physical Examination of the Shoulder",
+   "titulo": "Cap. 4 — Rotator Cuff Disorders Introduction (pp. 88–109)",
+   "paginas": "88–109",
+   "fonte": "EXAMSH",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-05.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-006",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 2 — Gross Anatomy of the Shoulder (pp. 100–113)",
+   "paginas": "100–113",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-02-006",
+   "livro": "Porcellini et al. — The Elbow (Springer 2018)",
+   "titulo": "Cap. 9 — Rehabilitation Protocols: Are They Useful? Andrea Foglia and Paolo Bizzarri (pp. 111–129)",
+   "paginas": "111–129",
+   "fonte": "ELBOW18",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-03-006",
+   "livro": "Ring (ed.) — AAOS Advanced Reconstruction: Elbow 2",
+   "titulo": "Cap. 11 (pp. 114–133)",
+   "paginas": "114–133",
+   "fonte": "AAOSCOT16",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-04-006",
+   "livro": "Funk et al. — Sports Injuries of the Shoulder",
+   "titulo": "Cap. 9 — The Sternoclavicular Joint Graham Tytherleigh-Strong, Elizabeth Pinder, and Muir (pp. 181–216)",
+   "paginas": "181–216",
+   "fonte": "SPRSH",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-04.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-05-006",
+   "livro": "Warth & Millett — Physical Examination of the Shoulder",
+   "titulo": "Cap. 4 — Rotator Cuff Disorders Introduction (pp. 110–128)",
+   "paginas": "110–128",
+   "fonte": "EXAMSH",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-05.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-007",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 2 — Gross Anatomy of the Shoulder (pp. 114–124)",
+   "paginas": "114–124",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-02-007",
+   "livro": "Porcellini et al. — The Elbow (Springer 2018)",
+   "titulo": "Instability: Management and Rehabilitation (pp. 130–153)",
+   "paginas": "130–153",
+   "fonte": "ELBOW18",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-03-007",
+   "livro": "Ring (ed.) — AAOS Advanced Reconstruction: Elbow 2",
+   "titulo": "Cap. 13 (pp. 134–154)",
+   "paginas": "134–154",
+   "fonte": "AAOSCOT16",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-04-007",
+   "livro": "Funk et al. — Sports Injuries of the Shoulder",
+   "titulo": "David Copas and Michael Walton Key Learning Points (pp. 217–250)",
+   "paginas": "217–250",
+   "fonte": "SPRSH",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-04.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-05-007",
+   "livro": "Warth & Millett — Physical Examination of the Shoulder",
+   "titulo": "Cap. 5 — Disorders of the Long Head of the Biceps Tendon (pp. 129–146)",
+   "paginas": "129–146",
+   "fonte": "EXAMSH",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-05.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-008",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 2 — Gross Anatomy of the Shoulder 94.e3 (pp. 125–136)",
+   "paginas": "125–136",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-02-008",
+   "livro": "Porcellini et al. — The Elbow (Springer 2018)",
+   "titulo": "and Rehabilitation Giuseppe Giannicola, David Polimanti, (pp. 154–168)",
+   "paginas": "154–168",
+   "fonte": "ELBOW18",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-03-008",
+   "livro": "Ring (ed.) — AAOS Advanced Reconstruction: Elbow 2",
+   "titulo": "Cap. 15 (pp. 155–172)",
+   "paginas": "155–172",
+   "fonte": "AAOSCOT16",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-04-008",
+   "livro": "Funk et al. — Sports Injuries of the Shoulder",
+   "titulo": "Usman Butt and Puneet Monga Key Learning Points (pp. 251–281)",
+   "paginas": "251–281",
+   "fonte": "SPRSH",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-04.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-05-008",
+   "livro": "Warth & Millett — Physical Examination of the Shoulder",
+   "titulo": "Cap. 6 — Glenohumeral Instability Introduction (pp. 147–170)",
+   "paginas": "147–170",
+   "fonte": "EXAMSH",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-05.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-009",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 3 — Clinical Evaluation of Shoulder Problems 105 (pp. 137–155)",
+   "paginas": "137–155",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-02-009",
+   "livro": "Porcellini et al. — The Elbow (Springer 2018)",
+   "titulo": "or Prosthetic Replacement Andrea Celli and Susanna Stignani Kantar (pp. 169–181)",
+   "paginas": "169–181",
+   "fonte": "ELBOW18",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-03-009",
+   "livro": "Ring (ed.) — AAOS Advanced Reconstruction: Elbow 2",
+   "titulo": "Cap. 17 (pp. 173–190)",
+   "paginas": "173–190",
+   "fonte": "AAOSCOT16",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-05-009",
+   "livro": "Warth & Millett — Physical Examination of the Shoulder",
+   "titulo": "Cap. 6 — Glenohumeral Instability Introduction (pp. 171–186)",
+   "paginas": "171–186",
+   "fonte": "EXAMSH",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-05.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-010",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 3 — Clinical Evaluation of Shoulder Problems 125 (pp. 156–171)",
+   "paginas": "156–171",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-02-010",
+   "livro": "Porcellini et al. — The Elbow (Springer 2018)",
+   "titulo": "or Prosthetic Replacement Andrea Celli and Susanna Stignani Kantar (pp. 182–200)",
+   "paginas": "182–200",
+   "fonte": "ELBOW18",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-03-010",
+   "livro": "Ring (ed.) — AAOS Advanced Reconstruction: Elbow 2",
+   "titulo": "Cap. 18 (pp. 191–208)",
+   "paginas": "191–208",
+   "fonte": "AAOSCOT16",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-05-010",
+   "livro": "Warth & Millett — Physical Examination of the Shoulder",
+   "titulo": "Cap. 6 — Glenohumeral Instability Introduction (pp. 187–208)",
+   "paginas": "187–208",
+   "fonte": "EXAMSH",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-05.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-011",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 4 — Radiographic Evaluation of Shoulder Problems 139 (pp. 172–192)",
+   "paginas": "172–192",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-02-011",
+   "livro": "Porcellini et al. — The Elbow (Springer 2018)",
+   "titulo": "Treatment and Rehabilitation Alessandro Marinelli, Enrico Guerra, Graziano Bette (pp. 201–219)",
+   "paginas": "201–219",
+   "fonte": "ELBOW18",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-03-011",
+   "livro": "Ring (ed.) — AAOS Advanced Reconstruction: Elbow 2",
+   "titulo": "Cap. 20 (pp. 209–229)",
+   "paginas": "209–229",
+   "fonte": "AAOSCOT16",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-05-011",
+   "livro": "Warth & Millett — Physical Examination of the Shoulder",
+   "titulo": "Cap. 7 — The Acromioclavicular Joint Introduction (pp. 209–228)",
+   "paginas": "209–228",
+   "fonte": "EXAMSH",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-05.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-012",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 4 — Radiographic Evaluation of Shoulder Problems 159 (pp. 193–204)",
+   "paginas": "193–204",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-02-012",
+   "livro": "Porcellini et al. — The Elbow (Springer 2018)",
+   "titulo": "Fractures Enrico Guerra, Alessandro Marinelli, Graziano Bettelli, (pp. 220–237)",
+   "paginas": "220–237",
+   "fonte": "ELBOW18",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-03-012",
+   "livro": "Ring (ed.) — AAOS Advanced Reconstruction: Elbow 2",
+   "titulo": "Cap. 22 (pp. 230–244)",
+   "paginas": "230–244",
+   "fonte": "AAOSCOT16",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-05-012",
+   "livro": "Warth & Millett — Physical Examination of the Shoulder",
+   "titulo": "Cap. 9 — Scapular Dyskinesis Introduction (pp. 229–243)",
+   "paginas": "229–243",
+   "fonte": "EXAMSH",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-05.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-013",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 4 — Radiographic Evaluation of Shoulder Problems168.e3 (pp. 205–214)",
+   "paginas": "205–214",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-02-013",
+   "livro": "Porcellini et al. — The Elbow (Springer 2018)",
+   "titulo": "and Rehabilitation Susanna Stignani Kantar (pp. 238–257)",
+   "paginas": "238–257",
+   "fonte": "ELBOW18",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-03-013",
+   "livro": "Ring (ed.) — AAOS Advanced Reconstruction: Elbow 2",
+   "titulo": "Cap. 23 (pp. 245–261)",
+   "paginas": "245–261",
+   "fonte": "AAOSCOT16",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-05-013",
+   "livro": "Warth & Millett — Physical Examination of the Shoulder",
+   "titulo": "Cap. 9 — Scapular Dyskinesis Introduction (pp. 244–264)",
+   "paginas": "244–264",
+   "fonte": "EXAMSH",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-05.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-014",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 5 — Effectiveness Evaluation of the Shoulder 175 (pp. 215–240)",
+   "paginas": "215–240",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-02-014",
+   "livro": "Porcellini et al. — The Elbow (Springer 2018)",
+   "titulo": "Isabella Fusaro, Stefania Orsini, Giulia Minelli, Susanna Stignani Kantar, Silvi (pp. 258–281)",
+   "paginas": "258–281",
+   "fonte": "ELBOW18",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-03-014",
+   "livro": "Ring (ed.) — AAOS Advanced Reconstruction: Elbow 2",
+   "titulo": "Cap. 25 (pp. 262–277)",
+   "paginas": "262–277",
+   "fonte": "AAOSCOT16",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-05-014",
+   "livro": "Warth & Millett — Physical Examination of the Shoulder",
+   "titulo": "Início (pp. 265–274)",
+   "paginas": "265–274",
+   "fonte": "EXAMSH",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-05.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-015",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 5 — Effectiveness Evaluation of the Shoulder181.e1 (pp. 241–252)",
+   "paginas": "241–252",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-02-015",
+   "livro": "Porcellini et al. — The Elbow (Springer 2018)",
+   "titulo": "and Rehabilitation Diego Antonioli, Manuele Lampasi, Stefano Stilli, (pp. 282–293)",
+   "paginas": "282–293",
+   "fonte": "ELBOW18",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-03-015",
+   "livro": "Ring (ed.) — AAOS Advanced Reconstruction: Elbow 2",
+   "titulo": "Cap. 26 (pp. 278–297)",
+   "paginas": "278–297",
+   "fonte": "AAOSCOT16",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-016",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 6 — Fractures of the Proximal Humerus 191 (pp. 253–271)",
+   "paginas": "253–271",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-02-016",
+   "livro": "Porcellini et al. — The Elbow (Springer 2018)",
+   "titulo": "Traumatic Lesions Maria C. Marongiu, V. Luppi, and Claudio Rovesta (pp. 294–313)",
+   "paginas": "294–313",
+   "fonte": "ELBOW18",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-03-016",
+   "livro": "Ring (ed.) — AAOS Advanced Reconstruction: Elbow 2",
+   "titulo": "Cap. 28 (pp. 298–315)",
+   "paginas": "298–315",
+   "fonte": "AAOSCOT16",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-017",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 6 — Fractures of the Proximal Humerus 209 (pp. 272–287)",
+   "paginas": "272–287",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-02-017",
+   "livro": "Porcellini et al. — The Elbow (Springer 2018)",
+   "titulo": "at the Elbow Claudio Rovesta, Maria C. Marongiu, Luigi Tarallo, (pp. 314–329)",
+   "paginas": "314–329",
+   "fonte": "ELBOW18",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-03-017",
+   "livro": "Ring (ed.) — AAOS Advanced Reconstruction: Elbow 2",
+   "titulo": "Cap. 30 (pp. 316–324)",
+   "paginas": "316–324",
+   "fonte": "AAOSCOT16",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-018",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 6 — Fractures of the Proximal Humerus 225 (pp. 288–305)",
+   "paginas": "288–305",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-02-018",
+   "livro": "Porcellini et al. — The Elbow (Springer 2018)",
+   "titulo": "and Compartmental Syndrome Roberto Adani, Raffaele Mugnai, and Luigi Tarallo (pp. 330–345)",
+   "paginas": "330–345",
+   "fonte": "ELBOW18",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-019",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 6 — Fractures of the Proximal Humerus242.e1 (pp. 306–315)",
+   "paginas": "306–315",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-02-019",
+   "livro": "Porcellini et al. — The Elbow (Springer 2018)",
+   "titulo": "and Epitrochleitis Silvia Di Giacomo, Giuseppe Porcellini, Antonio Tartarone, (pp. 346–363)",
+   "paginas": "346–363",
+   "fonte": "ELBOW18",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-020",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 7 — Fractures of the Scapula 249 (pp. 316–334)",
+   "paginas": "316–334",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-02-020",
+   "livro": "Porcellini et al. — The Elbow (Springer 2018)",
+   "titulo": "and Epitrochleitis Silvia Di Giacomo, Giuseppe Porcellini, Antonio Tartarone, (pp. 364–375)",
+   "paginas": "364–375",
+   "fonte": "ELBOW18",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-021",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 7 — Fractures of the Scapula 267 (pp. 335–351)",
+   "paginas": "335–351",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-02-021",
+   "livro": "Porcellini et al. — The Elbow (Springer 2018)",
+   "titulo": "Paolo Arrigoni, Simone Nicoletti, Riccardo D’Ambrosi, and Susanna Stignani Kanta (pp. 376–391)",
+   "paginas": "376–391",
+   "fonte": "ELBOW18",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-022",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 7 — Fractures of the Scapula 285 (pp. 352–359)",
+   "paginas": "352–359",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-02-022",
+   "livro": "Porcellini et al. — The Elbow (Springer 2018)",
+   "titulo": "Cap. 28 — Triceps Ruptures Giuseppe Giannicola, Gianluca Bullitta, Federico M. Sacchetti,  (pp. 392–405)",
+   "paginas": "392–405",
+   "fonte": "ELBOW18",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-023",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 7 — Fractures of the Scapula290.e3 (pp. 360–370)",
+   "paginas": "360–370",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-02-023",
+   "livro": "Porcellini et al. — The Elbow (Springer 2018)",
+   "titulo": "Cap. 30 — Elbow Stiffness Enrico Guerra, Alessandro Marinelli, and Marco Rotini (pp. 406–430)",
+   "paginas": "406–430",
+   "fonte": "ELBOW18",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-024",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 8 — Fractures of the Clavicle 299 (pp. 371–384)",
+   "paginas": "371–384",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-02-024",
+   "livro": "Porcellini et al. — The Elbow (Springer 2018)",
+   "titulo": "Battista Borghi, Andrea Tognù, Sandra Giannone, and Pina Gallerani (pp. 431–448)",
+   "paginas": "431–448",
+   "fonte": "ELBOW18",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-025",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 8 — Fractures of the Clavicle 313 (pp. 385–396)",
+   "paginas": "385–396",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-02-025",
+   "livro": "Porcellini et al. — The Elbow (Springer 2018)",
+   "titulo": "Cap. 34 — The Throwing Elbow Andrea Pellegrini, Filippo Calderazzi, Enricomaria Lunini, an (pp. 449–457)",
+   "paginas": "449–457",
+   "fonte": "ELBOW18",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-026",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 8 — Fractures of the Clavicle 325 (pp. 397–408)",
+   "paginas": "397–408",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-02-026",
+   "livro": "Porcellini et al. — The Elbow (Springer 2018)",
+   "titulo": "Cap. 34 — The Throwing Elbow Andrea Pellegrini, Filippo Calderazzi, Enricomaria Lunini, an (pp. 458–476)",
+   "paginas": "458–476",
+   "fonte": "ELBOW18",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-027",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 8 — Fractures of the Clavicle 337 (pp. 409–427)",
+   "paginas": "409–427",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-02-027",
+   "livro": "Porcellini et al. — The Elbow (Springer 2018)",
+   "titulo": "League” Players and Gymnast Giovanni Ciaramella, Paolo Paladini, Giuseppe Porcel (pp. 477–500)",
+   "paginas": "477–500",
+   "fonte": "ELBOW18",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-028",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 8 — Fractures of the Clavicle 355 (pp. 428–438)",
+   "paginas": "428–438",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-02-028",
+   "livro": "Porcellini et al. — The Elbow (Springer 2018)",
+   "titulo": "and Paralympic Athlete Domenico Creta and Antonio Zucchini (pp. 501–510)",
+   "paginas": "501–510",
+   "fonte": "ELBOW18",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-029",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 8 — Fractures of the Clavicle363.e3 (pp. 439–449)",
+   "paginas": "439–449",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-02-029",
+   "livro": "Porcellini et al. — The Elbow (Springer 2018)",
+   "titulo": "for the Athlete’s Return to Competitions Gabriele Fiumana, Elisa Tongiani, and G (pp. 511–533)",
+   "paginas": "511–533",
+   "fonte": "ELBOW18",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-030",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 9 — Disorders of the Acromioclavicular Joint 371 (pp. 450–463)",
+   "paginas": "450–463",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-02-030",
+   "livro": "Porcellini et al. — The Elbow (Springer 2018)",
+   "titulo": "Marco Biondi, Silvia Capone, and Francesco Inglese (pp. 534–553)",
+   "paginas": "534–553",
+   "fonte": "ELBOW18",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-031",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 9 — Disorders of the Acromioclavicular Joint 385 (pp. 464–480)",
+   "paginas": "464–480",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-02-031",
+   "livro": "Porcellini et al. — The Elbow (Springer 2018)",
+   "titulo": "Alessandro Ingardia, Laura Rossini, and Battista Borghi (pp. 554–565)",
+   "paginas": "554–565",
+   "fonte": "ELBOW18",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-032",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 9 — Disorders of the Acromioclavicular Joint 401 (pp. 481–494)",
+   "paginas": "481–494",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-02-032",
+   "livro": "Porcellini et al. — The Elbow (Springer 2018)",
+   "titulo": "Alessandro Marinelli and Roberto Rotini (pp. 566–576)",
+   "paginas": "566–576",
+   "fonte": "ELBOW18",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-033",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 9 — Disorders of the Acromioclavicular Joint 415 (pp. 495–514)",
+   "paginas": "495–514",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-034",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 9 — Disorders of the Acromioclavicular Joint 435 (pp. 515–530)",
+   "paginas": "515–530",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-035",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 9 — Disorders of the Acromioclavicular Joint451.e1 (pp. 531–535)",
+   "paginas": "531–535",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-036",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 9 — Disorders of the Acromioclavicular Joint451.e5 (pp. 536–540)",
+   "paginas": "536–540",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-037",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 9 — Disorders of the Acromioclavicular Joint451.e11 (pp. 541–545)",
+   "paginas": "541–545",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-038",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 9 — Disorders of the Acromioclavicular Joint451.e15 (pp. 546–562)",
+   "paginas": "546–562",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-039",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 10 — Disorders of the Sternoclavicular Joint 467 (pp. 563–575)",
+   "paginas": "563–575",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-040",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 10 — Disorders of the Sternoclavicular Joint 479 (pp. 576–588)",
+   "paginas": "576–588",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-041",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 10 — Disorders of the Sternoclavicular Joint491.e1 (pp. 589–599)",
+   "paginas": "589–599",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-042",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 11 — Sepsis of the Shoulder: Molecular Mechanisms and Pathogenesis 499 (pp. 600–612)",
+   "paginas": "600–612",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-043",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 11 — Sepsis of the Shoulder: Molecular Mechanisms and Pathogenesis 513 (pp. 613–623)",
+   "paginas": "613–623",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-044",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 12 — Fractures, Dislocations, and Acquired Problems of the Shoulder in Children 521 (pp. 624–640)",
+   "paginas": "624–640",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-045",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 12 — Fractures, Dislocations, and Acquired Problems of the Shoulder in Children 537 (pp. 641–650)",
+   "paginas": "641–650",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-046",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 13 (pp. 651–667)",
+   "paginas": "651–667",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-047",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 13 — Glenohumeral Instability 561 (pp. 668–685)",
+   "paginas": "668–685",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-048",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 13 — Glenohumeral Instability 579 (pp. 686–704)",
+   "paginas": "686–704",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-049",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 13 — Glenohumeral Instability 597 (pp. 705–722)",
+   "paginas": "705–722",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-050",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 13 — Glenohumeral Instability 615 (pp. 723–736)",
+   "paginas": "723–736",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-051",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 13 — Glenohumeral Instability 629 (pp. 737–753)",
+   "paginas": "737–753",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-052",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 13 — Glenohumeral Instability 647 (pp. 754–760)",
+   "paginas": "754–760",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-053",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 13 — Glenohumeral Instability649.e5 (pp. 761–765)",
+   "paginas": "761–765",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-054",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 13 — Glenohumeral Instability649.e9 (pp. 766–778)",
+   "paginas": "766–778",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-055",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 14 — The Rotator Cuff 661 (pp. 779–795)",
+   "paginas": "779–795",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-056",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 14 — The Rotator Cuff 677 (pp. 796–815)",
+   "paginas": "796–815",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-057",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 14 — The Rotator Cuff 697 (pp. 816–831)",
+   "paginas": "816–831",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-058",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 14 — The Rotator Cuff 713 (pp. 832–840)",
+   "paginas": "832–840",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-059",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 14 — The Rotator Cuff719.e3 (pp. 841–851)",
+   "paginas": "841–851",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-060",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 15 — Shoulder Arthroscopy 727 (pp. 852–862)",
+   "paginas": "852–862",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-061",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 15 — Shoulder Arthroscopy 737 (pp. 863–875)",
+   "paginas": "863–875",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-062",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 15 — Shoulder Arthroscopy 751 (pp. 876–888)",
+   "paginas": "876–888",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-063",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 15 — Shoulder Arthroscopy 763 (pp. 889–901)",
+   "paginas": "889–901",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-064",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 15 — Shoulder Arthroscopy 777 (pp. 902–915)",
+   "paginas": "902–915",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-065",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 15 — Shoulder Arthroscopy 791 (pp. 916–931)",
+   "paginas": "916–931",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-066",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 15 — Shoulder Arthroscopy 807 (pp. 932–945)",
+   "paginas": "932–945",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-067",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 15 — Shoulder Arthroscopy 821 (pp. 946–955)",
+   "paginas": "946–955",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-068",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 15 — Shoulder Arthroscopy829.e1 (pp. 956–960)",
+   "paginas": "956–960",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-069",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 15 — Shoulder Arthroscopy829.e7 (pp. 961–965)",
+   "paginas": "961–965",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-070",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 15 — Shoulder Arthroscopy829.e11 (pp. 966–981)",
+   "paginas": "966–981",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-071",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 16 — Glenohumeral Arthritis and Its Management 843 (pp. 982–1021)",
+   "paginas": "982–1021",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-072",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 16 — Glenohumeral Arthritis and Its Management 883 (pp. 1022–1051)",
+   "paginas": "1022–1051",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-073",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 16 — Glenohumeral Arthritis and Its Management 913 (pp. 1052–1088)",
+   "paginas": "1052–1088",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-074",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 16 — Glenohumeral Arthritis and Its Management 949 (pp. 1089–1120)",
+   "paginas": "1089–1120",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-075",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 16 — Glenohumeral Arthritis and Its Management 981 (pp. 1121–1143)",
+   "paginas": "1121–1143",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-076",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 16 — Glenohumeral Arthritis and Its Management 1005 (pp. 1144–1170)",
+   "paginas": "1144–1170",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-077",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 16 — Glenohumeral Arthritis and Its Management 1031 (pp. 1171–1185)",
+   "paginas": "1171–1185",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-078",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 16 — Glenohumeral Arthritis and Its Management1042.e5 (pp. 1186–1192)",
+   "paginas": "1186–1192",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-079",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 17 (pp. 1193–1207)",
+   "paginas": "1193–1207",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-080",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 17 — The Biceps Tendon 1059 (pp. 1208–1221)",
+   "paginas": "1208–1221",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-081",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 17 — The Biceps Tendon 1073 (pp. 1222–1235)",
+   "paginas": "1222–1235",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-082",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 17 — The Biceps Tendon 1087 (pp. 1236–1243)",
+   "paginas": "1236–1243",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-083",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 17 — The Biceps Tendon1091.e3 (pp. 1244–1254)",
+   "paginas": "1244–1254",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-084",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 18 — Nerve Problems Related to the Shoulder 1099 (pp. 1255–1268)",
+   "paginas": "1255–1268",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-085",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 18 — Nerve Problems Related to the Shoulder 1113 (pp. 1269–1278)",
+   "paginas": "1269–1278",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-086",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 18 — Nerve Problems Related to the Shoulder1122.e1 (pp. 1279–1288)",
+   "paginas": "1279–1288",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-087",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 19 — The Stiff Shoulder 1129 (pp. 1289–1298)",
+   "paginas": "1289–1298",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-088",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 19 — The Stiff Shoulder 1139 (pp. 1299–1308)",
+   "paginas": "1299–1308",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-089",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 19 — The Stiff Shoulder 1149 (pp. 1309–1314)",
+   "paginas": "1309–1314",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-090",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 19 — The Stiff Shoulder1150.e5 (pp. 1315–1327)",
+   "paginas": "1315–1327",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-091",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 20 — The Shoulder in Athletes 1161 (pp. 1328–1344)",
+   "paginas": "1328–1344",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-092",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 20 — The Shoulder in Athletes1173.e1 (pp. 1345–1360)",
+   "paginas": "1345–1360",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-093",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 20 — The Shoulder in Athletes 1189 (pp. 1361–1376)",
+   "paginas": "1361–1376",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-094",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 20 — The Shoulder in Athletes 1201 (pp. 1377–1382)",
+   "paginas": "1377–1382",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-095",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 20 — The Shoulder in Athletes1201.e5 (pp. 1383–1393)",
+   "paginas": "1383–1393",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-096",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 21 — Occupational Shoulder Disorders 1211 (pp. 1394–1403)",
+   "paginas": "1394–1403",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-097",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 21 — Occupational Shoulder Disorders 1221 (pp. 1404–1414)",
+   "paginas": "1404–1414",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-098",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 22 — Tumors and Related Conditions 1229 (pp. 1415–1430)",
+   "paginas": "1415–1430",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-099",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 22 — Tumors and Related Conditions 1245 (pp. 1431–1442)",
+   "paginas": "1431–1442",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-100",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 22 — Tumors and Related Conditions 1257 (pp. 1443–1451)",
+   "paginas": "1443–1451",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "OMB-01-101",
+   "livro": "Rockwood & Matsen — The Shoulder (5ª ed.)",
+   "titulo": "Cap. 22 — Tumors and Related Conditions1263.e3 (pp. 1452–1453)",
+   "paginas": "1452–1453",
+   "fonte": "ROCKMAT",
+   "alvo": "ombro-cotovelo",
+   "arquivo": "OMB-01-3.txt",
+   "status": "pendente"
   }
  ]
 }
