@@ -197,7 +197,7 @@ export const NOVOS: Topico[] = [
     tags: ["natação", "nadador", "ombro do nadador", "polimento", "hipermobilidade"],
     resumo: "Core e posição hidrodinâmica, força de ombro/escápula, pliometria para saídas e viradas, polimento antes da competição.",
     secoes: [
-      { t: "Pontos práticos", itens: ["Core forte sustenta a posição hidrodinâmica (streamline) e as ondulações submersas.", "Pliometria e potência de membros inferiores melhoram saídas e viradas.", "Nadadores hipermóveis precisam de mais estabilidade/controle; nadadores rígidos, de mais mobilidade.", "Ombro do nadador: equilibrar rotadores externos e estabilizadores escapulares; controlar volume.", "Polimento de ~2 semanas antes da competição principal."] },
+      { t: "Pontos práticos", itens: ["Core forte sustenta a posição hidrodinâmica (streamline) e as ondulações submersas.", "Core: progredir estabilidade → força → potência; avaliar com isometrias até a falha (pranchas frontal e laterais, extensão lombar) comparando lados.","Pliometria e potência de membros inferiores melhoram saídas e viradas.", "Nadadores hipermóveis precisam de mais estabilidade/controle; nadadores rígidos, de mais mobilidade.", "Ombro do nadador: equilibrar rotadores externos e estabilizadores escapulares; controlar volume.", "Polimento de ~2 semanas antes da competição principal."] },
     ],
     ver: ["f-periodizacao"],
     fontes: ["SWIM"],

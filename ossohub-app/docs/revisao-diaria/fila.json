@@ -621,7 +621,12 @@
    "fonte": "SWIM",
    "alvo": "esporte",
    "arquivo": "ESP-16.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-06",
+   "resumo": "Core do nadador: progressão estabilidade → força → potência, bateria de testes isométricos com pontuação, sinais na piscina e dosagem; nota diverge sobre abdominais e a meta de 3 min 20 s de prancha. Item de core acrescentado no corpo do tópico de natação.",
+   "ids": [
+    "f-natacao"
+   ]
   },
   {
    "id": "ESP-17-01",
