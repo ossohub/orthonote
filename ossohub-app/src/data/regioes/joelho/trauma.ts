@@ -794,5 +794,844 @@ export const JOELHO_TRAUMA: TemaRegiao[] = [
     ],
   },
 
-  // @@PARTE2@@
+  // ───────────────────────────── 5. LUXAÇÃO DO JOELHO ─────────────────────────────
+  {
+    id: "j-luxacao-joelho",
+    regiao: "joelho",
+    aba: "trauma",
+    grupo: "Luxações e ligamentos",
+    titulo: "Luxação do joelho e lesão multiligamentar",
+    resumo:
+      "Lesão rara e grave que ameaça o membro: a prioridade é reduzir, documentar o estado neurovascular e excluir lesão da artéria poplítea (exame seriado, ITB, angio-TC/arteriografia seletiva). Toda lesão de dois ou mais ligamentos principais deve ser tratada como luxação reduzida espontaneamente. O tratamento cirúrgico precoce (cerca de 2 semanas) supera o conservador; reparo/reconstrução em um ou dois tempos segue o padrão de lesão (Schenck).",
+    tags: ["luxação do joelho", "multiligamentar", "Schenck", "artéria poplítea", "ITB", "nervo fibular comum", "fixador externo", "LCA", "LCP", "CPL"],
+    secoes: [
+      {
+        t: "Conceitos-chave e epidemiologia",
+        itens: [
+          "Definição: perda completa do contato tibiofemoral, com rotura de múltiplos ligamentos. Lesão multiligamentar = rotura de pelo menos duas das quatro estruturas principais (LCA, LCP, CPL/LCL, LCM).",
+          "Incidência anual de 1/10.000 a 1/100.000 (0,02% a 0,1% das lesões ortopédicas), provavelmente subestimada porque muitas reduzem sozinhas (INSALL cap. 63).",
+          "Mecanismos: alta energia (trânsito), esporte (baixa velocidade) e ultrabaixa velocidade no obeso — até 40% em alguns estudos (queda ao andar em piso plano).",
+          "Lesão vascular associada em cerca de 18% e nervosa em cerca de 25% (revisão de Medina); paralisia do fibular comum em 5% a 40%.",
+          "Atraso na revascularização além de 6–8 h aumenta muito a amputação: de 13% para 86% quando passou de 8 h; no LEAP, 20% de amputação com lesão vascular.",
+          "Uma luxação que reduziu sozinha tem o mesmo risco vascular que a não reduzida.",
+        ],
+      },
+      {
+        t: "Anatomia e fisiopatologia vascular e nervosa",
+        itens: [
+          "Artéria poplítea presa proximalmente no hiato dos adutores e distalmente pelo arco do sóleo: não escapa do estiramento.",
+          "Luxação anterior tende a estirar e lesar a íntima; posterior tende a transeccionar (estudo cadavérico de Kennedy). A taxa de lesão arterial é equivalente nas duas direções.",
+          "Lesão intimal pode trombosar horas depois: pulso presente na chegada não encerra a vigilância.",
+          "Nervo fibular comum preso em volta do colo da fíbula — mais lesado nas luxações posterolaterais; nervo tibial raramente.",
+          "Fatores associados a lesão nervosa: IMC alto, fratura da cabeça da fíbula e lesão vascular; jovens recuperam melhor (Peskun).",
+        ],
+        figs: ["INSALL Fig. 63.1", "INSALL Fig. 63.2", "INSALL Fig. 63.3"],
+      },
+      {
+        t: "Classificação anatômica de Schenck",
+        tabela: {
+          cab: ["Tipo", "Estruturas lesadas", "Observação"],
+          linhas: [
+            ["KD-I", "Um cruzado rompido (o outro íntegro) + colateral(is)", "Luxação com um cruzado preservado"],
+            ["KD-II", "LCA + LCP, colaterais funcionalmente íntegros", "Bicruzada"],
+            ["KD-III M / L", "LCA + LCP + LCM (M) ou LCL/CPL (L)", "O tipo mais comum; o L é o de maior risco ao nervo fibular"],
+            ["KD-IV", "Os quatro ligamentos principais", "Maior risco vascular"],
+            ["KD-V", "Luxação com fratura periarticular importante", "Fratura-luxação (ex.: Schatzker IV–VI)"],
+          ],
+        },
+        itens: [
+          "Sufixos: C = lesão arterial; N = lesão nervosa.",
+          "Classificação descritiva (direção da tíbia: anterior, posterior, medial, lateral, rotatória) orienta a manobra de redução, mas não prevê as lesões.",
+        ],
+      },
+      {
+        t: "Avaliação de urgência",
+        itens: [
+          "ATLS; inspeção do membro (pele, cor, temperatura, enchimento capilar); reduzir sem demora após exame neurovascular documentado; repetir RX após a redução (fraturas, congruência).",
+          "Pulsos pedioso e tibial posterior comparados ao lado sadio; ITB de base. ITB menor que 0,9 → arteriografia/angio-TC: na série de Mills todos os ITB abaixo de 0,9 tinham lesão cirúrgica e nenhum acima de 0,9 tinha lesão.",
+          "Exame físico seriado isolado é seguro em centros que o fazem de forma sistemática: Stannard — 134 joelhos, 7% de lesão arterial, nenhuma complicação nos exames normais. Klineberg — 48% de lesão nos submetidos à arteriografia por exame anormal; nenhuma lesão nos exames normais.",
+          "Na dúvida: angio-TC ou arteriografia. Ultrassom venoso antes da cirurgia para excluir TVP.",
+          "Indicações cirúrgicas de emergência: lesão arterial, luxação exposta, irredutível ou síndrome compartimental.",
+          "Irredutível clássica: posterolateral com o côndilo femoral medial em botoeira pela cápsula medial (cápsula invaginada na articulação) — redução aberta.",
+          "Joelho que não se mantém reduzido em tala, exposto ou com reparo vascular → fixador externo transarticular (permite vigiar pele, compartimentos e pulsos).",
+          "Nervo fibular: documentar sensibilidade (fibular superficial e profundo) e força; EMG pouco útil nas primeiras 2–3 semanas.",
+        ],
+      },
+      {
+        t: "Avaliação ligamentar e imagem",
+        itens: [
+          "Agudo: exame limitado pela dor; arco de 0° a 30° permite Lachman (LCA), estresse em varo/valgo em extensão e a 30° (abertura em extensão = colateral + cruzado), gaveta posterior/queda posterior (LCP), dial a 30° e 90° (CPL), integridade do extensor.",
+          "Aspirar hemartrose ajuda o exame. Lesão do CPL não reconhecida é causa clássica de falha da reconstrução dos cruzados.",
+          "RX: direção da luxação, avulsões (cabeça da fíbula, Segond, côndilo medial), alargamento do espaço, subluxação residual; axial para subluxação lateral da patela.",
+          "RX sob estresse: gaveta posterior com diferença acima de 12 mm em relação ao lado sadio indica LCP + CPL; varo/valgo quantifica colaterais (OPTEC proc. 25).",
+          "RM quando estável: localização da lesão (avulsão × substância média) define reparo × reconstrução; menisco, cartilagem, tendão poplíteo; pode superestimar lesões de canto. Angio-RM é alternativa diagnóstica vascular.",
+          "Padrões de edema ósseo de hiperextensão (beijo anterior fêmur-tíbia) com lesão capsular posterior, CPL e risco ao feixe poplíteo (MRIK).",
+        ],
+        figs: ["OPTEC Fig. 25.1", "OPTEC Fig. 25.3"],
+      },
+      {
+        t: "Decisão terapêutica e momento",
+        itens: [
+          "Conservador (imobilização prolongada) dá resultados inferiores: reservar a quem não pode operar; nesse caso, órtese articulada até ADM completa antes de qualquer decisão.",
+          "Lesão vascular: revascularização primeiro (ressecção e interposição de veia safena reversa; stent coberto só em lesão incompleta), com fasciotomia dos quatro compartimentos; ligamentos não no mesmo ato — reparo definitivo em geral 10 a 14 dias depois.",
+          "Momento ideal para lesões com CPL e certos LCM: 10 a 14 dias; aceitável até 3 semanas; depois disso a cicatriz dificulta a reinserção anatômica dos colaterais (os cruzados toleram melhor o atraso) (INSALL cap. 63).",
+          "OPTEC: cirurgia em até 2 semanas quando há lesão lateral (reparo das avulsões e dissecção do nervo); LCM e bicruzadas isoladas têm menos urgência; alguns esperam 4–6 semanas para reduzir rigidez.",
+          "Cruzados: reconstruir (exceto avulsão do LCP passível de reparo). LCL/CPL: reparo + reconstrução (menos falha). LCM: reparo costuma bastar no agudo; aumentar se tecido ruim.",
+          "Um tempo × estagiado: um tempo restaura o pivô central e protege o reparo colateral; estagiado (ex.: LCP e lados primeiro, LCA depois) pode reduzir artrofibrose.",
+          "Enxertos: nenhum provou superioridade; autoenxerto dos isquiotibiais/OTPO e aloenxertos são usados — aloenxertos irradiados com 2,5 Mrad ou mais perdem propriedades.",
+        ],
+      },
+      {
+        t: "Técnica — sequência sugerida (OPTEC/INSALL)",
+        itens: [
+          "Exame sob anestesia + fluoroscopia de estresse para fechar o plano; posicionamento que permita flexão estática de 80–90° e acesso a todo o joelho; mesa radiotransparente.",
+          "Garrote: pouco ou nenhum uso; não usar após reparo vascular/stent; se usar, não passar de 2 h. Cirurgião vascular de sobreaviso.",
+          "Incisão de escape do líquido artroscópico na via colateral planejada (evita síndrome compartimental iatrogênica); bomba com pressão baixa; ponte de pele adequada entre incisões.",
+          "Ordem: túneis do LCP e LCA → passar e fixar os enxertos de um lado → dissecar lateral (isolar e proteger o nervo fibular antes de tudo) → reparar/reconstruir CPL → medial → tensionar LCP a 90° (com gaveta anterior), LCA em extensão → testar isometria dos colaterais → fixar CPL/LCL (a 30°, rotação interna) e LCM (a 30°; LOP perto da extensão).",
+          "Ao fim, o joelho deve ir de 0° a 90° sem tensão excessiva nos enxertos.",
+        ],
+        figs: ["OPTEC Fig. 25.15", "INSALL Fig. 63.6"],
+      },
+      {
+        t: "Lesão do nervo fibular comum",
+        itens: [
+          "Não é emergência cirúrgica. Paralisia incompleta: a maioria recupera totalmente; completa: menos de 40% recuperam a dorsiflexão (revisão de Woodmass).",
+          "Krych: 27 pacientes; 18 recuperaram dorsiflexão contra a gravidade (3 com paralisia completa, 15 parcial).",
+          "Conduta inicial: órtese tornozelo-pé e fisioterapia para evitar equino.",
+          "Exploração e neurólise: alguns fazem no ato da reconstrução (autores do INSALL); a maioria observa 3 meses. Kim: 88% de recuperação motora grau 3 ou mais após neurólise em lesões em continuidade.",
+          "Sem recuperação: transferência do tibial posterior (bons resultados em força e marcha, Molund); enxerto de nervo com resultados pobres na experiência dos autores.",
+        ],
+      },
+      {
+        t: "Complicações e resultados",
+        itens: [
+          "Artrofibrose e rigidez: Whelan — 25% precisaram de nova cirurgia por rigidez; ossificação heterotópica em 34%, associada à reconstrução do LCP.",
+          "Fanelli (10 anos): instabilidade residual em cerca de 16%, artrose radiográfica em 23%, perda média de flexão de 12,5°.",
+          "Manipulação sob anestesia entre 8 e 12 semanas se não atingir 90° de flexão (autores do INSALL).",
+          "Precoce × tardio: Liow — Lysholm 87 (agudo, menos de 2 semanas) × 75 (tardio), sem mais artrofibrose no agudo; Mook — agudo com mais instabilidade residual e déficit de flexão, estagiado com mais bons/excelentes.",
+          "Fixador externo suplementar na lesão crônica: 73% bons/excelentes × 35% com órtese (Angelini).",
+          "Outras: fraturas despercebidas, TVP/TEP, infecção, problemas de ferida, artrose.",
+        ],
+      },
+    ],
+    divergencias: [
+      {
+        tipo: "diverge",
+        tema: "Arteriografia rotineira × seletiva",
+        texto:
+          "O INSALL reúne séries em que exame físico seriado + ITB permitem arteriografia seletiva com segurança (Stannard, Mills, Klineberg) e recomenda angio-TC/arteriografia na dúvida; os autores obtêm angio-RM como padrão antes da reconstrução. Protocolos seletivos dependem de vigilância seriada confiável — em serviço sem essa rotina, a imagem vascular liberal é mais segura.",
+        fontes: ["INSALL"],
+      },
+      {
+        tipo: "diverge",
+        tema: "Momento e estagiamento",
+        texto:
+          "INSALL: preferência por cirurgia em 10–14 dias (até 3 semanas), reconstrução em tempo único e reparo das avulsões laterais. OPTEC: até 2 semanas se houver lesão lateral, mas reconhece quem espera 4–6 semanas e que o estagiamento pode reduzir artrofibrose. A revisão de Mook (no INSALL) favoreceu o estagiado em bons/excelentes.",
+        fontes: ["INSALL", "OPTEC"],
+      },
+      {
+        tipo: "diverge",
+        tema: "Escolha do enxerto",
+        texto:
+          "INSALL: nenhum enxerto superior; aloenxertos reduzem morbidade da área doadora. OPTEC: prefere autoenxerto, sobretudo para os cruzados (inclusive do joelho contralateral), aceitando aloenxerto pelo número de enxertos necessários.",
+        fontes: ["INSALL", "OPTEC"],
+      },
+      {
+        tipo: "diverge",
+        tema: "Carga pós-operatória",
+        texto:
+          "Autores do INSALL: carga parcial progredindo a total nas primeiras 4 semanas (salvo reconstrução lateral, quando a carga parcial vai até bom controle do quadríceps). OPTEC: carga protegida em geral por 6 semanas, depois progressão.",
+        fontes: ["INSALL", "OPTEC"],
+      },
+      {
+        tipo: "diverge",
+        tema: "Definição do KD-I",
+        texto:
+          "O OPTEC define KD-I como lesão de um cruzado + um colateral; o texto traduzido do INSALL descreve KD-I como luxação com cruzado íntegro. Ambas convergem para luxação em que um dos cruzados está preservado.",
+        fontes: ["INSALL", "OPTEC"],
+      },
+      {
+        tipo: "concorda",
+        tema: "Reconstrução lateral × reparo medial",
+        texto:
+          "INSALL e OPTEC concordam: LCL/CPL devem ser reconstruídos (com reparo das avulsões), enquanto o LCM agudo geralmente cicatriza com reparo; cirurgia supera o conservador.",
+        fontes: ["INSALL", "OPTEC"],
+      },
+    ],
+    manejo: [
+      "Suspeitar de luxação em toda lesão de dois ou mais ligamentos, mesmo com joelho reduzido e trauma de baixa energia no obeso.",
+      "Exame neurovascular documentado antes e depois da redução; ITB; pulsos alterados ou ITB menor que 0,9 → angio-TC/arteriografia e cirurgião vascular imediatamente.",
+      "Exame normal → internar para exame seriado (pulsos e ITB) por pelo menos 24–48 h.",
+      "Reduzir e imobilizar; instável, exposta, irredutível ou com reparo vascular → fixador externo transarticular.",
+      "Vigiar síndrome compartimental; ultrassom venoso antes da cirurgia.",
+      "RM após estabilização; RX de estresse se dúvida funcional.",
+      "Órtese articulada e ADM/quadríceps até a cirurgia; planejar reconstrução em 10–14 dias (até 3 semanas) quando há CPL/LCM.",
+      "Nervo fibular: órtese tornozelo-pé e reavaliação seriada; sem recuperação aos 3 meses → discutir transferência tendínea.",
+    ],
+    orientacoes: {
+      conservador: [
+        "Somente quem não pode operar: órtese articulada de perna inteira, ADM progressiva até restaurar o movimento.",
+        "Esperar instabilidade residual e resultado inferior; reavaliar indicação cirúrgica tardia.",
+      ],
+      posop: [
+        "Órtese articulada travada em extensão completa nas primeiras 4 semanas; isometria e extensão passiva desde o início (INSALL cap. 63).",
+        "A partir de 2 semanas: flexão passiva até 90° (em prono, com força anterior na tíbia para proteger o LCP).",
+        "Flexão ativa evitada por 6 semanas; órtese retirada em 6 semanas; meta de 0° a 120°.",
+        "Quadríceps em cadeia aberta só no arco de 60° a 75° após 4 semanas; isquiotibiais em cadeia aberta proibidos por 12 semanas.",
+        "Corrida aos 6 meses se 80% da força do quadríceps; trabalho sedentário em 2–3 semanas, pesado em 6–9 meses; esporte em 9–12 meses.",
+      ],
+      fisioterapia: [
+        "Prioridade: proteger o LCP, recuperar quadríceps e extensão passiva completa.",
+        "Movimento passivo contínuo precoce pode ser considerado; bicicleta sem carga e com banco alto (OPTEC).",
+        "Manipulação sob anestesia se menos de 90° de flexão entre 8 e 12 semanas.",
+      ],
+      pode: [
+        "Contrair o quadríceps e fazer extensão passiva desde o início.",
+        "Andar com muletas e órtese travada conforme carga liberada.",
+      ],
+      naoPode: [
+        "Hiperestender o joelho ou contrair isquiotibiais contra resistência nas primeiras semanas.",
+        "Agachar profundamente ou fazer pivô/corrida antes dos prazos.",
+        "Ignorar pé frio, dormência ou dor crescente na perna — urgência.",
+      ],
+    },
+    fontes: [
+      { f: "INSALL", ref: "cap. 63 (O Joelho Deslocado), pp. PDF 1353–1382" },
+      { f: "OPTEC", ref: "proc. 25 (Multiple-Ligament Knee Injury)" },
+      { f: "MRIK", ref: "Non-neoplastic bone marrow disorders — padrões de contusão óssea (hiperextensão)" },
+    ],
+  },
+
+  // ───────────────────────────── 6. TIBIOFIBULAR PROXIMAL ─────────────────────────────
+  {
+    id: "j-luxacao-tibiofibular",
+    regiao: "joelho",
+    aba: "trauma",
+    grupo: "Luxações e ligamentos",
+    titulo: "Luxação da articulação tibiofibular proximal",
+    resumo:
+      "Lesão rara e muitas vezes despercebida, típica de queda com joelho fletido e tornozelo invertido. A luxação anterolateral é a mais comum e costuma reduzir de forma fechada com o joelho fletido; instabilidade crônica é tratada com reconstrução ligamentar, preferível à artrodese ou à ressecção da cabeça da fíbula. Sempre examinar o nervo fibular comum.",
+    tags: ["tibiofibular proximal", "cabeça da fíbula", "Ogden", "nervo fibular comum", "instabilidade"],
+    secoes: [
+      {
+        t: "Conceitos-chave",
+        itens: [
+          "Articulação sinovial entre a cabeça da fíbula e a faceta posterolateral da tíbia, estabilizada pelos ligamentos tibiofibulares anterior e posterior e, dinamicamente, pelo bíceps femoral e pelo LCL, que se inserem na cabeça da fíbula.",
+          "Mecanismo típico: queda com o joelho fletido, pé invertido e em flexão plantar (paraquedismo, saltos, esportes de giro) — com o joelho fletido, o bíceps e o LCL relaxam e a cabeça da fíbula fica vulnerável.",
+          "Pode associar-se a fraturas da tíbia, do tornozelo e a lesões do CPL; em alta energia, rever o complexo lateral.",
+          "Frequentemente confundida com lesão meniscal lateral ou do CPL.",
+        ],
+      },
+      {
+        t: "Tipos (Ogden)",
+        tabela: {
+          cab: ["Tipo", "Desvio da cabeça da fíbula", "Comentário"],
+          linhas: [
+            ["Subluxação", "Hipermobilidade sem luxação", "Frouxidão constitucional, jovens; dor e estalido lateral"],
+            ["Anterolateral", "Anterior e lateral", "A mais comum; queda com joelho fletido"],
+            ["Posteromedial", "Posterior e medial", "Trauma direto; maior risco ao nervo fibular"],
+            ["Superior", "Proximal", "Associada a fratura da tíbia/encurtamento ou lesão da membrana interóssea"],
+          ],
+        },
+      },
+      {
+        t: "Diagnóstico",
+        itens: [
+          "Dor lateral, proeminência anormal (anterolateral) ou depressão (posteromedial) da cabeça da fíbula; dor que piora ao mover o tornozelo.",
+          "Exame do nervo fibular comum (dorsiflexão do tornozelo e do hálux, sensibilidade dorsal do pé).",
+          "Instabilidade crônica: teste de translação anteroposterior da cabeça da fíbula com o joelho fletido, comparando com o lado sadio.",
+          "RX AP e perfil comparativos: alteração da sobreposição tibiofibular; a TC axial comparativa confirma o desvio.",
+          "RM: lesões ligamentares associadas (CPL, LCL, bíceps) e diagnóstico diferencial com cisto/ganglion da tibiofibular proximal, que pode comunicar com o joelho (MRIK).",
+        ],
+      },
+      {
+        t: "Tratamento",
+        itens: [
+          "Aguda (anterolateral/posteromedial): redução fechada sob analgesia/sedação com o joelho fletido (relaxa bíceps e LCL), pressão direta sobre a cabeça da fíbula, às vezes com rotação do pé; um estalido costuma confirmar a redução.",
+          "Após a redução: proteção curta (imobilizador/órtese) e retorno progressivo; evitar flexão profunda com carga no início.",
+          "Irredutível ou instável após redução: redução aberta (expor e proteger o nervo fibular) com fixação temporária (parafuso tibiofibular ou dispositivo de sutura com botão) e reparo ligamentar.",
+          "Superior associada a fratura da tíbia: tratar a fratura; a articulação costuma se reduzir com o comprimento restaurado.",
+          "Instabilidade crônica sintomática: reconstrução ligamentar anatômica (enxerto tendíneo ou parte do bíceps) preferível; artrodese tibiofibular pode transferir dor ao tornozelo; ressecção da cabeça da fíbula exige reinserir LCL e bíceps.",
+        ],
+      },
+      {
+        t: "Complicações",
+        itens: [
+          "Lesão do nervo fibular comum (na lesão ou na cirurgia).",
+          "Instabilidade recorrente/dor lateral crônica; artrose da articulação.",
+          "Diagnóstico perdido por ser confundido com lesão meniscal ou ligamentar.",
+        ],
+      },
+    ],
+    divergencias: [
+      {
+        tipo: "diverge",
+        tema: "Base deste tema",
+        texto:
+          "O capítulo 64 do INSALL (Dislocation of the Proximal Tibiofibular Joint) existe apenas como título na edição enviada (conteúdo on-line, em inglês), e as demais fontes não têm texto sobre a lesão — o MRIK só aborda os cistos da articulação. Este tema foi escrito com conhecimento consolidado (classificação de Ogden, redução fechada com joelho fletido, reconstrução na instabilidade crônica) e não traz números por falta de fonte confirmada. Revisar com o capítulo on-line quando disponível.",
+        fontes: ["INSALL", "MRIK"],
+      },
+    ],
+    manejo: [
+      "Perguntar mecanismo (queda com joelho fletido e pé invertido), estalido, sintomas de falseio lateral.",
+      "Palpar a cabeça da fíbula e comparar com o lado sadio; testar translação anteroposterior com o joelho fletido.",
+      "Examinar e documentar o nervo fibular comum.",
+      "RX AP e perfil comparativos; TC axial se dúvida.",
+      "Aguda → redução fechada com joelho fletido e pressão direta; RX de controle; reexaminar o nervo.",
+      "Irredutível, instável ou com lesão do CPL → cirurgia (redução aberta, fixação temporária, reparo).",
+      "Dor/instabilidade crônica → RM para lesões associadas e planejar reconstrução ligamentar.",
+    ],
+    orientacoes: {
+      conservador: [
+        "Após redução estável: imobilizador por curto período e retorno progressivo à carga.",
+        "Subluxação atraumática: fortalecimento e, às vezes, faixa/tira abaixo da cabeça da fíbula para alívio sintomático.",
+      ],
+      posop: [
+        "Após fixação/reconstrução: órtese, carga protegida no início e evitar flexão profunda com carga até a liberação.",
+        "Remoção do parafuso tibiofibular temporário, quando usado, antes de liberar atividades plenas.",
+      ],
+      fisioterapia: [
+        "ADM progressiva, quadríceps e isquiotibiais (sem flexão resistida intensa no início).",
+        "Propriocepção e retorno gradual a giros e saltos.",
+      ],
+      pode: ["Andar com proteção conforme liberado.", "Exercícios de quadríceps e ADM leve."],
+      naoPode: [
+        "Agachar fundo ou saltar nas primeiras semanas.",
+        "Ignorar fraqueza para levantar o pé ou formigamento no dorso do pé.",
+      ],
+    },
+    fontes: [
+      { f: "INSALL", ref: "cap. 64 (Dislocation of the Proximal Tibiofibular Joint) — apenas título na edição enviada" },
+      { f: "MRIK", ref: "Cystic lesions around the knee — cistos da tibiofibular proximal (diagnóstico diferencial)" },
+    ],
+  },
+
+  // ───────────────────────────── 7. APARELHO EXTENSOR ─────────────────────────────
+  {
+    id: "j-ruptura-extensor",
+    regiao: "joelho",
+    aba: "trauma",
+    grupo: "Aparelho extensor",
+    titulo: "Ruptura dos tendões quadricipital e patelar",
+    resumo:
+      "Quadricipital: homem de meia-idade, doença sistêmica, rotura junto ao polo superior e patela baixa. Patelar: menos de 40 anos, tendinopatia prévia, rotura no polo inferior e patela alta. Rotura completa = cirurgia precoce (transóssea ou âncoras); o atraso piora o resultado. Após ATJ, o reparo primário falha com frequência e a regra é reconstruir com aloenxerto bem tensionado ou malha sintética.",
+    tags: ["tendão quadricipital", "tendão patelar", "aparelho extensor", "reparo transósseo", "âncoras", "Codivilla", "malha sintética", "aloenxerto", "ATJ"],
+    secoes: [
+      {
+        t: "Conceitos-chave",
+        itens: [
+          "Mecanismo: contração excêntrica do quadríceps com o joelho fletido e pé apoiado; o aparelho extensor normal suporta até 17,5 vezes o peso corporal — rotura de baixa energia indica tendão degenerado.",
+          "Quadricipital: cerca de 1,37/100.000 por ano, predomínio em homens de meia-idade; quedas simples em 61,5% (meta-análise de 319 casos).",
+          "Patelar: cerca de seis vezes mais rara que a quadricipital, em geral abaixo de 40 anos; tendinopatia/microtrauma, corticoide local, anabolizantes, doenças inflamatórias.",
+          "Fatores sistêmicos (sobretudo nas bilaterais): doença renal crônica/hemodiálise, diabetes, hiperparatireoidismo, AR, LES, gota, obesidade, corticoide, fluoroquinolona; ATJ e liberação lateral prévias.",
+          "Diagnóstico ainda é perdido em 10% a 50% dos casos (INSALL cap. 70).",
+        ],
+      },
+      {
+        t: "Anatomia aplicada",
+        itens: [
+          "Tendão quadricipital trilaminar: reto femoral (superficial), vastos medial e lateral (média), vasto intermédio (profunda).",
+          "Zona hipovascular a 1–2 cm do polo superior: local mais comum da rotura espontânea; acima de 40 anos predomina na junção osteotendínea, abaixo de 40 na substância média.",
+          "Zonas da rotura quadricipital: 1 (0–1 cm do polo) em 35,6%, 2 (1–2 cm) em 41,4%, 3 (mais de 2 cm) em 12,1%.",
+          "Tendão patelar: comprimento médio de 4,6 cm (3,5–5,5); espessura de cerca de 4–7 mm; inserções fibrocartilaginosas pouco vascularizadas (polo inferior é o local típico).",
+          "Retináculos medial e lateral transmitem força: se íntegros, o paciente pode ainda elevar a perna estendida.",
+          "Maior força no tendão patelar perto de 60° de flexão.",
+        ],
+      },
+      {
+        t: "Diagnóstico",
+        itens: [
+          "Dor, derrame e perda da extensão ativa após tropeço/queda; defeito palpável acima (quadricipital) ou abaixo (patelar) da patela.",
+          "Elevação da perna estendida impossível ou com déficit de extensão; rotura parcial em jovem atleta pode manter alguma função.",
+          "RX perfil: patela baixa (quadricipital) ou alta (patelar; patela alta em 90% e avulsão do polo inferior em 37% em 38 casos); calcificações; apagamento da sombra tendínea ou do coxim de Hoffa.",
+          "US: sensibilidade 100% e especificidade 67% para rotura quadricipital (Perfitt) — operador-dependente.",
+          "RM: exame de escolha na dúvida (100% de sensibilidade e especificidade na mesma série); diferencia parcial × completa, localiza a rotura e mostra lesões intra-articulares associadas.",
+        ],
+        figs: ["INSALL Fig. 70.1"],
+      },
+      {
+        t: "Decisão terapêutica",
+        itens: [
+          "Parcial com extensão ativa preservada: conservador. Quadricipital — imobilização em extensão por pelo menos 6 semanas (gesso ou órtese articulada travada), depois ADM progressiva. Patelar — extensão por 2 semanas, ADM progressiva por 4 semanas, fortalecimento após 6 semanas (INSALL cap. 70).",
+          "Completa ou parcial com déficit funcional: cirurgia, independentemente da idade.",
+          "Operar cedo: atraso de 1 a 2 semanas piorou o resultado em várias séries (Rougraff, Siwek, Wenzl); Negrin associou os melhores resultados ao reparo em até 5 dias. OPTEC: tendão patelar idealmente em até 3 semanas para evitar retração da patela.",
+        ],
+      },
+      {
+        t: "Técnica — tendão quadricipital",
+        itens: [
+          "Incisão mediana; retalhos de espessura total para avaliar toda a extensão da rotura retinacular; drenar hematoma e desbridar até tecido sadio.",
+          "Substância média com tecido bom: sutura término-terminal com fio não absorvível nº 2/5 (Krackow); técnica de Scuderi (retalho triangular do tendão proximal dobrado sobre o reparo).",
+          "Junção osteotendínea (a mais comum): suturas transósseas = padrão. Calha transversa no polo superior o mais posterior possível (perto da cartilagem, para não basculhar a patela); três túneis longitudinais com 1–1,5 cm de distância (fio de Beath ou guia de LCA); Krackow nº 5 nas bordas do tendão; nós com o joelho em extensão total; retináculos com absorvível nº 0; testar 20–30° de flexão sem abrir.",
+          "Âncoras (2–3 no polo superior): menos afastamento sob carga cíclica e maior carga de falha em biomecânica, menos dissecção do polo inferior e sem nós palpáveis no tendão patelar; custo maior.",
+          "Reforço (fio, fita de poliéster) se houver dúvida sobre a resistência.",
+          "Crônica: liberar o quadríceps do fêmur para ganhar excursão; se não aproxima, alongamento em V invertido de Codivilla protegido por cerclagem; casos extremos: isquiotibiais + malha de polipropileno.",
+        ],
+        figs: ["INSALL Fig. 70.3", "INSALL Fig. 70.4", "INSALL Fig. 70.6"],
+      },
+      {
+        t: "Técnica — tendão patelar",
+        itens: [
+          "Incisão mediana ao lado (não sobre) da tuberosidade — pele fina, mais problema de ferida; abrir e preservar o paratendão.",
+          "Avulsão do polo inferior: calha horizontal na metade posterior do polo inferior, perto da cartilagem; Krackow nº 5 (duas a três suturas) nas metades medial e lateral; três túneis longitudinais; nós no polo superior sobre osso.",
+          "Antes de amarrar: testar altura — a 45° de flexão, o polo inferior deve ficar acima do teto da incisura intercondilar; RX intraoperatória para não criar patela baixa.",
+          "Proteção opcional com sutura forte ou fita circunferencial pela patela e cortical anterior da tíbia; testar 90° de flexão.",
+          "Âncoras no polo inferior: alternativa (evita lesão condral dos túneis), mas uma série teve 21% de falha (Bushnell).",
+          "Substância média: suturas entrelaçadas com fixação em túneis patelares e na tuberosidade.",
+          "Tecido ruim: reforço com semitendíneo (e grácil), mantendo a inserção distal e passando em quadro pela patela e tuberosidade.",
+          "Crônica: mobilizar patela e quadríceps (calhas, vasto intermédio, liberação lateral); reconstrução com isquiotibiais e cerclagem, plastia em Z ou aloenxerto de tendão calcâneo com bloco ósseo encaixado na tuberosidade (OPTEC). Planejar altura pela RX do lado sadio; tendão frouxo em extensão total.",
+        ],
+        figs: ["INSALL Fig. 70.7", "INSALL Fig. 70.9", "INSALL Fig. 70.10", "OPTEC Fig. 26.27"],
+      },
+      {
+        t: "Ruptura do aparelho extensor após ATJ",
+        itens: [
+          "Incidência das complicações do extensor após ATJ de 1% a 12%; quadricipital 0,1% a 1,1% (na Mayo, menos de 1% em 23.800 ATJ, parciais duas vezes mais comuns que completas); patelar 0,17% a 1,4% (INSALL cap. 177).",
+          "Fatores: AR, diabetes, doença renal, múltiplas cirurgias, OTA ou realinhamento prévios, patelectomia, joelho rígido; corte do quadríceps mal feito (transeccionar em vez de estender pelo músculo) e eversão forçada na revisão. Em exposição difícil, preferir o corte do quadríceps (quadriceps snip) correto ou a osteotomia da TAT.",
+          "Excluir infecção sempre (VHS, PCR, aspiração).",
+          "Parciais/déficit de extensão leve: conservador (extensão por 4–6 semanas, fortalecimento, órtese).",
+          "Reparo primário completo falha: quadricipital — re-ruptura de 40% e complicações em 55% (Dobbs); patelar — 11 de 13 (85%) falharam (Rand).",
+          "Reconstrução: aloenxerto de todo o aparelho extensor ou de tendão calcâneo, congelado fresco (o liofilizado falhou mais), tensionado firmemente em extensão completa — com tensão frouxa todos falharam (Burnett); retalho do gastrocnêmio medial (com ou sem aloenxerto) quando falta cobertura.",
+          "Malha sintética de polipropileno (preferência dos autores do cap. 177): malha dobrada em 8–10 camadas formando tubo; 3–4 cm cimentados em canal na tíbia proximal entre a tuberosidade e o componente, com parafuso esponjoso transfixante; passada de profundo para superficial; vasto lateral trazido distalmente e suturado à malha; vasto medial avançado por cima (jaquetão); a flexão intraoperatória não deve passar de 30–40°; cobertura completa com tecido do paciente.",
+          "Resultado da malha (Browne-Hanssen, 13 rupturas do tendão patelar): déficit de extensão de 36° para 10° (2,8° excluindo complicações); 4 complicações, todas em joelhos com falha prévia de cirurgia do extensor.",
+        ],
+        figs: ["INSALL Fig. 177.1", "INSALL Fig. 177.2", "INSALL Fig. 177.4", "INSALL Fig. 177.8"],
+      },
+      {
+        t: "Complicações e resultados",
+        itens: [
+          "Joelho nativo, reparo agudo da quadricipital: Negrin — 93 pacientes, 8% de re-ruptura e 8% de complicação de ferida; Boudissa — flexão ativa média de 133°, 97% voltaram ao trabalho.",
+          "Tendão patelar agudo (meta-análise de 354 reparos): reparo primário reforçado (cerclagem, cabo ou suturas) com a menor falha (2%); reparo agudo com aloenxerto + cerclagem com a maior (50%). Crônicos: autoenxerto sem falhas e 6% de complicações.",
+          "Re-ruptura geralmente ligada a retorno vigoroso antes do fim da reabilitação.",
+          "Outras: patela baixa (reparo patelar), rigidez, sintomas patelofemorais, problemas de ferida.",
+        ],
+      },
+    ],
+    divergencias: [
+      {
+        tipo: "diverge",
+        tema: "Pós-operatório: imobilização × movimento precoce",
+        texto:
+          "INSALL (cap. 70): gesso/órtese em extensão por 6 semanas com carga conforme tolerância, depois órtese articulada até 90° e força suficiente. OPTEC (procs. 26 e 27): órtese travada em extensão, fisioterapia a partir da 1ª semana, flexão iniciando cerca de 10° abaixo do limite seguro testado na cirurgia e aumentando 10° por semana, com cerca de 90° em 6 semanas. O INSALL cita autores que também usam ADM precoce (Bhargava, Marder, West).",
+        fontes: ["INSALL", "OPTEC"],
+      },
+      {
+        tipo: "diverge",
+        tema: "Transóssea × âncoras",
+        texto:
+          "Biomecânica favorece âncoras (menos afastamento, maior carga de falha), mas a clínica não confirma superioridade e uma série de âncoras no tendão patelar teve 21% de falha. Transóssea segue como padrão no INSALL; o OPTEC aceita ambas.",
+        fontes: ["INSALL", "OPTEC"],
+      },
+      {
+        tipo: "diverge",
+        tema: "Efeito do atraso",
+        texto:
+          "Konrath não encontrou prejuízo com o atraso do reparo quadricipital; Rougraff, Siwek, Scuderi e Wenzl encontraram piores resultados após poucos dias a 2 semanas. Na prática: operar o mais cedo possível.",
+        fontes: ["INSALL"],
+      },
+      {
+        tipo: "concorda",
+        tema: "Após ATJ, reconstruir em vez de reparar",
+        texto:
+          "INSALL (caps. 70, 176 e 177) e MASTER (cap. 33) concordam: reparo primário isolado falha muito após ATJ; usar aloenxerto do aparelho extensor/calcâneo bem tensionado ou malha sintética. O cap. 177 do INSALL prefere a malha pela simplicidade, custo e confiabilidade.",
+        fontes: ["INSALL", "MASTER"],
+      },
+    ],
+    manejo: [
+      "Perguntar mecanismo, doenças sistêmicas (renal, diabetes, AR), corticoide/anabolizante/fluoroquinolona, tendinopatia prévia, ATJ.",
+      "Palpar defeito; testar elevação da perna estendida e extensão contra gravidade; comparar altura da patela.",
+      "RX perfil (Insall-Salvati); US ou RM se dúvida entre parcial e completa.",
+      "Parcial com extensão preservada → imobilização em extensão e reavaliação seriada.",
+      "Completa → cirurgia o mais cedo possível (idealmente na primeira semana).",
+      "Crônica (retração) → planejar mobilização, Codivilla/enxerto/aloenxerto e RX do lado sadio para a altura patelar.",
+      "Após ATJ → excluir infecção; não fazer reparo primário isolado; planejar aloenxerto ou malha.",
+      "Seguimento: RX pós-operatória (patela baixa?), proteção até força suficiente; re-ruptura geralmente vem de retorno precoce.",
+    ],
+    orientacoes: {
+      conservador: [
+        "Rotura parcial quadricipital: imobilização em extensão por pelo menos 6 semanas, depois órtese articulada liberando flexão gradualmente.",
+        "Rotura parcial patelar: extensão por 2 semanas, ADM progressiva por 4 semanas, fortalecimento após 6 semanas.",
+      ],
+      posop: [
+        "Joelho nativo (INSALL): gesso/órtese em extensão por 6 semanas com carga conforme tolerância e muletas; depois órtese articulada até 90° e força suficiente.",
+        "Alternativa de movimento precoce (OPTEC): fisioterapia na 1ª semana, flexão progressiva de 10° por semana a partir do limite seguro testado na cirurgia; cerca de 90° em 6 semanas; retirar a órtese quando o quadríceps controlar o membro (em geral por volta de 8 semanas).",
+        "Malha após ATJ (INSALL cap. 177): imobilizador por 10–12 semanas; depois órtese com flexão limitada: 0–45° no 1º mês, 0–60° no 2º, 0–75° no 3º, 0–90° no 4º, com carga parcial.",
+      ],
+      fisioterapia: [
+        "Isometria de quadríceps e elevação da perna estendida desde o início (com órtese travada).",
+        "Flexão progressiva dentro dos limites; fortalecimento após a cicatrização tendínea.",
+        "Retorno ao esporte só com força e ADM recuperadas.",
+      ],
+      pode: [
+        "Andar com a órtese travada em extensão e muletas.",
+        "Contrair o quadríceps.",
+      ],
+      naoPode: [
+        "Dobrar o joelho além do liberado ou andar sem a órtese nas primeiras semanas.",
+        "Agachar, saltar ou subir escadas sem apoio antes da liberação.",
+        "Receber injeção de corticoide no tendão.",
+      ],
+    },
+    fontes: [
+      { f: "INSALL", ref: "cap. 70 (Rompimento dos Tendões Quadríceps e Patelar), pp. PDF 1682–1717" },
+      { f: "INSALL", ref: "cap. 177 (Ruptura do Mecanismo Extensor após ATJ)" },
+      { f: "INSALL", ref: "cap. 176 (Fraturas Patelares na ATJ — reconstrução do extensor crônico)" },
+      { f: "OPTEC", ref: "proc. 26 (Acute and Chronic Patellar Tendon Ruptures) e proc. 27 (Quadriceps Tendon Repair)" },
+      { f: "MASTER", ref: "cap. 33 (reforço com aloenxerto/malha)" },
+    ],
+  },
+
+  // ───────────────────────────── 8. PEDIÁTRICO ─────────────────────────────
+  {
+    id: "j-fx-espinha-fisarias",
+    regiao: "joelho",
+    aba: "trauma",
+    grupo: "Pediátrico",
+    titulo: "Fraturas da espinha tibial e fraturas fisárias do joelho",
+    resumo:
+      "Na criança, a avulsão da espinha tibial é o equivalente da lesão do LCA: Meyers-McKeever define a conduta, e o menisco aprisionado é o principal obstáculo à redução. As fraturas fisárias do fêmur distal e da tíbia proximal são de alta energia, ameaçam a artéria poplítea e causam distúrbio de crescimento com frequência, mesmo sem desvio — exigem redução delicada e seguimento até a maturidade.",
+    tags: ["espinha tibial", "eminência", "Meyers-McKeever", "Salter-Harris", "fise", "tuberosidade tibial", "sleeve fracture", "criança"],
+    secoes: [
+      {
+        t: "Espinha tibial — conceitos",
+        itens: [
+          "Avulsão condroepifisária da inserção do LCA na espinha anteromedial; 8 a 14 anos; cerca de 2% das lesões do joelho ou 3 por 100 mil crianças por ano (INSALL cap. 117).",
+          "Mecanismo: rotação externa + valgo (também hiperextensão, hiperflexão); clássico em queda de bicicleta e, cada vez mais, no esporte.",
+          "Incisura mais larga favorece avulsão; incisura estreita favorece rotura intrassubstancial do LCA (Kocher).",
+          "O LCA estira antes de o osso falhar: frouxidão residual é comum mesmo com redução anatômica.",
+          "Variante puramente cartilaginosa abaixo de 9 anos — a RX subestima o fragmento.",
+        ],
+      },
+      {
+        t: "Espinha tibial — classificação de Meyers-McKeever (modificada por Zaricznyj)",
+        tabela: {
+          cab: ["Tipo", "Desvio", "Conduta usual"],
+          linhas: [
+            ["1", "Mínimo", "Imobilização"],
+            ["2", "Terço/metade anterior elevado, dobradiça posterior íntegra", "Tentar redução fechada (aspirar, extensão); se não reduz → cirurgia"],
+            ["3", "Separação completa, geralmente rodado", "Cirurgia (redução fechada quase sempre falha)"],
+            ["4", "Cominutivo", "Cirurgia (sutura preferível)"],
+          ],
+        },
+        itens: [
+          "Boa concordância entre tipo 1 e 2/3; difícil separar 2 de 3.",
+          "Edmonds: tratamento cirúrgico recomendado para desvio acima de 5 mm (INSALL cap. 118).",
+        ],
+        figs: ["INSALL Fig. 117.3"],
+      },
+      {
+        t: "Espinha tibial — avaliação e lesões associadas",
+        itens: [
+          "Hemartrose volumosa, joelho fletido por espasmo, bloqueio da extensão se fragmento elevado; Lachman positivo; examinar colaterais e o joelho contralateral (frouxidão fisiológica).",
+          "RX AP, perfil e túnel (incisura); TC para medir desvio quando incerto. É uma fratura funcional do LCA: o essencial é a inserção do LCA reduzida.",
+          "RM: casos de fragmento pouco ossificado e para menisco/colaterais/fise; arteriografia se pulsos anormais ou suspeita de luxação.",
+          "Aprisionamento (corno anterior do menisco medial, ligamento intermeniscal, raramente menisco lateral): 26% no tipo 2 e 65% no tipo 3 (Kocher, 80 casos); Mitchell — tipo 2: 29% aprisionamento, 33% lesão meniscal; tipo 3: 48% aprisionamento.",
+          "Redução fechada funcionou em cerca de metade dos tipo 2 (26/49) e em nenhum dos 57 tipo 3 (Kocher).",
+          "Associação com outras lesões (menisco, cápsula, colaterais, osteocondrais) em quase 40% (INSALL cap. 118).",
+        ],
+        figs: ["INSALL Fig. 117.1", "INSALL Fig. 117.5"],
+      },
+      {
+        t: "Espinha tibial — técnica",
+        itens: [
+          "Fechado (tipo 1 e 2 redutível): aspirar e infiltrar anestésico; gesso/órtese longa em 0–20° (extensão total ajuda quando o fragmento se estende aos platôs); RX em 1–2 semanas; imobilização por cerca de 6 semanas.",
+          "Artroscopia (ou artrotomia parapatelar medial): esvaziar hematoma, bomba a cerca de 35 mmHg, garrote; ressecar parte do coxim; retirar o menisco aprisionado com probe e sutura de reparo de fora para dentro; desbridar o leito.",
+          "Leve sobre-redução (1–2 mm, rebaixando o fragmento) para compensar o estiramento do LCA.",
+          "Parafuso: fragmento maior que 1 cm²; parafusos canulados de 3,5 mm parcialmente rosqueados com arruela, por portais superomedial/superolateral, sob fluoroscopia — sem cruzar a fise proximal da tíbia (risco de parada de crescimento e recurvato). Conferir que a cabeça não impacta em extensão.",
+          "Sutura (preferida em fragmentos pequenos/cominutivos; sem remoção de material): guia de LCA a 55–60°, dois túneis com ponte óssea de pelo menos 1 cm na tíbia medial, suturas passadas pela base do LCA (não precisa atravessar o fragmento), amarradas com o joelho a 30°. Fios lisos podem atravessar a fise sem relato de parada de crescimento.",
+          "FiberWire teve maior carga de falha; PDS II foi inferior (cadáver).",
+        ],
+        figs: ["INSALL Fig. 117.8", "INSALL Fig. 117.10"],
+      },
+      {
+        t: "Espinha tibial — prognóstico e complicações",
+        itens: [
+          "Bom prognóstico com redução satisfatória; frouxidão residual frequente sem déficit funcional (Lachman positivo em 51% e 64% em séries clássicas; KT-1000 com 3,5 mm no tipo 2 e 4,5 mm no tipo 3).",
+          "Sem evidência de superioridade entre artroscopia × aberta ou parafuso × sutura.",
+          "Artrofibrose e perda de extensão: Wiley — perda objetiva de extensão em 100%; ADM precoce (dentro de 4 semanas) acelera retorno e reduz artrofibrose (Patel).",
+          "Consolidação viciosa (impacto em extensão → ressecção/reinserção ou reconstrução do LCA), pseudartrose (mais nas tratadas com imobilização), distúrbio de crescimento por síntese transfisária.",
+        ],
+      },
+      {
+        t: "Fise distal do fêmur",
+        itens: [
+          "Criança mais velha, alta energia; Salter-Harris II a mais comum; quatro vezes mais em meninos; valgo abre a fise medial com cunha metafisária lateral (Thurston-Holland). Hiperextensão → risco neurovascular.",
+          "Lesão da artéria poplítea em cerca de 3%; angiografia como padrão diante de suspeita.",
+          "Distúrbio de crescimento em 52% (revisão sistemática); maior no SH IV, menor no SH I; 31% mesmo sem desvio. Pelo menos 20% evoluem com deformidade angular/parada exigindo correção; geralmente evidente entre 6 meses e 1 ano.",
+          "Evitar RX sob estresse (agride a fise); usar RM se RX inconclusiva.",
+          "SH I/II: redução fechada delicada — 90% tração e 10% manipulação, poucas tentativas; flexão relaxa o gastrocnêmio (difícil julgar o coronal fletido). Periósteo interposto → mini-incisão. Fixar: sem fixação, 43% desviaram no gesso contra nenhum com fixação (Thompson). Parafusos na cunha metafisária (paralelos à fise) ou fios lisos cruzando a fise.",
+          "SH III/IV: redução aberta anatômica com visão articular; parafusos epifisários/metafisários sem cruzar a fise; titânio facilita RM futura.",
+          "Pós-operatório: gesso/órtese em 0–30° (incluir pelve em coxas curtas e grossas), sem carga por 3 semanas, fios retirados em 4 semanas (risco de joelho séptico), imobilização até 6 semanas.",
+        ],
+        figs: ["INSALL Fig. 118.2", "INSALL Fig. 118.3"],
+      },
+      {
+        t: "Fise proximal da tíbia e tuberosidade",
+        itens: [
+          "Tíbia proximal: rara (protegida por LCM, LCL e isquiotibiais), pico entre 10 e 12 anos, hiperextensão; SH I/II nos mais jovens, III/IV por volta de 14 anos.",
+          "Desvio posterior da metáfise ameaça a artéria poplítea (2 de 39 com insuficiência vascular, Shelton-Canale); considerar internar mesmo as pouco desviadas (compartimento).",
+          "Redução anatômica (fise e articulação); parafusos se houver cunha metafisária; fios lisos se precisar cruzar a fise, retirados cedo. RX panorâmica dos membros aos 6 meses e 1 ano.",
+          "Fratura de Cozen (metáfise proximal): valgo progressivo por até 2 anos mesmo com bom alinhamento inicial; tratar com gesso longo moldado em varo e observar — osteotomia raramente indicada.",
+          "Tuberosidade: 11–12 anos (fise fechando), meninos, salto com contração excêntrica. Watson-Jones modificada por Ogden (I pequena porção, II toda a tuberosidade, III extensão intra-articular; A sem cominuição, B cominutiva) + tipo IV de Ryu (avulsão que se estende à cortical posterior da tíbia).",
+          "Testar extensão ativa; TC/RM se suspeita de extensão articular (RX subestima). Desvio ou extensão articular → redução e parafusos (fise já fechando); tipo IV tratar como tuberosidade, não com fios lisos isolados (risco de pseudartrose da tuberosidade).",
+          "Complicação: síndrome compartimental (artéria recorrente tibial anterior); recurvato raro, só em menores de 11–12 anos.",
+        ],
+        figs: ["INSALL Fig. 118.6", "INSALL Fig. 118.11", "INSALL Fig. 118.12"],
+      },
+      {
+        t: "Fratura em manga (sleeve) da patela",
+        itens: [
+          "A fratura de patela mais comum na criança: avulsão de grande manga cartilaginosa do polo inferior (raramente superior) com pequena lasca óssea — fácil de não ver na RX.",
+          "Suspeitar após contração excêntrica com perda da extensão ativa e defeito palpável; RM ou US confirmam.",
+          "Sem desvio: gesso em extensão. Desviada: redução aberta e banda de tensão; sem tratamento oportuno → patela alongada e falha do aparelho extensor.",
+        ],
+        figs: ["INSALL Fig. 118.14", "INSALL Fig. 118.15"],
+      },
+      {
+        t: "Diagnóstico diferencial: edema perifisário focal (FOPE)",
+        itens: [
+          "Adolescente com dor vaga de esforço; RM com edema em estrela centrado na fise em fechamento (fêmur, tíbia ou fíbula). Não é fratura; tratar com AINE, fisioterapia e/ou órtese.",
+        ],
+      },
+    ],
+    divergencias: [
+      {
+        tipo: "diverge",
+        tema: "Posição de imobilização e redução da espinha tibial",
+        texto:
+          "Cap. 117 do INSALL: redução em extensão total ou 20–30° e gesso em 0–20°; cap. 118: fraturas sem desvio em gesso com o membro em extensão e redução do tipo 2 em extensão ou a 30°. Meyers e McKeever usavam 20° de flexão. Ambos os capítulos concordam em leve sobre-redução na cirurgia.",
+        fontes: ["INSALL"],
+      },
+      {
+        tipo: "concorda",
+        tema: "Parafuso × sutura, artroscopia × aberta",
+        texto:
+          "Os caps. 117 e 118 do INSALL concordam: não há evidência de superioridade clínica entre os métodos; sutura é preferível em fragmentos pequenos/cominutivos e evita material e risco fisário; parafuso nunca deve cruzar a fise.",
+        fontes: ["INSALL"],
+      },
+      {
+        tipo: "diverge",
+        tema: "Cirurgia × artrofibrose",
+        texto:
+          "Edmonds (INSALL cap. 118): cirurgia dá melhor redução, mas mais artrofibrose; tratamento fechado tem menos artrofibrose, porém mais frouxidão/aprisionamento com nova cirurgia. Vander Have descreveu artrofibrose pós-operatória que exigiu nova cirurgia na maioria. Movimento precoce (até 4 semanas) mitiga o problema.",
+        fontes: ["INSALL"],
+      },
+    ],
+    manejo: [
+      "Criança com hemartrose pós-trauma: RX AP, perfil e túnel; examinar pulsos e extensão ativa.",
+      "Espinha tibial tipo 1 → gesso/órtese em 0–20°, RX em 1–2 semanas.",
+      "Tipo 2 → aspirar, infiltrar e tentar reduzir em extensão; não reduziu ou redesviou → cirurgia.",
+      "Tipo 3/4 → artroscopia (menisco aprisionado é a regra) com sutura ou parafuso epifisário.",
+      "Fise distal do fêmur/proximal da tíbia → exame vascular seriado, considerar internar; nada de RX de estresse (RM se dúvida).",
+      "Redução delicada (tração), fixar sempre que desviada; SH III/IV → redução aberta anatômica.",
+      "Tuberosidade/sleeve com perda de extensão → cirurgia; TC/RM se suspeita articular.",
+      "Seguir até 1 ano (ou maturidade) com RX panorâmica para barra fisária, discrepância e deformidade angular; avisar a família desde o início.",
+    ],
+    orientacoes: {
+      conservador: [
+        "Espinha tibial: imobilização por cerca de 6 semanas até consolidar; depois órtese articulada/de LCA e fisioterapia; retorno ao esporte em torno de 3 meses, órtese esportiva por 6–12 meses (INSALL cap. 117).",
+        "Fratura de Cozen: gesso longo moldado em varo e observação do valgo por até 2 anos.",
+        "Elevar a perna e controlar o edema; RX em 1–2 semanas para detectar desvio.",
+      ],
+      posop: [
+        "Espinha tibial operada: órtese articulada, carga parcial por 6 semanas; ADM 0–30° nas 2 primeiras semanas, 0–90° nas 2 seguintes, depois livre; órtese em extensão à noite; RX com 2 e 6 semanas; esporte em 12–16 semanas (INSALL cap. 117). Criança pequena que não colabora: gesso em 20–30° por 4 semanas.",
+        "Fise distal do fêmur: gesso/órtese em 0–30°, sem carga por 3 semanas, fios retirados em 4 semanas, imobilização até 6 semanas (INSALL cap. 118).",
+        "Tuberosidade/sleeve: proteção em extensão até consolidação, depois ADM progressiva.",
+      ],
+      fisioterapia: [
+        "ADM precoce (dentro de 4 semanas) para prevenir artrofibrose e perda de extensão.",
+        "Quadríceps, propriocepção e treino específico do esporte na fase final.",
+      ],
+      pode: [
+        "Movimentar dentro dos limites da órtese.",
+        "Atividades escolares sem carga no membro conforme liberado.",
+      ],
+      naoPode: [
+        "Esportes, saltos e pivô antes da liberação.",
+        "Retirar gesso/órtese por conta própria (crianças menores precisam de supervisão).",
+        "Faltar às consultas de seguimento do crescimento.",
+      ],
+    },
+    fontes: [
+      { f: "INSALL", ref: "cap. 117 (Fraturas da Espinha Tibial), pp. PDF 2000–2016" },
+      { f: "INSALL", ref: "cap. 118 (Fraturas Fisárias no Joelho), pp. PDF 2017–2044" },
+      { f: "MRIK", ref: "Non-neoplastic bone marrow disorders — avulsões ocultas da eminência e da tuberosidade" },
+    ],
+  },
+
+  // ───────────────────────────── 9. PARTES MOLES ─────────────────────────────
+  {
+    id: "j-partes-moles",
+    regiao: "joelho",
+    aba: "trauma",
+    grupo: "Partes moles",
+    titulo: "Partes moles e ferida problemática no joelho",
+    resumo:
+      "O joelho tem envelope fino, sem músculo sobre a face anterior: a ferida é a porta da infecção profunda. Planeje a incisão respeitando cicatrizes (a mais lateral quando há várias paralelas), trate a drenagem persistente e o hematoma cedo (desbridamento com troca do polietileno) e use a escada reconstrutiva — enxerto, retalho fasciocutâneo, gastrocnêmio medial e retalho livre — sem atrasar a cobertura de prótese exposta.",
+    tags: ["ferida", "partes moles", "incisão", "necrose de pele", "gastrocnêmio medial", "pressão negativa", "expansor", "retalho livre", "ATJ"],
+    secoes: [
+      {
+        t: "Conceitos-chave",
+        itens: [
+          "Complicações de ferida (cicatrização precária, necrose, infecção superficial) em até 20% das ATJ (INSALL cap. 107).",
+          "Fatores sistêmicos: tabagismo, diabetes, obesidade, desnutrição, anemia, corticoide, imunossupressão, radioterapia, doença vascular periférica e venosa, quimioterapia, idade.",
+          "Fatores locais: cicatriz que não pode ser incorporada, ponte de pele estreita, radiação/queimadura, pele aderida, correção de deformidade grave (falta de pele distal na tíbia ao corrigir varo/rotação), trauma prévio.",
+          "Oxigênio tecidual adequado é indispensável para síntese de colágeno; edema e hematoma reduzem a perfusão.",
+          "Caso complexo: otimização clínica e avaliação prévia pela cirurgia plástica.",
+        ],
+      },
+      {
+        t: "Cicatrização — fases e fatores modificáveis",
+        itens: [
+          "Inflamatória → proliferativa → remodelação: a proliferação só começa quando a inflamação termina — trauma cirúrgico prolonga a inflamação.",
+          "Tabagismo, diabetes descompensado, anemia, hipotermia e hipotensão reduzem a oferta de oxigênio à pele.",
+          "Preparo: clorexidina com álcool superior ao iodopovidona na infecção de sítio cirúrgico; tricotomia com aparador imediatamente antes (lâmina corta e contamina); cefazolina dentro de 1 hora antes da incisão (vancomicina isolada é inferior — associar outro agente).",
+          "Uma única sutura de seda reduz em dez vezes o inóculo necessário para infecção; fios trançados abrigam bactérias; suturas com antibiótico reduzem infecção (INSALL cap. 106).",
+        ],
+      },
+      {
+        t: "Planejamento da incisão em joelho com cicatrizes",
+        itens: [
+          "Incisão mediana é a ideal; descolar pouco e sempre abaixo da fáscia subcutânea (o plexo subdérmico vem do anel peripatelar; a pele lateral tem menor tensão de oxigênio).",
+          "Incisões longitudinais prévias podem ser reutilizadas; paramedianas podem ser incorporadas com pequena modificação.",
+          "Várias longitudinais paralelas: usar a mais lateral, porque o suprimento predominante vem de medial (INSALL cap. 169; MASTER cap. 36). Incisões paralelas próximas isquemiam a ponte entre elas.",
+          "Transversas (patela, osteotomia): cruzar a 90°. Oblíquas curtas (artroscopia, meniscectomia antiga): podem ser ignoradas. Oblíquas longas ou que cruzam a linha média: cuidado com o vértice estreito; ângulo menor que 60° entre as incisões → considerar alternativas.",
+          "Incisão mais longa que cicatriza é melhor que curta com tração excessiva; afastadores, pinças e cautério nas bordas lesam a pele.",
+          "Garrote reduz a tensão de oxigênio nas bordas; pressão recomendada de 125 mmHg acima da pressão arterial média (Clarke; INSALL cap. 169).",
+          "No trauma (platô, fêmur distal): fasciotomias, extensões de feridas e pinos de fixador devem respeitar as vias definitivas e uma futura ATJ.",
+        ],
+        figs: ["INSALL Fig. 107.1", "INSALL Fig. 106.5"],
+      },
+      {
+        t: "Alternativas pré-operatórias para pele de alto risco",
+        itens: [
+          "Incisão simulada (falsa): fazer a incisão e o descolamento sem artrotomia, fechar e observar; induz efeito de retardo (vascularização aumentada). Cicatrizou bem → ATJ com segurança. Desvantagem: dois procedimentos e, se não cicatrizar, uma ferida para tratar antes da artroplastia.",
+          "Expansão tecidual: pele fina, aderida ou múltiplas incisões; expansor subcutâneo com porta proximal, injeções semanais/quinzenais (agulha 23G ou menor), retirado no dia da ATJ com dreno próprio da loja. Expansores retangulares, em crescente e redondos ganham cerca de 38%, 32% e 25% de área (INSALL cap. 107). Técnica preferida dos autores do cap. 169.",
+          "Retalho profilático: pele enxertada, irradiada ou cicatriz muito aderida — excisar e cobrir com gastrocnêmio (medial ou lateral, muscular ou miocutâneo); lesões perto do polo superior podem exigir retalho livre.",
+          "Matriz dérmica acelular pode reforçar pele fina, desde que em contato com tecido bem vascularizado.",
+        ],
+        figs: ["INSALL Fig. 107.2"],
+      },
+      {
+        t: "Fechamento e curativo",
+        itens: [
+          "Everter as bordas (pontos em U verticais, intradérmica na junção dermoepidérmica ou grampos bem colocados); suturas não apertadas — o edema de 24–48 h as aperta.",
+          "Cautério na menor potência eficaz, preferir bipolar; normotermia (aquecimento por baixo do paciente; ar forçado sem filtro pode contaminar).",
+          "Ferida não deve secar nem macerar: pomada à base de petrolato ou película de poliuretano até epitelizar (1–2 semanas); se vazar sob a película, trocar para lavagem diária e pomada.",
+          "Evitar fita circunferencial e meias até a coxa que dobram no joelho; inspecionar imobilizadores.",
+        ],
+      },
+      {
+        t: "Ferida pós-operatória: drenagem, hematoma e necrose",
+        itens: [
+          "Sinais precoces na primeira troca: equimose, flictenas, drenagem abundante ou persistente.",
+          "Drenagem serossanguinolenta sem eritema/pus: curativo compressivo ou terapia por pressão negativa, imobilizar, suspender movimento passivo contínuo e ADM; a ferida tem prioridade sobre o movimento. Considerar suspender temporariamente anticoagulante e usar profilaxia mecânica.",
+          "Antibiótico empírico com drenagem é controverso (pode mascarar infecção profunda).",
+          "Drenagem além de 1 semana (alguns autores: se não parar após 5 dias de tratamento) ou hematoma grande/em expansão → desbridamento no centro cirúrgico: culturas profundas; se a artrotomia estiver aberta ou o hematoma for profundo, expor e lavar a prótese e trocar o polietileno; fechar sem tensão (às vezes retalho de gastrocnêmio).",
+          "Retorno precoce à cirurgia por ferida: 0,33% de 17.784 ATJ; nesses joelhos, em 2 anos, cirurgia maior em 5,3% e infecção profunda em 6,0%, contra 0,6% e 0,8% nos demais (Galat). Evacuação de hematoma: 0,24%, com 12,3% de cirurgia maior e 13,6% de infecção profunda em 2 anos.",
+          "Não espremer a ferida para drenar hematoma (contaminação retrógrada).",
+          "Perda epidérmica superficial menor que 2–3 cm²: cicatrização secundária com curativos.",
+          "Necrose de pele: tratar cedo e agressivamente. Pequenas (menos de 4 cm) sobre a patela ou acima: segunda intenção, enxerto de pele parcial ou retalho fasciocutâneo local. Sobre o tendão patelar/tuberosidade: retalho muscular, em geral gastrocnêmio medial (INSALL cap. 169). Imobilizar até delimitar a escara; desbridamento agressivo demais pode abrir para a articulação.",
+          "Necrose de espessura total: desbridar e cobrir prontamente — a maioria cobre com gastrocnêmio medial + enxerto de pele parcial; retalho livre raramente (MASTER cap. 37).",
+        ],
+        figs: ["INSALL Fig. 169.2", "MASTER Fig. 37-1"],
+      },
+      {
+        t: "Escada reconstrutiva",
+        tabela: {
+          cab: ["Opção", "Quando", "Pontos técnicos"],
+          linhas: [
+            ["Segunda intenção / curativos", "Perda superficial pequena, sem exposição", "Pomadas, desbridamento enzimático; pressão negativa"],
+            ["Enxerto de pele parcial", "Cápsula íntegra, leito vascularizado, sem risco de expor prótese", "Embebição nas primeiras 48 h; circulação suficiente em 5–6 dias; curativo de reforço ou pressão negativa contra cisalhamento; retirar em 5–7 dias"],
+            ["Retalho fasciocutâneo local", "Cobertura fina sobre tendão, articulação ou prótese", "Panturrilha posterior (instável em cerca de 1/3), safeno (perfurantes adequadas em cerca de 45%), genicular lateral (coxa distal, polo superolateral da patela)"],
+            ["Gastrocnêmio medial", "Terço proximal da tíbia, joelho medial, tuberosidade, patela; prótese exposta", "Pedículo sural medial; ganha cerca de 2 cm soltando a origem ou escarificando a fáscia profunda; muscular + enxerto evita volume"],
+            ["Gastrocnêmio lateral", "Defeitos laterais", "Arco limitado pela cabeça da fíbula; proteger o nervo fibular"],
+            ["Retalho livre", "Defeito amplo, falha local, região suprapatelar", "Latíssimo do dorso é o mais usado (bom para leito infectado/irradiado); ALT, grácil, reto abdominal, antebraço radial; angio-TC se pulsos/ITB anormais ou trauma prévio"],
+          ],
+        },
+        itens: [
+          "Retalhos livres no joelho: cerca de 20% precisam de reexploração por trombose (o pedículo cruza a articulação), mas a sobrevida passa de 97% (INSALL cap. 107).",
+          "Vasos receptores: femoral superficial no canal dos adutores, ramo descendente da circunflexa femoral lateral, poplítea, geniculares, surais, tibiais.",
+        ],
+        figs: ["INSALL Fig. 107.3", "INSALL Fig. 107.5", "INSALL Fig. 107.6"],
+      },
+    ],
+    divergencias: [
+      {
+        tipo: "diverge",
+        tema: "Incisão simulada: tempo e utilidade",
+        texto:
+          "INSALL cap. 107: incisão simulada 7–10 dias antes da ATJ (uma semana basta para o efeito de retardo). INSALL cap. 169: ATJ 1 a 3 semanas após a incisão simulada cicatrizar e técnica de aplicação limitada hoje, citada por razões históricas — os autores preferem a expansão tecidual.",
+        fontes: ["INSALL"],
+      },
+      {
+        tipo: "diverge",
+        tema: "Intervalo entre retalho profilático e ATJ",
+        texto:
+          "INSALL cap. 107: o retalho deve preceder a ATJ em algumas semanas a meses, e cobertura simultânea pode ser feita por equipes experientes. INSALL cap. 169: mínimo de 12 semanas entre a cobertura e a artroplastia.",
+        fontes: ["INSALL"],
+      },
+      {
+        tipo: "diverge",
+        tema: "Antecedência da expansão tecidual",
+        texto:
+          "Cap. 107: expansor colocado no mínimo 8 semanas antes da ATJ. Cap. 169: reservar 8 a 10 semanas para o processo.",
+        fontes: ["INSALL"],
+      },
+      {
+        tipo: "concorda",
+        tema: "Incisão mais lateral e gastrocnêmio medial",
+        texto:
+          "INSALL (caps. 169, 107) e MASTER (caps. 36 e 37) concordam: com várias incisões paralelas, usar a mais lateral; a maioria dos defeitos anteriores após ATJ é coberta com retalho de gastrocnêmio medial (com enxerto de pele), ficando o retalho livre para exceções.",
+        fontes: ["INSALL", "MASTER"],
+      },
+      {
+        tipo: "concorda",
+        tema: "Drenagem persistente",
+        texto:
+          "INSALL cap. 169 e MASTER cap. 37 concordam: drenagem prolongada aumenta o risco de infecção periprotética; quando persiste, suspeitar de infecção e indicar desbridamento precoce em vez de antibiótico às cegas.",
+        fontes: ["INSALL", "MASTER"],
+      },
+    ],
+    manejo: [
+      "Antes de operar: mapear e fotografar cicatrizes, saber a data e o tipo das cirurgias prévias, checar pulsos, tabagismo, glicemia, albumina e hemoglobina.",
+      "Escolher a incisão: aproveitar a longitudinal (a mais lateral se várias); cruzar transversas a 90°; ângulo menor que 60° ou pele aderida/irradiada → plástica antes (expansor, retalho).",
+      "No ato: descolamento mínimo e profundo à fáscia, cautério baixo, fechamento evertido sem tensão, curativo úmido/película.",
+      "Pós-operatório: inspecionar na primeira troca; drenagem → compressão ou pressão negativa, imobilizar, pausar ADM.",
+      "Drenagem que não para em cerca de 5–7 dias ou hematoma tenso → centro cirúrgico (culturas, lavagem, troca do polietileno se a artrotomia estiver aberta).",
+      "Necrose pequena acima da patela → curativos/enxerto/fasciocutâneo; sobre tendão patelar/tuberosidade ou prótese exposta → gastrocnêmio medial sem demora.",
+      "Defeito grande ou falha local → retalho livre com cirurgia plástica.",
+      "Acompanhar com infectologista quando houver suspeita ou cultura positiva.",
+    ],
+    orientacoes: {
+      conservador: [
+        "Ferida em risco: imobilizador em extensão, elevação, curativo compressivo ou pressão negativa, sem ADM até estabilizar.",
+        "Lavagem suave com água e sabão, secar com toques, pomada fina e curativo até epitelizar.",
+      ],
+      posop: [
+        "Após enxerto de pele: curativo de reforço/pressão negativa por 5–7 dias, depois deixar o membro pendente gradualmente; hidratar o enxerto a longo prazo.",
+        "Após retalho muscular: proteger o joelho e retomar a ADM conforme liberação da cirurgia plástica.",
+        "Profilaxia de TVP mecânica enquanto a ferida não se estabiliza, se o anticoagulante for suspenso.",
+      ],
+      fisioterapia: [
+        "Isometria de quadríceps e mobilização do tornozelo enquanto o joelho está imobilizado.",
+        "Retomar flexão progressivamente quando a ferida estiver seca e estável.",
+      ],
+      pode: [
+        "Manter a perna elevada e o curativo limpo e seco.",
+        "Andar com o joelho imobilizado, se liberado.",
+      ],
+      naoPode: [
+        "Fumar (atrasa a cicatrização).",
+        "Molhar ou deixar a ferida aberta ao ar; aplicar gelo diretamente sobre pele em risco.",
+        "Espremer a ferida ou ignorar secreção, vermelhidão ou febre.",
+      ],
+    },
+    fontes: [
+      { f: "INSALL", ref: "cap. 106 (Cicatrização dos Tecidos Moles), pp. PDF 1754–1780" },
+      { f: "INSALL", ref: "cap. 107 (A Ferida Problemática), pp. PDF 1781–1798" },
+      { f: "INSALL", ref: "cap. 169 (Complicações da ATJ — planejamento da incisão, ferida, hematoma, necrose de pele), pp. PDF 2992–2996" },
+      { f: "MASTER", ref: "cap. 36 (incisão mais lateral) e cap. 37 (Wound Complications — gastrocnêmio medial)" },
+    ],
+  },
 ];
