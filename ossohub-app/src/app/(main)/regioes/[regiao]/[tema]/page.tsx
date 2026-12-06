@@ -7,6 +7,7 @@ import {
 import { TEMAS_REGIAO, acharTemaRegiao, regiaoInfo, temasDe, citarFonteReg, ABAS_REGIAO, FONTES_REG_CURTO } from "@/data/regioes";
 import type { SecaoTema } from "@/data/regioes";
 import { cn } from "@/lib/utils";
+import { FigurasProvider, FigurasTopo, FiguraSecao } from "./FigurasTema";
 
 export function generateStaticParams() {
   return TEMAS_REGIAO.map((t) => ({ regiao: t.regiao, tema: t.id }));
@@ -123,13 +124,17 @@ export default async function TemaRegiaoPage({ params }: { params: Promise<{ reg
       </nav>
 
       <div className="space-y-4">
-        <div id="corpo" className="scroll-mt-32 space-y-4">
-          {t.secoes.map((s, i) => (
-            <Bloco key={i} titulo={s.t} icone={BookOpen}>
-              <CorpoSecao s={s} />
-            </Bloco>
-          ))}
-        </div>
+        <FigurasProvider regiao={t.regiao} temaId={t.id} secoes={t.secoes.map((s) => s.t)}>
+          <div id="corpo" className="scroll-mt-32 space-y-4">
+            <FigurasTopo />
+            {t.secoes.map((s, i) => (
+              <Bloco key={i} titulo={s.t} icone={BookOpen}>
+                <CorpoSecao s={s} />
+                <FiguraSecao i={i} />
+              </Bloco>
+            ))}
+          </div>
+        </FigurasProvider>
 
         {t.divergencias?.length ? (
           <Bloco id="divergencias" titulo="Divergências e concordâncias entre autores" icone={Scale} className="border-amber-400/25 bg-amber-400/[0.04]">
