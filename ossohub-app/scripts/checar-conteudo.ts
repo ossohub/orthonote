@@ -178,7 +178,7 @@ try {
 try {
   const arquivos = execSync("git ls-files --others --cached --exclude-standard", { encoding: "utf8" }).split("\n");
   for (const a of arquivos) {
-    if (/(^|\/)(ESP|PS|PED|JOE)-\d{2}(-\d{2,3})?\.txt$/.test(a) || /\.pdf$/i.test(a)) erros.push(`repo: arquivo de livro não pode ir para o GitHub (público): ${a}`);
+    if (/(^|\/)(ESP|PS|PED|JOE|OMB)-\d{2}(-\d{2,3})?\.txt$/.test(a) || /\.pdf$/i.test(a)) erros.push(`repo: arquivo de livro não pode ir para o GitHub (público): ${a}`);
   }
 } catch { avisos.push("repo: não consegui listar arquivos com git"); }
 

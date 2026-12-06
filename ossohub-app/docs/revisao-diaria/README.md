@@ -12,7 +12,8 @@ do site para:
 
 Abrange a **Medicina Esportiva** (`src/data/esporte`), o **Pronto-Socorro**
 adulto e pediátrico (`src/data/ps`) e as **Regiões — subespecialista**
-(`src/data/regioes`; por enquanto o **Joelho**, `alvo: "joelho"`).
+(`src/data/regioes`: **Joelho**, `alvo: "joelho"`, e **Ombro e cotovelo**,
+`alvo: "ombro-cotovelo"`).
 
 ## Arquivos
 
@@ -22,6 +23,7 @@ adulto e pediátrico (`src/data/ps`) e as **Regiões — subespecialista**
 | `src/data/esporte/revisao-diaria.ts` | `NOTAS_DIARIA` (notas por id de tópico) e `NOVOS_DIARIA` (tópicos novos) |
 | `src/data/ps/revisao-diaria.ts` | `NOTAS_PS` (notas por id de condição) e `NOVOS_PS` (condições novas) |
 | `src/data/regioes/joelho/*.ts` | Temas do Joelho (anatomia, ortopedia-1..4, trauma). Divergências e concordâncias ficam no campo `divergencias` de cada tema |
+| `src/data/regioes/ombro-cotovelo/*.ts` | Temas de Ombro e cotovelo (anatomia, ombro-1..3, cotovelo, trauma-ombro, trauma-cotovelo), mesmo formato do Joelho |
 | `scripts/checar-conteudo.ts` | Checagem de integridade (ids, links, fontes, fila, nada de livro no repo) |
 
 O texto dos livros **não fica no GitHub** (repositório público). Cada unidade
@@ -45,6 +47,7 @@ vai no prompt da tarefa agendada). Cabeçalho de cada arquivo:
      fisioterapia, biomecanica, anatomia, nutricao + revisões).
    - `alvo: "ps"` → `src/data/ps/adulto-1..4.ts` e `src/data/ps/pediatria.ts`.
    - `alvo: "joelho"` → `src/data/regioes/joelho/*.ts` (temas `j-...`).
+   - `alvo: "ombro-cotovelo"` → `src/data/regioes/ombro-cotovelo/*.ts` (temas `oc-...`).
 4. **Comparar e decidir**, ponto a ponto:
    - **Erro claro no site** (dose, via, intervalo, dose máxima, critério,
      anatomia, classificação) → corrigir direto no arquivo-base. Em dose,
@@ -67,12 +70,13 @@ vai no prompt da tarefa agendada). Cabeçalho de cada arquivo:
    - Fonte de cada nota = campo `fonte` da unidade em `fila.json`
      (`SRIP`, `READ`, `PSZ`, `PRV`, `GPP`, `MPP`, `HGWA`, `MDR`, `BRUKNER`, `COOK`;
      Joelho: `INSALL`, `KEITH`, `MRIK`, `OPTEC`, `MASTER`, `BASICS`, `HANDBOOK`,
-     `ESSENT`, `ATLASARTRO`).
+     `ESSENT`, `ATLASARTRO`; Ombro e cotovelo: `ROCKMAT`, `ELBOW18`, `AAOSCOT16`,
+     `SPRSH`, `EXAMSH`).
    - Tópico novo da esporte: id com prefixo da área (`l-`, `r-`, `f-`, `b-`,
      `a-`, `n-`), `ver` apontando para tópicos existentes.
    - Condição nova do PS: id único, `area` `adulto`/`pediatria`, `sistema`
      igual a um já usado na lista.
-   - **Regiões (Joelho)** — público: subespecialista; manter a linguagem densa e
+   - **Regiões (Joelho, Ombro e cotovelo)** — público: subespecialista; manter a linguagem densa e
      a terminologia ortopédica em português do Brasil (nunca tradução literal).
      Em vez de "notas", usar o campo `divergencias` do próprio tema:
      `{ tipo: "diverge" | "concorda", tema, texto, fontes: ["<fonte>"] }`
@@ -99,7 +103,7 @@ vai no prompt da tarefa agendada). Cabeçalho de cada arquivo:
    force-push. Esperar ~4 min e conferir que uma página alterada responde 200
    em `https://ossohub.com` (esporte: `/esporte/<area>?t=<id>`; PS:
    `/pronto-socorro/adulto?c=<id>` ou `/pronto-socorro/pediatria?c=<id>`;
-   Joelho: `/regioes/joelho/<id>` — rota com login, então 200 ou redirecionamento
+   Joelho: `/regioes/joelho/<id>`; Ombro e cotovelo: `/regioes/ombro-cotovelo/<id>` — rota com login, então 200 ou redirecionamento
    307 para o login contam como no ar).
 9. **Avisar o dono** com um resumo curto em português: unidade revisada, o que
    mudou e os links das páginas.
