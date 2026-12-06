@@ -6,7 +6,8 @@
 
 export type FonteReg =
   | "INSALL" | "KEITH" | "MRIK" | "OPTEC" | "MASTER"
-  | "BASICS" | "HANDBOOK" | "ESSENT" | "ATLASARTRO";
+  | "BASICS" | "HANDBOOK" | "ESSENT" | "ATLASARTRO"
+  | "ROCKMAT" | "AAOSCOT16" | "ELBOW18" | "SPRSH" | "EXAMSH";
 
 export const FONTES_REG: Record<FonteReg, string> = {
   INSALL: "Scott (ed.) — Insall & Scott Cirurgia do Joelho (6ª ed., Elsevier, 2019 [orig. 2017])",
@@ -18,15 +19,22 @@ export const FONTES_REG: Record<FonteReg, string> = {
   HANDBOOK: "Scuderi & Tria — Knee Arthroplasty Handbook: Techniques in Total Knee and Revision Arthroplasty (Springer, 2006)",
   ESSENT: "Parvizi & Klatt — Essentials in Total Knee Arthroplasty (SLACK, 2011)",
   ATLASARTRO: "Prejbeanu (ed.) — Atlas of Knee Arthroscopy (Springer, 2015)",
+  ROCKMAT: "Rockwood, Matsen, Wirth, Lippitt, Fehringer & Sperling — Rockwood and Matsen's The Shoulder (5ª ed., Elsevier, 2017)",
+  AAOSCOT16: "Ring (ed.) — AAOS Advanced Reconstruction: Elbow 2 (AAOS, 2016)",
+  ELBOW18: "Porcellini, Rotini, Stignani Kantar & Di Giacomo (eds.) — The Elbow: Principles of Surgical Treatment and Rehabilitation (Springer, 2018)",
+  SPRSH: "Funk, Walton, Watts, Hayton & Ng (eds.) — Sports Injuries of the Shoulder (Springer, 2019)",
+  EXAMSH: "Warth & Millett — Physical Examination of the Shoulder: An Evidence-Based Approach (Springer, 2015)",
 };
 
 export const FONTES_REG_CURTO: Record<FonteReg, string> = {
   INSALL: "Insall & Scott", KEITH: "Berend & Lombardi", MRIK: "Kramer (RM)", OPTEC: "Miller & Browne",
   MASTER: "Pagnano & Hanssen", BASICS: "Vaidya", HANDBOOK: "Scuderi & Tria", ESSENT: "Parvizi & Klatt",
   ATLASARTRO: "Prejbeanu",
+  ROCKMAT: "Rockwood & Matsen", AAOSCOT16: "AAOS Elbow 2 (Ring)", ELBOW18: "Porcellini et al.", SPRSH: "Funk et al.",
+  EXAMSH: "Warth & Millett",
 };
 
-export type RegiaoId = "joelho";
+export type RegiaoId = "joelho" | "ombro-cotovelo";
 export type AbaRegiao = "anatomia" | "ortopedia" | "trauma";
 
 export const ABAS_REGIAO: { id: AbaRegiao; titulo: string; desc: string }[] = [

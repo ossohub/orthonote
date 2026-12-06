@@ -101,6 +101,7 @@ export const NAV_SECTIONS: NavSection[] = [
     hub: "/regioes",
     items: [
       { href: "/regioes/joelho", label: "Joelho", icon: Bone, desc: "Ortopedia, trauma e anatomia do joelho em nível de subespecialista, com manejo de consultório e orientações." },
+      { href: "/regioes/ombro-cotovelo", label: "Ombro e cotovelo", icon: Bone, desc: "Ortopedia, trauma e anatomia do ombro e do cotovelo em nível de subespecialista, com manejo de consultório e orientações." },
     ],
   },
   {
