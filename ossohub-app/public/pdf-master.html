@@ -405,6 +405,47 @@
         #level-buttons .btn-primary { font-size:12px; border-radius:999px !important; }
         #level-buttons .btn-secondary { font-size:12px; border-radius:999px !important; }
 
+        /* nome longo do arquivo não pode alargar a página no celular */
+        .pdf-bar-left { min-width: 0; flex: 1; }
+        .pdf-bar-left > div { min-width: 0; }
+        .pdf-name { overflow-wrap: anywhere; word-break: break-word; }
+        .pdf-bar-right { flex-wrap: wrap; }
+
+        /* ── INÍCIO: OUTRAS FERRAMENTAS ── */
+        .entry-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:12px; margin-top:14px; }
+        .entry-card { background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:16px; cursor:pointer; display:flex; gap:12px; align-items:flex-start; transition:border-color .15s; }
+        .entry-card:hover { border-color:var(--border-hover); }
+        .entry-card > i { font-size:22px; color:var(--accent); margin-top:2px; }
+        .entry-title { font-weight:600; font-size:14px; color:var(--text); }
+        .entry-desc { font-size:12px; color:var(--text-2); margin-top:3px; line-height:1.4; }
+        /* ── PAINÉIS JUNTAR / FOTOS ── */
+        .tool-panel { background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:20px; }
+        .file-list { display:flex; flex-direction:column; gap:8px; margin:14px 0; }
+        .file-row { display:flex; align-items:center; gap:10px; background:var(--surface2); border:1px solid var(--border); border-radius:var(--radius-sm); padding:8px 10px; }
+        .file-row img { width:44px; height:44px; object-fit:cover; border-radius:6px; background:#fff; flex-shrink:0; }
+        .file-row .fname { flex:1; min-width:0; font-size:13px; color:var(--text); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+        .file-row .fmeta { font-size:11px; color:var(--text-3); }
+        .icon-btn { width:34px; height:34px; border-radius:8px; border:1px solid var(--border); background:transparent; color:var(--text-2); cursor:pointer; display:inline-grid; place-items:center; flex-shrink:0; }
+        .icon-btn:hover { color:var(--text); border-color:var(--border-hover); }
+        .icon-btn:disabled { opacity:.35; cursor:default; }
+        /* ── PÁGINAS (organizar) ── */
+        .pages-toolbar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:12px; }
+        .pages-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:12px; }
+        .pg { position:relative; background:var(--surface2); border:2px solid var(--border); border-radius:10px; padding:6px; display:flex; flex-direction:column; gap:6px; user-select:none; -webkit-user-select:none; }
+        .pg.sel { border-color:var(--accent); box-shadow:0 0 0 3px var(--accent-glow); }
+        .pg.del .thumb { opacity:.3; }
+        .pg .thumb { aspect-ratio:3/4; background:#fff; border-radius:6px; display:grid; place-items:center; overflow:hidden; cursor:pointer; }
+        .pg .thumb img { max-width:100%; max-height:100%; transition:transform .2s; }
+        .pg .thumb span { font-size:11px; color:#94a3b8; }
+        .pg .pg-num { font-size:11px; color:var(--text-2); text-align:center; font-family:'JetBrains Mono',monospace; }
+        .pg .pg-actions { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:4px; }
+        .pg .pg-actions .icon-btn { width:100%; height:32px; font-size:13px; }
+        .pg .del-tag { position:absolute; top:10px; left:10px; background:var(--error); color:#fff; font-size:10px; font-weight:700; padding:2px 6px; border-radius:6px; }
+        .opt-row { display:flex; flex-wrap:wrap; gap:12px; align-items:center; margin:12px 0; }
+        .opt-row label { font-size:13px; color:var(--text-2); display:flex; align-items:center; gap:6px; }
+        .opt-row select, .opt-row input[type=number] { background:var(--surface2); border:1px solid var(--border); color:var(--text); border-radius:8px; padding:7px 10px; font-size:13px; }
+        .opt-row input[type=number] { width:84px; }
+
         @media (max-width: 640px) {
             .page { padding: 16px; }
             .header { padding: 0 16px; }
@@ -412,6 +453,9 @@
             .badges .badge:last-child { display: none; }
             .range-grid { grid-template-columns: 1fr 1fr; }
             .tab-content { padding: 16px; }
+            .entry-grid { grid-template-columns: 1fr; }
+            .pages-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+            .compress-grid, .convert-grid { grid-template-columns: 1fr; }
         }
     </style>
 </head>
@@ -448,11 +492,67 @@
                 <div class="drop-title">Arraste o PDF aqui</div>
                 <div class="drop-sub">ou clique para selecionar o arquivo</div>
                 <button class="btn-upload"><i class="fa-solid fa-folder-open"></i> Selecionar PDF</button>
-                <input type="file" id="file-input" accept=".pdf" class="hidden" style="display:none" onchange="handleFileSelect(event)">
-                <div class="drop-note">Máx. 2 GB • Processamento local e seguro</div>
+                <input type="file" id="file-input" accept="application/pdf,.pdf" class="hidden" style="display:none" onchange="handleFileSelect(event)">
+                <div class="drop-note">Processamento no próprio aparelho • nada é enviado</div>
+            </div>
+        </div>
+        <div class="entry-grid">
+            <div class="entry-card" onclick="openMerge()">
+                <i class="fa-solid fa-object-group"></i>
+                <div><div class="entry-title">Juntar PDFs</div><div class="entry-desc">Una vários arquivos em um só, na ordem que quiser.</div></div>
+            </div>
+            <div class="entry-card" onclick="openImg2Pdf()">
+                <i class="fa-regular fa-images"></i>
+                <div><div class="entry-title">Fotos → PDF</div><div class="entry-desc">Transforme fotos de exames e documentos em um PDF.</div></div>
             </div>
         </div>
         <div class="upload-tip">Ideal para <span>Rockwood, Campbell's</span> e outros livros de ortopedia em PDF</div>
+    </div>
+
+    <!-- JUNTAR PDFs -->
+    <div id="merge-section" style="display:none">
+        <div class="tool-panel">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+                <div class="section-head" style="margin:0">
+                    <div class="section-title">Juntar PDFs</div>
+                    <div class="section-desc">Adicione os arquivos, ajuste a ordem e baixe um PDF único.</div>
+                </div>
+                <button class="btn btn-secondary btn-sm" onclick="backToStart()"><i class="fa-solid fa-arrow-left"></i> Voltar</button>
+            </div>
+            <input type="file" id="merge-input" accept="application/pdf,.pdf" multiple style="display:none" onchange="addMergeFiles(event)">
+            <div id="merge-list" class="file-list"></div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px">
+                <button class="btn btn-secondary" onclick="document.getElementById('merge-input').click()"><i class="fa-solid fa-plus"></i> Adicionar PDFs</button>
+                <button class="btn btn-primary" onclick="mergePDFs()"><i class="fa-solid fa-object-group"></i> Juntar e baixar</button>
+                <button class="btn btn-secondary" onclick="clearMerge()"><i class="fa-solid fa-trash"></i> Limpar</button>
+            </div>
+            <div class="info-box"><i class="fa-solid fa-circle-info"></i><span>Tudo acontece no seu aparelho. No iPhone, prefira juntar arquivos que somem até cerca de 150 MB.</span></div>
+        </div>
+    </div>
+
+    <!-- FOTOS → PDF -->
+    <div id="img2pdf-section" style="display:none">
+        <div class="tool-panel">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+                <div class="section-head" style="margin:0">
+                    <div class="section-title">Fotos → PDF</div>
+                    <div class="section-desc">Escolha as fotos, ajuste a ordem e gere o PDF.</div>
+                </div>
+                <button class="btn btn-secondary btn-sm" onclick="backToStart()"><i class="fa-solid fa-arrow-left"></i> Voltar</button>
+            </div>
+            <input type="file" id="img-input" accept="image/*" multiple style="display:none" onchange="addImageFiles(event)">
+            <div class="opt-row">
+                <label>Página <select id="img-page"><option value="a4">A4 (com margem)</option><option value="a4-full">A4 (sem margem)</option><option value="fit">Tamanho da foto</option></select></label>
+                <label>Qualidade <select id="img-quality"><option value="0.85">Alta</option><option value="0.7" selected>Média (arquivo menor)</option><option value="0.55">Baixa</option></select></label>
+            </div>
+            <div id="img-list" class="file-list"></div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px">
+                <button class="btn btn-secondary" onclick="document.getElementById('img-input').click()"><i class="fa-solid fa-plus"></i> Adicionar fotos</button>
+                <button class="btn btn-primary" onclick="imagesToPDF()"><i class="fa-solid fa-file-pdf"></i> Gerar PDF</button>
+                <button class="btn btn-secondary" onclick="clearImages()"><i class="fa-solid fa-trash"></i> Limpar</button>
+            </div>
+            <div class="info-box"><i class="fa-solid fa-circle-info"></i><span>As fotos são ajustadas na orientação certa e reduzidas para um tamanho de leitura confortável.</span></div>
+        </div>
     </div>
 
     <!-- APP SECTION -->
@@ -482,28 +582,17 @@
         <!-- Tabs -->
         <div class="tabs-wrapper">
             <div class="tabs-nav">
-                <button class="tab-btn active" id="tab-0" onclick="switchTab(0)">
-                    <i class="fa-solid fa-list-ul"></i> Sumário Inteligente
-                </button>
-                <button class="tab-btn" id="tab-1" onclick="switchTab(1)">
-                    <i class="fa-solid fa-scissors"></i> Cortar PDF
-                </button>
-                <button class="tab-btn" id="tab-2" onclick="switchTab(2)">
-                    <i class="fa-solid fa-layer-group"></i> Múltiplos Recortes
-                </button>
-                <button class="tab-btn" id="tab-3" onclick="switchTab(3)">
-                    <i class="fa-solid fa-minimize"></i> Comprimir
-                </button>
-                <button class="tab-btn" id="tab-4" onclick="switchTab(4)">
-                    <i class="fa-solid fa-repeat"></i> Converter
-                </button>
-                <button class="tab-btn" id="tab-5" onclick="switchTab(5)">
-                    <i class="fa-solid fa-language"></i> Traduzir
-                </button>
+                <button class="tab-btn active" data-tab="sumario" onclick="switchTab('sumario')"><i class="fa-solid fa-list-ul"></i> Sumário Inteligente</button>
+                <button class="tab-btn" data-tab="paginas" onclick="switchTab('paginas')"><i class="fa-regular fa-clone"></i> Páginas</button>
+                <button class="tab-btn" data-tab="cortar" onclick="switchTab('cortar')"><i class="fa-solid fa-scissors"></i> Cortar PDF</button>
+                <button class="tab-btn" data-tab="multiplos" onclick="switchTab('multiplos')"><i class="fa-solid fa-layer-group"></i> Múltiplos Recortes</button>
+                <button class="tab-btn" data-tab="comprimir" onclick="switchTab('comprimir')"><i class="fa-solid fa-minimize"></i> Comprimir</button>
+                <button class="tab-btn" data-tab="converter" onclick="switchTab('converter')"><i class="fa-solid fa-repeat"></i> Converter</button>
+                <button class="tab-btn" data-tab="traduzir" onclick="switchTab('traduzir')"><i class="fa-solid fa-language"></i> Traduzir</button>
             </div>
 
             <!-- TAB 0: SUMÁRIO INTELIGENTE -->
-            <div class="tab-content active" id="tab-content-0">
+            <div class="tab-content active" id="tab-sumario" data-tab="sumario">
                 <div class="section-head">
                     <div class="section-title">Divisão por Capítulos do Sumário</div>
                     <div class="section-desc">Detecta automaticamente o índice do PDF e permite baixar cada capítulo separadamente.</div>
@@ -577,8 +666,33 @@
                 </div>
             </div>
 
+            <!-- TAB: PÁGINAS (organizar) -->
+            <div class="tab-content" id="tab-paginas" data-tab="paginas">
+                <div class="section-head">
+                    <div class="section-title">Organizar páginas</div>
+                    <div class="section-desc">Toque numa página para selecionar. Gire, exclua, mude a ordem e baixe o PDF editado.</div>
+                </div>
+                <div class="pages-toolbar">
+                    <button class="btn btn-secondary btn-sm" onclick="pgSelectAll(true)"><i class="fa-regular fa-square-check"></i> Selecionar todas</button>
+                    <button class="btn btn-secondary btn-sm" onclick="pgSelectAll(false)"><i class="fa-regular fa-square"></i> Limpar seleção</button>
+                    <button class="btn btn-secondary btn-sm" onclick="pgRotateSel(90)"><i class="fa-solid fa-rotate-right"></i> Girar seleção</button>
+                    <button class="btn btn-secondary btn-sm" onclick="pgDeleteSel()"><i class="fa-solid fa-trash"></i> Excluir/restaurar seleção</button>
+                    <span id="pg-status" style="font-size:12px;color:var(--text-3)"></span>
+                </div>
+                <div class="opt-row">
+                    <label><input type="checkbox" id="pg-numerar"> Numerar páginas no arquivo baixado</label>
+                </div>
+                <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px">
+                    <button class="btn btn-primary" onclick="pgSaveEdited()"><i class="fa-solid fa-download"></i> Baixar PDF editado</button>
+                    <button class="btn btn-success" onclick="pgExtractSelected()"><i class="fa-solid fa-file-export"></i> Extrair selecionadas</button>
+                    <button class="btn btn-secondary" onclick="pgReset()"><i class="fa-solid fa-rotate-left"></i> Desfazer tudo</button>
+                </div>
+                <div id="pages-grid" class="pages-grid"></div>
+                <div style="text-align:center;margin-top:16px"><button id="pages-more" class="btn btn-secondary" style="display:none" onclick="pgRenderMore()">Mostrar mais páginas</button></div>
+            </div>
+
             <!-- TAB 1: CORTAR MANUAL -->
-            <div class="tab-content" id="tab-content-1">
+            <div class="tab-content" id="tab-cortar" data-tab="cortar">
                 <div class="section-head">
                     <div class="section-title">Extrair intervalo de páginas</div>
                     <div class="section-desc">Selecione o intervalo exato e gere um novo PDF com as páginas escolhidas.</div>
@@ -611,7 +725,7 @@
             </div>
 
             <!-- TAB 2: MÚLTIPLOS RECORTES -->
-            <div class="tab-content" id="tab-content-2">
+            <div class="tab-content" id="tab-multiplos" data-tab="multiplos">
                 <div class="section-head">
                     <div class="section-title">Múltiplos recortes em lote</div>
                     <div class="section-desc">Defina vários intervalos de uma vez e baixe todos em um ZIP.</div>
@@ -642,7 +756,7 @@
             </div>
 
             <!-- TAB 3: COMPRIMIR -->
-            <div class="tab-content" id="tab-content-3">
+            <div class="tab-content" id="tab-comprimir" data-tab="comprimir">
                 <div class="section-head">
                     <div class="section-title">Comprimir PDF</div>
                     <div class="section-desc">Otimiza a estrutura do PDF para reduzir o tamanho do arquivo.</div>
@@ -651,41 +765,59 @@
                 <div class="compress-grid">
                     <div class="compress-option selected" onclick="selectCompressMode(this,'basic')" data-mode="basic">
                         <div class="compress-option-title">⚡ Básico</div>
-                        <div class="compress-option-desc">Re-salva com streams otimizados. Rápido, sem perda visual.</div>
+                        <div class="compress-option-desc">Reorganiza a estrutura interna. Rápido, sem perda visual.</div>
                     </div>
                     <div class="compress-option" onclick="selectCompressMode(this,'meta')" data-mode="meta">
                         <div class="compress-option-title">🔍 Remover metadados</div>
-                        <div class="compress-option-desc">Remove autor, datas e propriedades do documento.</div>
+                        <div class="compress-option-desc">Apaga título, autor, programa e datas do documento.</div>
                     </div>
                     <div class="compress-option" onclick="selectCompressMode(this,'full')" data-mode="full">
-                        <div class="compress-option-title">🗜️ Máximo</div>
-                        <div class="compress-option-desc">Combina os dois modos acima para maior redução.</div>
+                        <div class="compress-option-title">🗜️ Básico + metadados</div>
+                        <div class="compress-option-desc">Combina os dois modos acima.</div>
                     </div>
+                    <div class="compress-option" onclick="selectCompressMode(this,'raster')" data-mode="raster">
+                        <div class="compress-option-title">📉 Reduzir de verdade</div>
+                        <div class="compress-option-desc">Recria cada página como imagem leve. Ótimo para PDFs escaneados; o texto deixa de ser selecionável.</div>
+                    </div>
+                </div>
+
+                <div class="opt-row" id="raster-opts" style="display:none">
+                    <label>Resolução <select id="raster-dpi"><option value="100">100 dpi (menor)</option><option value="150" selected>150 dpi (equilíbrio)</option><option value="200">200 dpi (melhor leitura)</option></select></label>
+                    <label>Qualidade <select id="raster-q"><option value="0.8">Alta</option><option value="0.65" selected>Média</option><option value="0.5">Baixa</option></select></label>
                 </div>
 
                 <button class="btn btn-primary" onclick="compressPDF()">
                     <i class="fa-solid fa-minimize"></i> Comprimir e baixar
                 </button>
+                <div id="compress-progress" style="display:none;margin-top:14px" class="progress-wrap">
+                    <div class="progress-bar-bg"><div class="progress-bar-fill" id="compress-fill" style="width:0%"></div></div>
+                    <div class="progress-text" id="compress-text">Processando...</div>
+                </div>
 
                 <div class="divider"></div>
                 <div class="warn-box">
                     <i class="fa-solid fa-triangle-exclamation"></i>
-                    <span>Compressão no navegador remove metadados e otimiza streams. Para comprimir imagens dentro do PDF, use ferramentas desktop como Ghostscript ou Smallpdf.</span>
+                    <span>Os três primeiros modos mexem só na estrutura e nos metadados; a redução costuma ser pequena. Para diminuir bastante um PDF escaneado, use <strong>Reduzir de verdade</strong>.</span>
                 </div>
             </div>
 
             <!-- TAB 4: CONVERTER -->
-            <div class="tab-content" id="tab-content-4">
+            <div class="tab-content" id="tab-converter" data-tab="converter">
                 <div class="section-head">
                     <div class="section-title">Converter PDF</div>
                     <div class="section-desc">Exporte o conteúdo do PDF em outros formatos.</div>
                 </div>
 
+                <div class="opt-row">
+                    <label>Páginas <input type="number" id="conv-start" min="1" value="1"> a <input type="number" id="conv-end" min="1"></label>
+                    <label>Formato <select id="conv-format"><option value="jpeg">JPG (menor)</option><option value="png">PNG (sem perda)</option></select></label>
+                    <label>Nitidez <select id="conv-scale"><option value="1.5">Normal</option><option value="2" selected>Alta</option><option value="3">Máxima</option></select></label>
+                </div>
                 <div class="convert-grid">
                     <div class="convert-card" onclick="convertToImages()">
                         <i class="fa-regular fa-image" style="color:#60a5fa"></i>
-                        <div class="convert-card-title">PDF → Imagens PNG</div>
-                        <div class="convert-card-desc">Converte cada página em imagem de alta resolução. Baixa como ZIP.</div>
+                        <div class="convert-card-title">PDF → Imagens</div>
+                        <div class="convert-card-desc">Converte as páginas escolhidas acima em imagens. Baixa como ZIP.</div>
                     </div>
                     <div class="convert-card" onclick="extractText()">
                         <i class="fa-regular fa-file-lines" style="color:#a78bfa"></i>
@@ -707,12 +839,12 @@
                 <div class="divider"></div>
                 <div class="info-box">
                     <i class="fa-solid fa-circle-info"></i>
-                    <span>A conversão para imagens é limitada a 60 páginas por questões de desempenho do navegador. Para livros completos, use ferramentas dedicadas.</span>
+                    <span>Na conversão para imagens, escolha até 100 páginas por vez. Texto e HTML usam o documento inteiro.</span>
                 </div>
             </div>
 
             <!-- TAB 5: TRADUZIR -->
-            <div class="tab-content" id="tab-content-5">
+            <div class="tab-content" id="tab-traduzir" data-tab="traduzir">
                 <div class="section-head">
                     <div class="section-title">Traduzir PDF</div>
                     <div class="section-desc">Extraia o texto e abra em ferramentas de tradução externas.</div>
@@ -773,17 +905,39 @@
 <script>
 'use strict';
 
-// ── STATE ──
-let currentPDF    = null;
-let currentBytes  = null;
-let pdfDoc        = null;   // pdf-lib
-let pdfjsDoc      = null;   // pdf.js
-let chapters      = [];
-let totalPages    = 0;
-let compressMode  = 'basic';
-let customRanges  = [];
+// ════════════════════════════════════════════════════════════════════
+// PDF Master v4 — tudo roda no aparelho, nada é enviado.
+//
+// Memória (causa do "reinicia ao subir" no iPhone): a v3 copiava o PDF
+// inteiro 3 vezes e abria o documento completo no PDF.js e no pdf-lib logo
+// no envio. Agora:
+//   • PDF.js lê o arquivo por pedaços direto do File (PDFDataRangeTransport),
+//     sem carregar o livro inteiro na memória;
+//   • cortar, organizar, juntar e comprimir usam o qpdf (WebAssembly), que lê
+//     o índice interno do PDF — o pdf-lib lê em sequência e corrompe livros
+//     convertidos de e-book (lista de páginas em objeto separado). O qpdf só
+//     é baixado na primeira operação;
+//   • o pdf-lib fica para numerar páginas, metadados, fotos → PDF e a
+//     redução por imagem (sempre em arquivos já normalizados pelo qpdf);
+//   • ZIPs sem recompressão (PDF já é comprimido) e páginas liberadas após o uso.
+// ════════════════════════════════════════════════════════════════════
 
-const MAX_SIZE = 2 * 1024 * 1024 * 1024;
+// ── ESTADO ──
+let currentPDF   = null;   // File
+let pdfjsDoc     = null;   // documento do PDF.js (leitura por pedaços)
+let qpdfPromise  = null;   // Promise<módulo qpdf> (sob demanda)
+let qpdfMod      = null;
+let qpdfArquivo  = null;   // File que está carregado em /in.pdf
+let qpdfErros    = [];
+const QPDF_BASE  = 'https://unpkg.com/@neslinesli93/qpdf-wasm@0.3.1/dist/';
+let chapters     = [];
+let totalPages   = 0;
+let compressMode = 'basic';
+let customRanges = [];
+
+const IS_IOS = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+const LIMITE_IOS = 150 * 1024 * 1024;   // acima disso, avisar no iPhone
+const MAX_PIXELS = IS_IOS ? 4_000_000 : 12_000_000; // limite de canvas por página
 
 // ── TOAST ──
 let toastTimer = null;
@@ -798,171 +952,251 @@ function iconFor(type) {
     if (type === 'error')   return '<i class="fa-solid fa-circle-xmark" style="margin-right:8px"></i>';
     if (type === 'success') return '<i class="fa-solid fa-circle-check" style="margin-right:8px"></i>';
     if (type === 'loading') return '<i class="fa-solid fa-spinner fa-spin" style="margin-right:8px"></i>';
+    if (type === 'warn')    return '<i class="fa-solid fa-triangle-exclamation" style="margin-right:8px"></i>';
     return '';
 }
 
-// ── LOADING OVERLAY ──
+// ── LOADING ──
 function showLoading(msg = 'Processando...') {
     document.getElementById('loading-text').textContent = msg;
     document.getElementById('loading-overlay').classList.add('active');
 }
-function hideLoading() {
-    document.getElementById('loading-overlay').classList.remove('active');
-}
+function setLoading(msg) { document.getElementById('loading-text').textContent = msg; }
+function hideLoading() { document.getElementById('loading-overlay').classList.remove('active'); }
 
 // ── DRAG & DROP ──
-function onDragOver(e) {
-    e.preventDefault();
-    document.getElementById('drop-zone').classList.add('drag-over');
-}
-function onDragLeave(e) {
-    document.getElementById('drop-zone').classList.remove('drag-over');
-}
+const ehPDF = (f) => !!f && (f.type === 'application/pdf' || /\.pdf$/i.test(f.name || ''));
+function onDragOver(e) { e.preventDefault(); document.getElementById('drop-zone').classList.add('drag-over'); }
+function onDragLeave() { document.getElementById('drop-zone').classList.remove('drag-over'); }
 function onDrop(e) {
     e.preventDefault();
     document.getElementById('drop-zone').classList.remove('drag-over');
     const f = e.dataTransfer.files[0];
-    if (f && f.type === 'application/pdf') loadPDF(f);
+    if (ehPDF(f)) loadPDF(f);
     else showToast('Apenas arquivos PDF são aceitos.', 'error');
 }
-
 function handleFileSelect(e) {
     const f = e.target.files[0];
-    if (f) loadPDF(f);
+    e.target.value = '';
+    if (!f) return;
+    if (!ehPDF(f)) { showToast('Escolha um arquivo PDF.', 'error'); return; }
+    loadPDF(f);
 }
 
-// ── LOAD PDF ──
-async function loadPDF(file) {
-    if (file.size > MAX_SIZE) {
-        showToast(`Arquivo muito grande: ${(file.size/1024/1024).toFixed(1)} MB. Limite: 2 GB.`, 'error', 5000);
-        return;
+// ── LEITURA POR PEDAÇOS (PDF.js) ──
+function abrirPdfJs(file) {
+    class FileRangeTransport extends pdfjsLib.PDFDataRangeTransport {
+        constructor(f) { super(f.size, null); this.f = f; }
+        requestDataRange(begin, end) {
+            this.f.slice(begin, end).arrayBuffer()
+                .then((buf) => this.onDataRange(begin, new Uint8Array(buf)))
+                .catch((err) => console.error('[range]', err));
+        }
     }
-    showLoading('Carregando PDF...');
+    return pdfjsLib.getDocument({
+        range: new FileRangeTransport(file),
+        rangeChunkSize: 1 << 20,          // 1 MB por pedaço
+        disableAutoFetch: true,
+        disableStream: true,
+        isEvalSupported: false,
+    }).promise;
+}
+
+// qpdf (WebAssembly) só quando precisar cortar/editar — baixado uma vez.
+function carregarQpdf() {
+    if (!qpdfPromise) {
+        qpdfPromise = new Promise((res, rej) => {
+            if (window.Module && typeof window.Module === 'function') return res();
+            const sc = document.createElement('script');
+            sc.src = QPDF_BASE + 'qpdf.js';
+            sc.onload = () => res();
+            sc.onerror = () => rej(new Error('Não consegui carregar o módulo de edição (qpdf). Verifique a conexão.'));
+            document.head.appendChild(sc);
+        }).then(() => window.Module({
+            locateFile: (f) => QPDF_BASE + f,
+            noInitialRun: true,
+            print: () => {},
+            printErr: (t) => { qpdfErros.push(String(t)); },
+        })).then((m) => { qpdfMod = m; return m; })
+          .catch((e) => { qpdfPromise = null; throw e; });
+    }
+    return qpdfPromise;
+}
+
+// Garante que o PDF aberto está dentro do qpdf como /in.pdf.
+async function qpdfComArquivo() {
+    if (!currentPDF) throw new Error('PDF não carregado.');
+    const q = await carregarQpdf();
+    if (qpdfArquivo !== currentPDF) {
+        try { q.FS.unlink('/in.pdf'); } catch {}
+        q.FS.writeFile('/in.pdf', new Uint8Array(await currentPDF.arrayBuffer()));
+        qpdfArquivo = currentPDF;
+    }
+    return q;
+}
+
+// Roda o qpdf e devolve o arquivo de saída. Código 3 = avisos (resultado válido).
+function qpdfRodar(q, args, saida = '/out.pdf') {
+    qpdfErros = [];
+    let rc;
+    try { rc = q.callMain(args); }
+    catch (e) { rc = e && typeof e.status === 'number' ? e.status : -1; if (rc === -1) console.error('[qpdf]', e); }
+    if (rc !== 0 && rc !== 3) {
+        try { q.FS.unlink(saida); } catch {}
+        throw new Error('qpdf: ' + (qpdfErros.filter(Boolean).slice(-2).join(' ') || `código ${rc}`));
+    }
+    if (qpdfErros.length) console.warn('[qpdf] avisos:', qpdfErros.slice(0, 5));
+    const bytes = q.FS.readFile(saida);
+    try { q.FS.unlink(saida); } catch {}
+    return bytes;
+}
+
+// [1,2,3,7,5,6] → "1-3,7,5-6" (sintaxe de páginas do qpdf, ordem preservada)
+function compactar(nums) {
+    const partes = [];
+    for (let k = 0; k < nums.length;) {
+        let j = k;
+        while (j + 1 < nums.length && nums[j + 1] === nums[j] + 1) j++;
+        partes.push(j > k ? `${nums[k]}-${nums[j]}` : `${nums[k]}`);
+        k = j + 1;
+    }
+    return partes.join(',');
+}
+
+// pdf-lib só para arquivos já escritos pelo qpdf (estrutura limpa).
+function libCarregar(bytes) {
+    return PDFLib.PDFDocument.load(bytes, { ignoreEncryption: true, updateMetadata: false, parseSpeed: PDFLib.ParseSpeeds.Fastest });
+}
+const libSalvar = (doc) => doc.save({ useObjectStreams: true, objectsPerTick: 5000 });
+
+// Libera a página do PDF.js depois de usar (evita acúmulo de memória).
+async function comPagina(n, fn) {
+    const page = await pdfjsDoc.getPage(n);
+    try { return await fn(page); } finally { try { page.cleanup(); } catch {} }
+}
+
+// ── CARREGAR PDF ──
+async function loadPDF(file) {
+    showLoading('Abrindo PDF...');
     try {
-        const buf = await file.arrayBuffer();
-        currentBytes = buf;
-        currentPDF   = file;
-
-        const pdfjsBuf  = buf.slice(0);
-        const pdflibBuf = buf.slice(0);
-
-        pdfjsDoc   = await pdfjsLib.getDocument({ data: pdfjsBuf }).promise;
+        await fecharDocumentos();
+        currentPDF = file;
+        pdfjsDoc   = await abrirPdfJs(file);
         totalPages = pdfjsDoc.numPages;
-        pdfDoc     = await PDFLib.PDFDocument.load(pdflibBuf);
 
-        // Update UI
         document.getElementById('pdf-filename').textContent = file.name;
         document.getElementById('pdf-pages').textContent    = `${totalPages} páginas`;
         document.getElementById('pdf-size').textContent     = formatSize(file.size);
         document.getElementById('manual-end').value         = totalPages;
+        document.getElementById('conv-start').value         = 1;
+        document.getElementById('conv-end').value           = Math.min(totalPages, 30);
+        customRanges = []; addRange();
 
-        document.getElementById('upload-section').style.display = 'none';
-        document.getElementById('app-section').style.display    = 'block';
-
-        switchTab(0);
+        mostrar('app');
+        switchTab('sumario');
         hideLoading();
-        showToast('PDF carregado com sucesso!', 'success');
+        pgInit();
+        if (IS_IOS && file.size > LIMITE_IOS) {
+            showToast('Arquivo grande: ler, ver páginas e baixar capítulos funciona bem. Juntar tudo em ZIP ou comprimir o livro inteiro pode fechar a página no iPhone.', 'warn', 9000);
+        } else {
+            showToast('PDF carregado!', 'success');
+        }
     } catch (err) {
         hideLoading();
-        let msg = 'Erro ao carregar o PDF.';
-        if (err.name === 'InvalidPDFException') msg = 'O arquivo não é um PDF válido ou está corrompido.';
-        else if (err.message) msg += ' ' + err.message;
-        showToast(msg, 'error', 6000);
+        let msg = 'Erro ao abrir o PDF.';
+        if (err && err.name === 'InvalidPDFException') msg = 'O arquivo não é um PDF válido ou está corrompido.';
+        else if (err && err.name === 'PasswordException') msg = 'Este PDF tem senha. Remova a senha antes de usar a ferramenta.';
+        else if (err && err.message) msg += ' ' + err.message;
+        showToast(msg, 'error', 7000);
         console.error('[loadPDF]', err);
+        resetApp();
     }
 }
 
-function formatSize(bytes) {
-    if (bytes >= 1024*1024*1024) return (bytes/1024/1024/1024).toFixed(2) + ' GB';
-    if (bytes >= 1024*1024)      return (bytes/1024/1024).toFixed(1) + ' MB';
-    return (bytes/1024).toFixed(0) + ' KB';
+async function fecharDocumentos() {
+    try { if (pdfjsDoc) await pdfjsDoc.destroy(); } catch {}
+    if (qpdfMod && qpdfArquivo) { try { qpdfMod.FS.unlink('/in.pdf'); } catch {} }
+    qpdfArquivo = null;
+    pdfjsDoc = null; currentPDF = null; totalPages = 0;
+    pgLimpar();
 }
 
-// ── TABS ──
-function switchTab(n) {
-    document.querySelectorAll('.tab-btn').forEach((el, i) => {
-        el.classList.toggle('active', i === n);
-    });
-    document.querySelectorAll('.tab-content').forEach((el, i) => {
-        el.classList.toggle('active', i === n);
-    });
+function formatSize(bytes) {
+    if (bytes >= 1024 * 1024 * 1024) return (bytes / 1024 / 1024 / 1024).toFixed(2) + ' GB';
+    if (bytes >= 1024 * 1024)        return (bytes / 1024 / 1024).toFixed(1) + ' MB';
+    return (bytes / 1024).toFixed(0) + ' KB';
+}
+
+// ── TELAS ──
+function mostrar(qual) {
+    document.getElementById('upload-section').style.display  = qual === 'inicio' ? 'block' : 'none';
+    document.getElementById('app-section').style.display     = qual === 'app' ? 'block' : 'none';
+    document.getElementById('merge-section').style.display   = qual === 'juntar' ? 'block' : 'none';
+    document.getElementById('img2pdf-section').style.display = qual === 'fotos' ? 'block' : 'none';
+    window.scrollTo(0, 0);
+}
+function backToStart() { mostrar('inicio'); }
+
+// ── ABAS ──
+function switchTab(nome) {
+    document.querySelectorAll('.tab-btn').forEach((el) => el.classList.toggle('active', el.dataset.tab === nome));
+    document.querySelectorAll('.tab-content').forEach((el) => el.classList.toggle('active', el.dataset.tab === nome));
+    if (nome === 'paginas') pgObservarVisiveis();
 }
 
 // ── RESET ──
 function resetApp() {
-    currentPDF = null; currentBytes = null;
-    pdfDoc = null; pdfjsDoc = null;
-    chapters = []; totalPages = 0; customRanges = [];
+    fecharDocumentos();
+    chapters = []; customRanges = []; allOutlineItems = [];
     document.getElementById('file-input').value = '';
-    document.getElementById('app-section').style.display  = 'none';
-    document.getElementById('upload-section').style.display = 'block';
-    document.getElementById('toc-empty').style.display    = 'block';
-    document.getElementById('no-toc-msg').style.display   = 'none';
+    document.getElementById('toc-empty').style.display     = 'block';
+    document.getElementById('no-toc-msg').style.display    = 'none';
     document.getElementById('chapters-area').style.display = 'none';
-    document.getElementById('chapters-list').innerHTML    = '';
-    document.getElementById('ranges-list').innerHTML      = '';
+    document.getElementById('level-controls').style.display = 'none';
+    document.getElementById('chapters-list').innerHTML     = '';
+    document.getElementById('ranges-list').innerHTML       = '';
     updateRangesCount();
+    mostrar('inicio');
 }
 
-// ── TOC DETECTION ──
-
-// allOutlineItems: lista COMPLETA e PLANA de todos os itens do sumário (com level)
+// ════════════════════════ SUMÁRIO ════════════════════════
 let allOutlineItems = [];
 let activeLevel = 0;
 
 async function analyzeTOC() {
     if (!pdfjsDoc) { showToast('Nenhum PDF carregado.', 'error'); return; }
-
     const btn = document.getElementById('btn-detect-toc');
     btn.disabled = true;
     showLoading('Lendo sumário do PDF...');
-
     try {
         const outline = await pdfjsDoc.getOutline();
-
         if (!outline || outline.length === 0) {
-            document.getElementById('toc-empty').style.display    = 'none';
-            document.getElementById('no-toc-msg').style.display   = 'block';
+            document.getElementById('toc-empty').style.display     = 'none';
+            document.getElementById('no-toc-msg').style.display    = 'block';
             document.getElementById('chapters-area').style.display = 'none';
             hideLoading();
             showToast('Nenhum sumário estruturado encontrado neste PDF.', 'error', 5000);
             btn.disabled = false;
             return;
         }
-
-        document.getElementById('loading-text').textContent = 'Resolvendo páginas...';
+        setLoading('Resolvendo páginas...');
         allOutlineItems = [];
         await parseOutlineFull(outline, allOutlineItems, pdfjsDoc, 0);
-
         if (allOutlineItems.length === 0) {
             hideLoading();
             showToast('Sumário encontrado, mas não foi possível extrair capítulos.', 'error');
             btn.disabled = false;
             return;
         }
-
-        // Descobre os níveis disponíveis
-        const maxLevel = Math.max(...allOutlineItems.map(i => i.level));
-
-        // Log de debug
-        console.group('[PDF Master] Outline completo detectado');
-        allOutlineItems.forEach((c, i) =>
-            console.log(`${'  '.repeat(c.level)}[L${c.level}] ${c.title} → pág. ${c.startPage}`)
-        );
-        console.groupEnd();
-
-        // Monta botões de nível
+        // ordem por página (alguns PDFs trazem o sumário fora de ordem)
+        allOutlineItems.sort((a, b) => a.startPage - b.startPage || a.level - b.level);
+        const maxLevel = Math.max(...allOutlineItems.map((i) => i.level));
         buildLevelButtons(maxLevel);
-
-        // Aplica nível 0 por padrão (apenas capítulos principais)
-        activeLevel = 0;
         applyLevelFilter(0);
-
-        document.getElementById('toc-empty').style.display     = 'none';
-        document.getElementById('no-toc-msg').style.display    = 'none';
-        document.getElementById('chapters-area').style.display = 'block';
+        document.getElementById('toc-empty').style.display      = 'none';
+        document.getElementById('no-toc-msg').style.display     = 'none';
+        document.getElementById('chapters-area').style.display  = 'block';
         document.getElementById('level-controls').style.display = 'block';
-
         hideLoading();
         showToast(`Sumário carregado! ${chapters.length} capítulos principais.`, 'success');
     } catch (err) {
@@ -973,28 +1207,24 @@ async function analyzeTOC() {
     btn.disabled = false;
 }
 
-// Coleta TODOS os itens em lista plana, preservando o level de cada um
 async function parseOutlineFull(items, result, doc, level) {
     for (const item of items) {
         if (!item) continue;
         const title = (item.title || '').trim() || 'Sem título';
-
         let pageNum = null;
         try {
             if (item.dest) {
                 const dest = item.dest;
                 if (typeof dest === 'string') {
                     const resolved = await doc.getDestination(dest);
-                    if (resolved && resolved[0]) {
-                        pageNum = (await doc.getPageIndex(resolved[0])) + 1;
-                    }
+                    if (resolved && resolved[0]) pageNum = (await doc.getPageIndex(resolved[0])) + 1;
                 } else if (Array.isArray(dest) && dest.length > 0) {
-                    try {
-                        pageNum = (await doc.getPageIndex(dest[0])) + 1;
-                    } catch {
-                        const resolved = await doc.getDestination(dest[0]);
-                        if (resolved && resolved[0]) {
-                            pageNum = (await doc.getPageIndex(resolved[0])) + 1;
+                    if (typeof dest[0] === 'number') pageNum = dest[0] + 1;
+                    else {
+                        try { pageNum = (await doc.getPageIndex(dest[0])) + 1; }
+                        catch {
+                            const resolved = await doc.getDestination(dest[0]);
+                            if (resolved && resolved[0]) pageNum = (await doc.getPageIndex(resolved[0])) + 1;
                         }
                     }
                 }
@@ -1004,57 +1234,33 @@ async function parseOutlineFull(items, result, doc, level) {
         } catch (e) {
             console.warn('[TOC] Falha ao resolver:', title, e.message);
         }
-
         if (pageNum !== null && pageNum >= 1 && pageNum <= totalPages) {
             result.push({ title, startPage: pageNum, endPage: null, level });
         }
-
-        if (item.items && item.items.length > 0) {
-            await parseOutlineFull(item.items, result, doc, level + 1);
-        }
+        if (item.items && item.items.length > 0) await parseOutlineFull(item.items, result, doc, level + 1);
     }
 }
 
-// Filtra itens até o nível maxLevel E calcula endPage corretamente:
-// O fim de um capítulo de nível N é a página anterior ao próximo item
-// de nível <= N (não do próximo item qualquer).
+// O fim de um item de nível N é a página anterior ao próximo item de nível <= N.
 function applyLevelFilter(maxLevel) {
     activeLevel = maxLevel;
-
-    // Filtra apenas itens com level <= maxLevel
-    const filtered = allOutlineItems.filter(i => i.level <= maxLevel);
-
-    // Para cada item filtrado, o endPage é:
-    // - página anterior ao próximo item de mesmo nível ou nível mais alto (menor número) na lista filtrada
-    // - ou totalPages se for o último
-    const result = filtered.map((item, idx) => {
-        // Próximo item de nível <= item.level
+    const filtered = allOutlineItems.filter((i) => i.level <= maxLevel);
+    chapters = filtered.map((item, idx) => {
         let endPage = totalPages;
         for (let j = idx + 1; j < filtered.length; j++) {
-            if (filtered[j].level <= item.level) {
-                endPage = filtered[j].startPage - 1;
-                break;
-            }
+            if (filtered[j].level <= item.level) { endPage = filtered[j].startPage - 1; break; }
         }
-        // Garante que endPage nunca seja menor que startPage
-        endPage = Math.max(endPage, item.startPage);
-        return { ...item, endPage };
+        return { ...item, endPage: Math.max(endPage, item.startPage) };
     });
-
-    chapters = result;
-
-    // Atualiza UI
     document.getElementById('chapters-count-text').innerHTML = `<strong>${chapters.length}</strong>`;
+    document.getElementById('chapter-search').value = '';
     renderChapters(chapters);
     updateLevelButtons(maxLevel);
-
-    console.log(`[PDF Master] Nível ${maxLevel}: ${chapters.length} itens`);
 }
 
 function buildLevelButtons(maxLevel) {
     const container = document.getElementById('level-buttons');
     container.innerHTML = '';
-
     const labels = ['0 — Capítulos principais', '1 — + Seções', '2 — + Subseções', '3 — Todos os níveis'];
     for (let l = 0; l <= Math.min(maxLevel, 3); l++) {
         const btn = document.createElement('button');
@@ -1062,98 +1268,71 @@ function buildLevelButtons(maxLevel) {
         btn.className = 'btn btn-secondary btn-sm';
         btn.style.cssText = 'border-radius:999px;font-size:12px;';
         btn.innerHTML = `<i class="fa-solid fa-layer-group" style="font-size:10px"></i> ${labels[l] || 'Nível ' + l}`;
-        btn.onclick = () => applyLevelFilter(l);
+        btn.onclick = () => applyLevelFilter(l === 3 ? maxLevel : l);
         container.appendChild(btn);
     }
-
-    // Hint de contagem por nível
-    const hint = document.getElementById('level-hint');
     const counts = [];
-    for (let l = 0; l <= maxLevel; l++) {
-        const n = allOutlineItems.filter(i => i.level === l).length;
-        counts.push(`Nível ${l}: ${n} itens`);
-    }
-    hint.textContent = counts.join('  ·  ');
+    for (let l = 0; l <= maxLevel; l++) counts.push(`Nível ${l}: ${allOutlineItems.filter((i) => i.level === l).length} itens`);
+    document.getElementById('level-hint').textContent = counts.join('  ·  ');
 }
 
 function updateLevelButtons(activeL) {
     for (let l = 0; l <= 3; l++) {
         const btn = document.getElementById(`lvl-btn-${l}`);
         if (!btn) continue;
-        if (l === activeL) {
-            btn.className = 'btn btn-primary btn-sm';
-            btn.style.borderRadius = '999px';
-        } else {
-            btn.className = 'btn btn-secondary btn-sm';
-            btn.style.borderRadius = '999px';
-        }
+        const ativo = l === activeL || (l === 3 && activeL > 3);
+        btn.className = ativo ? 'btn btn-primary btn-sm' : 'btn btn-secondary btn-sm';
+        btn.style.borderRadius = '999px';
     }
 }
 
 function renderChapters(list) {
     const tbody = document.getElementById('chapters-list');
     tbody.innerHTML = '';
-
     if (list.length === 0) {
-        tbody.innerHTML = `<tr><td colspan="4" style="text-align:center;padding:32px;color:var(--text-3)">
-            Nenhum capítulo neste nível.</td></tr>`;
+        tbody.innerHTML = '<tr><td colspan="4" style="text-align:center;padding:32px;color:var(--text-3)">Nenhum capítulo encontrado.</td></tr>';
         return;
     }
-
+    const badgeColors = ['var(--accent)', '#a78bfa', '#34d399', '#f97316'];
+    const frag = document.createDocumentFragment();
     list.forEach((ch, displayIdx) => {
         const tr = document.createElement('tr');
         const pagesCount = Math.max(0, ch.endPage - ch.startPage + 1);
         const indent = ch.level > 0 ? ch.level * 14 : 0;
-        const levelDot = ch.level > 0
-            ? `<span style="color:var(--accent);opacity:0.5;margin-right:5px;font-size:10px">${'›'.repeat(ch.level)}</span>`
-            : '';
-
-        // Cor do badge por nível
-        const badgeColors = ['var(--accent)', '#a78bfa', '#34d399', '#f97316'];
+        const levelDot = ch.level > 0 ? `<span style="color:var(--accent);opacity:0.5;margin-right:5px;font-size:10px">${'›'.repeat(ch.level)}</span>` : '';
         const badgeColor = badgeColors[Math.min(ch.level, badgeColors.length - 1)];
-
         tr.innerHTML = `
-            <td style="width:40px">
-                <span class="chapter-num">${displayIdx + 1}</span>
-            </td>
+            <td style="width:40px"><span class="chapter-num">${displayIdx + 1}</span></td>
             <td>
-                <div class="chapter-title" style="padding-left:${indent}px">
-                    ${levelDot}${escHtml(ch.title)}
-                </div>
+                <div class="chapter-title" style="padding-left:${indent}px">${levelDot}${escHtml(ch.title)}</div>
                 <div style="padding-left:${indent}px;font-size:11px;color:var(--text-3);margin-top:2px">
                     ${pagesCount} página${pagesCount !== 1 ? 's' : ''}
-                    ${ch.level > 0 ? `<span style="color:var(--border);margin:0 4px">·</span><span style="color:var(--text-3)">nível ${ch.level}</span>` : ''}
+                    ${ch.level > 0 ? `<span style="color:var(--border);margin:0 4px">·</span>nível ${ch.level}` : ''}
                 </div>
             </td>
             <td style="text-align:center;width:120px">
-                <span class="chapter-badge" style="color:${badgeColor};border-color:${badgeColor}33;background:${badgeColor}11">
-                    ${ch.startPage}–${ch.endPage}
-                </span>
+                <span class="chapter-badge" style="color:${badgeColor};border-color:${badgeColor}33;background:${badgeColor}11">${ch.startPage}–${ch.endPage}</span>
             </td>
-            <td style="text-align:center;width:90px">
-                <button class="btn btn-success btn-sm"
-                    title="Baixar: ${escHtml(ch.title)} (págs. ${ch.startPage}–${ch.endPage})"
-                    onclick="splitSingleChapterDirect(${ch.startPage}, ${ch.endPage}, ${JSON.stringify(ch.title).replace(/'/g, "\'")})"
-                >
-                    <i class="fa-solid fa-download"></i>
-                </button>
-            </td>
-        `;
-        tbody.appendChild(tr);
+            <td style="text-align:center;width:90px"></td>`;
+        const btn = document.createElement('button');
+        btn.className = 'btn btn-success btn-sm';
+        btn.title = `Baixar: ${ch.title} (págs. ${ch.startPage}–${ch.endPage})`;
+        btn.innerHTML = '<i class="fa-solid fa-download"></i>';
+        btn.onclick = () => splitSingleChapterDirect(ch.startPage, ch.endPage, ch.title);
+        tr.lastElementChild.appendChild(btn);
+        frag.appendChild(tr);
     });
+    tbody.appendChild(frag);
 }
 
+const semAcento = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 function filterChapters(q) {
-    const base = chapters; // já é a lista filtrada pelo nível ativo
-    const filtered = q.trim()
-        ? base.filter(c => c.title.toLowerCase().includes(q.toLowerCase()))
-        : base;
-    renderChapters(filtered);
+    const t = semAcento(q.trim());
+    renderChapters(t ? chapters.filter((c) => semAcento(c.title).includes(t)) : chapters);
 }
 
 function clearChapters() {
-    chapters = [];
-    allOutlineItems = [];
+    chapters = []; allOutlineItems = [];
     document.getElementById('chapters-area').style.display  = 'none';
     document.getElementById('level-controls').style.display = 'none';
     document.getElementById('toc-empty').style.display      = 'block';
@@ -1161,120 +1340,104 @@ function clearChapters() {
     document.getElementById('level-buttons').innerHTML      = '';
 }
 
-// ── SINGLE CHAPTER SPLIT ──
-// Recebe startPage, endPage e title diretamente (evita problema de índice pós-filtro)
 async function splitSingleChapterDirect(startPage, endPage, title) {
-    showLoading(`Extraindo: ${String(title).substring(0, 50)}...`);
+    showLoading(qpdfArquivo === currentPDF ? `Extraindo: ${String(title).substring(0, 50)}...` : 'Preparando o PDF para cortar (só na primeira vez)...');
     try {
-        const blob = await extractPageRange(startPage, endPage);
-        const name = sanitize(String(title), 60);
-        downloadBlob(blob, `${pad(startPage)}-${pad(endPage)}_${name}.pdf`);
+        const bytes = await extractPages(range(startPage, endPage));
+        downloadBlob(new Blob([bytes], { type: 'application/pdf' }), `${pad(startPage)}-${pad(endPage)}_${sanitize(String(title), 60)}.pdf`);
         hideLoading();
         showToast(`Capítulo baixado! (págs. ${startPage}–${endPage})`, 'success');
     } catch (e) {
         hideLoading();
-        showToast('Erro ao extrair capítulo: ' + (e.message || e), 'error');
+        showToast('Erro ao extrair capítulo: ' + (e.message || e), 'error', 6000);
         console.error('[splitSingleChapter]', e);
     }
 }
-
-// Mantém compatibilidade com chamadas por índice
 async function splitSingleChapter(idx) {
     const ch = chapters[idx];
     if (!ch) { showToast('Capítulo não encontrado.', 'error'); return; }
     await splitSingleChapterDirect(ch.startPage, ch.endPage, ch.title);
 }
 
-// ── SPLIT ALL CHAPTERS ──
-async function splitAllChapters() {
-    if (chapters.length === 0) { showToast('Detecte o sumário primeiro.', 'error'); return; }
-    const progressWrap = document.getElementById('split-progress');
-    const progressFill = document.getElementById('progress-fill');
-    const progressText = document.getElementById('progress-text');
-    progressWrap.style.display = 'block';
-    progressFill.style.width = '0%';
-
+// ── ZIP EM LOTE (capítulos ou intervalos) ──
+async function zipDeIntervalos(itens, nomeZip, progresso) {
+    const totalPgs = itens.reduce((n, r) => n + (r.end - r.start + 1), 0);
+    const estimado = currentPDF.size * (totalPgs / Math.max(1, totalPages));
+    if (IS_IOS && estimado > LIMITE_IOS &&
+        !confirm(`O ZIP vai ficar com cerca de ${formatSize(estimado)}. No iPhone isso pode fechar a página.\n\nPrefira baixar os capítulos um a um. Continuar mesmo assim?`)) {
+        return null;
+    }
     const zip = new JSZip();
     let ok = 0, fail = 0;
+    for (let i = 0; i < itens.length; i++) {
+        const r = itens[i];
+        progresso(i, itens.length, r.nome);
+        await yieldToUI();
+        try {
+            const bytes = await extractPages(range(r.start, r.end));
+            zip.file(`${pad(r.start)}-${pad(r.end)}_${sanitize(r.nome, 50)}.pdf`, bytes, { binary: true });
+            ok++;
+        } catch (e) { fail++; console.error('[zip]', r, e); }
+    }
+    progresso(itens.length, itens.length, 'Gerando ZIP...');
+    await yieldToUI();
+    const blob = await zip.generateAsync({ type: 'blob', compression: 'STORE', streamFiles: true });
+    downloadBlob(blob, nomeZip);
+    return { ok, fail };
+}
 
+async function splitAllChapters() {
+    if (chapters.length === 0) { showToast('Detecte o sumário primeiro.', 'error'); return; }
+    const wrap = document.getElementById('split-progress');
+    const fill = document.getElementById('progress-fill');
+    const txt  = document.getElementById('progress-text');
+    wrap.style.display = 'block'; fill.style.width = '0%';
     try {
-        progressText.textContent = 'Preparando PDF...';
+        txt.textContent = 'Preparando o PDF...';
         await yieldToUI();
-
-        for (let i = 0; i < chapters.length; i++) {
-            const ch = chapters[i];
-            const pct = Math.round(((i) / chapters.length) * 100);
-            progressFill.style.width = pct + '%';
-            progressText.textContent = `Processando ${i + 1}/${chapters.length}: ${ch.title.substring(0, 50)}...`;
-            await yieldToUI();
-            try {
-                // Recarrega o PDF de origem do zero a cada capítulo (em vez de
-                // reaproveitar um único srcDoc). Chegamos a testar reaproveitar
-                // o mesmo documento pra ganhar velocidade, mas em livros grandes
-                // isso corrompe streams internos do PDFLib e gera erro de
-                // buffer na hora de gerar o ZIP — então voltamos ao jeito seguro
-                // aqui; o ganho de performance real fica por conta do feedback
-                // de progresso (abaixo) não deixar a aba parecer travada.
-                const blob = await extractPageRange(ch.startPage, ch.endPage);
-                const name = sanitize(ch.title, 50);
-                zip.file(`${pad(ch.startPage)}-${pad(ch.endPage)}_${name}.pdf`, await blob.arrayBuffer());
-                ok++;
-            } catch (e) { fail++; console.error(e); }
-        }
-
-        progressFill.style.width = '100%';
-        progressText.textContent = 'Gerando ZIP...';
-        await yieldToUI();
-
-        const zipBlob = await zip.generateAsync({ type: 'blob' });
-        const zipName = currentPDF.name.replace('.pdf', '') + '_capitulos.zip';
-        downloadBlob(zipBlob, zipName);
-
-        showToast(`${ok} capítulos extraídos${fail > 0 ? ` (${fail} com erro)` : ''}!`, fail ? 'error' : 'success', 5000);
+        await qpdfComArquivo();
+        const res = await zipDeIntervalos(
+            chapters.map((c) => ({ start: c.startPage, end: c.endPage, nome: c.title })),
+            baseNome() + '_capitulos.zip',
+            (i, n, nome) => { fill.style.width = Math.round((i / n) * 100) + '%'; txt.textContent = i < n ? `Processando ${i + 1}/${n}: ${String(nome).substring(0, 50)}...` : nome; },
+        );
+        if (res) showToast(`${res.ok} capítulos extraídos${res.fail ? ` (${res.fail} com erro)` : ''}!`, res.fail ? 'error' : 'success', 5000);
     } catch (e) {
         console.error('[splitAllChapters]', e);
         showToast('Erro ao gerar o ZIP: ' + (e.message || e), 'error', 6000);
     } finally {
-        setTimeout(() => { progressWrap.style.display = 'none'; }, 2000);
+        setTimeout(() => { wrap.style.display = 'none'; }, 1500);
     }
 }
 
-// ── MANUAL RANGE ──
+// ════════════════════════ CORTAR / RECORTES ════════════════════════
 function setFullRange() {
     document.getElementById('manual-start').value = 1;
     document.getElementById('manual-end').value   = totalPages;
 }
 
 async function splitManualRange() {
-    const s = parseInt(document.getElementById('manual-start').value) || 1;
-    const e = parseInt(document.getElementById('manual-end').value)   || totalPages;
-    if (s < 1 || e > totalPages || s > e) {
-        showToast(`Intervalo inválido. O PDF tem ${totalPages} páginas.`, 'error'); return;
-    }
-    showLoading(`Extraindo páginas ${s}–${e}...`);
+    const s = parseInt(document.getElementById('manual-start').value, 10) || 1;
+    const e = parseInt(document.getElementById('manual-end').value, 10) || totalPages;
+    if (s < 1 || e > totalPages || s > e) { showToast(`Intervalo inválido. O PDF tem ${totalPages} páginas.`, 'error'); return; }
+    showLoading(qpdfArquivo === currentPDF ? `Extraindo páginas ${s}–${e}...` : 'Preparando o PDF para cortar (só na primeira vez)...');
     try {
-        const blob = await extractPageRange(s, e);
-        downloadBlob(blob, `paginas_${s}-${e}.pdf`);
+        const bytes = await extractPages(range(s, e));
+        downloadBlob(new Blob([bytes], { type: 'application/pdf' }), `${baseNome()}_paginas_${s}-${e}.pdf`);
         hideLoading();
         showToast(`Páginas ${s}–${e} extraídas!`, 'success');
     } catch (err) {
         hideLoading();
-        showToast('Erro ao extrair páginas.', 'error');
+        showToast('Erro ao extrair páginas: ' + (err.message || err), 'error', 6000);
+        console.error('[splitManualRange]', err);
     }
 }
 
-// ── MULTI RANGES ──
 function addRange() {
-    const id = Date.now();
-    customRanges.push({ id, start: 1, end: totalPages || 1, label: '' });
+    customRanges.push({ id: Date.now() + Math.random(), start: 1, end: totalPages || 1, label: '' });
     renderRanges();
 }
-
-function removeRange(id) {
-    customRanges = customRanges.filter(r => r.id !== id);
-    renderRanges();
-}
-
+function removeRange(id) { customRanges = customRanges.filter((r) => r.id !== id); renderRanges(); }
 function clearRanges() { customRanges = []; renderRanges(); }
 
 function renderRanges() {
@@ -1284,52 +1447,37 @@ function renderRanges() {
         const div = document.createElement('div');
         div.className = 'range-row';
         div.innerHTML = `
-            <span class="range-label">${i+1}</span>
-            <input type="number" min="1" max="${totalPages}" value="${r.start}"
-                oninput="customRanges[${i}].start=+this.value" placeholder="Início">
+            <span class="range-label">${i + 1}</span>
+            <input type="number" min="1" max="${totalPages}" value="${r.start}" placeholder="Início">
             <span class="range-label" style="color:var(--text-3)">–</span>
-            <input type="number" min="1" max="${totalPages}" value="${r.end}"
-                oninput="customRanges[${i}].end=+this.value" placeholder="Fim">
-            <input type="text" value="${r.label}" placeholder="Nome (opcional)"
-                oninput="customRanges[${i}].label=this.value" style="flex:1">
-            <button class="btn-remove" onclick="removeRange(${r.id})"><i class="fa-solid fa-times"></i></button>
-        `;
+            <input type="number" min="1" max="${totalPages}" value="${r.end}" placeholder="Fim">
+            <input type="text" placeholder="Nome (opcional)" style="flex:1">
+            <button class="btn-remove"><i class="fa-solid fa-times"></i></button>`;
+        const [ini, fim, nome] = div.querySelectorAll('input');
+        nome.value = r.label;
+        ini.oninput  = () => { r.start = +ini.value; };
+        fim.oninput  = () => { r.end = +fim.value; };
+        nome.oninput = () => { r.label = nome.value; };
+        div.querySelector('.btn-remove').onclick = () => removeRange(r.id);
         el.appendChild(div);
     });
     updateRangesCount();
 }
-
-function updateRangesCount() {
-    document.getElementById('ranges-count').textContent = customRanges.length;
-}
+function updateRangesCount() { document.getElementById('ranges-count').textContent = customRanges.length; }
 
 async function splitMultiRanges() {
-    if (customRanges.length === 0) { showToast('Adicione ao menos um intervalo.', 'error'); return; }
-    showLoading('Processando intervalos...');
+    const validos = customRanges.filter((r) => r.start >= 1 && r.end <= totalPages && r.start <= r.end);
+    if (validos.length === 0) { showToast('Adicione ao menos um intervalo válido.', 'error'); return; }
+    showLoading('Preparando o PDF...');
     try {
-        const zip = new JSZip();
-        let ok = 0;
-        for (let i = 0; i < customRanges.length; i++) {
-            const r = customRanges[i];
-            if (r.start < 1 || r.end > totalPages || r.start > r.end) continue;
-            document.getElementById('loading-text').textContent = `Processando intervalo ${i + 1}/${customRanges.length}...`;
-            await yieldToUI();
-            try {
-                // Recarrega o PDF de origem a cada intervalo — reaproveitar o
-                // mesmo documento corrompe streams internos do PDFLib em
-                // arquivos grandes (erro de buffer ao gerar o ZIP).
-                const blob = await extractPageRange(r.start, r.end);
-                const label = r.label.trim() || `secao_${i+1}`;
-                zip.file(`${pad(r.start)}-${pad(r.end)}_${sanitize(label, 50)}.pdf`, await blob.arrayBuffer());
-                ok++;
-            } catch (e) { console.error(e); }
-        }
-        document.getElementById('loading-text').textContent = 'Gerando ZIP...';
-        await yieldToUI();
-        const zipBlob = await zip.generateAsync({ type: 'blob' });
-        downloadBlob(zipBlob, currentPDF.name.replace('.pdf','') + '_recortes.zip');
+        await qpdfComArquivo();
+        const res = await zipDeIntervalos(
+            validos.map((r, i) => ({ start: r.start, end: r.end, nome: r.label.trim() || `secao_${i + 1}` })),
+            baseNome() + '_recortes.zip',
+            (i, n, nome) => setLoading(i < n ? `Processando intervalo ${i + 1}/${n}...` : nome),
+        );
         hideLoading();
-        showToast(`${ok} recortes extraídos com sucesso!`, 'success');
+        if (res) showToast(`${res.ok} recortes extraídos${res.fail ? ` (${res.fail} com erro)` : ''}!`, res.fail ? 'error' : 'success');
     } catch (e) {
         hideLoading();
         console.error('[splitMultiRanges]', e);
@@ -1337,212 +1485,459 @@ async function splitMultiRanges() {
     }
 }
 
-// ── CORE EXTRACT ──
-// Carrega uma cópia fresca do documento pdf-lib a partir dos bytes originais.
-// SEMPRE recarregada do zero a cada extração (nunca reaproveitada entre
-// capítulos/intervalos) — evita tanto o bug de ArrayBuffer detached quanto
-// corrupção de streams internos do PDFLib (erro de buffer) que acontece ao
-// reusar o mesmo documento de origem em muitas cópias sucessivas. É mais
-// lento que reaproveitar, mas é o único jeito comprovadamente seguro pra
-// livros grandes/complexos.
-async function loadFreshSrcDoc() {
-    if (!currentBytes) throw new Error('PDF não carregado.');
-    const freshBytes = currentBytes.slice(0);
-    return await PDFLib.PDFDocument.load(freshBytes, { ignoreEncryption: true });
-}
-
-// Cede o controle ao navegador por um instante — usado entre iterações de
-// loops pesados (extração de capítulos) pra a barra de progresso e a UI
-// continuarem respondendo em vez de a aba parecer travada durante o
-// processamento de arquivos grandes.
-function yieldToUI() {
-    return new Promise((resolve) => requestAnimationFrame(() => setTimeout(resolve, 0)));
-}
-
-async function extractPageRange(startPage, endPage) {
-    const srcDoc = await loadFreshSrcDoc();
-
-    const newPdf = await PDFLib.PDFDocument.create();
-
-    const indices = [];
-    const pageCount = srcDoc.getPageCount();
-    const realEnd = Math.min(endPage, pageCount);
-    for (let p = startPage - 1; p < realEnd; p++) {
-        if (p >= 0) indices.push(p);
+// ── NÚCLEO: montar um PDF novo a partir de páginas do original (qpdf) ──
+// lista: índices 0-based ou { i, rot } (rot = graus extras, múltiplo de 90).
+async function extractPages(lista, opcoes = {}) {
+    const ops = lista.map((x) => (typeof x === 'number' ? { i: x, rot: 0 } : x)).filter((x) => x.i >= 0 && x.i < totalPages);
+    if (ops.length === 0) throw new Error('Nenhuma página válida no intervalo.');
+    const q = await qpdfComArquivo();
+    const args = ['--empty', '--object-streams=generate'];
+    const porGiro = {};
+    ops.forEach((o, k) => { const r = ((o.rot % 360) + 360) % 360; if (r) (porGiro[r] = porGiro[r] || []).push(k + 1); });
+    Object.entries(porGiro).forEach(([r, pos]) => args.push(`--rotate=+${r}:${compactar(pos)}`));
+    args.push('--pages', '/in.pdf', compactar(ops.map((o) => o.i + 1)), '--', '/out.pdf');
+    let bytes = qpdfRodar(q, args);
+    if (opcoes.numerar) {
+        const doc = await libCarregar(bytes);
+        await numerarPaginas(doc);
+        bytes = await libSalvar(doc);
     }
-
-    if (indices.length === 0) throw new Error(`Nenhuma página válida no intervalo ${startPage}-${endPage}.`);
-
-    const copied = await newPdf.copyPages(srcDoc, indices);
-    copied.forEach(pg => newPdf.addPage(pg));
-
-    const bytes = await newPdf.save();
-    return new Blob([bytes], { type: 'application/pdf' });
+    return bytes;
 }
 
-// ── COMPRESS ──
+async function numerarPaginas(doc) {
+    const fonte = await doc.embedFont(PDFLib.StandardFonts.Helvetica);
+    const paginas = doc.getPages();
+    paginas.forEach((pg, k) => {
+        const txt = `${k + 1} / ${paginas.length}`;
+        const { width } = pg.getSize();
+        const rot = (pg.getRotation().angle || 0) % 360;
+        const tam = 9, larg = fonte.widthOfTextAtSize(txt, tam);
+        if (rot === 0) pg.drawText(txt, { x: (width - larg) / 2, y: 14, size: tam, font: fonte, color: PDFLib.rgb(0.35, 0.35, 0.35) });
+        else {
+            // página girada: escreve no rodapé visual
+            const { width: w, height: h } = pg.getSize();
+            const pos = { 90: { x: 14, y: (h - larg) / 2 }, 180: { x: (w + larg) / 2, y: h - 14 }, 270: { x: w - 14, y: (h + larg) / 2 } }[rot] || { x: (w - larg) / 2, y: 14 };
+            pg.drawText(txt, { ...pos, size: tam, font: fonte, color: PDFLib.rgb(0.35, 0.35, 0.35), rotate: PDFLib.degrees(rot) });
+        }
+    });
+}
+
+// ════════════════════════ PÁGINAS (organizar) ════════════════════════
+let pgModel = [];        // [{ i, rot, del, sel }] na ordem de exibição
+let pgMostradas = 0;
+const PG_LOTE = 120;
+const pgThumbs = new Map();   // índice original → URL da miniatura
+let pgObserver = null;
+let pgFila = Promise.resolve();
+
+function pgInit() {
+    pgLimpar();
+    pgModel = Array.from({ length: totalPages }, (_, i) => ({ i, rot: 0, del: false, sel: false }));
+    pgMostradas = 0;
+    document.getElementById('pages-grid').innerHTML = '';
+    pgRenderMore();
+}
+function pgLimpar() {
+    pgThumbs.forEach((u) => URL.revokeObjectURL(u));
+    pgThumbs.clear();
+    if (pgObserver) pgObserver.disconnect();
+    pgModel = [];
+    const g = document.getElementById('pages-grid');
+    if (g) g.innerHTML = '';
+}
+
+function pgRenderMore() {
+    const grid = document.getElementById('pages-grid');
+    const ate = Math.min(pgModel.length, pgMostradas + PG_LOTE);
+    for (let k = pgMostradas; k < ate; k++) grid.appendChild(pgCartao(k));
+    pgMostradas = ate;
+    document.getElementById('pages-more').style.display = pgMostradas < pgModel.length ? 'inline-flex' : 'none';
+    pgStatus();
+    pgObservarVisiveis();
+}
+
+function pgCartao(k) {
+    const m = pgModel[k];
+    const el = document.createElement('div');
+    el.className = 'pg' + (m.sel ? ' sel' : '') + (m.del ? ' del' : '');
+    el.dataset.k = k;
+    el.innerHTML = `
+        ${m.del ? '<span class="del-tag">EXCLUÍDA</span>' : ''}
+        <div class="thumb">${pgThumbs.has(m.i) ? `<img src="${pgThumbs.get(m.i)}" style="transform:rotate(${m.rot}deg)">` : `<span>pág. ${m.i + 1}</span>`}</div>
+        <div class="pg-num">${k + 1}${m.i !== k ? ` <span style="color:var(--text-3)">(orig. ${m.i + 1})</span>` : ''}</div>
+        <div class="pg-actions">
+            <button class="icon-btn" title="Mover para trás" ${k === 0 ? 'disabled' : ''}><i class="fa-solid fa-arrow-left"></i></button>
+            <button class="icon-btn" title="Girar 90°"><i class="fa-solid fa-rotate-right"></i></button>
+            <button class="icon-btn" title="${m.del ? 'Restaurar' : 'Excluir'}"><i class="fa-solid ${m.del ? 'fa-rotate-left' : 'fa-trash'}"></i></button>
+            <button class="icon-btn" title="Mover para frente" ${k === pgModel.length - 1 ? 'disabled' : ''}><i class="fa-solid fa-arrow-right"></i></button>
+        </div>`;
+    el.querySelector('.thumb').onclick = () => { m.sel = !m.sel; pgAtualizar(k); pgStatus(); };
+    const [tras, girar, excl, frente] = el.querySelectorAll('.icon-btn');
+    tras.onclick   = () => pgMover(k, -1);
+    girar.onclick  = () => { m.rot = (m.rot + 90) % 360; pgAtualizar(k); };
+    excl.onclick   = () => { m.del = !m.del; pgAtualizar(k); pgStatus(); };
+    frente.onclick = () => pgMover(k, +1);
+    return el;
+}
+
+function pgAtualizar(k) {
+    const grid = document.getElementById('pages-grid');
+    const velho = grid.querySelector(`.pg[data-k="${k}"]`);
+    if (!velho) return;
+    const novo = pgCartao(k);
+    grid.replaceChild(novo, velho);
+    if (pgObserver) pgObserver.observe(novo);
+}
+
+function pgMover(k, d) {
+    const j = k + d;
+    if (j < 0 || j >= pgModel.length) return;
+    [pgModel[k], pgModel[j]] = [pgModel[j], pgModel[k]];
+    if (j >= pgMostradas) { pgRenderMore(); }
+    pgAtualizar(k); pgAtualizar(j);
+}
+
+function pgSelectAll(v) { pgModel.forEach((m) => { m.sel = v; }); pgRedesenhar(); }
+function pgRotateSel(g) {
+    const sel = pgModel.filter((m) => m.sel);
+    if (!sel.length) { showToast('Selecione páginas tocando nelas.', 'error'); return; }
+    sel.forEach((m) => { m.rot = (m.rot + g) % 360; }); pgRedesenhar();
+}
+function pgDeleteSel() {
+    const sel = pgModel.filter((m) => m.sel);
+    if (!sel.length) { showToast('Selecione páginas tocando nelas.', 'error'); return; }
+    const todasExcluidas = sel.every((m) => m.del);
+    sel.forEach((m) => { m.del = !todasExcluidas; }); pgRedesenhar();
+}
+function pgReset() { pgInit(); showToast('Edições desfeitas.', 'success'); }
+function pgRedesenhar() {
+    const grid = document.getElementById('pages-grid');
+    grid.innerHTML = '';
+    const n = pgMostradas; pgMostradas = 0;
+    const ate = Math.max(n, PG_LOTE);
+    for (let k = 0; k < Math.min(ate, pgModel.length); k++) grid.appendChild(pgCartao(k));
+    pgMostradas = Math.min(ate, pgModel.length);
+    document.getElementById('pages-more').style.display = pgMostradas < pgModel.length ? 'inline-flex' : 'none';
+    pgStatus(); pgObservarVisiveis();
+}
+function pgStatus() {
+    const sel = pgModel.filter((m) => m.sel).length, del = pgModel.filter((m) => m.del).length;
+    document.getElementById('pg-status').textContent = `${pgModel.length} páginas · ${sel} selecionada${sel !== 1 ? 's' : ''} · ${del} excluída${del !== 1 ? 's' : ''}`;
+}
+
+// Miniaturas só das páginas que aparecem na tela, uma de cada vez.
+function pgObservarVisiveis() {
+    const aba = document.getElementById('tab-paginas');
+    if (!pdfjsDoc || !aba || !aba.classList.contains('active')) return;
+    if (pgObserver) pgObserver.disconnect();
+    pgObserver = new IntersectionObserver((entradas) => {
+        entradas.forEach((en) => {
+            if (!en.isIntersecting) return;
+            const k = +en.target.dataset.k;
+            const m = pgModel[k];
+            pgObserver.unobserve(en.target);
+            if (!m || pgThumbs.has(m.i)) return;
+            pgFila = pgFila.then(() => pgMiniatura(m.i)).then(() => {
+                document.querySelectorAll('#pages-grid .pg').forEach((el) => {
+                    const mk = pgModel[+el.dataset.k];
+                    if (mk && mk.i === m.i) {
+                        const t = el.querySelector('.thumb');
+                        t.innerHTML = `<img src="${pgThumbs.get(m.i)}" style="transform:rotate(${mk.rot}deg)">`;
+                    }
+                });
+            }).catch(() => {});
+        });
+    }, { rootMargin: '300px' });
+    document.querySelectorAll('#pages-grid .pg').forEach((el) => {
+        const m = pgModel[+el.dataset.k];
+        if (m && !pgThumbs.has(m.i)) pgObserver.observe(el);
+    });
+}
+
+async function pgMiniatura(i) {
+    if (!pdfjsDoc || pgThumbs.has(i)) return;
+    await comPagina(i + 1, async (page) => {
+        const vp0 = page.getViewport({ scale: 1 });
+        const vp = page.getViewport({ scale: 220 / Math.max(vp0.width, vp0.height) });
+        const c = document.createElement('canvas');
+        c.width = Math.ceil(vp.width); c.height = Math.ceil(vp.height);
+        await page.render({ canvasContext: c.getContext('2d'), viewport: vp }).promise;
+        const blob = await new Promise((r) => c.toBlob(r, 'image/jpeg', 0.7));
+        c.width = c.height = 0;
+        if (blob) pgThumbs.set(i, URL.createObjectURL(blob));
+    });
+}
+
+async function pgSaveEdited() {
+    const ops = pgModel.filter((m) => !m.del).map((m) => ({ i: m.i, rot: m.rot }));
+    if (!ops.length) { showToast('Todas as páginas foram excluídas.', 'error'); return; }
+    await pgBaixar(ops, '_editado');
+}
+async function pgExtractSelected() {
+    const ops = pgModel.filter((m) => m.sel && !m.del).map((m) => ({ i: m.i, rot: m.rot }));
+    if (!ops.length) { showToast('Selecione páginas tocando nelas.', 'error'); return; }
+    await pgBaixar(ops, '_selecao');
+}
+async function pgBaixar(ops, sufixo) {
+    showLoading(qpdfArquivo === currentPDF ? 'Montando o PDF...' : 'Preparando o PDF (só na primeira vez)...');
+    try {
+        const bytes = await extractPages(ops, { numerar: document.getElementById('pg-numerar').checked });
+        downloadBlob(new Blob([bytes], { type: 'application/pdf' }), baseNome() + sufixo + '.pdf');
+        hideLoading();
+        showToast(`PDF com ${ops.length} página${ops.length !== 1 ? 's' : ''} baixado!`, 'success');
+    } catch (e) {
+        hideLoading();
+        showToast('Erro ao montar o PDF: ' + (e.message || e), 'error', 6000);
+        console.error('[pgBaixar]', e);
+    }
+}
+
+// ════════════════════════ COMPRIMIR ════════════════════════
 function selectCompressMode(el, mode) {
-    document.querySelectorAll('.compress-option').forEach(o => o.classList.remove('selected'));
+    document.querySelectorAll('.compress-option').forEach((o) => o.classList.remove('selected'));
     el.classList.add('selected');
     compressMode = mode;
+    document.getElementById('raster-opts').style.display = mode === 'raster' ? 'flex' : 'none';
 }
 
 async function compressPDF() {
+    if (!currentPDF) { showToast('Nenhum PDF carregado.', 'error'); return; }
+    if (compressMode === 'raster') return compressRaster();
     showLoading('Comprimindo PDF...');
     try {
-        const opts = { useObjectStreams: true };
-        if (compressMode === 'meta' || compressMode === 'full') opts.addDefaultPage = false;
-        if (compressMode === 'full') {
-            // Remove metadata
-            pdfDoc.setTitle(''); pdfDoc.setAuthor('');
-            pdfDoc.setSubject(''); pdfDoc.setKeywords([]);
-            pdfDoc.setProducer(''); pdfDoc.setCreator('');
+        const q = await qpdfComArquivo();
+        const base = ['/in.pdf', '--object-streams=generate', '--compress-streams=y', '--recompress-flate'];
+        let bytes;
+        try { bytes = qpdfRodar(q, [...base, '--compression-level=9', '/out.pdf']); }
+        catch { bytes = qpdfRodar(q, [...base, '/out.pdf']); }
+        if (compressMode === 'meta' || compressMode === 'full') {
+            const doc = await libCarregar(bytes);
+            doc.setTitle(''); doc.setAuthor(''); doc.setSubject(''); doc.setKeywords([]);
+            doc.setProducer(''); doc.setCreator('');
+            const zero = new Date(0); doc.setCreationDate(zero); doc.setModificationDate(zero);
+            try { doc.catalog.delete(PDFLib.PDFName.of('Metadata')); } catch {}
+            bytes = await libSalvar(doc);
         }
-        const bytes = await pdfDoc.save(opts);
-        const blob = new Blob([bytes], { type: 'application/pdf' });
-        const suffix = compressMode === 'full' ? '_otimizado' : '_comprimido';
-        downloadBlob(blob, currentPDF.name.replace('.pdf', suffix + '.pdf'));
-        const original = currentPDF.size;
-        const saved = Math.max(0, original - bytes.byteLength);
-        const pct = ((saved / original) * 100).toFixed(1);
+        entregarComprimido(bytes, compressMode === 'meta' ? '_sem_metadados' : '_comprimido', compressMode === 'meta');
         hideLoading();
-        showToast(`PDF comprimido! ${pct > 0 ? `Economia: ${pct}%` : 'Sem redução significativa'}`, 'success', 5000);
     } catch (e) {
         hideLoading();
-        showToast('Erro ao comprimir.', 'error');
+        showToast('Erro ao comprimir: ' + (e.message || e), 'error', 6000);
+        console.error('[compressPDF]', e);
     }
 }
 
-// ── CONVERT ──
-async function convertToImages() {
-    const limit = Math.min(totalPages, 60);
-    showLoading(`Convertendo ${limit} páginas para PNG...`);
-    const zip = new JSZip();
-    const canvas = document.createElement('canvas');
-    const ctx = canvas.getContext('2d');
-    for (let i = 1; i <= limit; i++) {
-        document.getElementById('loading-text').textContent = `Convertendo página ${i}/${limit}...`;
-        try {
-            const page = await pdfjsDoc.getPage(i);
-            const vp   = page.getViewport({ scale: 1.5 });
-            canvas.width = vp.width; canvas.height = vp.height;
-            await page.render({ canvasContext: ctx, viewport: vp }).promise;
-            const b64 = canvas.toDataURL('image/png').split(',')[1];
-            zip.file(`pagina_${String(i).padStart(3,'0')}.png`, b64, { base64: true });
-        } catch (e) { console.warn('Erro na página', i); }
+function entregarComprimido(bytes, sufixo, sempre = false) {
+    const original = currentPDF.size;
+    const pct = ((1 - bytes.byteLength / original) * 100);
+    if (sempre) {
+        downloadBlob(new Blob([bytes], { type: 'application/pdf' }), baseNome() + sufixo + '.pdf');
+        showToast(`Metadados removidos (${formatSize(bytes.byteLength)}).`, 'success', 5000);
+        return;
     }
-    const zipBlob = await zip.generateAsync({ type: 'blob' });
-    downloadBlob(zipBlob, currentPDF.name.replace('.pdf', '_imagens.zip'));
-    hideLoading();
-    showToast(`${limit} páginas convertidas!`, 'success');
+    if (pct <= 0.5) {
+        const dica = compressMode === 'raster'
+            ? 'Este PDF já é leve (provavelmente texto, não escaneado); a versão em imagem ficaria maior.'
+            : 'O arquivo já está otimizado; para PDF escaneado, tente "Reduzir de verdade".';
+        showToast(`Sem redução: nada foi baixado. ${dica}`, 'warn', 8000);
+        return;
+    }
+    downloadBlob(new Blob([bytes], { type: 'application/pdf' }), baseNome() + sufixo + '.pdf');
+    showToast(`PDF comprimido: ${formatSize(original)} → ${formatSize(bytes.byteLength)} (−${pct.toFixed(0)}%)`, 'success', 6000);
+}
+
+async function compressRaster() {
+    if (totalPages > 400 && !confirm(`São ${totalPages} páginas: a redução pode levar vários minutos. Continuar?`)) return;
+    const dpi = +document.getElementById('raster-dpi').value;
+    const q = +document.getElementById('raster-q').value;
+    const wrap = document.getElementById('compress-progress');
+    const fill = document.getElementById('compress-fill');
+    const txt  = document.getElementById('compress-text');
+    wrap.style.display = 'block';
+    try {
+        const out = await PDFLib.PDFDocument.create();
+        const c = document.createElement('canvas');
+        const ctx = c.getContext('2d');
+        for (let n = 1; n <= totalPages; n++) {
+            fill.style.width = Math.round(((n - 1) / totalPages) * 100) + '%';
+            txt.textContent = `Página ${n}/${totalPages}...`;
+            await yieldToUI();
+            await comPagina(n, async (page) => {
+                const base = page.getViewport({ scale: 1 });  // tamanho em pontos
+                let escala = dpi / 72;
+                const px = base.width * base.height * escala * escala;
+                if (px > MAX_PIXELS) escala *= Math.sqrt(MAX_PIXELS / px);
+                const vp = page.getViewport({ scale: escala });
+                c.width = Math.ceil(vp.width); c.height = Math.ceil(vp.height);
+                ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, c.width, c.height);
+                await page.render({ canvasContext: ctx, viewport: vp }).promise;
+                const blob = await new Promise((r) => c.toBlob(r, 'image/jpeg', q));
+                const img = await out.embedJpg(new Uint8Array(await blob.arrayBuffer()));
+                const pg = out.addPage([base.width, base.height]);
+                pg.drawImage(img, { x: 0, y: 0, width: base.width, height: base.height });
+            });
+        }
+        c.width = c.height = 0;
+        fill.style.width = '100%'; txt.textContent = 'Salvando...';
+        await yieldToUI();
+        const bytes = await out.save({ useObjectStreams: true });
+        entregarComprimido(bytes, `_reduzido_${dpi}dpi`);
+    } catch (e) {
+        showToast('Erro ao reduzir: ' + (e.message || e), 'error', 6000);
+        console.error('[compressRaster]', e);
+    } finally {
+        setTimeout(() => { wrap.style.display = 'none'; }, 1500);
+    }
+}
+
+// ════════════════════════ CONVERTER ════════════════════════
+async function convertToImages() {
+    if (!pdfjsDoc) { showToast('Nenhum PDF carregado.', 'error'); return; }
+    const s = Math.max(1, parseInt(document.getElementById('conv-start').value, 10) || 1);
+    const e = Math.min(totalPages, parseInt(document.getElementById('conv-end').value, 10) || totalPages);
+    if (s > e) { showToast('Intervalo inválido.', 'error'); return; }
+    if (e - s + 1 > 100) { showToast('Escolha até 100 páginas por vez.', 'error'); return; }
+    const fmt = document.getElementById('conv-format').value;
+    const escalaBase = +document.getElementById('conv-scale').value;
+    const mime = fmt === 'png' ? 'image/png' : 'image/jpeg';
+    showLoading(`Convertendo ${e - s + 1} páginas...`);
+    try {
+        const zip = new JSZip();
+        const c = document.createElement('canvas');
+        const ctx = c.getContext('2d');
+        for (let n = s; n <= e; n++) {
+            setLoading(`Convertendo página ${n} (${n - s + 1}/${e - s + 1})...`);
+            await yieldToUI();
+            await comPagina(n, async (page) => {
+                const base = page.getViewport({ scale: 1 });
+                let escala = escalaBase;
+                const px = base.width * base.height * escala * escala;
+                if (px > MAX_PIXELS) escala *= Math.sqrt(MAX_PIXELS / px);
+                const vp = page.getViewport({ scale: escala });
+                c.width = Math.ceil(vp.width); c.height = Math.ceil(vp.height);
+                ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, c.width, c.height);
+                await page.render({ canvasContext: ctx, viewport: vp }).promise;
+                const blob = await new Promise((r) => c.toBlob(r, mime, 0.88));
+                zip.file(`pagina_${String(n).padStart(4, '0')}.${fmt === 'png' ? 'png' : 'jpg'}`, blob);
+            });
+        }
+        c.width = c.height = 0;
+        setLoading('Gerando ZIP...');
+        const zipBlob = await zip.generateAsync({ type: 'blob', compression: 'STORE' });
+        downloadBlob(zipBlob, `${baseNome()}_paginas_${s}-${e}.zip`);
+        hideLoading();
+        showToast(`${e - s + 1} páginas convertidas!`, 'success');
+    } catch (err) {
+        hideLoading();
+        showToast('Erro ao converter: ' + (err.message || err), 'error', 6000);
+        console.error('[convertToImages]', err);
+    }
+}
+
+async function textoDasPaginas(onPagina) {
+    const partes = [];
+    for (let i = 1; i <= totalPages; i++) {
+        if (i % 10 === 0) { setLoading(`Lendo página ${i}/${totalPages}...`); await yieldToUI(); }
+        try {
+            const t = await comPagina(i, async (pg) => {
+                const tc = await pg.getTextContent();
+                return tc.items.map((x) => x.str + (x.hasEOL ? '\n' : ' ')).join('').replace(/[ \t]+\n/g, '\n').trim();
+            });
+            if (t) partes.push(onPagina(i, t));
+        } catch {}
+    }
+    return partes;
 }
 
 async function extractText() {
+    if (!pdfjsDoc) { showToast('Nenhum PDF carregado.', 'error'); return; }
     showLoading('Extraindo texto...');
-    let out = `Texto extraído de: ${currentPDF.name}\nTotal de páginas: ${totalPages}\nData: ${new Date().toLocaleString('pt-BR')}\n\n`;
-    for (let i = 1; i <= totalPages; i++) {
-        if (i % 10 === 0) document.getElementById('loading-text').textContent = `Extraindo página ${i}/${totalPages}...`;
-        try {
-            const pg   = await pdfjsDoc.getPage(i);
-            const txt  = await pg.getTextContent();
-            const text = txt.items.map(t => t.str).join(' ').trim();
-            if (text) out += `\n--- Página ${i} ---\n${text}\n`;
-        } catch (e) {}
-    }
-    downloadBlob(new Blob([out], { type: 'text/plain;charset=utf-8' }), currentPDF.name.replace('.pdf', '_texto.txt'));
-    hideLoading();
-    showToast('Texto extraído com sucesso!', 'success');
+    try {
+        const cab = `Texto extraído de: ${currentPDF.name}\nTotal de páginas: ${totalPages}\nData: ${new Date().toLocaleString('pt-BR')}\n`;
+        const partes = await textoDasPaginas((i, t) => `\n--- Página ${i} ---\n${t}\n`);
+        if (!partes.length) { hideLoading(); showToast('Nenhum texto encontrado (o PDF pode ser escaneado).', 'warn', 6000); return; }
+        downloadBlob(new Blob([cab, ...partes], { type: 'text/plain;charset=utf-8' }), baseNome() + '_texto.txt');
+        hideLoading();
+        showToast('Texto extraído com sucesso!', 'success');
+    } catch (e) { hideLoading(); showToast('Erro ao extrair texto.', 'error'); console.error(e); }
 }
 
 async function extractTextHTML() {
+    if (!pdfjsDoc) { showToast('Nenhum PDF carregado.', 'error'); return; }
     showLoading('Gerando HTML...');
-    let html = `<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8">
+    try {
+        const cab = `<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${escHtml(currentPDF.name)}</title>
-<style>body{font-family:Georgia,serif;max-width:800px;margin:0 auto;padding:32px;line-height:1.6}
-.page{border-top:2px solid #ccc;margin:32px 0;padding-top:16px}
-.page-label{font-size:12px;color:#999;font-weight:bold;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px}
-</style></head><body><h1>${escHtml(currentPDF.name)}</h1>`;
-    for (let i = 1; i <= totalPages; i++) {
-        if (i % 10 === 0) document.getElementById('loading-text').textContent = `Página ${i}/${totalPages}...`;
-        try {
-            const pg  = await pdfjsDoc.getPage(i);
-            const txt = await pg.getTextContent();
-            const t   = txt.items.map(x => x.str).join(' ').trim();
-            if (t) html += `<div class="page"><div class="page-label">Página ${i}</div><p>${escHtml(t)}</p></div>`;
-        } catch (e) {}
-    }
-    html += '</body></html>';
-    downloadBlob(new Blob([html], { type: 'text/html;charset=utf-8' }), currentPDF.name.replace('.pdf', '.html'));
-    hideLoading();
-    showToast('HTML gerado!', 'success');
+<style>body{font-family:Georgia,serif;max-width:800px;margin:0 auto;padding:24px;line-height:1.6}.page{border-top:2px solid #ccc;margin:32px 0;padding-top:16px}.page-label{font-size:12px;color:#999;font-weight:bold;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px}p{white-space:pre-wrap}</style></head><body><h1>${escHtml(currentPDF.name)}</h1>`;
+        const partes = await textoDasPaginas((i, t) => `<div class="page"><div class="page-label">Página ${i}</div><p>${escHtml(t)}</p></div>`);
+        downloadBlob(new Blob([cab, ...partes, '</body></html>'], { type: 'text/html;charset=utf-8' }), baseNome() + '.html');
+        hideLoading();
+        showToast('HTML gerado!', 'success');
+    } catch (e) { hideLoading(); showToast('Erro ao gerar HTML.', 'error'); console.error(e); }
 }
 
 async function generateMetaReport() {
+    if (!pdfjsDoc) { showToast('Nenhum PDF carregado.', 'error'); return; }
     showLoading('Lendo metadados...');
     try {
         const meta = await pdfjsDoc.getMetadata();
         const info = meta.info || {};
-        let report = `=== RELATÓRIO DE METADADOS ===\nArquivo: ${currentPDF.name}\nTamanho: ${formatSize(currentPDF.size)}\nPáginas: ${totalPages}\n\n`;
-        report += `--- Informações do documento ---\n`;
-        for (const [k, v] of Object.entries(info)) {
-            if (v) report += `${k}: ${v}\n`;
-        }
+        let report = `=== RELATÓRIO DE METADADOS ===\nArquivo: ${currentPDF.name}\nTamanho: ${formatSize(currentPDF.size)}\nPáginas: ${totalPages}\n\n--- Informações do documento ---\n`;
+        for (const [k, v] of Object.entries(info)) if (v && typeof v !== 'object') report += `${k}: ${v}\n`;
         const outline = await pdfjsDoc.getOutline();
-        report += `\n--- Sumário ---\n`;
-        report += outline ? `${outline.length} itens de nível raiz encontrados\n` : 'Nenhum sumário\n';
+        report += `\n--- Sumário ---\n${outline ? `${outline.length} itens de nível raiz encontrados\n` : 'Nenhum sumário\n'}`;
         if (chapters.length > 0) {
-            report += `\n--- Capítulos detectados ---\n`;
-            chapters.forEach((c, i) => {
-                report += `${i+1}. ${c.title} (págs. ${c.startPage}–${c.endPage})\n`;
-            });
+            report += '\n--- Capítulos detectados ---\n';
+            chapters.forEach((c, i) => { report += `${i + 1}. ${c.title} (págs. ${c.startPage}–${c.endPage})\n`; });
         }
-        downloadBlob(new Blob([report], { type: 'text/plain;charset=utf-8' }), currentPDF.name.replace('.pdf', '_metadados.txt'));
+        downloadBlob(new Blob([report], { type: 'text/plain;charset=utf-8' }), baseNome() + '_metadados.txt');
         hideLoading();
         showToast('Relatório gerado!', 'success');
-    } catch (e) {
-        hideLoading();
-        showToast('Erro ao ler metadados.', 'error');
+    } catch (e) { hideLoading(); showToast('Erro ao ler metadados.', 'error'); }
+}
+
+// ════════════════════════ TRADUZIR ════════════════════════
+async function getFirstPageText(max = 4500) {
+    let txt = '';
+    for (let i = 1; i <= totalPages && txt.length < max; i++) {
+        txt += await comPagina(i, async (pg) => (await pg.getTextContent()).items.map((t) => t.str).join(' ')) + '\n\n';
     }
+    return txt.trim().substring(0, max);
 }
-
-// ── TRANSLATE ──
-async function getFirstPageText() {
-    const pg  = await pdfjsDoc.getPage(1);
-    const txt = await pg.getTextContent();
-    return txt.items.map(t => t.str).join(' ').substring(0, 4500);
-}
-
 async function translateGoogle() {
+    if (!pdfjsDoc) { showToast('Nenhum PDF carregado.', 'error'); return; }
+    const aba = window.open('', '_blank');   // abre antes do await (Safari bloqueia pop-up depois)
     showLoading('Extraindo texto...');
     try {
-        const text = await getFirstPageText();
-        const url  = `https://translate.google.com/?sl=en&tl=pt&text=${encodeURIComponent(text)}&op=translate`;
-        window.open(url, '_blank');
+        const text = await getFirstPageText(4000);
+        if (!text) throw new Error('sem texto');
+        const url = `https://translate.google.com/?sl=en&tl=pt&text=${encodeURIComponent(text)}&op=translate`;
+        if (aba) aba.location.href = url; else window.open(url, '_blank');
         hideLoading();
         showToast('Google Tradutor aberto em nova aba!', 'success');
-    } catch (e) { hideLoading(); showToast('Erro ao extrair texto.', 'error'); }
+    } catch (e) { if (aba) aba.close(); hideLoading(); showToast('Não há texto selecionável no início do PDF.', 'error'); }
 }
-
 async function openDeepL() {
+    if (!pdfjsDoc) { showToast('Nenhum PDF carregado.', 'error'); return; }
+    const aba = window.open('', '_blank');
     showLoading('Extraindo texto...');
     try {
-        const text = await getFirstPageText();
-        const url  = `https://www.deepl.com/translator#en/pt/${encodeURIComponent(text)}`;
-        window.open(url, '_blank');
+        const text = await getFirstPageText(4000);
+        if (!text) throw new Error('sem texto');
+        const url = `https://www.deepl.com/translator#en/pt/${encodeURIComponent(text)}`;
+        if (aba) aba.location.href = url; else window.open(url, '_blank');
         hideLoading();
         showToast('DeepL aberto em nova aba!', 'success');
-    } catch (e) { hideLoading(); showToast('Erro ao extrair texto.', 'error'); }
+    } catch (e) { if (aba) aba.close(); hideLoading(); showToast('Não há texto selecionável no início do PDF.', 'error'); }
 }
-
 async function extractAndCopy() {
+    if (!pdfjsDoc) { showToast('Nenhum PDF carregado.', 'error'); return; }
     showLoading('Extraindo texto...');
     try {
         let text = '';
-        const limit = Math.min(totalPages, 5);
-        for (let i = 1; i <= limit; i++) {
-            const pg  = await pdfjsDoc.getPage(i);
-            const txt = await pg.getTextContent();
-            text += txt.items.map(t => t.str).join(' ') + '\n\n';
+        for (let i = 1; i <= Math.min(totalPages, 5); i++) {
+            text += await comPagina(i, async (pg) => (await pg.getTextContent()).items.map((t) => t.str).join(' ')) + '\n\n';
         }
         await navigator.clipboard.writeText(text.trim());
         hideLoading();
@@ -1553,42 +1948,204 @@ async function extractAndCopy() {
     }
 }
 
-// ── UTILS ──
+// ════════════════════════ JUNTAR PDFs ════════════════════════
+let mergeFiles = [];
+function openMerge() { mostrar('juntar'); renderMerge(); }
+function addMergeFiles(e) {
+    const novos = [...e.target.files].filter(ehPDF);
+    e.target.value = '';
+    if (!novos.length) { showToast('Escolha arquivos PDF.', 'error'); return; }
+    mergeFiles.push(...novos);
+    renderMerge();
+}
+function clearMerge() { mergeFiles = []; renderMerge(); }
+function renderMerge() {
+    const el = document.getElementById('merge-list');
+    el.innerHTML = '';
+    if (!mergeFiles.length) {
+        el.innerHTML = '<div class="empty-state" style="padding:24px"><i class="fa-regular fa-copy"></i><div class="empty-title">Nenhum arquivo</div><div class="empty-desc">Toque em <strong>Adicionar PDFs</strong>.</div></div>';
+        return;
+    }
+    mergeFiles.forEach((f, i) => {
+        const row = document.createElement('div');
+        row.className = 'file-row';
+        row.innerHTML = `<span class="chapter-num">${i + 1}</span>
+            <div style="flex:1;min-width:0"><div class="fname"></div><div class="fmeta">${formatSize(f.size)}</div></div>
+            <button class="icon-btn" title="Subir" ${i === 0 ? 'disabled' : ''}><i class="fa-solid fa-arrow-up"></i></button>
+            <button class="icon-btn" title="Descer" ${i === mergeFiles.length - 1 ? 'disabled' : ''}><i class="fa-solid fa-arrow-down"></i></button>
+            <button class="icon-btn" title="Remover"><i class="fa-solid fa-xmark"></i></button>`;
+        row.querySelector('.fname').textContent = f.name;
+        const [up, down, rm] = row.querySelectorAll('.icon-btn');
+        up.onclick = () => { [mergeFiles[i - 1], mergeFiles[i]] = [mergeFiles[i], mergeFiles[i - 1]]; renderMerge(); };
+        down.onclick = () => { [mergeFiles[i + 1], mergeFiles[i]] = [mergeFiles[i], mergeFiles[i + 1]]; renderMerge(); };
+        rm.onclick = () => { mergeFiles.splice(i, 1); renderMerge(); };
+        el.appendChild(row);
+    });
+}
+async function mergePDFs() {
+    if (mergeFiles.length < 2) { showToast('Adicione pelo menos 2 PDFs.', 'error'); return; }
+    const total = mergeFiles.reduce((n, f) => n + f.size, 0);
+    if (IS_IOS && total > LIMITE_IOS && !confirm(`Os arquivos somam ${formatSize(total)}. No iPhone isso pode fechar a página. Continuar?`)) return;
+    showLoading('Juntando PDFs...');
+    const nomes = [];
+    let q = null;
+    try {
+        q = await carregarQpdf();
+        for (let k = 0; k < mergeFiles.length; k++) {
+            setLoading(`Lendo ${k + 1}/${mergeFiles.length}: ${mergeFiles[k].name.substring(0, 40)}`);
+            await yieldToUI();
+            const nome = `/m${k}.pdf`;
+            q.FS.writeFile(nome, new Uint8Array(await mergeFiles[k].arrayBuffer()));
+            nomes.push(nome);
+        }
+        setLoading('Juntando...');
+        await yieldToUI();
+        // cada arquivo seguido do intervalo "1-z" (todas as páginas); sem isso o qpdf lê o próximo nome como intervalo
+        const bytes = qpdfRodar(q, ['--empty', '--object-streams=generate', '--pages', ...nomes.flatMap((n) => [n, '1-z']), '--', '/out.pdf']);
+        downloadBlob(new Blob([bytes], { type: 'application/pdf' }), `juntado_${mergeFiles.length}_arquivos.pdf`);
+        hideLoading();
+        showToast(`PDF único gerado (${formatSize(bytes.byteLength)})!`, 'success');
+    } catch (e) {
+        hideLoading();
+        showToast('Erro ao juntar: ' + (e.message || e) + '. Algum arquivo pode estar protegido por senha.', 'error', 7000);
+        console.error('[mergePDFs]', e);
+    } finally {
+        if (q) nomes.forEach((n) => { try { q.FS.unlink(n); } catch {} });
+    }
+}
+
+// ════════════════════════ FOTOS → PDF ════════════════════════
+let imgFiles = [];   // [{ file, url }]
+function openImg2Pdf() { mostrar('fotos'); renderImages(); }
+function addImageFiles(e) {
+    const novos = [...e.target.files].filter((f) => /^image\//.test(f.type) || /\.(jpe?g|png|webp|heic|heif)$/i.test(f.name));
+    e.target.value = '';
+    novos.forEach((f) => imgFiles.push({ file: f, url: URL.createObjectURL(f) }));
+    renderImages();
+}
+function clearImages() { imgFiles.forEach((x) => URL.revokeObjectURL(x.url)); imgFiles = []; renderImages(); }
+function renderImages() {
+    const el = document.getElementById('img-list');
+    el.innerHTML = '';
+    if (!imgFiles.length) {
+        el.innerHTML = '<div class="empty-state" style="padding:24px"><i class="fa-regular fa-images"></i><div class="empty-title">Nenhuma foto</div><div class="empty-desc">Toque em <strong>Adicionar fotos</strong>.</div></div>';
+        return;
+    }
+    imgFiles.forEach((x, i) => {
+        const row = document.createElement('div');
+        row.className = 'file-row';
+        row.innerHTML = `<img alt="">
+            <div style="flex:1;min-width:0"><div class="fname"></div><div class="fmeta">Página ${i + 1} · ${formatSize(x.file.size)}</div></div>
+            <button class="icon-btn" title="Subir" ${i === 0 ? 'disabled' : ''}><i class="fa-solid fa-arrow-up"></i></button>
+            <button class="icon-btn" title="Descer" ${i === imgFiles.length - 1 ? 'disabled' : ''}><i class="fa-solid fa-arrow-down"></i></button>
+            <button class="icon-btn" title="Remover"><i class="fa-solid fa-xmark"></i></button>`;
+        row.querySelector('img').src = x.url;
+        row.querySelector('.fname').textContent = x.file.name;
+        const [up, down, rm] = row.querySelectorAll('.icon-btn');
+        up.onclick = () => { [imgFiles[i - 1], imgFiles[i]] = [imgFiles[i], imgFiles[i - 1]]; renderImages(); };
+        down.onclick = () => { [imgFiles[i + 1], imgFiles[i]] = [imgFiles[i], imgFiles[i + 1]]; renderImages(); };
+        rm.onclick = () => { URL.revokeObjectURL(x.url); imgFiles.splice(i, 1); renderImages(); };
+        el.appendChild(row);
+    });
+}
+
+async function carregarImagem(file) {
+    // respeita a orientação da foto (EXIF)
+    if (window.createImageBitmap) {
+        try { return await createImageBitmap(file, { imageOrientation: 'from-image' }); } catch {}
+    }
+    return await new Promise((res, rej) => {
+        const im = new Image();
+        const u = URL.createObjectURL(file);
+        im.onload = () => { URL.revokeObjectURL(u); res(im); };
+        im.onerror = () => { URL.revokeObjectURL(u); rej(new Error('Formato de imagem não suportado neste navegador.')); };
+        im.src = u;
+    });
+}
+
+async function imagesToPDF() {
+    if (!imgFiles.length) { showToast('Adicione fotos.', 'error'); return; }
+    const modo = document.getElementById('img-page').value;
+    const q = +document.getElementById('img-quality').value;
+    const A4 = [595.28, 841.89];
+    showLoading('Gerando PDF...');
+    try {
+        const out = await PDFLib.PDFDocument.create();
+        const c = document.createElement('canvas');
+        const ctx = c.getContext('2d');
+        for (let k = 0; k < imgFiles.length; k++) {
+            setLoading(`Foto ${k + 1}/${imgFiles.length}...`);
+            await yieldToUI();
+            const im = await carregarImagem(imgFiles[k].file);
+            const w0 = im.width, h0 = im.height;
+            const lado = 2200;                               // reduz fotos enormes
+            const f = Math.min(1, lado / Math.max(w0, h0));
+            c.width = Math.round(w0 * f); c.height = Math.round(h0 * f);
+            ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, c.width, c.height);
+            ctx.drawImage(im, 0, 0, c.width, c.height);
+            if (im.close) im.close();
+            const blob = await new Promise((r) => c.toBlob(r, 'image/jpeg', q));
+            const jpg = await out.embedJpg(new Uint8Array(await blob.arrayBuffer()));
+            if (modo === 'fit') {
+                const pw = c.width * 0.75, ph = c.height * 0.75; // ~96 dpi
+                out.addPage([pw, ph]).drawImage(jpg, { x: 0, y: 0, width: pw, height: ph });
+            } else {
+                const deitada = c.width > c.height;
+                const [pw, ph] = deitada ? [A4[1], A4[0]] : A4;
+                const m = modo === 'a4' ? 28 : 0;
+                const esc = Math.min((pw - 2 * m) / c.width, (ph - 2 * m) / c.height);
+                const w = c.width * esc, h = c.height * esc;
+                out.addPage([pw, ph]).drawImage(jpg, { x: (pw - w) / 2, y: (ph - h) / 2, width: w, height: h });
+            }
+        }
+        c.width = c.height = 0;
+        setLoading('Salvando...');
+        const bytes = await out.save({ useObjectStreams: true });
+        downloadBlob(new Blob([bytes], { type: 'application/pdf' }), `fotos_${imgFiles.length}_paginas.pdf`);
+        hideLoading();
+        showToast(`PDF com ${imgFiles.length} página${imgFiles.length !== 1 ? 's' : ''} gerado!`, 'success');
+    } catch (e) {
+        hideLoading();
+        showToast('Erro ao gerar o PDF: ' + (e.message || e), 'error', 7000);
+        console.error('[imagesToPDF]', e);
+    }
+}
+
+// ════════════════════════ UTILITÁRIOS ════════════════════════
+function range(a, b) { const r = []; for (let p = a; p <= b; p++) r.push(p - 1); return r; }
+function yieldToUI() { return new Promise((resolve) => requestAnimationFrame(() => setTimeout(resolve, 0))); }
+function baseNome() { return (currentPDF ? currentPDF.name : 'documento').replace(/\.pdf$/i, ''); }
+
 function downloadBlob(blob, name) {
     const url = URL.createObjectURL(blob);
-    const a   = document.createElement('a');
-    a.href = url; a.download = name;
+    const a = document.createElement('a');
+    a.href = url; a.download = name; a.rel = 'noopener';
     document.body.appendChild(a); a.click();
     document.body.removeChild(a);
-    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    // no iPhone o Safari lê o arquivo depois do clique: manter o link vivo por um tempo
+    setTimeout(() => URL.revokeObjectURL(url), 120000);
 }
 
 function sanitize(str, max = 60) {
-    return str.replace(/[^a-zA-Z0-9À-ÿ\s\-_]/g, '_').replace(/\s+/g, '_').substring(0, max);
+    return String(str).normalize('NFD').replace(/[̀-ͯ]/g, '')
+        .replace(/[^a-zA-Z0-9\s\-_]/g, '_').replace(/\s+/g, '_').replace(/_+/g, '_').substring(0, max);
 }
-
 function pad(n) { return String(n).padStart(4, '0'); }
-
 function escHtml(s) {
-    return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+    return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 }
 
-// ── KEYBOARD ──
-document.addEventListener('keydown', e => {
-    if ((e.metaKey || e.ctrlKey) && e.key === 'o') {
-        e.preventDefault();
-        document.getElementById('file-input').click();
-    }
+// ── TECLADO ──
+document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key === 'o') { e.preventDefault(); document.getElementById('file-input').click(); }
 });
 
-// ── INIT ──
+// ── INÍCIO ──
 window.addEventListener('load', () => {
-    // Verificação de dependências
     const missing = [];
-    if (typeof pdfjsLib === 'undefined')  missing.push('PDF.js');
-    if (typeof PDFLib === 'undefined')    missing.push('pdf-lib');
-    if (typeof JSZip === 'undefined')     missing.push('JSZip');
-
+    if (typeof pdfjsLib === 'undefined') missing.push('PDF.js');
+    if (typeof PDFLib === 'undefined')   missing.push('pdf-lib');
+    if (typeof JSZip === 'undefined')    missing.push('JSZip');
     if (missing.length > 0) {
         const msg = `Erro: bibliotecas não carregadas: ${missing.join(', ')}. Verifique sua conexão e recarregue.`;
         console.error('[PDF Master]', msg);
@@ -1600,18 +2157,14 @@ window.addEventListener('load', () => {
                 <div style="font-size:13px;color:#9195b0;margin-bottom:20px">${msg}</div>
                 <button onclick="location.reload()" style="background:#10B981;color:#fff;border:none;padding:10px 24px;border-radius:10px;font-size:13px;font-weight:600;cursor:pointer">Recarregar</button>
               </div>
-            </div>`
-        );
+            </div>`);
         return;
     }
-
-    // Configura worker PDF.js
-    pdfjsLib.GlobalWorkerOptions.workerSrc =
-        'https://unpkg.com/pdfjs-dist@3.11.174/build/pdf.worker.min.js';
-
-    addRange();
-    console.log('%c[PDF Master v3] Todas as libs carregadas. Pronto.', 'color:#10B981;font-weight:bold');
+    pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://unpkg.com/pdfjs-dist@3.11.174/build/pdf.worker.min.js';
+    renderRanges();
+    console.log('%c[PDF Master v4] Pronto.', 'color:#10B981;font-weight:bold');
 });
+
 </script>
 </body>
 </html>
