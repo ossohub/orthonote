@@ -131,10 +131,14 @@ try {
     if (!["pendente", "feito"].includes(u.status)) erros.push(`fila: status inválido em "${u.id}"`);
     if (u.status === "feito" && (!u.data || !u.resumo)) erros.push(`fila: "${u.id}" feito sem data/resumo`);
     for (const id of u.ids ?? []) {
-      const existe = u.alvo === "esporte" ? idsEsp.has(id) : idsPS.has(id);
+      const existe = u.alvo === "esporte" ? idsEsp.has(id) : u.alvo === "ps" ? idsPS.has(id) : TEMAS_REGIAO.some((t) => t.regiao === u.alvo && t.id === id);
       if (!existe) avisos.push(`fila: "${u.id}" cita id "${id}" que não existe mais`);
     }
-    const fonteOk = u.alvo === "esporte" ? !!FONTES_ESP[u.fonte as keyof typeof FONTES_ESP] : !!FONTES[u.fonte as keyof typeof FONTES];
+    const ehRegiao = REGIOES.some((r) => r.id === u.alvo);
+    if (!["esporte", "ps"].includes(u.alvo) && !ehRegiao) erros.push(`fila: "${u.id}" alvo desconhecido "${u.alvo}"`);
+    const fonteOk = u.alvo === "esporte" ? !!FONTES_ESP[u.fonte as keyof typeof FONTES_ESP]
+      : ehRegiao ? !!FONTES_REG[u.fonte as keyof typeof FONTES_REG]
+      : !!FONTES[u.fonte as keyof typeof FONTES];
     if (!fonteOk) erros.push(`fila: "${u.id}" fonte "${u.fonte}" não existe para o alvo "${u.alvo}"`);
   }
   const pend = fila.unidades.filter((u) => u.status === "pendente").length;
@@ -174,7 +178,7 @@ try {
 try {
   const arquivos = execSync("git ls-files --others --cached --exclude-standard", { encoding: "utf8" }).split("\n");
   for (const a of arquivos) {
-    if (/(^|\/)(ESP|PS|PED)-\d{2}-\d{2}\.txt$/.test(a) || /\.pdf$/i.test(a)) erros.push(`repo: arquivo de livro não pode ir para o GitHub (público): ${a}`);
+    if (/(^|\/)(ESP|PS|PED|JOE)-\d{2}(-\d{2,3})?\.txt$/.test(a) || /\.pdf$/i.test(a)) erros.push(`repo: arquivo de livro não pode ir para o GitHub (público): ${a}`);
   }
 } catch { avisos.push("repo: não consegui listar arquivos com git"); }
 

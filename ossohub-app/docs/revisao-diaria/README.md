@@ -10,8 +10,9 @@ do site para:
 2. **criar disclaimer** (nota) do que a referência trata de forma diferente,
    do que foi pulado ou não dito na primeira passada rápida.
 
-Abrange a **Medicina Esportiva** (`src/data/esporte`) e o **Pronto-Socorro**
-adulto e pediátrico (`src/data/ps`).
+Abrange a **Medicina Esportiva** (`src/data/esporte`), o **Pronto-Socorro**
+adulto e pediátrico (`src/data/ps`) e as **Regiões — subespecialista**
+(`src/data/regioes`; por enquanto o **Joelho**, `alvo: "joelho"`).
 
 ## Arquivos
 
@@ -20,6 +21,7 @@ adulto e pediátrico (`src/data/ps`).
 | `docs/revisao-diaria/fila.json` | Ordem das unidades, status (`pendente`/`feito`), data e resumo do que mudou |
 | `src/data/esporte/revisao-diaria.ts` | `NOTAS_DIARIA` (notas por id de tópico) e `NOVOS_DIARIA` (tópicos novos) |
 | `src/data/ps/revisao-diaria.ts` | `NOTAS_PS` (notas por id de condição) e `NOVOS_PS` (condições novas) |
+| `src/data/regioes/joelho/*.ts` | Temas do Joelho (anatomia, ortopedia-1..4, trauma). Divergências e concordâncias ficam no campo `divergencias` de cada tema |
 | `scripts/checar-conteudo.ts` | Checagem de integridade (ids, links, fontes, fila, nada de livro no repo) |
 
 O texto dos livros **não fica no GitHub** (repositório público). Cada unidade
@@ -42,6 +44,7 @@ vai no prompt da tarefa agendada). Cabeçalho de cada arquivo:
    - `alvo: "esporte"` → `src/data/esporte/*.ts` (lesoes, reabilitacao,
      fisioterapia, biomecanica, anatomia, nutricao + revisões).
    - `alvo: "ps"` → `src/data/ps/adulto-1..4.ts` e `src/data/ps/pediatria.ts`.
+   - `alvo: "joelho"` → `src/data/regioes/joelho/*.ts` (temas `j-...`).
 4. **Comparar e decidir**, ponto a ponto:
    - **Erro claro no site** (dose, via, intervalo, dose máxima, critério,
      anatomia, classificação) → corrigir direto no arquivo-base. Em dose,
@@ -62,11 +65,24 @@ vai no prompt da tarefa agendada). Cabeçalho de cada arquivo:
    - Doses, números e critérios são fatos: podem entrar, sempre com a fonte.
    - Sem dados de pacientes. Sem número de página no texto do site.
    - Fonte de cada nota = campo `fonte` da unidade em `fila.json`
-     (`SRIP`, `READ`, `PSZ`, `PRV`, `GPP`, `MPP`, `HGWA`, `MDR`).
+     (`SRIP`, `READ`, `PSZ`, `PRV`, `GPP`, `MPP`, `HGWA`, `MDR`, `BRUKNER`, `COOK`;
+     Joelho: `INSALL`, `KEITH`, `MRIK`, `OPTEC`, `MASTER`, `BASICS`, `HANDBOOK`,
+     `ESSENT`, `ATLASARTRO`).
    - Tópico novo da esporte: id com prefixo da área (`l-`, `r-`, `f-`, `b-`,
      `a-`, `n-`), `ver` apontando para tópicos existentes.
    - Condição nova do PS: id único, `area` `adulto`/`pediatria`, `sistema`
      igual a um já usado na lista.
+   - **Regiões (Joelho)** — público: subespecialista; manter a linguagem densa e
+     a terminologia ortopédica em português do Brasil (nunca tradução literal).
+     Em vez de "notas", usar o campo `divergencias` do próprio tema:
+     `{ tipo: "diverge" | "concorda", tema, texto, fontes: ["<fonte>"] }`
+     (pode acrescentar a fonte a uma divergência que já exista sobre o mesmo
+     ponto). Erro claro → corrigir no corpo (`secoes`). Lacuna essencial →
+     acrescentar item/seção. Manter `manejo` e `orientacoes` coerentes com o
+     que mudou. Incluir `{ f: "<fonte>", ref: "cap. X" }` em `fontes` do tema
+     se ainda não houver. Figura importante do capítulo que falte no tema: só
+     citar em `figs` da seção (ex.: "INSALL Fig. 109.3"); **não** enviar
+     imagens na revisão. Tema novo: id `j-...`, no arquivo da aba certa.
 6. **Checar** (dentro de `ossohub-app/`), tudo precisa passar:
    ```bash
    npx tsc --noEmit
@@ -82,7 +98,9 @@ vai no prompt da tarefa agendada). Cabeçalho de cada arquivo:
    `main` (produção na Vercel) e para `feat/prescricao-pediatrica`. Nunca usar
    force-push. Esperar ~4 min e conferir que uma página alterada responde 200
    em `https://ossohub.com` (esporte: `/esporte/<area>?t=<id>`; PS:
-   `/pronto-socorro/adulto?c=<id>` ou `/pronto-socorro/pediatria?c=<id>`).
+   `/pronto-socorro/adulto?c=<id>` ou `/pronto-socorro/pediatria?c=<id>`;
+   Joelho: `/regioes/joelho/<id>` — rota com login, então 200 ou redirecionamento
+   307 para o login contam como no ar).
 9. **Avisar o dono** com um resumo curto em português: unidade revisada, o que
    mudou e os links das páginas.
 
@@ -97,4 +115,5 @@ vai no prompt da tarefa agendada). Cabeçalho de cada arquivo:
    `### FIM <ID>`, e o campo `arquivo` na fila).
 3. Acrescentar as unidades em `fila.json` (`status: "pendente"`), intercalando
    os livros.
-4. Se a fonte for nova, criar o código em `FONTES_ESP` (esporte) ou `FONTES` (PS).
+4. Se a fonte for nova, criar o código em `FONTES_ESP` (esporte), `FONTES` (PS)
+   ou `FONTES_REG` (regiões, em `src/data/regioes/types.ts`).
