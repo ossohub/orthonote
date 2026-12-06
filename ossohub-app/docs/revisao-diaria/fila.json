@@ -3991,6 +3991,2896 @@
    "alvo": "esporte",
    "arquivo": "ESP-20.txt",
    "status": "pendente"
+  },
+  {
+   "id": "JOE-01-001",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 1 — Anatomia (parte 1)",
+   "paginas": "86–123",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-02-001",
+   "livro": "Miller & Browne — Operative Techniques: Knee Surgery (2ª ed.)",
+   "titulo": "Cap. 1 (pp. 6–33)",
+   "paginas": "6–33",
+   "fonte": "OPTEC",
+   "alvo": "joelho",
+   "arquivo": "JOE-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-03-001",
+   "livro": "Pagnano & Hanssen — Master Techniques: Knee Arthroplasty (4ª ed.)",
+   "titulo": "Cap. 1 (pp. 23–52)",
+   "paginas": "23–52",
+   "fonte": "MASTER",
+   "alvo": "joelho",
+   "arquivo": "JOE-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-04-001",
+   "livro": "Berend & Lombardi — Partial Knee Arthroplasty",
+   "titulo": "Cap. 1 (pp. 14–33)",
+   "paginas": "14–33",
+   "fonte": "KEITH",
+   "alvo": "joelho",
+   "arquivo": "JOE-04.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-05-001",
+   "livro": "Parvizi & Klatt — Essentials in Total Knee Arthroplasty",
+   "titulo": "Cap. 1 (pp. 9–32)",
+   "paginas": "9–32",
+   "fonte": "ESSENT",
+   "alvo": "joelho",
+   "arquivo": "JOE-05.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-06-001",
+   "livro": "Scuderi & Tria — Knee Arthroplasty Handbook",
+   "titulo": "Cap. 1 (pp. 12–47)",
+   "paginas": "12–47",
+   "fonte": "HANDBOOK",
+   "alvo": "joelho",
+   "arquivo": "JOE-06.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-07-001",
+   "livro": "Vaidya — Basics in Hip and Knee Arthroplasty",
+   "titulo": "Cap. 1 (pp. 24–46)",
+   "paginas": "24–46",
+   "fonte": "BASICS",
+   "alvo": "joelho",
+   "arquivo": "JOE-07.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-08-001",
+   "livro": "Kramer (ESSR) — MRI of the Knee",
+   "titulo": "Início (pp. 1–22)",
+   "paginas": "1–22",
+   "fonte": "MRIK",
+   "alvo": "joelho",
+   "arquivo": "JOE-08.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-09-001",
+   "livro": "Prejbeanu — Atlas of Knee Arthroscopy",
+   "titulo": "Início (pp. 1–32)",
+   "paginas": "1–32",
+   "fonte": "ATLASARTRO",
+   "alvo": "joelho",
+   "arquivo": "JOE-09.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-002",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 1 — Anatomia (parte 2)",
+   "paginas": "124–163",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-02-002",
+   "livro": "Miller & Browne — Operative Techniques: Knee Surgery (2ª ed.)",
+   "titulo": "Cap. 3 — Arthroscopic Synovectomy and Posterior Knee Arthroscopy (pp. 34–52)",
+   "paginas": "34–52",
+   "fonte": "OPTEC",
+   "alvo": "joelho",
+   "arquivo": "JOE-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-03-002",
+   "livro": "Pagnano & Hanssen — Master Techniques: Knee Arthroplasty (4ª ed.)",
+   "titulo": "Cap. 28 (pp. 53–89)",
+   "paginas": "53–89",
+   "fonte": "MASTER",
+   "alvo": "joelho",
+   "arquivo": "JOE-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-04-002",
+   "livro": "Berend & Lombardi — Partial Knee Arthroplasty",
+   "titulo": "Cap. 3 (pp. 34–52)",
+   "paginas": "34–52",
+   "fonte": "KEITH",
+   "alvo": "joelho",
+   "arquivo": "JOE-04.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-05-002",
+   "livro": "Parvizi & Klatt — Essentials in Total Knee Arthroplasty",
+   "titulo": "Cap. 13 (pp. 33–47)",
+   "paginas": "33–47",
+   "fonte": "ESSENT",
+   "alvo": "joelho",
+   "arquivo": "JOE-05.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-06-002",
+   "livro": "Scuderi & Tria — Knee Arthroplasty Handbook",
+   "titulo": "Cap. 3 (pp. 48–78)",
+   "paginas": "48–78",
+   "fonte": "HANDBOOK",
+   "alvo": "joelho",
+   "arquivo": "JOE-06.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-07-002",
+   "livro": "Vaidya — Basics in Hip and Knee Arthroplasty",
+   "titulo": "Cap. 2 (pp. 47–70)",
+   "paginas": "47–70",
+   "fonte": "BASICS",
+   "alvo": "joelho",
+   "arquivo": "JOE-07.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-08-002",
+   "livro": "Kramer (ESSR) — MRI of the Knee",
+   "titulo": "Início (pp. 23–35)",
+   "paginas": "23–35",
+   "fonte": "MRIK",
+   "alvo": "joelho",
+   "arquivo": "JOE-08.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-09-002",
+   "livro": "Prejbeanu — Atlas of Knee Arthroscopy",
+   "titulo": "Início (pp. 33–52)",
+   "paginas": "33–52",
+   "fonte": "ATLASARTRO",
+   "alvo": "joelho",
+   "arquivo": "JOE-09.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-003",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 1 — Anatomia (parte 3)",
+   "paginas": "164–175",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-02-003",
+   "livro": "Miller & Browne — Operative Techniques: Knee Surgery (2ª ed.)",
+   "titulo": "Cap. 5 — Arthroscopic Meniscectomy and Meniscal Cyst Decompression (pp. 53–70)",
+   "paginas": "53–70",
+   "fonte": "OPTEC",
+   "alvo": "joelho",
+   "arquivo": "JOE-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-03-003",
+   "livro": "Pagnano & Hanssen — Master Techniques: Knee Arthroplasty (4ª ed.)",
+   "titulo": "Cap. 28 (pp. 90–129)",
+   "paginas": "90–129",
+   "fonte": "MASTER",
+   "alvo": "joelho",
+   "arquivo": "JOE-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-04-003",
+   "livro": "Berend & Lombardi — Partial Knee Arthroplasty",
+   "titulo": "Cap. 6 (pp. 53–70)",
+   "paginas": "53–70",
+   "fonte": "KEITH",
+   "alvo": "joelho",
+   "arquivo": "JOE-04.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-05-003",
+   "livro": "Parvizi & Klatt — Essentials in Total Knee Arthroplasty",
+   "titulo": "Cap. 13 (pp. 48–61)",
+   "paginas": "48–61",
+   "fonte": "ESSENT",
+   "alvo": "joelho",
+   "arquivo": "JOE-05.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-06-003",
+   "livro": "Scuderi & Tria — Knee Arthroplasty Handbook",
+   "titulo": "Cap. 5 (pp. 79–110)",
+   "paginas": "79–110",
+   "fonte": "HANDBOOK",
+   "alvo": "joelho",
+   "arquivo": "JOE-06.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-07-003",
+   "livro": "Vaidya — Basics in Hip and Knee Arthroplasty",
+   "titulo": "Cap. 4 (pp. 71–95)",
+   "paginas": "71–95",
+   "fonte": "BASICS",
+   "alvo": "joelho",
+   "arquivo": "JOE-07.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-08-003",
+   "livro": "Kramer (ESSR) — MRI of the Knee",
+   "titulo": "Início (pp. 36–48)",
+   "paginas": "36–48",
+   "fonte": "MRIK",
+   "alvo": "joelho",
+   "arquivo": "JOE-08.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-09-003",
+   "livro": "Prejbeanu — Atlas of Knee Arthroscopy",
+   "titulo": "Início (pp. 53–70)",
+   "paginas": "53–70",
+   "fonte": "ATLASARTRO",
+   "alvo": "joelho",
+   "arquivo": "JOE-09.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-004",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 3 — Exame Clínico do Joelho",
+   "paginas": "177–208",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-02-004",
+   "livro": "Miller & Browne — Operative Techniques: Knee Surgery (2ª ed.)",
+   "titulo": "Cap. 7 — Inside-Out and Outside-In Meniscal Repair (pp. 71–86)",
+   "paginas": "71–86",
+   "fonte": "OPTEC",
+   "alvo": "joelho",
+   "arquivo": "JOE-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-03-004",
+   "livro": "Pagnano & Hanssen — Master Techniques: Knee Arthroplasty (4ª ed.)",
+   "titulo": "Cap. 28 (pp. 130–166)",
+   "paginas": "130–166",
+   "fonte": "MASTER",
+   "alvo": "joelho",
+   "arquivo": "JOE-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-04-004",
+   "livro": "Berend & Lombardi — Partial Knee Arthroplasty",
+   "titulo": "Cap. 8 (pp. 71–88)",
+   "paginas": "71–88",
+   "fonte": "KEITH",
+   "alvo": "joelho",
+   "arquivo": "JOE-04.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-05-004",
+   "livro": "Parvizi & Klatt — Essentials in Total Knee Arthroplasty",
+   "titulo": "Cap. 13 (pp. 62–75)",
+   "paginas": "62–75",
+   "fonte": "ESSENT",
+   "alvo": "joelho",
+   "arquivo": "JOE-05.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-06-004",
+   "livro": "Scuderi & Tria — Knee Arthroplasty Handbook",
+   "titulo": "Cap. 7 (pp. 111–143)",
+   "paginas": "111–143",
+   "fonte": "HANDBOOK",
+   "alvo": "joelho",
+   "arquivo": "JOE-06.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-07-004",
+   "livro": "Vaidya — Basics in Hip and Knee Arthroplasty",
+   "titulo": "Cap. 6 (pp. 96–123)",
+   "paginas": "96–123",
+   "fonte": "BASICS",
+   "alvo": "joelho",
+   "arquivo": "JOE-07.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-08-004",
+   "livro": "Kramer (ESSR) — MRI of the Knee",
+   "titulo": "Início (pp. 49–68)",
+   "paginas": "49–68",
+   "fonte": "MRIK",
+   "alvo": "joelho",
+   "arquivo": "JOE-08.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-09-004",
+   "livro": "Prejbeanu — Atlas of Knee Arthroscopy",
+   "titulo": "Início (pp. 71–95)",
+   "paginas": "71–95",
+   "fonte": "ATLASARTRO",
+   "alvo": "joelho",
+   "arquivo": "JOE-09.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-005",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 5 — Técnicas de Imagem e Anatomia Normal do Joelho (parte 1)",
+   "paginas": "211–239",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-02-005",
+   "livro": "Miller & Browne — Operative Techniques: Knee Surgery (2ª ed.)",
+   "titulo": "Cap. 9 — Arthroscopically Assisted Meniscus Allograft Transplantation (pp. 87–107)",
+   "paginas": "87–107",
+   "fonte": "OPTEC",
+   "alvo": "joelho",
+   "arquivo": "JOE-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-03-005",
+   "livro": "Pagnano & Hanssen — Master Techniques: Knee Arthroplasty (4ª ed.)",
+   "titulo": "Cap. 28 (pp. 167–213)",
+   "paginas": "167–213",
+   "fonte": "MASTER",
+   "alvo": "joelho",
+   "arquivo": "JOE-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-04-005",
+   "livro": "Berend & Lombardi — Partial Knee Arthroplasty",
+   "titulo": "Cap. 11 (pp. 89–112)",
+   "paginas": "89–112",
+   "fonte": "KEITH",
+   "alvo": "joelho",
+   "arquivo": "JOE-04.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-05-005",
+   "livro": "Parvizi & Klatt — Essentials in Total Knee Arthroplasty",
+   "titulo": "Cap. 13 (pp. 76–89)",
+   "paginas": "76–89",
+   "fonte": "ESSENT",
+   "alvo": "joelho",
+   "arquivo": "JOE-05.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-06-005",
+   "livro": "Scuderi & Tria — Knee Arthroplasty Handbook",
+   "titulo": "Cap. 10 (pp. 144–180)",
+   "paginas": "144–180",
+   "fonte": "HANDBOOK",
+   "alvo": "joelho",
+   "arquivo": "JOE-06.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-07-005",
+   "livro": "Vaidya — Basics in Hip and Knee Arthroplasty",
+   "titulo": "Cap. 8 (pp. 124–161)",
+   "paginas": "124–161",
+   "fonte": "BASICS",
+   "alvo": "joelho",
+   "arquivo": "JOE-07.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-08-005",
+   "livro": "Kramer (ESSR) — MRI of the Knee",
+   "titulo": "Início (pp. 69–93)",
+   "paginas": "69–93",
+   "fonte": "MRIK",
+   "alvo": "joelho",
+   "arquivo": "JOE-08.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-09-005",
+   "livro": "Prejbeanu — Atlas of Knee Arthroscopy",
+   "titulo": "Início (pp. 96–108)",
+   "paginas": "96–108",
+   "fonte": "ATLASARTRO",
+   "alvo": "joelho",
+   "arquivo": "JOE-09.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-006",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 5 — Técnicas de Imagem e Anatomia Normal do Joelho (parte 2)",
+   "paginas": "240–258",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-02-006",
+   "livro": "Miller & Browne — Operative Techniques: Knee Surgery (2ª ed.)",
+   "titulo": "Cap. 11 — Osteochondral Autograft Transplantation (pp. 108–129)",
+   "paginas": "108–129",
+   "fonte": "OPTEC",
+   "alvo": "joelho",
+   "arquivo": "JOE-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-03-006",
+   "livro": "Pagnano & Hanssen — Master Techniques: Knee Arthroplasty (4ª ed.)",
+   "titulo": "Cap. 28 (pp. 214–241)",
+   "paginas": "214–241",
+   "fonte": "MASTER",
+   "alvo": "joelho",
+   "arquivo": "JOE-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-04-006",
+   "livro": "Berend & Lombardi — Partial Knee Arthroplasty",
+   "titulo": "Cap. 13 (pp. 113–129)",
+   "paginas": "113–129",
+   "fonte": "KEITH",
+   "alvo": "joelho",
+   "arquivo": "JOE-04.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-05-006",
+   "livro": "Parvizi & Klatt — Essentials in Total Knee Arthroplasty",
+   "titulo": "Cap. 13 (pp. 90–106)",
+   "paginas": "90–106",
+   "fonte": "ESSENT",
+   "alvo": "joelho",
+   "arquivo": "JOE-05.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-06-006",
+   "livro": "Scuderi & Tria — Knee Arthroplasty Handbook",
+   "titulo": "Cap. 14 (pp. 181–201)",
+   "paginas": "181–201",
+   "fonte": "HANDBOOK",
+   "alvo": "joelho",
+   "arquivo": "JOE-06.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-07-006",
+   "livro": "Vaidya — Basics in Hip and Knee Arthroplasty",
+   "titulo": "Cap. 10 (pp. 162–193)",
+   "paginas": "162–193",
+   "fonte": "BASICS",
+   "alvo": "joelho",
+   "arquivo": "JOE-07.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-08-006",
+   "livro": "Kramer (ESSR) — MRI of the Knee",
+   "titulo": "Início (pp. 94–114)",
+   "paginas": "94–114",
+   "fonte": "MRIK",
+   "alvo": "joelho",
+   "arquivo": "JOE-08.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-09-006",
+   "livro": "Prejbeanu — Atlas of Knee Arthroscopy",
+   "titulo": "Início (pp. 109–136)",
+   "paginas": "109–136",
+   "fonte": "ATLASARTRO",
+   "alvo": "joelho",
+   "arquivo": "JOE-09.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-007",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 7 — Imagem do Menisco (parte 1)",
+   "paginas": "260–281",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-02-007",
+   "livro": "Miller & Browne — Operative Techniques: Knee Surgery (2ª ed.)",
+   "titulo": "Cap. 14 — Osteochondritis Dissecans (pp. 130–154)",
+   "paginas": "130–154",
+   "fonte": "OPTEC",
+   "alvo": "joelho",
+   "arquivo": "JOE-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-03-007",
+   "livro": "Pagnano & Hanssen — Master Techniques: Knee Arthroplasty (4ª ed.)",
+   "titulo": "Cap. 28 (pp. 242–276)",
+   "paginas": "242–276",
+   "fonte": "MASTER",
+   "alvo": "joelho",
+   "arquivo": "JOE-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-04-007",
+   "livro": "Berend & Lombardi — Partial Knee Arthroplasty",
+   "titulo": "Cap. 15 (pp. 130–148)",
+   "paginas": "130–148",
+   "fonte": "KEITH",
+   "alvo": "joelho",
+   "arquivo": "JOE-04.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-05-007",
+   "livro": "Parvizi & Klatt — Essentials in Total Knee Arthroplasty",
+   "titulo": "Cap. 13 (pp. 107–123)",
+   "paginas": "107–123",
+   "fonte": "ESSENT",
+   "alvo": "joelho",
+   "arquivo": "JOE-05.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-07-007",
+   "livro": "Vaidya — Basics in Hip and Knee Arthroplasty",
+   "titulo": "Cap. 12 (pp. 194–225)",
+   "paginas": "194–225",
+   "fonte": "BASICS",
+   "alvo": "joelho",
+   "arquivo": "JOE-07.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-08-007",
+   "livro": "Kramer (ESSR) — MRI of the Knee",
+   "titulo": "Início (pp. 115–133)",
+   "paginas": "115–133",
+   "fonte": "MRIK",
+   "alvo": "joelho",
+   "arquivo": "JOE-08.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-09-007",
+   "livro": "Prejbeanu — Atlas of Knee Arthroscopy",
+   "titulo": "Início (pp. 137–157)",
+   "paginas": "137–157",
+   "fonte": "ATLASARTRO",
+   "alvo": "joelho",
+   "arquivo": "JOE-09.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-008",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 7 — Imagem do Menisco (parte 2)",
+   "paginas": "282–300",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-02-008",
+   "livro": "Miller & Browne — Operative Techniques: Knee Surgery (2ª ed.)",
+   "titulo": "Cap. 17 — Subchondroplasty (pp. 155–173)",
+   "paginas": "155–173",
+   "fonte": "OPTEC",
+   "alvo": "joelho",
+   "arquivo": "JOE-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-03-008",
+   "livro": "Pagnano & Hanssen — Master Techniques: Knee Arthroplasty (4ª ed.)",
+   "titulo": "Cap. 28 (pp. 277–304)",
+   "paginas": "277–304",
+   "fonte": "MASTER",
+   "alvo": "joelho",
+   "arquivo": "JOE-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-04-008",
+   "livro": "Berend & Lombardi — Partial Knee Arthroplasty",
+   "titulo": "Cap. 18 (pp. 149–164)",
+   "paginas": "149–164",
+   "fonte": "KEITH",
+   "alvo": "joelho",
+   "arquivo": "JOE-04.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-05-008",
+   "livro": "Parvizi & Klatt — Essentials in Total Knee Arthroplasty",
+   "titulo": "Cap. 13 (pp. 124–138)",
+   "paginas": "124–138",
+   "fonte": "ESSENT",
+   "alvo": "joelho",
+   "arquivo": "JOE-05.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-07-008",
+   "livro": "Vaidya — Basics in Hip and Knee Arthroplasty",
+   "titulo": "Cap. 15 (pp. 226–255)",
+   "paginas": "226–255",
+   "fonte": "BASICS",
+   "alvo": "joelho",
+   "arquivo": "JOE-07.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-08-008",
+   "livro": "Kramer (ESSR) — MRI of the Knee",
+   "titulo": "Início (pp. 134–152)",
+   "paginas": "134–152",
+   "fonte": "MRIK",
+   "alvo": "joelho",
+   "arquivo": "JOE-08.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-09-008",
+   "livro": "Prejbeanu — Atlas of Knee Arthroscopy",
+   "titulo": "Início (pp. 158–184)",
+   "paginas": "158–184",
+   "fonte": "ATLASARTRO",
+   "alvo": "joelho",
+   "arquivo": "JOE-09.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-009",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 7 — Imagem do Menisco (parte 3)",
+   "paginas": "301–302",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-02-009",
+   "livro": "Miller & Browne — Operative Techniques: Knee Surgery (2ª ed.)",
+   "titulo": "Cap. 19 — Primary Anterior Cruciate Ligament Reconstruction (pp. 174–198)",
+   "paginas": "174–198",
+   "fonte": "OPTEC",
+   "alvo": "joelho",
+   "arquivo": "JOE-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-03-009",
+   "livro": "Pagnano & Hanssen — Master Techniques: Knee Arthroplasty (4ª ed.)",
+   "titulo": "Cap. 28 (pp. 305–334)",
+   "paginas": "305–334",
+   "fonte": "MASTER",
+   "alvo": "joelho",
+   "arquivo": "JOE-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-04-009",
+   "livro": "Berend & Lombardi — Partial Knee Arthroplasty",
+   "titulo": "Cap. 20 (pp. 165–184)",
+   "paginas": "165–184",
+   "fonte": "KEITH",
+   "alvo": "joelho",
+   "arquivo": "JOE-04.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-05-009",
+   "livro": "Parvizi & Klatt — Essentials in Total Knee Arthroplasty",
+   "titulo": "Cap. 13 (pp. 139–152)",
+   "paginas": "139–152",
+   "fonte": "ESSENT",
+   "alvo": "joelho",
+   "arquivo": "JOE-05.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-07-009",
+   "livro": "Vaidya — Basics in Hip and Knee Arthroplasty",
+   "titulo": "Cap. 18 (pp. 256–287)",
+   "paginas": "256–287",
+   "fonte": "BASICS",
+   "alvo": "joelho",
+   "arquivo": "JOE-07.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-08-009",
+   "livro": "Kramer (ESSR) — MRI of the Knee",
+   "titulo": "Início (pp. 153–172)",
+   "paginas": "153–172",
+   "fonte": "MRIK",
+   "alvo": "joelho",
+   "arquivo": "JOE-08.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-09-009",
+   "livro": "Prejbeanu — Atlas of Knee Arthroscopy",
+   "titulo": "Início (pp. 185–192)",
+   "paginas": "185–192",
+   "fonte": "ATLASARTRO",
+   "alvo": "joelho",
+   "arquivo": "JOE-09.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-010",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 8 — Ligamentos Cruzados (parte 1)",
+   "paginas": "303–338",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-02-010",
+   "livro": "Miller & Browne — Operative Techniques: Knee Surgery (2ª ed.)",
+   "titulo": "Cap. 22 — Posterior Cruciate Ligament Repair and Reconstruction (pp. 199–226)",
+   "paginas": "199–226",
+   "fonte": "OPTEC",
+   "alvo": "joelho",
+   "arquivo": "JOE-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-03-010",
+   "livro": "Pagnano & Hanssen — Master Techniques: Knee Arthroplasty (4ª ed.)",
+   "titulo": "Cap. 28 (pp. 335–365)",
+   "paginas": "335–365",
+   "fonte": "MASTER",
+   "alvo": "joelho",
+   "arquivo": "JOE-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-04-010",
+   "livro": "Berend & Lombardi — Partial Knee Arthroplasty",
+   "titulo": "Cap. 21 (pp. 185–203)",
+   "paginas": "185–203",
+   "fonte": "KEITH",
+   "alvo": "joelho",
+   "arquivo": "JOE-04.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-05-010",
+   "livro": "Parvizi & Klatt — Essentials in Total Knee Arthroplasty",
+   "titulo": "Cap. 13 (pp. 153–170)",
+   "paginas": "153–170",
+   "fonte": "ESSENT",
+   "alvo": "joelho",
+   "arquivo": "JOE-05.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-07-010",
+   "livro": "Vaidya — Basics in Hip and Knee Arthroplasty",
+   "titulo": "Cap. 21 (pp. 288–317)",
+   "paginas": "288–317",
+   "fonte": "BASICS",
+   "alvo": "joelho",
+   "arquivo": "JOE-07.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-08-010",
+   "livro": "Kramer (ESSR) — MRI of the Knee",
+   "titulo": "Início (pp. 173–197)",
+   "paginas": "173–197",
+   "fonte": "MRIK",
+   "alvo": "joelho",
+   "arquivo": "JOE-08.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-011",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 8 — Ligamentos Cruzados (parte 2)",
+   "paginas": "339–358",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-02-011",
+   "livro": "Miller & Browne — Operative Techniques: Knee Surgery (2ª ed.)",
+   "titulo": "Cap. 25 (pp. 227–260)",
+   "paginas": "227–260",
+   "fonte": "OPTEC",
+   "alvo": "joelho",
+   "arquivo": "JOE-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-03-011",
+   "livro": "Pagnano & Hanssen — Master Techniques: Knee Arthroplasty (4ª ed.)",
+   "titulo": "Cap. 28 (pp. 366–403)",
+   "paginas": "366–403",
+   "fonte": "MASTER",
+   "alvo": "joelho",
+   "arquivo": "JOE-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-04-011",
+   "livro": "Berend & Lombardi — Partial Knee Arthroplasty",
+   "titulo": "Cap. 24 (pp. 204–227)",
+   "paginas": "204–227",
+   "fonte": "KEITH",
+   "alvo": "joelho",
+   "arquivo": "JOE-04.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-05-011",
+   "livro": "Parvizi & Klatt — Essentials in Total Knee Arthroplasty",
+   "titulo": "Cap. 13 (pp. 171–186)",
+   "paginas": "171–186",
+   "fonte": "ESSENT",
+   "alvo": "joelho",
+   "arquivo": "JOE-05.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-07-011",
+   "livro": "Vaidya — Basics in Hip and Knee Arthroplasty",
+   "titulo": "Cap. 24 (pp. 318–349)",
+   "paginas": "318–349",
+   "fonte": "BASICS",
+   "alvo": "joelho",
+   "arquivo": "JOE-07.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-08-011",
+   "livro": "Kramer (ESSR) — MRI of the Knee",
+   "titulo": "Início (pp. 198–214)",
+   "paginas": "198–214",
+   "fonte": "MRIK",
+   "alvo": "joelho",
+   "arquivo": "JOE-08.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-012",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 9 — Imagem da Sinóvia e da Cartilagem do Joelho",
+   "paginas": "359–385",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-02-012",
+   "livro": "Miller & Browne — Operative Techniques: Knee Surgery (2ª ed.)",
+   "titulo": "Cap. 28 — Arthroscopic Lateral Retinacular Release and Lengthening (pp. 261–291)",
+   "paginas": "261–291",
+   "fonte": "OPTEC",
+   "alvo": "joelho",
+   "arquivo": "JOE-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-03-012",
+   "livro": "Pagnano & Hanssen — Master Techniques: Knee Arthroplasty (4ª ed.)",
+   "titulo": "Cap. 28 (pp. 404–446)",
+   "paginas": "404–446",
+   "fonte": "MASTER",
+   "alvo": "joelho",
+   "arquivo": "JOE-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-04-012",
+   "livro": "Berend & Lombardi — Partial Knee Arthroplasty",
+   "titulo": "Cap. 25 (pp. 228–247)",
+   "paginas": "228–247",
+   "fonte": "KEITH",
+   "alvo": "joelho",
+   "arquivo": "JOE-04.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-05-012",
+   "livro": "Parvizi & Klatt — Essentials in Total Knee Arthroplasty",
+   "titulo": "Cap. 13 (pp. 187–199)",
+   "paginas": "187–199",
+   "fonte": "ESSENT",
+   "alvo": "joelho",
+   "arquivo": "JOE-05.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-07-012",
+   "livro": "Vaidya — Basics in Hip and Knee Arthroplasty",
+   "titulo": "Cap. 28 (pp. 350–383)",
+   "paginas": "350–383",
+   "fonte": "BASICS",
+   "alvo": "joelho",
+   "arquivo": "JOE-07.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-08-012",
+   "livro": "Kramer (ESSR) — MRI of the Knee",
+   "titulo": "Início (pp. 215–235)",
+   "paginas": "215–235",
+   "fonte": "MRIK",
+   "alvo": "joelho",
+   "arquivo": "JOE-08.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-013",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 10 — Estruturas de Suporte Lateral: Estruturas do Canto Posterolateral e Banda Iliotibial",
+   "paginas": "386–411",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-02-013",
+   "livro": "Miller & Browne — Operative Techniques: Knee Surgery (2ª ed.)",
+   "titulo": "Cap. 32 — Medial Patellofemoral Ligament Reconstruction (pp. 292–314)",
+   "paginas": "292–314",
+   "fonte": "OPTEC",
+   "alvo": "joelho",
+   "arquivo": "JOE-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-03-013",
+   "livro": "Pagnano & Hanssen — Master Techniques: Knee Arthroplasty (4ª ed.)",
+   "titulo": "Cap. 28 (pp. 447–478)",
+   "paginas": "447–478",
+   "fonte": "MASTER",
+   "alvo": "joelho",
+   "arquivo": "JOE-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-04-013",
+   "livro": "Berend & Lombardi — Partial Knee Arthroplasty",
+   "titulo": "Cap. 28 (pp. 248–259)",
+   "paginas": "248–259",
+   "fonte": "KEITH",
+   "alvo": "joelho",
+   "arquivo": "JOE-04.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-05-013",
+   "livro": "Parvizi & Klatt — Essentials in Total Knee Arthroplasty",
+   "titulo": "Cap. 13 (pp. 200–219)",
+   "paginas": "200–219",
+   "fonte": "ESSENT",
+   "alvo": "joelho",
+   "arquivo": "JOE-05.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-07-013",
+   "livro": "Vaidya — Basics in Hip and Knee Arthroplasty",
+   "titulo": "Cap. 31 (pp. 384–423)",
+   "paginas": "384–423",
+   "fonte": "BASICS",
+   "alvo": "joelho",
+   "arquivo": "JOE-07.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-08-013",
+   "livro": "Kramer (ESSR) — MRI of the Knee",
+   "titulo": "Início (pp. 236–256)",
+   "paginas": "236–256",
+   "fonte": "MRIK",
+   "alvo": "joelho",
+   "arquivo": "JOE-08.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-014",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 11 — Estruturas de Suporte Medial: Ligamento Colateral Medial e Canto Posteromedial",
+   "paginas": "412–435",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-02-014",
+   "livro": "Miller & Browne — Operative Techniques: Knee Surgery (2ª ed.)",
+   "titulo": "Cap. 34 — Sulcus-Deepening Trochleoplasty (pp. 315–342)",
+   "paginas": "315–342",
+   "fonte": "OPTEC",
+   "alvo": "joelho",
+   "arquivo": "JOE-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-03-014",
+   "livro": "Pagnano & Hanssen — Master Techniques: Knee Arthroplasty (4ª ed.)",
+   "titulo": "Cap. 28 (pp. 479–513)",
+   "paginas": "479–513",
+   "fonte": "MASTER",
+   "alvo": "joelho",
+   "arquivo": "JOE-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-04-014",
+   "livro": "Berend & Lombardi — Partial Knee Arthroplasty",
+   "titulo": "Cap. 29 (pp. 260–269)",
+   "paginas": "260–269",
+   "fonte": "KEITH",
+   "alvo": "joelho",
+   "arquivo": "JOE-04.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-05-014",
+   "livro": "Parvizi & Klatt — Essentials in Total Knee Arthroplasty",
+   "titulo": "Cap. 13 (pp. 220–231)",
+   "paginas": "220–231",
+   "fonte": "ESSENT",
+   "alvo": "joelho",
+   "arquivo": "JOE-05.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-07-014",
+   "livro": "Vaidya — Basics in Hip and Knee Arthroplasty",
+   "titulo": "Cap. 33 (pp. 424–427)",
+   "paginas": "424–427",
+   "fonte": "BASICS",
+   "alvo": "joelho",
+   "arquivo": "JOE-07.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-08-014",
+   "livro": "Kramer (ESSR) — MRI of the Knee",
+   "titulo": "Início (pp. 257–271)",
+   "paginas": "257–271",
+   "fonte": "MRIK",
+   "alvo": "joelho",
+   "arquivo": "JOE-08.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-015",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 12 — Avaliação por Imagem do Mecanismo Extensor (parte 1)",
+   "paginas": "436–461",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-02-015",
+   "livro": "Miller & Browne — Operative Techniques: Knee Surgery (2ª ed.)",
+   "titulo": "Cap. 37 — Surgical Approaches for Total Knee Arthroplasty (pp. 343–362)",
+   "paginas": "343–362",
+   "fonte": "OPTEC",
+   "alvo": "joelho",
+   "arquivo": "JOE-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-03-015",
+   "livro": "Pagnano & Hanssen — Master Techniques: Knee Arthroplasty (4ª ed.)",
+   "titulo": "Cap. 28 (pp. 514–538)",
+   "paginas": "514–538",
+   "fonte": "MASTER",
+   "alvo": "joelho",
+   "arquivo": "JOE-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-04-015",
+   "livro": "Berend & Lombardi — Partial Knee Arthroplasty",
+   "titulo": "Cap. 30 (pp. 270–281)",
+   "paginas": "270–281",
+   "fonte": "KEITH",
+   "alvo": "joelho",
+   "arquivo": "JOE-04.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-08-015",
+   "livro": "Kramer (ESSR) — MRI of the Knee",
+   "titulo": "Início (pp. 272–295)",
+   "paginas": "272–295",
+   "fonte": "MRIK",
+   "alvo": "joelho",
+   "arquivo": "JOE-08.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-016",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 12 — Avaliação por Imagem do Mecanismo Extensor (parte 2)",
+   "paginas": "462–462",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-02-016",
+   "livro": "Miller & Browne — Operative Techniques: Knee Surgery (2ª ed.)",
+   "titulo": "Cap. 41 (pp. 363–377)",
+   "paginas": "363–377",
+   "fonte": "OPTEC",
+   "alvo": "joelho",
+   "arquivo": "JOE-02.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-03-016",
+   "livro": "Pagnano & Hanssen — Master Techniques: Knee Arthroplasty (4ª ed.)",
+   "titulo": "Cap. 28 (pp. 539–581)",
+   "paginas": "539–581",
+   "fonte": "MASTER",
+   "alvo": "joelho",
+   "arquivo": "JOE-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-08-016",
+   "livro": "Kramer (ESSR) — MRI of the Knee",
+   "titulo": "Início (pp. 296–313)",
+   "paginas": "296–313",
+   "fonte": "MRIK",
+   "alvo": "joelho",
+   "arquivo": "JOE-08.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-017",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 13 — Imagem da Artroplastia Total do Joelho (parte 1)",
+   "paginas": "463–490",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-03-017",
+   "livro": "Pagnano & Hanssen — Master Techniques: Knee Arthroplasty (4ª ed.)",
+   "titulo": "Cap. 28 (pp. 582–634)",
+   "paginas": "582–634",
+   "fonte": "MASTER",
+   "alvo": "joelho",
+   "arquivo": "JOE-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-08-017",
+   "livro": "Kramer (ESSR) — MRI of the Knee",
+   "titulo": "Início (pp. 314–327)",
+   "paginas": "314–327",
+   "fonte": "MRIK",
+   "alvo": "joelho",
+   "arquivo": "JOE-08.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-018",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 13 — Imagem da Artroplastia Total do Joelho (parte 2)",
+   "paginas": "491–506",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-03-018",
+   "livro": "Pagnano & Hanssen — Master Techniques: Knee Arthroplasty (4ª ed.)",
+   "titulo": "Cap. 28 (pp. 635–662)",
+   "paginas": "635–662",
+   "fonte": "MASTER",
+   "alvo": "joelho",
+   "arquivo": "JOE-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-08-018",
+   "livro": "Kramer (ESSR) — MRI of the Knee",
+   "titulo": "Início (pp. 328–345)",
+   "paginas": "328–345",
+   "fonte": "MRIK",
+   "alvo": "joelho",
+   "arquivo": "JOE-08.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-019",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 27 — Cartilagem Articular: Biologia, Biomecânica e Resposta à Cicatrização",
+   "paginas": "512–528",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-03-019",
+   "livro": "Pagnano & Hanssen — Master Techniques: Knee Arthroplasty (4ª ed.)",
+   "titulo": "Cap. 28 (pp. 663–711)",
+   "paginas": "663–711",
+   "fonte": "MASTER",
+   "alvo": "joelho",
+   "arquivo": "JOE-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-08-019",
+   "livro": "Kramer (ESSR) — MRI of the Knee",
+   "titulo": "Início (pp. 346–371)",
+   "paginas": "346–371",
+   "fonte": "MRIK",
+   "alvo": "joelho",
+   "arquivo": "JOE-08.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-020",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 28 — Lesões da Cartilagem Articular e Osteocondrite Dissecante em Adultos: Opções e Decisões de Tratamento",
+   "paginas": "529–546",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-03-020",
+   "livro": "Pagnano & Hanssen — Master Techniques: Knee Arthroplasty (4ª ed.)",
+   "titulo": "Cap. 28 (pp. 712–741)",
+   "paginas": "712–741",
+   "fonte": "MASTER",
+   "alvo": "joelho",
+   "arquivo": "JOE-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-08-020",
+   "livro": "Kramer (ESSR) — MRI of the Knee",
+   "titulo": "Início (pp. 372–387)",
+   "paginas": "372–387",
+   "fonte": "MRIK",
+   "alvo": "joelho",
+   "arquivo": "JOE-08.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-021",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 29 — Experiência Internacional com Implante de Condrócitos Autólogos com Periósteo (Implante de Condrócitos (parte 1)",
+   "paginas": "547–564",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-03-021",
+   "livro": "Pagnano & Hanssen — Master Techniques: Knee Arthroplasty (4ª ed.)",
+   "titulo": "Cap. 28 (pp. 742–779)",
+   "paginas": "742–779",
+   "fonte": "MASTER",
+   "alvo": "joelho",
+   "arquivo": "JOE-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-022",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 29 — Experiência Internacional com Implante de Condrócitos Autólogos com Periósteo (Implante de Condrócitos (parte 2)",
+   "paginas": "565–571",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-03-022",
+   "livro": "Pagnano & Hanssen — Master Techniques: Knee Arthroplasty (4ª ed.)",
+   "titulo": "Cap. 28 (pp. 780–816)",
+   "paginas": "780–816",
+   "fonte": "MASTER",
+   "alvo": "joelho",
+   "arquivo": "JOE-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-023",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 30 — Transferência de Enxerto Osteocondral Autógeno (parte 1)",
+   "paginas": "572–586",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-03-023",
+   "livro": "Pagnano & Hanssen — Master Techniques: Knee Arthroplasty (4ª ed.)",
+   "titulo": "Cap. 28 (pp. 817–836)",
+   "paginas": "817–836",
+   "fonte": "MASTER",
+   "alvo": "joelho",
+   "arquivo": "JOE-03.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-024",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 30 — Transferência de Enxerto Osteocondral Autógeno (parte 2)",
+   "paginas": "587–597",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-025",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 31 — Transplante de Aloenxerto Osteocondral (parte 1)",
+   "paginas": "598–616",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-026",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 31 — Transplante de Aloenxerto Osteocondral (parte 2)",
+   "paginas": "617–623",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-027",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 32 — Reparo da Cartilagem Articular com Moldes Biológicos (parte 1)",
+   "paginas": "624–642",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-028",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 32 — Reparo da Cartilagem Articular com Moldes Biológicos (parte 2)",
+   "paginas": "643–645",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-029",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 34 — Osteocondrite Dissecante do Joelho no Paciente Jovem",
+   "paginas": "647–661",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-030",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 35 — Osteonecrose Secundária Espontânea e Pós-Artroscopia do Joelho: Diagnóstico e Tratamento",
+   "paginas": "662–678",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-031",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 36 — Cicatrização dos Ligamentos do Joelho e dos Meniscos (parte 1)",
+   "paginas": "679–697",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-032",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 36 — Cicatrização dos Ligamentos do Joelho e dos Meniscos (parte 2)",
+   "paginas": "698–716",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-033",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 36 — Cicatrização dos Ligamentos do Joelho e dos Meniscos (parte 3)",
+   "paginas": "717–723",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-034",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 37 — Ressecção Meniscal Artroscópica",
+   "paginas": "724–740",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-035",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 38 — Reparo Artroscópico de Menisco de Dentro para Fora",
+   "paginas": "741–763",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-036",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 39 — Reparo Meniscal Artroscópico Totalmente Interno",
+   "paginas": "764–780",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-037",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 40 — Transplante de Aloenxerto de Menisco (parte 1)",
+   "paginas": "781–802",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-038",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 40 — Transplante de Aloenxerto de Menisco (parte 2)",
+   "paginas": "803–813",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-039",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 41 — Substitutos Meniscais Sintéticos e Molde de Colágeno para Regeneração de Menisco (parte 1)",
+   "paginas": "814–834",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-040",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 41 — Substitutos Meniscais Sintéticos e Molde de Colágeno para Regeneração de Menisco (parte 2)",
+   "paginas": "835–837",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-041",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 42 — Classificação das Lesões Ligamentares do Joelho (parte 1)",
+   "paginas": "838–870",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-042",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 42 — Classificação das Lesões Ligamentares do Joelho (parte 2)",
+   "paginas": "871–875",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-043",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 44 — Lesões Ligamentares Mediais do Joelho: Agudas e Crônicas",
+   "paginas": "877–896",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-044",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 45 — Ligamento Colateral Fibular e Compartimento Posterolateral (parte 1)",
+   "paginas": "897–938",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-045",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 45 — Ligamento Colateral Fibular e Compartimento Posterolateral (parte 2)",
+   "paginas": "939–942",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-046",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 46 — Lesões e Reconstrução do Ligamento Cruzado Anterior: Indicações, Princípios e Resultados (parte 1)",
+   "paginas": "943–961",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-047",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 46 — Lesões e Reconstrução do Ligamento Cruzado Anterior: Indicações, Princípios e Resultados (parte 2)",
+   "paginas": "962–976",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-048",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 47 — Reconstrução do Ligamento Cruzado Anterior com Autoenxerto Osso-Tendão Patelar-Osso",
+   "paginas": "977–997",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-049",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 48 — Reconstrução do Ligamento Cruzado Anterior com Tendões Isquiotibiais (parte 1)",
+   "paginas": "998–1021",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-050",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 48 — Reconstrução do Ligamento Cruzado Anterior com Tendões Isquiotibiais (parte 2)",
+   "paginas": "1022–1026",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-051",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 49 — Reconstrução do Ligamento Cruzado Anterior com Enxerto Livre da Parte Central do Tendão do Quadríceps",
+   "paginas": "1027–1036",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-052",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 50 — Reconstrução do Ligamento Cruzado Anterior com Aloenxerto (parte 1)",
+   "paginas": "1037–1049",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-053",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 50 — Reconstrução do Ligamento Cruzado Anterior com Aloenxerto (parte 2)",
+   "paginas": "1050–1060",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-054",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 51 — Reconstrução do Ligamento Cruzado Anterior com Dupla Banda",
+   "paginas": "1061–1076",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-055",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 52 — Reconstrução do Ligamento Cruzado Anterior via Portal Anteromedial e Técnicas de Túnel Único, Feixe",
+   "paginas": "1077–1087",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-056",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 53 — Complicações da Reconstrução do Ligamento Cruzado Anterior (parte 1)",
+   "paginas": "1088–1103",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-057",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 53 — Complicações da Reconstrução do Ligamento Cruzado Anterior (parte 2)",
+   "paginas": "1104–1105",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-058",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 54 — Revisão da Reconstrução do Ligamento Cruzado Anterior",
+   "paginas": "1106–1121",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-059",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 55 — Revisão da Reconstrução do Ligamento Cruzado Anterior: Técnica de Um Estágio versus Dois Estágios",
+   "paginas": "1122–1163",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-1.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-060",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 56 — Osteotomia e Joelho com Deficiência de Ligamento Cruzado",
+   "paginas": "1164–1188",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-061",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 59 — Tomada de Decisão e Tratamento Cirúrgico das Rupturas do Ligamento Cruzado Posterior (parte 1)",
+   "paginas": "1191–1219",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-062",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 59 — Tomada de Decisão e Tratamento Cirúrgico das Rupturas do Ligamento Cruzado Posterior (parte 2)",
+   "paginas": "1220–1234",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-063",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 59 — Tomada de Decisão e Tratamento Cirúrgico das Rupturas do Ligamento Cruzado Posterior (parte 3)",
+   "paginas": "1235–1255",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-064",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 59 — Tomada de Decisão e Tratamento Cirúrgico das Rupturas do Ligamento Cruzado Posterior (parte 4)",
+   "paginas": "1256–1277",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-065",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 59 — Tomada de Decisão e Tratamento Cirúrgico das Rupturas do Ligamento Cruzado Posterior (parte 5)",
+   "paginas": "1278–1284",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-066",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 60 — Reconstrução do Ligamento Cruzado Posterior: Técnica de Fixação no Leito Tibial",
+   "paginas": "1285–1308",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-067",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 61 — Reconstrução do Ligamento Cruzado Posterior: Técnica do Duplo Feixe Transtibial",
+   "paginas": "1309–1330",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-068",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 62 — Reconstrução do Ligamento Cruzado Posterior: Técnica de Preservação do Remanescente Através do Portal",
+   "paginas": "1331–1352",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-069",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 63 — O Joelho Deslocado (parte 1)",
+   "paginas": "1353–1370",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-070",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 63 — O Joelho Deslocado (parte 2)",
+   "paginas": "1371–1382",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-071",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 65 — Distúrbios da Articulação Patelofemoral (parte 1)",
+   "paginas": "1385–1429",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-072",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 65 — Distúrbios da Articulação Patelofemoral (parte 2)",
+   "paginas": "1430–1463",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-073",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 65 — Distúrbios da Articulação Patelofemoral (parte 3)",
+   "paginas": "1464–1481",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-074",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 65 — Distúrbios da Articulação Patelofemoral (parte 4)",
+   "paginas": "1482–1489",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-075",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 66 — Realinhamento Distal da Articulação Patelofemoral: Indicações, Efeitos, Resultados e Recomendações (parte 1)",
+   "paginas": "1490–1509",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-076",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 66 — Realinhamento Distal da Articulação Patelofemoral: Indicações, Efeitos, Resultados e Recomendações (parte 2)",
+   "paginas": "1510–1530",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-077",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 67 — Cirurgia da Articulação Patelofemoral: Realinhamento Proximal (parte 1)",
+   "paginas": "1531–1557",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-078",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 67 — Cirurgia da Articulação Patelofemoral: Realinhamento Proximal (parte 2)",
+   "paginas": "1558–1580",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-079",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 67 — Cirurgia da Articulação Patelofemoral: Realinhamento Proximal (parte 3)",
+   "paginas": "1581–1608",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-080",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 67 — Cirurgia da Articulação Patelofemoral: Realinhamento Proximal (parte 4)",
+   "paginas": "1609–1612",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-081",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 68 — Reparo e Reconstrução do Ligamento Patelofemoral Medial para Tratamento de Deslocamentos Patelares (parte 1)",
+   "paginas": "1613–1643",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-082",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 68 — Reparo e Reconstrução do Ligamento Patelofemoral Medial para Tratamento de Deslocamentos Patelares (parte 2)",
+   "paginas": "1644–1652",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-083",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 69 — Trocleoplastia de Aprofundamento do Sulco",
+   "paginas": "1653–1681",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-084",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 70 — Rompimento dos Tendões Quadríceps e Patelar (parte 1)",
+   "paginas": "1682–1701",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-085",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 70 — Rompimento dos Tendões Quadríceps e Patelar (parte 2)",
+   "paginas": "1702–1717",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-086",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 71 — Gota e Outras Artropatias Cristalinas",
+   "paginas": "1718–1727",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-087",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 72 — Osteoartrite do Joelho",
+   "paginas": "1728–1737",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-088",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 76 — Hemofilia e Sinovite Vilonodular Pigmentada",
+   "paginas": "1741–1753",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-089",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 106 — Cicatrização dos Tecidos Moles (parte 1)",
+   "paginas": "1754–1770",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-090",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 106 — Cicatrização dos Tecidos Moles (parte 2)",
+   "paginas": "1771–1780",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-091",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 107 — A Ferida Problemática",
+   "paginas": "1781–1798",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-092",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 108 — Fraturas do Fêmur Distal (parte 1)",
+   "paginas": "1799–1819",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-093",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 108 — Fraturas do Fêmur Distal (parte 2)",
+   "paginas": "1820–1826",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-094",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 109 — Fraturas do Platô Tibial (parte 1)",
+   "paginas": "1827–1855",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-095",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 109 — Fraturas do Platô Tibial (parte 2)",
+   "paginas": "1856–1857",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-096",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 110 — Fraturas da Patela (parte 1)",
+   "paginas": "1858–1882",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-097",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 110 — Fraturas da Patela (parte 2)",
+   "paginas": "1883–1886",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-098",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 111 — Tratamento de Fraturas Periprotéticas do Joelho",
+   "paginas": "1887–1909",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-099",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 113 — Distúrbios do joelho na criança (parte 1)",
+   "paginas": "1913–1940",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-100",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 113 — Distúrbios do joelho na criança (parte 2)",
+   "paginas": "1941–1948",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-101",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 114 — Menisco na criança",
+   "paginas": "1949–1961",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-102",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 115 — Osteocondrite dissecante na criança",
+   "paginas": "1962–1974",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-103",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 116 — Lesões do LCA no esqueleto imaturo (parte 1)",
+   "paginas": "1975–1996",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-104",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 116 — Lesões do LCA no esqueleto imaturo (parte 2)",
+   "paginas": "1997–1999",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-105",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 117 — Fraturas da Espinha Tibial",
+   "paginas": "2000–2016",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-106",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 118 — Fraturas Fisárias ao Redor do Joelho",
+   "paginas": "2017–2044",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-107",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 119 — Instabilidade patelar na criança (parte 1)",
+   "paginas": "2045–2061",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-108",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 119 — Instabilidade patelar na criança (parte 2)",
+   "paginas": "2062–2080",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-109",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 120 — Tratamento Não Operatório da Artrose de Joelho (parte 1)",
+   "paginas": "2082–2092",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-110",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 120 — Tratamento Não Operatório da Artrose de Joelho (parte 2)",
+   "paginas": "2093–2107",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-111",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 120 — Tratamento Não Operatório da Artrose de Joelho (parte 3)",
+   "paginas": "2108–2127",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-112",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 121 — Osteotomias do Joelho (parte 1)",
+   "paginas": "2128–2153",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-113",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 121 — Osteotomias do Joelho (parte 2)",
+   "paginas": "2154–2173",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-114",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 122 — Osteotomia para o Joelho com Artrose: Uma Perspectiva Europeia (parte 1)",
+   "paginas": "2174–2206",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-2.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-115",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 122 — Osteotomia para o Joelho com Artrose: Uma Perspectiva Europeia (parte 2)",
+   "paginas": "2207–2221",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-116",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 124 — Desenvolvimento Histórico, Classificação e Características das Próteses de Joelho (parte 1)",
+   "paginas": "2223–2269",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-117",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 124 — Desenvolvimento Histórico, Classificação e Características das Próteses de Joelho (parte 2)",
+   "paginas": "2270–2299",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-118",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 124 — Desenvolvimento Histórico, Classificação e Características das Próteses de Joelho (parte 3)",
+   "paginas": "2300–2314",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-119",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 125 — Artrose Unicompartimental, Bicompartimental ou Tricompartimental do Joelho: Algoritmo para Tratamento",
+   "paginas": "2315–2321",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-120",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 126 — Artroplastia Patelofemoral",
+   "paginas": "2322–2346",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-121",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 127 — Artroplastia Unicompartimental do Joelho: Uma Perspectiva Europeia",
+   "paginas": "2347–2366",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-122",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 129 — Artroplastia Unicompartimental Medial do Joelho de Plataforma Fixa",
+   "paginas": "2368–2386",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-123",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 130 — Artroplastia Unicompartimental Medial do Joelho de Plataforma Móvel (parte 1)",
+   "paginas": "2387–2417",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-124",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 130 — Artroplastia Unicompartimental Medial do Joelho de Plataforma Móvel (parte 2)",
+   "paginas": "2418–2438",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-125",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 130 — Artroplastia Unicompartimental Medial do Joelho de Plataforma Móvel (parte 3)",
+   "paginas": "2439–2440",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-126",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 136 — Retenção do Ligamento Cruzado Posterior na Artroplastia Total do Joelho",
+   "paginas": "2446–2461",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-127",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 137 — Preservando o Ligamento Cruzado Posterior",
+   "paginas": "2462–2480",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-128",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 138 — Reconstruções do Joelho Feitas Sob Medida",
+   "paginas": "2481–2500",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-129",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 139 — Artroplastia Total do Joelho Sacrificando o Cruzado Posterior",
+   "paginas": "2501–2508",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-130",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 140 — Artroplastia Total de Joelho com Substituição do Ligamento Cruzado Posterior (parte 1)",
+   "paginas": "2509–2540",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-131",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 140 — Artroplastia Total de Joelho com Substituição do Ligamento Cruzado Posterior (parte 2)",
+   "paginas": "2541–2550",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-132",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 142 — Artroplastia Total de Joelho com Mancais Móveis",
+   "paginas": "2552–2565",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-133",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 143 — Artroplastia Total Cimentada de Joelho – O Padrão-Ouro",
+   "paginas": "2566–2574",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-134",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 144 — Artroplastia Total de Joelho não Cimentada",
+   "paginas": "2575–2595",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-135",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 145 — Substituição Patelar na Artroplastia Total de Joelho (parte 1)",
+   "paginas": "2596–2617",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-136",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 145 — Substituição Patelar na Artroplastia Total de Joelho (parte 2)",
+   "paginas": "2618–2636",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-137",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 145 — Substituição Patelar na Artroplastia Total de Joelho (parte 3)",
+   "paginas": "2637–2650",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-138",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 145 — Substituição Patelar na Artroplastia Total de Joelho (parte 4)",
+   "paginas": "2651–2660",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-139",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 145 — Substituição Patelar na Artroplastia Total de Joelho (parte 5)",
+   "paginas": "2661–2678",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-140",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 145 — Substituição Patelar na Artroplastia Total de Joelho (parte 6)",
+   "paginas": "2679–2686",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-141",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 148 — Alinhamento na Artroplastia Total do Joelho",
+   "paginas": "2689–2702",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-142",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 149 — Abordagens Cirúrgicas na Artroplastia Total do Joelho: Técnicas Cirúrgicas-Padrão e Minimamente",
+   "paginas": "2703–2736",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-143",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 150 — Técnicas Cirúrgicas e Instrumentação na Artroplastia Total do Joelho (parte 1)",
+   "paginas": "2737–2780",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-144",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 150 — Técnicas Cirúrgicas e Instrumentação na Artroplastia Total do Joelho (parte 2)",
+   "paginas": "2781–2824",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-145",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 150 — Técnicas Cirúrgicas e Instrumentação na Artroplastia Total do Joelho (parte 3)",
+   "paginas": "2825–2858",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-146",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 150 — Técnicas Cirúrgicas e Instrumentação na Artroplastia Total do Joelho (parte 4)",
+   "paginas": "2859–2870",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-147",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 151 — Técnicas de Balanceamento do Espaço na Artroplastia Total do Joelho",
+   "paginas": "2871–2879",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-148",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 152 — Técnica Moderna de Ressecção Mensurada",
+   "paginas": "2880–2897",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-149",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 153 — O Conhecimento das Técnicas de Balanceamento do Espaço Ligamentar e de Ressecção Mensurada é (parte 1)",
+   "paginas": "2898–2923",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-150",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 153 — O Conhecimento das Técnicas de Balanceamento do Espaço Ligamentar e de Ressecção Mensurada é (parte 2)",
+   "paginas": "2924–2926",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-151",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 155 — Correção das Deformidades pela Artroplastia Total do Joelho",
+   "paginas": "2927–2953",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-152",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 159 — Artroplastia Total do Joelho Assistida por Computador",
+   "paginas": "2957–2977",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-153",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 169 — Complicações da Artroplastia Total do Joelho (parte 1)",
+   "paginas": "2988–3006",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-154",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 169 — Complicações da Artroplastia Total do Joelho (parte 2)",
+   "paginas": "3007–3027",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-155",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 169 — Complicações da Artroplastia Total do Joelho (parte 3)",
+   "paginas": "3028–3048",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-156",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 169 — Complicações da Artroplastia Total do Joelho (parte 4)",
+   "paginas": "3049–3050",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-157",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 170 — Acessos Estendidos para Revisão de Artroplastia Total do Joelho (parte 1)",
+   "paginas": "3051–3072",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-158",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 170 — Acessos Estendidos para Revisão de Artroplastia Total do Joelho (parte 2)",
+   "paginas": "3073–3075",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-159",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 171 — Revisão de Falha Asséptica da Artroplastia Total do Joelho (parte 1)",
+   "paginas": "3076–3111",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-160",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 171 — Revisão de Falha Asséptica da Artroplastia Total do Joelho (parte 2)",
+   "paginas": "3112–3126",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-161",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 172 — A Artroplastia Total do Joelho Infectada (parte 1)",
+   "paginas": "3127–3147",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-162",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 172 — A Artroplastia Total do Joelho Infectada (parte 2)",
+   "paginas": "3148–3151",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-163",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 173 — Instabilidade na Artroplastia Total de Joelho",
+   "paginas": "3152–3171",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-164",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 174 — Tratamento dos Defeitos Ósseos na Revisão da Artroplastia Total de Joelho: Aumentos, Enxerto Estrutural e",
+   "paginas": "3172–3186",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-165",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 175 — Revisão Patelar",
+   "paginas": "3187–3198",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-166",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 176 — Fraturas Patelares na Artroplastia Total do Joelho",
+   "paginas": "3199–3215",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-167",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 177 — Ruptura do Mecanismo Extensor após Artroplastia Total do Joelho (parte 1)",
+   "paginas": "3216–3243",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-168",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 177 — Ruptura do Mecanismo Extensor após Artroplastia Total do Joelho (parte 2)",
+   "paginas": "3244–3257",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-169",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 177 — Ruptura do Mecanismo Extensor após Artroplastia Total do Joelho (parte 3)",
+   "paginas": "3258–3273",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-170",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 177 — Ruptura do Mecanismo Extensor após Artroplastia Total do Joelho (parte 4)",
+   "paginas": "3274–3283",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-171",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 207 — Imprevistos Comuns em Tumores que Acometem o Joelho: Como Reconhecer e Evitar (parte 1)",
+   "paginas": "3284–3332",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-3.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "JOE-01-172",
+   "livro": "Insall & Scott — Cirurgia do Joelho (6ª ed.)",
+   "titulo": "Cap. 207 — Imprevistos Comuns em Tumores que Acometem o Joelho: Como Reconhecer e Evitar (parte 2)",
+   "paginas": "3333–3377",
+   "fonte": "INSALL",
+   "alvo": "joelho",
+   "arquivo": "JOE-01-4.txt",
+   "status": "pendente"
   }
  ]
 }
