@@ -636,7 +636,17 @@
    "fonte": "CUT",
    "alvo": "esporte",
    "arquivo": "ESP-17.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-06",
+   "resumo": "Guia Cut (parte 1, nutrição para perda de gordura): acrescentada B12 para veganos em Gorduras e micronutrientes; 11 notas sobre déficit conservador, ajuste de calorias pela dureza do treino, sinais de subalimentação, acompanhamento sem balança, NEAT, limites dos aplicativos, carboidrato mínimo, distribuição de proteína e sono.",
+   "ids": [
+    "n-composicao",
+    "n-energia",
+    "n-cho",
+    "n-proteina",
+    "n-gordura",
+    "n-recuperacao"
+   ]
   },
   {
    "id": "ESP-18-01",

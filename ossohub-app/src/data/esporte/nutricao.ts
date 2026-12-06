@@ -45,9 +45,9 @@ export const NUTRICAO: Topico[] = [
     tags: ["gordura", "ferro", "vitamina d", "cálcio", "ômega 3"],
     resumo: "Gordura 20–35% das calorias (não < 20%). Atenção a ferro, vitamina D e cálcio em atletas.",
     secoes: [
-      { t: "Micronutrientes", itens: ["Ferro: risco em mulheres, corredores, vegetarianos e altitude — dosar ferritina; suplementar em dias alternados melhora absorção.", "Vitamina D: dosar em atletas indoor/latitudes altas; manter 25(OH)D > 30 ng/mL.", "Cálcio: 1.000–1.500 mg/dia, especialmente com baixa disponibilidade energética.", "Ômega-3: pode ajudar em recuperação e saúde cardiovascular; evidência modesta para desempenho."] },
+      { t: "Micronutrientes", itens: ["Ferro: risco em mulheres, corredores, vegetarianos e altitude — dosar ferritina; suplementar em dias alternados melhora absorção.", "Vitamina D: dosar em atletas indoor/latitudes altas; manter 25(OH)D > 30 ng/mL.", "Cálcio: 1.000–1.500 mg/dia, especialmente com baixa disponibilidade energética.", "Vitamina B12: suplementar sempre no vegano (só há fontes animais).", "Ômega-3: pode ajudar em recuperação e saúde cardiovascular; evidência modesta para desempenho."] },
     ],
-    fontes: ["NUTRI", "INTEG"],
+    fontes: ["NUTRI", "INTEG", "CUT"],
   },
   {
     id: "n-hidratacao", titulo: "Hidratação e eletrólitos", area: "nutricao", grupo: "Hidratação",
