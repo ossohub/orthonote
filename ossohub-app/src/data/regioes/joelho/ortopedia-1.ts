@@ -523,7 +523,7 @@ export const JOELHO_ORTO_1: TemaRegiao[] = [
       "Lesão degenerativa no adulto/idoso: fisioterapia, perda de peso, analgesia por 6–12 semanas; artroscopia só se sintoma mecânico persistente sem artrose avançada.",
       "Raiz posterior medial: reparo se <50 anos, sem artrose relevante e alinhado; senão, tratar como artrose.",
       "Pós-meniscectomia com dor no compartimento e pinçamento, joelho estável e alinhado: discutir transplante; se desalinhado, osteotomia primeiro/junto.",
-      "Dor que piora semanas após meniscectomia em > 50 anos: pedir RM para afastar osteonecrose/fratura por insuficiência.",
+      "Dor que piora semanas após meniscectomia, sobretudo no paciente mais velho: pedir RM para afastar osteonecrose ou fratura por insuficiência.",
     ],
     orientacoes: {
       conservador: [
