@@ -396,7 +396,19 @@
    "status": "feito",
    "data": "2026-11-23",
    "resumo": "Tabela HGWA comparada com a pediatria do PS: sem erro de dose no site. 14 notas HGWA (6 diverge, 8 acrescenta): soro de manutenção hipotônico × isotônico (AAP) e teto de volume, corte de 20 × 27 kg da benzatina, intervalos de penicilina/oxacilina, salina 3% à beira do leito, manutenção do fenobarbital, diluições de ceftriaxona/penicilina/midazolam, bromoprida EV, cetoprofeno, mebendazol e albendazol abaixo de 2 anos.",
-   "ids": ["p-febre", "p-desidratacao", "p-vomitos", "p-faringo", "p-pneumonia", "p-bronquiolite", "p-asma", "p-convulsao", "p-meningite", "p-anafilaxia", "p-parasitose"]
+   "ids": [
+    "p-febre",
+    "p-desidratacao",
+    "p-vomitos",
+    "p-faringo",
+    "p-pneumonia",
+    "p-bronquiolite",
+    "p-asma",
+    "p-convulsao",
+    "p-meningite",
+    "p-anafilaxia",
+    "p-parasitose"
+   ]
   },
   {
    "id": "ESP-03-01",
@@ -422,7 +434,13 @@
    "status": "feito",
    "data": "2026-11-23",
    "resumo": "Capítulo conceitual (nutrição integrativa); nenhum erro no site. 5 notas INTEG: faixa de proteína mais ampla, qualidade do carboidrato e low-carb, suplementos como topo da pirâmide, cautela com jejum intermitente e triagem de saúde antes de calcular macros.",
-   "ids": ["n-energia", "n-composicao", "n-proteina", "n-cho", "n-suplementos"]
+   "ids": [
+    "n-energia",
+    "n-composicao",
+    "n-proteina",
+    "n-cho",
+    "n-suplementos"
+   ]
   },
   {
    "id": "ESP-05-01",
@@ -435,7 +453,10 @@
    "status": "feito",
    "data": "2026-11-23",
    "resumo": "Capítulo histórico; 4 notas METAB (acrescenta): mistura de combustíveis, fadiga por glicogênio + hipoglicemia, efeito do treino, idade, sexo e obesidade/DM2, e custo energético da dieta rica em gordura. Item sobre fadiga no exercício longo incluído no corpo do tópico.",
-   "ids": ["n-metabolismo", "n-cho"]
+   "ids": [
+    "n-metabolismo",
+    "n-cho"
+   ]
   },
   {
    "id": "ESP-06-01",
@@ -461,7 +482,14 @@
    "status": "feito",
    "data": "2026-11-24",
    "resumo": "Capítulo sobre a base neural do exercício; nenhum erro no site. Novo tópico 'Exercício nas doenças neurológicas' (AVC, Parkinson, esclerose múltipla, lesão medular, TCE, dose FITT e barreiras). 6 notas PTR (acrescenta): base neural do ganho inicial de força e do treino sensório-motor, coordenação/dupla tarefa, efeitos do aeróbio no cérebro, no autônomo e na depressão, e treino vestibular após concussão.",
-   "ids": ["f-neuro", "f-adaptada", "f-forca", "f-proprio", "f-aerobio", "r-concussao"]
+   "ids": [
+    "f-neuro",
+    "f-adaptada",
+    "f-forca",
+    "f-proprio",
+    "f-aerobio",
+    "r-concussao"
+   ]
   },
   {
    "id": "ESP-08-01",
@@ -474,7 +502,10 @@
    "status": "feito",
    "data": "2026-11-24",
    "resumo": "Acrescentados no corpo de Suplementos a responsabilidade objetiva do atleta e os sinais de alerta no rótulo. 5 notas SUPPAZ (acrescenta): taxa de contaminação (estudo do COI), roteiro para reduzir risco de doping inadvertido, critérios da lista proibida, segurança de micronutrientes (limite superior, lipossolúveis, ferro) e ajuste à saúde de base.",
-   "ids": ["n-suplementos", "n-gordura"]
+   "ids": [
+    "n-suplementos",
+    "n-gordura"
+   ]
   },
   {
    "id": "ESP-09-01",
@@ -497,7 +528,10 @@
    "fonte": "PTRAIN",
    "alvo": "esporte",
    "arquivo": "ESP-10.txt",
-   "status": "feito", "data": "2026-11-24", "resumo": "Sem alterações necessárias (introdução e abertura da Parte 1, sobre carreira e negócio de personal trainer, sem conteúdo clínico).", "ids": []
+   "status": "feito",
+   "data": "2026-11-24",
+   "resumo": "Sem alterações necessárias (introdução e abertura da Parte 1, sobre carreira e negócio de personal trainer, sem conteúdo clínico).",
+   "ids": []
   },
   {
    "id": "ESP-11-01",
@@ -539,7 +573,13 @@
    "fonte": "ANTRO",
    "alvo": "esporte",
    "arquivo": "ESP-13.txt",
-   "status": "feito", "data": "2026-11-25", "resumo": "Editorial e início da revisão sobre síndrome metabólica pediátrica. Acrescentadas notas sobre metabolismo de repouso e equações, bioimpedância x DEXA, limites do IMC e intervenção combinada em criança com excesso de peso.", "ids": ["n-energia", "n-composicao"]
+   "status": "feito",
+   "data": "2026-11-25",
+   "resumo": "Editorial e início da revisão sobre síndrome metabólica pediátrica. Acrescentadas notas sobre metabolismo de repouso e equações, bioimpedância x DEXA, limites do IMC e intervenção combinada em criança com excesso de peso.",
+   "ids": [
+    "n-energia",
+    "n-composicao"
+   ]
   },
   {
    "id": "ESP-14-01",
@@ -549,7 +589,14 @@
    "fonte": "RUSIN",
    "alvo": "esporte",
    "arquivo": "ESP-14.txt",
-   "status": "feito", "data": "2026-11-25", "resumo": "Introdução e métodos do programa (séries de aproximação, alongamento intra-série, ênfase excêntrica, aeróbio complementar). Nada errado no site; 4 notas novas (3 acrescenta, 1 diverge sobre a justificativa hormonal da hipertrofia).", "ids": ["f-forca", "f-flexibilidade", "f-aerobio"]
+   "status": "feito",
+   "data": "2026-11-25",
+   "resumo": "Introdução e métodos do programa (séries de aproximação, alongamento intra-série, ênfase excêntrica, aeróbio complementar). Nada errado no site; 4 notas novas (3 acrescenta, 1 diverge sobre a justificativa hormonal da hipertrofia).",
+   "ids": [
+    "f-forca",
+    "f-flexibilidade",
+    "f-aerobio"
+   ]
   },
   {
    "id": "ESP-15-01",
@@ -3468,6 +3515,476 @@
    "fonte": "INTEG",
    "alvo": "esporte",
    "arquivo": "ESP-04.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-19-01",
+   "livro": "Brukner & Khan — Clinical Sports Medicine (6ª ed.)",
+   "titulo": "14 Princípios de treinamento, programação e prescrição",
+   "paginas": "241–252",
+   "fonte": "BRUKNER",
+   "alvo": "esporte",
+   "arquivo": "ESP-19.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-19-02",
+   "livro": "Brukner & Khan — Clinical Sports Medicine (6ª ed.)",
+   "titulo": "15 Controle da carga de treino",
+   "paginas": "253–264",
+   "fonte": "BRUKNER",
+   "alvo": "esporte",
+   "arquivo": "ESP-19.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-19-03",
+   "livro": "Brukner & Khan — Clinical Sports Medicine (6ª ed.)",
+   "titulo": "16 Recuperação",
+   "paginas": "265–280",
+   "fonte": "BRUKNER",
+   "alvo": "esporte",
+   "arquivo": "ESP-19.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-19-04",
+   "livro": "Brukner & Khan — Clinical Sports Medicine (6ª ed.)",
+   "titulo": "17 Prevenção de lesões (parte 1)",
+   "paginas": "281–291",
+   "fonte": "BRUKNER",
+   "alvo": "esporte",
+   "arquivo": "ESP-19.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-19-05",
+   "livro": "Brukner & Khan — Clinical Sports Medicine (6ª ed.)",
+   "titulo": "17 Prevenção de lesões (parte 2)",
+   "paginas": "292–302",
+   "fonte": "BRUKNER",
+   "alvo": "esporte",
+   "arquivo": "ESP-19.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-19-06",
+   "livro": "Brukner & Khan — Clinical Sports Medicine (6ª ed.)",
+   "titulo": "18 Avaliação periódica de saúde do atleta",
+   "paginas": "303–316",
+   "fonte": "BRUKNER",
+   "alvo": "esporte",
+   "arquivo": "ESP-19.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-19-07",
+   "livro": "Brukner & Khan — Clinical Sports Medicine (6ª ed.)",
+   "titulo": "19 Diagnóstico: história e exame físico",
+   "paginas": "317–330",
+   "fonte": "BRUKNER",
+   "alvo": "esporte",
+   "arquivo": "ESP-19.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-19-08",
+   "livro": "Brukner & Khan — Clinical Sports Medicine (6ª ed.)",
+   "titulo": "20 Diagnóstico: imagem",
+   "paginas": "331–342",
+   "fonte": "BRUKNER",
+   "alvo": "esporte",
+   "arquivo": "ESP-19.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-19-09",
+   "livro": "Brukner & Khan — Clinical Sports Medicine (6ª ed.)",
+   "titulo": "21 Diagnóstico: fases da avaliação clínica",
+   "paginas": "343–352",
+   "fonte": "BRUKNER",
+   "alvo": "esporte",
+   "arquivo": "ESP-19.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-19-10",
+   "livro": "Brukner & Khan — Clinical Sports Medicine (6ª ed.)",
+   "titulo": "22 Sinais de alerta (red flags)",
+   "paginas": "353–366",
+   "fonte": "BRUKNER",
+   "alvo": "esporte",
+   "arquivo": "ESP-19.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-19-11",
+   "livro": "Brukner & Khan — Clinical Sports Medicine (6ª ed.)",
+   "titulo": "23 PROMs na prática clínica",
+   "paginas": "367–380",
+   "fonte": "BRUKNER",
+   "alvo": "esporte",
+   "arquivo": "ESP-19.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-19-12",
+   "livro": "Brukner & Khan — Clinical Sports Medicine (6ª ed.)",
+   "titulo": "24 Tratamento das lesões esportivas (parte 1)",
+   "paginas": "381–396",
+   "fonte": "BRUKNER",
+   "alvo": "esporte",
+   "arquivo": "ESP-19.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-19-13",
+   "livro": "Brukner & Khan — Clinical Sports Medicine (6ª ed.)",
+   "titulo": "24 Tratamento das lesões esportivas (parte 2)",
+   "paginas": "397–412",
+   "fonte": "BRUKNER",
+   "alvo": "esporte",
+   "arquivo": "ESP-19.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-19-14",
+   "livro": "Brukner & Khan — Clinical Sports Medicine (6ª ed.)",
+   "titulo": "24 Tratamento das lesões esportivas (parte 3)",
+   "paginas": "413–426",
+   "fonte": "BRUKNER",
+   "alvo": "esporte",
+   "arquivo": "ESP-19.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-19-15",
+   "livro": "Brukner & Khan — Clinical Sports Medicine (6ª ed.)",
+   "titulo": "25 Educação do atleta",
+   "paginas": "427–442",
+   "fonte": "BRUKNER",
+   "alvo": "esporte",
+   "arquivo": "ESP-19.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-19-16",
+   "livro": "Brukner & Khan — Clinical Sports Medicine (6ª ed.)",
+   "titulo": "26 Cirurgia no esporte e no exercício (parte 1)",
+   "paginas": "443–452",
+   "fonte": "BRUKNER",
+   "alvo": "esporte",
+   "arquivo": "ESP-19.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-19-17",
+   "livro": "Brukner & Khan — Clinical Sports Medicine (6ª ed.)",
+   "titulo": "26 Cirurgia no esporte e no exercício (parte 2)",
+   "paginas": "453–462",
+   "fonte": "BRUKNER",
+   "alvo": "esporte",
+   "arquivo": "ESP-19.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-19-18",
+   "livro": "Brukner & Khan — Clinical Sports Medicine (6ª ed.)",
+   "titulo": "27 Princípios da reabilitação de lesões esportivas",
+   "paginas": "463–474",
+   "fonte": "BRUKNER",
+   "alvo": "esporte",
+   "arquivo": "ESP-19.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-19-19",
+   "livro": "Brukner & Khan — Clinical Sports Medicine (6ª ed.)",
+   "titulo": "28 Retorno ao esporte",
+   "paginas": "475–486",
+   "fonte": "BRUKNER",
+   "alvo": "esporte",
+   "arquivo": "ESP-19.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-20-01",
+   "livro": "Cook & Hegedus — Orthopedic Physical Examination Tests (2ª ed., 2013)",
+   "titulo": "1 Introdução à acurácia diagnóstica",
+   "paginas": "13–19",
+   "fonte": "COOK",
+   "alvo": "esporte",
+   "arquivo": "ESP-20.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-20-02",
+   "livro": "Cook & Hegedus — Orthopedic Physical Examination Tests (2ª ed., 2013)",
+   "titulo": "4 Testes de exame físico da coluna cervical (parte 1)",
+   "paginas": "125–139",
+   "fonte": "COOK",
+   "alvo": "esporte",
+   "arquivo": "ESP-20.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-20-03",
+   "livro": "Cook & Hegedus — Orthopedic Physical Examination Tests (2ª ed., 2013)",
+   "titulo": "4 Testes de exame físico da coluna cervical (parte 2)",
+   "paginas": "140–153",
+   "fonte": "COOK",
+   "alvo": "esporte",
+   "arquivo": "ESP-20.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-20-04",
+   "livro": "Cook & Hegedus — Orthopedic Physical Examination Tests (2ª ed., 2013)",
+   "titulo": "6 Testes de exame físico do complexo do ombro (parte 1)",
+   "paginas": "167–180",
+   "fonte": "COOK",
+   "alvo": "esporte",
+   "arquivo": "ESP-20.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-20-05",
+   "livro": "Cook & Hegedus — Orthopedic Physical Examination Tests (2ª ed., 2013)",
+   "titulo": "6 Testes de exame físico do complexo do ombro (parte 2)",
+   "paginas": "181–194",
+   "fonte": "COOK",
+   "alvo": "esporte",
+   "arquivo": "ESP-20.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-20-06",
+   "livro": "Cook & Hegedus — Orthopedic Physical Examination Tests (2ª ed., 2013)",
+   "titulo": "6 Testes de exame físico do complexo do ombro (parte 3)",
+   "paginas": "195–208",
+   "fonte": "COOK",
+   "alvo": "esporte",
+   "arquivo": "ESP-20.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-20-07",
+   "livro": "Cook & Hegedus — Orthopedic Physical Examination Tests (2ª ed., 2013)",
+   "titulo": "6 Testes de exame físico do complexo do ombro (parte 4)",
+   "paginas": "209–222",
+   "fonte": "COOK",
+   "alvo": "esporte",
+   "arquivo": "ESP-20.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-20-08",
+   "livro": "Cook & Hegedus — Orthopedic Physical Examination Tests (2ª ed., 2013)",
+   "titulo": "6 Testes de exame físico do complexo do ombro (parte 5)",
+   "paginas": "223–233",
+   "fonte": "COOK",
+   "alvo": "esporte",
+   "arquivo": "ESP-20.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-20-09",
+   "livro": "Cook & Hegedus — Orthopedic Physical Examination Tests (2ª ed., 2013)",
+   "titulo": "7 Testes de exame físico do cotovelo e antebraço",
+   "paginas": "234–247",
+   "fonte": "COOK",
+   "alvo": "esporte",
+   "arquivo": "ESP-20.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-20-10",
+   "livro": "Cook & Hegedus — Orthopedic Physical Examination Tests (2ª ed., 2013)",
+   "titulo": "8 Testes de exame físico do punho e da mão (parte 1)",
+   "paginas": "248–262",
+   "fonte": "COOK",
+   "alvo": "esporte",
+   "arquivo": "ESP-20.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-20-11",
+   "livro": "Cook & Hegedus — Orthopedic Physical Examination Tests (2ª ed., 2013)",
+   "titulo": "8 Testes de exame físico do punho e da mão (parte 2)",
+   "paginas": "263–277",
+   "fonte": "COOK",
+   "alvo": "esporte",
+   "arquivo": "ESP-20.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-20-12",
+   "livro": "Cook & Hegedus — Orthopedic Physical Examination Tests (2ª ed., 2013)",
+   "titulo": "8 Testes de exame físico do punho e da mão (parte 3)",
+   "paginas": "278–292",
+   "fonte": "COOK",
+   "alvo": "esporte",
+   "arquivo": "ESP-20.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-20-13",
+   "livro": "Cook & Hegedus — Orthopedic Physical Examination Tests (2ª ed., 2013)",
+   "titulo": "10 Testes de exame físico da coluna lombar (parte 1)",
+   "paginas": "307–321",
+   "fonte": "COOK",
+   "alvo": "esporte",
+   "arquivo": "ESP-20.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-20-14",
+   "livro": "Cook & Hegedus — Orthopedic Physical Examination Tests (2ª ed., 2013)",
+   "titulo": "10 Testes de exame físico da coluna lombar (parte 2)",
+   "paginas": "322–336",
+   "fonte": "COOK",
+   "alvo": "esporte",
+   "arquivo": "ESP-20.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-20-15",
+   "livro": "Cook & Hegedus — Orthopedic Physical Examination Tests (2ª ed., 2013)",
+   "titulo": "11 Testes de exame físico da articulação sacroilíaca e pelve (parte 1)",
+   "paginas": "337–352",
+   "fonte": "COOK",
+   "alvo": "esporte",
+   "arquivo": "ESP-20.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-20-16",
+   "livro": "Cook & Hegedus — Orthopedic Physical Examination Tests (2ª ed., 2013)",
+   "titulo": "11 Testes de exame físico da articulação sacroilíaca e pelve (parte 2)",
+   "paginas": "353–368",
+   "fonte": "COOK",
+   "alvo": "esporte",
+   "arquivo": "ESP-20.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-20-17",
+   "livro": "Cook & Hegedus — Orthopedic Physical Examination Tests (2ª ed., 2013)",
+   "titulo": "11 Testes de exame físico da articulação sacroilíaca e pelve (parte 3)",
+   "paginas": "369–384",
+   "fonte": "COOK",
+   "alvo": "esporte",
+   "arquivo": "ESP-20.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-20-18",
+   "livro": "Cook & Hegedus — Orthopedic Physical Examination Tests (2ª ed., 2013)",
+   "titulo": "12 Testes de exame físico do quadril (parte 1)",
+   "paginas": "385–400",
+   "fonte": "COOK",
+   "alvo": "esporte",
+   "arquivo": "ESP-20.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-20-19",
+   "livro": "Cook & Hegedus — Orthopedic Physical Examination Tests (2ª ed., 2013)",
+   "titulo": "12 Testes de exame físico do quadril (parte 2)",
+   "paginas": "401–416",
+   "fonte": "COOK",
+   "alvo": "esporte",
+   "arquivo": "ESP-20.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-20-20",
+   "livro": "Cook & Hegedus — Orthopedic Physical Examination Tests (2ª ed., 2013)",
+   "titulo": "12 Testes de exame físico do quadril (parte 3)",
+   "paginas": "417–432",
+   "fonte": "COOK",
+   "alvo": "esporte",
+   "arquivo": "ESP-20.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-20-21",
+   "livro": "Cook & Hegedus — Orthopedic Physical Examination Tests (2ª ed., 2013)",
+   "titulo": "13 Testes de exame físico do joelho (parte 1)",
+   "paginas": "433–446",
+   "fonte": "COOK",
+   "alvo": "esporte",
+   "arquivo": "ESP-20.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-20-22",
+   "livro": "Cook & Hegedus — Orthopedic Physical Examination Tests (2ª ed., 2013)",
+   "titulo": "13 Testes de exame físico do joelho (parte 2)",
+   "paginas": "447–460",
+   "fonte": "COOK",
+   "alvo": "esporte",
+   "arquivo": "ESP-20.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-20-23",
+   "livro": "Cook & Hegedus — Orthopedic Physical Examination Tests (2ª ed., 2013)",
+   "titulo": "13 Testes de exame físico do joelho (parte 3)",
+   "paginas": "461–474",
+   "fonte": "COOK",
+   "alvo": "esporte",
+   "arquivo": "ESP-20.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-20-24",
+   "livro": "Cook & Hegedus — Orthopedic Physical Examination Tests (2ª ed., 2013)",
+   "titulo": "13 Testes de exame físico do joelho (parte 4)",
+   "paginas": "475–488",
+   "fonte": "COOK",
+   "alvo": "esporte",
+   "arquivo": "ESP-20.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-20-25",
+   "livro": "Cook & Hegedus — Orthopedic Physical Examination Tests (2ª ed., 2013)",
+   "titulo": "13 Testes de exame físico do joelho (parte 5)",
+   "paginas": "489–502",
+   "fonte": "COOK",
+   "alvo": "esporte",
+   "arquivo": "ESP-20.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-20-26",
+   "livro": "Cook & Hegedus — Orthopedic Physical Examination Tests (2ª ed., 2013)",
+   "titulo": "13 Testes de exame físico do joelho (parte 6)",
+   "paginas": "503–514",
+   "fonte": "COOK",
+   "alvo": "esporte",
+   "arquivo": "ESP-20.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-20-27",
+   "livro": "Cook & Hegedus — Orthopedic Physical Examination Tests (2ª ed., 2013)",
+   "titulo": "14 Testes de exame físico da perna, tornozelo e pé (parte 1)",
+   "paginas": "515–529",
+   "fonte": "COOK",
+   "alvo": "esporte",
+   "arquivo": "ESP-20.txt",
+   "status": "pendente"
+  },
+  {
+   "id": "ESP-20-28",
+   "livro": "Cook & Hegedus — Orthopedic Physical Examination Tests (2ª ed., 2013)",
+   "titulo": "14 Testes de exame físico da perna, tornozelo e pé (parte 2)",
+   "paginas": "530–544",
+   "fonte": "COOK",
+   "alvo": "esporte",
+   "arquivo": "ESP-20.txt",
    "status": "pendente"
   }
  ]
