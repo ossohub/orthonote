@@ -15,6 +15,7 @@ import { NOTAS_PS } from "../src/data/ps/revisao-diaria";
 import { MEDIDAS, REGIOES_RX } from "../src/data/radiologia";
 import { PROCEDIMENTOS, SECOES_CIR } from "../src/data/cirurgia";
 import { INFILTRACOES, SECOES_INJ, FONTES_INJ, GUIA_INJ } from "../src/data/infiltracoes";
+import { TEMAS_REGIAO, REGIOES, FONTES_REG, ABAS_REGIAO } from "../src/data/regioes";
 
 const erros: string[] = [];
 const avisos: string[] = [];
@@ -142,6 +143,33 @@ try {
   erros.push(`fila: não consegui ler docs/revisao-diaria/fila.json (${(e as Error).message})`);
 }
 
+// ---------- Regiões (subespecialista) ----------
+{
+  const ids = new Map<string, number>();
+  for (const t of TEMAS_REGIAO) ids.set(t.id, (ids.get(t.id) ?? 0) + 1);
+  ids.forEach((n, id) => { if (n > 1) erros.push(`regiões: id duplicado "${id}" (${n}x)`); });
+  for (const t of TEMAS_REGIAO) {
+    const tag = `regiões: "${t.id}"`;
+    if (!REGIOES.some((r) => r.id === t.regiao)) erros.push(`${tag} região desconhecida "${t.regiao}"`);
+    if (!ABAS_REGIAO.some((a) => a.id === t.aba)) erros.push(`${tag} aba desconhecida "${t.aba}"`);
+    if (!t.titulo || !t.resumo || !t.grupo) erros.push(`${tag} sem título, resumo ou grupo`);
+    if (!t.secoes.length) erros.push(`${tag} sem seções`);
+    for (const s of t.secoes) {
+      if (!s.texto && !s.itens?.length && !s.tabela) erros.push(`${tag} seção vazia "${s.t}"`);
+      if (s.tabela) for (const l of s.tabela.linhas) if (l.length !== s.tabela.cab.length) erros.push(`${tag} tabela com nº de colunas errado em "${s.t}"`);
+    }
+    if (!t.manejo.length) erros.push(`${tag} sem manejo no consultório`);
+    const o = t.orientacoes;
+    if (!(o.conservador?.length || o.posop?.length || o.fisioterapia?.length || o.pode?.length || o.naoPode?.length)) erros.push(`${tag} sem orientações`);
+    if (!t.fontes.length) erros.push(`${tag} sem fontes`);
+    for (const f of t.fontes) if (!FONTES_REG[f.f]) erros.push(`${tag} fonte desconhecida "${f.f}"`);
+    for (const d of t.divergencias ?? []) {
+      if (!d.fontes.length || d.fontes.some((f) => !FONTES_REG[f])) erros.push(`${tag} divergência sem fonte válida ("${d.tema}")`);
+      if (!d.texto || d.texto.length < 20) erros.push(`${tag} divergência vazia/curta ("${d.tema}")`);
+    }
+  }
+}
+
 // ---------- Nada de texto de livro no repositório ----------
 try {
   const arquivos = execSync("git ls-files --others --cached --exclude-standard", { encoding: "utf8" }).split("\n");
@@ -150,7 +178,7 @@ try {
   }
 } catch { avisos.push("repo: não consegui listar arquivos com git"); }
 
-avisos.push(`esporte: ${TODOS_TOPICOS.length} tópicos · ps: ${ADULTO.length} adulto + ${PEDIATRIA.length} pediatria · radiologia: ${MEDIDAS.length} itens · cirurgia: ${PROCEDIMENTOS.length} procedimentos · infiltrações: ${INFILTRACOES.length}`);
+avisos.push(`esporte: ${TODOS_TOPICOS.length} tópicos · ps: ${ADULTO.length} adulto + ${PEDIATRIA.length} pediatria · radiologia: ${MEDIDAS.length} itens · cirurgia: ${PROCEDIMENTOS.length} procedimentos · infiltrações: ${INFILTRACOES.length} · regiões: ${TEMAS_REGIAO.length} temas`);
 for (const a of avisos) console.log("•", a);
 if (erros.length) {
   console.error(`\n${erros.length} erro(s):`);

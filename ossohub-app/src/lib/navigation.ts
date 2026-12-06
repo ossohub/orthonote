@@ -93,6 +93,17 @@ export const NAV_SECTIONS: NavSection[] = [
     ],
   },
   {
+    id: "regioes",
+    label: "Regiões — Subespecialista",
+    marker: "RG",
+    icon: Layers,
+    tone: "cyan",
+    hub: "/regioes",
+    items: [
+      { href: "/regioes/joelho", label: "Joelho", icon: Bone, desc: "Ortopedia, trauma e anatomia do joelho em nível de subespecialista, com manejo de consultório e orientações." },
+    ],
+  },
+  {
     id: "pediatria",
     label: "Pediatria",
     marker: "PD",

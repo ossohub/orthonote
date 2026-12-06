@@ -21,6 +21,7 @@ const PROTECTED = [
   "/mensuracao",
   "/moderacao",
   "/ortopedia",
+  "/regioes",
   "/pediatria",
   "/procedimentos",
   "/pronto-socorro",
