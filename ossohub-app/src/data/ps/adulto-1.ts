@@ -246,11 +246,14 @@ export const ADULTO_1: Condicao[] = [
     rx: [
       { t: "Anticoagulação", itens: [
         { m: "Enoxaparina 40 mg/0,4 mL", p: "1 mg/kg SC 12/12 h.", o: "ClCr < 30: 1 mg/kg 1x/dia ou trocar por HNF." },
-        { m: "Heparina não fracionada 25.000 UI/5 mL", p: "25.000 UI em 245 mL de SF (100 UI/mL): ataque 80 UI/kg EV; manutenção 18 UI/kg/h em BIC, ajustar pelo TTPa." },
+        { m: "Heparina não fracionada 25.000 UI/5 mL", p: "25.000 UI em 245 mL de SF (100 UI/mL): ataque 80 UI/kg EV; manutenção 18 UI/kg/h em BIC, ajustar pelo TTPa (alvo 1,5–2,3 vezes o controle)." },
         { m: "Rivaroxabana 15 mg", p: "15 mg VO 12/12 h por 21 dias; depois 20 mg 1x/dia por ≥ 3 meses.", o: "Opção oral para TVP/TEP estável." },
       ]},
+      { t: "Profilaxia (internado de risco)", itens: [
+        { m: "Enoxaparina 40 mg/0,4 mL", p: "40 mg SC 1x/dia.", o: "ClCr < 30: 20 mg SC 1x/dia ou HNF 5.000 UI SC 8/8–12/12 h." },
+      ]},
       { t: "TEP maciço — trombólise", itens: [
-        { m: "Alteplase 50 mg/50 mL", p: "100 mg EV em 2 h (suspender HNF durante a infusão)." },
+        { m: "Alteplase 50 mg/50 mL", p: "100 mg EV em 2 h (suspender HNF durante a infusão).", o: "Peso < 65 kg: não passar de 1,5 mg/kg no total." },
         { m: "Estreptoquinase 250.000 UI", p: "250.000 UI EV em 30 min, depois 100.000 UI/h por 24 h — ou 1.500.000 UI em 2 h." },
       ]},
     ],
@@ -394,7 +397,7 @@ export const ADULTO_1: Condicao[] = [
       "Hemoculturas e punção lombar (TC antes só se déficit focal, papiledema, crise, imunossuprimido ou rebaixamento).",
       "Dexametasona antes ou junto com a 1ª dose do antibiótico.",
       "Ceftriaxona; associar ampicilina se > 50 anos, gestante ou imunossuprimido (Listeria); vancomicina se pneumococo resistente.",
-      "Notificação compulsória e quimioprofilaxia de contactantes íntimos (meningococo/Haemophilus).",
+      "Notificação compulsória e quimioprofilaxia de contactantes íntimos (meningococo/Haemophilus), idealmente nas primeiras 48 h; vacinar quem não tem o esquema.",
     ],
     rx: [
       { t: "Tratamento", itens: [
@@ -402,10 +405,11 @@ export const ADULTO_1: Condicao[] = [
         { m: "Ceftriaxona 1 g", p: "2 g EV de 12/12 h por 7–14 dias." },
         { m: "Ampicilina 1 g", p: "2 g EV de 4/4 h (cobertura de Listeria).", o: "> 50 anos, gestantes, imunossuprimidos." },
         { m: "Vancomicina 500 mg", p: "15–20 mg/kg EV de 8/8–12/12 h.", o: "Se suspeita de pneumococo resistente." },
-        { m: "Aciclovir 250 mg", p: "10 mg/kg EV de 8/8 h se suspeita de encefalite herpética." },
+        { m: "Aciclovir 250 mg", p: "10 mg/kg EV de 8/8 h por 14–21 dias se suspeita de encefalite herpética." },
       ]},
       { t: "Quimioprofilaxia de contactantes", itens: [
         { m: "Rifampicina 300 mg", p: "Adulto: 600 mg VO 12/12 h por 2 dias (meningococo).", o: "Gestante: ceftriaxona 250 mg IM dose única. Alternativa: ciprofloxacino 500 mg VO dose única." },
+        { m: "Rifampicina 300 mg — Haemophilus influenzae b", p: "Adulto: 600 mg VO 1x/dia por 4 dias. Criança: 20 mg/kg 1x/dia (máx. 600 mg); < 1 mês: 10 mg/kg 1x/dia.", o: "Contatos de casa quando há criança < 4 anos sem vacina completa; creche/pré-escola conforme a vigilância." },
       ]},
     ],
     fontes: ["PSZ"],

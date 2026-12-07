@@ -712,7 +712,22 @@
    "paginas": "21–40",
    "fonte": "PSZ",
    "alvo": "ps",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-07",
+   "resumo": "Acrescentados na prescrição: profilaxia de TEP com enoxaparina, alvo de TTPa da heparina, teto de alteplase no TEP < 65 kg, esquema de rifampicina para Haemophilus e duração do aciclovir na encefalite. 24 notas PSZ (7 diverge, 16 acrescenta, 1 concorda): VNI no SCAPE, nitroprussiato em SF, clorpromazina em dose alta, quimioprofilaxia de meningococo trocada pela de Haemophilus no guia, antiviral na paralisia de Bell, propofol diluído e outras.",
+   "ids": [
+    "eap",
+    "has-emerg",
+    "has-urg",
+    "dissec",
+    "tep-tvp",
+    "enxaqueca",
+    "convulsao",
+    "p-convulsao",
+    "meningite",
+    "bell",
+    "asma"
+   ]
   },
   {
    "id": "PS-02-02",

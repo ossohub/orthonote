@@ -60,6 +60,10 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "PRV", tipo: "acrescenta", texto: "CPAP com 5–10 cmH₂O se SpO₂ < 90%; alvo de SpO₂ 90–94%. Volume corrente de 6–8 mL/kg quando ventilado." },
     // PS-04-01 (PSZ 1ª ed.)
     { fonte: "PSZ", tipo: "acrescenta", texto: "Dobutamina: com 4 ampolas em 170 mL (4 mg/mL), o valor em mL/h fica perto da dose em mcg/kg/min só para quem pesa cerca de 65–70 kg; com 2 ampolas em 210 mL (2 mg/mL), fica perto do dobro. Fora desse peso, calcular: mL/h = dose × peso × 60 ÷ concentração (mcg/mL)." },
+    // PS-01-02 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "acrescenta", texto: "VNI no SCAPE: começar com pressão de suporte 12 cmH₂O e PEEP 6–7 cmH₂O, FiO₂ pela saturação. Ficar ao lado e segurar a máscara antes de prender, para o paciente se adaptar. Volume baixo ou CO₂ alto: subir a PS. Bem adaptado: tirar a PS de 2 em 2 cmH₂O." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Se dessaturar, subir a PEEP até no máximo 8 cmH₂O; precisando de mais, pensar em IOT. Em quem retém CO₂, evitar PEEP alta." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Após o bolus no SCAPE, o guia mantém a nitroglicerina alta (cerca de 30 mL/h) e sobe 6 mL/h a cada 10 min se a PAS não cair. Isso não vale para quem está hipervolêmico: no FOSPE, começar com 5 mL/h e titular pela PA e pela clínica." },
   ],
   // PS-03-01 — Guia do Plantonista Pediatria (GPP): doses de bolso, antibióticos, anti-histamínicos, asma e convulsão
   "p-febre": [
@@ -150,6 +154,8 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "MPP", tipo: "diverge", texto: "Fenitoína de ataque: o guia aceita até 1.500 mg (20 mg/kg, no máximo 1 mg/kg/min). O site limita a 1 g na criança; no adolescente pesado, o teto de 1.500 mg (o mesmo do adulto) também é usado." },
     // PED-03-01 — HGWA (tabela de diluição do Hosp. Waldemar Alcântara)
     { fonte: "HGWA", tipo: "acrescenta", texto: "Fenobarbital: o ataque vai de 10 a 20 mg/kg EV; a manutenção é 3–4 mg/kg/dia EV ou IM, 1x/dia ou de 12/12 h, começando 12–24 h depois. Midazolam: diluir 1 mL (5 mg) em 4 mL de AD (fica 1 mg/mL) facilita medir a dose de 0,1–0,3 mg/kg." },
+    // PS-01-02 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia indica midazolam IM 0,25–0,5 mg/kg (máx. 10 mg) na criança. O site usa 0,2 mg/kg (máx. 10 mg), dose das diretrizes pediátricas; doses maiores somam risco de depressão respiratória." },
   ],
   "p-anafilaxia": [
     { fonte: "GPP", tipo: "diverge", texto: "O guia associa a adrenalina IM à anafilaxia com cianose ou estridor. As diretrizes indicam adrenalina IM em toda anafilaxia, logo no início, sem esperar sinais graves: é o que mais reduz a mortalidade." },
@@ -193,6 +199,10 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
   convulsao: [
     { fonte: "PSZ", tipo: "diverge", texto: "A 1ª edição do guia usa fenitoína 5–10 mg/kg e fenobarbital 10 mg/kg no estado de mal. São doses baixas: as diretrizes pedem fenitoína 20 mg/kg (até 1.500 mg) e fenobarbital 15–20 mg/kg, como o site. Diluir 2 ampolas de fenitoína em 40 mL (500 mg) não basta para a dose plena." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "Tiopental no estado de mal refratário, já intubado: 2 frascos de 500 mg em 40 mL de SF (25 mg/mL), ataque de 100–250 mg EV e manutenção de 3–5 mg/kg/h. Entrou na prescrição do site." },
+    // PS-01-02 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "concorda", texto: "A 2ª edição do guia já usa fenitoína 20 mg/kg (ex.: 6 ampolas em 250 mL de SF em 1 h para 68 kg), como o site. O fenobarbital continua em 10 mg/kg no guia; o site mantém 15–20 mg/kg." },
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia dilui o propofol em SF a 1 mg/mL e usa manutenção de 5–10 mg/kg/h. Pela bula, o propofol se usa puro (10 mg/mL) ou diluído só em SG 5%, sem passar de 2 mg/mL. O site usa 2–10 mg/kg/h e começa baixo por causa da hipotensão." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Midazolam em BIC no estado de mal: 3 ampolas de 50 mg/10 mL em 120 mL de SF dão 150 mL a 1 mg/mL; assim o valor em mL/h é igual à dose em mg/h." },
   ],
   vertigem: [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia prescreve meclizina 50 mg 8/8 h (150 mg/dia). A bula vai até 100 mg/dia, divididos; o site mantém 25–50 mg/dia por poucos dias." },
@@ -224,6 +234,40 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
   "p-bronquiolite": [
     // PED-03-01 — HGWA (tabela de diluição do Hosp. Waldemar Alcântara)
     { fonte: "HGWA", tipo: "acrescenta", texto: "Para fazer salina 3% à beira do leito: 2,8 mL de água destilada + 0,5 mL de NaCl 20%, nebulizar de 8/8 h. O hospital junta fenoterol (1 gota/3 kg, máx. 10) para evitar broncoespasmo pela solução hipertônica. Uso só em internados, como o site já orienta." },
+  ],
+  // PS-01-02 (PSZ 2ª ed.) — HAS, aorta, TEP, neurologia e asma
+  "has-emerg": [
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia dilui o nitroprussiato em SF 0,9%. A bula do Nipride® pede SG 5%; o site mantém SG 5%, protegido da luz." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Com restrição de volume, pode-se usar 2 ampolas em 246 mL (400 mcg/mL), iniciando a 2–3 mL/h; a faixa de dose é a mesma (0,25–0,5 até 10 mcg/kg/min). Conferir a concentração antes de seguir a velocidade da prescrição." },
+  ],
+  "has-urg": [
+    { fonte: "PSZ", tipo: "acrescenta", texto: "O guia lembra que a AHA desaconselha o termo urgência hipertensiva, porque leva a baixar a PA rápido demais. PA alta sem lesão de órgão-alvo não precisa ser corrigida no PS: tratar dor e ansiedade e, na maioria, só retomar ou ajustar o remédio de uso contínuo e encaminhar." },
+  ],
+  dissec: [
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Esmolol é a 1ª opção no guia porque baixa ao mesmo tempo FC e PA, com efeito curto. Chamar a cirurgia cardíaca ou vascular cedo: Stanford A (DeBakey I e II) é cirúrgica." },
+  ],
+  "tep-tvp": [
+    { fonte: "PSZ", tipo: "acrescenta", texto: "O guia traz a profilaxia com enoxaparina 40 mg SC 1x/dia e o alvo de TTPa da heparina (1,5–2,3 vezes o normal); os dois entraram na prescrição do site." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Alteplase no TEP: 100 mg em 2 h, mas sem passar de 1,5 mg/kg no paciente com menos de 65 kg. Estreptoquinase tem dois esquemas: 1.500.000 UI em 2 h, ou 250.000 UI em 30 min seguidas de 100.000 UI/h por 24 h." },
+  ],
+  enxaqueca: [
+    { fonte: "PSZ", tipo: "diverge", texto: "Clorpromazina: o guia faz 0,1 mg/kg EV em 3 min e depois 0,7 mg/kg em BIC em 30 min (até 3 vezes). Uma dose de 0,7 mg/kg (cerca de 50 mg em 70 kg) aumenta muito o risco de hipotensão; o site mantém 0,1 mg/kg repetível a cada 15 min (até 3 doses), com hidratação." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Outras opções do guia: cetorolaco 10–30 mg VO/EV; bromoprida 10 mg ou ondansetrona 4–8 mg se não puder usar metoclopramida. Hidratar bem: vômitos, gastroparesia e poliúria da fase inicial desidratam. Clorpromazina 4% em gotas (3–10 gotas até 6/6–8/8 h, só na dor) é opção que não leva a cefaleia por abuso de analgésico." },
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia reserva a dexametasona para crise com mais de 48 h (estado migranoso). O site a usa também para reduzir a volta da dor nas 72 h seguintes, como mostram estudos no PS; as duas condutas são aceitas." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Melhorou com a 1ª medida: alta com seguimento. Não melhorou: trocar de classe de remédio, pensar em causa secundária e, se preciso, internar." },
+  ],
+  bell: [
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia dá aciclovir 400 mg de 4/4 h (pulando a dose da madrugada) por 10 dias a todos, com prednisona 1 mg/kg/dia por 7–10 dias. O antiviral sozinho não funciona e somado ao corticoide traz pouco ganho; o site o reserva para casos graves ou Ramsay Hunt, por 7 dias." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Proteção do olho: colírio lubrificante de 1/1 a 2/2 h, pomada oftálmica (ex.: Epitegel®) à noite e tampão para dormir se o olho não fecha. Encaminhar para fisioterapia facial." },
+  ],
+  meningite: [
+    { fonte: "PSZ", tipo: "diverge", texto: "Quimioprofilaxia: o guia coloca rifampicina 600 mg 1x/dia por 4 dias (criança 20 mg/kg) sob o meningococo. Esse é o esquema do Haemophilus. Para meningococo, o Ministério da Saúde usa 600 mg de 12/12 h por 2 dias (criança 10 mg/kg; < 1 mês 5 mg/kg), como o site. O esquema do Haemophilus entrou na prescrição." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Meningococo: profilaxia para contatos íntimos sem proteção (casa, escola, profissional de saúde sem EPI). 2ª linha: ceftriaxona 250 mg IM/EV dose única (< 12 anos: 125 mg); 3ª linha: ciprofloxacino 500 mg VO dose única." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Listeria nos extremos de idade: ampicilina 2 g 4/4 h por 14–21 dias. Pós-TCE aberto, neurocirurgia ou DVP: somar vancomicina 15–20 mg/kg (cobrir estafilococo). Encefalite herpética: aciclovir por 14–21 dias." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Neurossífilis: penicilina cristalina 4 milhões UI EV 4/4 h por 14 dias. Neurotuberculose: RIPE por 2 meses e RI depois (o guia fala em 7–11 meses; o Ministério da Saúde usa 10 meses, 12 no total), com dexametasona 0,4 mg/kg/dia reduzida 0,1 mg/kg/dia por semana e retirada em até 8 semanas." },
+  ],
+  asma: [
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Opção ao fenoterol na nebulização: salbutamol 5 mg (20 gotas da solução de 5 mg/mL) em 3–4 mL de SF a cada 20 min na 1ª hora. Corticoide de alta no guia: prednisolona 40 mg pela manhã por 5 dias." },
   ],
 };
 
