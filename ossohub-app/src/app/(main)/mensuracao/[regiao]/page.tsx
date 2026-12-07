@@ -26,6 +26,11 @@ export default async function MensuracaoRegiao({ params }: { params: Promise<{ r
         <Link href="/mensuracao" className="oh-eyebrow">Mensuração Radiográfica</Link>
         <h1 className="mt-2 text-3xl font-bold text-white">{atual.titulo}</h1>
         <p className="mt-1 text-[14px] text-[#A3B1C6]">{atual.desc} · {MEDIDAS_POR_REGIAO[atual.id].length} itens</p>
+        <p className="mt-2">
+          <Link href="/dicom" className="text-[13px] font-semibold text-[#7FE7EE] hover:underline">
+            Abrir um exame DICOM para medir neste aparelho
+          </Link>
+        </p>
       </header>
       <nav className="mb-3 flex gap-1.5 overflow-x-auto pb-1 [scrollbar-width:none]" aria-label="Regiões anatômicas">
         {REGIOES_RX.map((r) => (

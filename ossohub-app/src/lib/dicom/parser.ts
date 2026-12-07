@@ -513,7 +513,7 @@ export function parseDicomBuffer(buffer: ArrayBuffer, fileName = "exame.dcm"): D
   const rows = numberTags.get("0028,0010") ?? 0;
   const columns = numberTags.get("0028,0011") ?? 0;
   if (rows <= 0 || columns <= 0) {
-    throw new Error(`Arquivo DICOM "${fileName}" sem dimensões válidas (Rows/Columns).`);
+    throw new Error("Arquivo DICOM sem dimensões válidas (Rows/Columns).");
   }
 
   const samplesRaw = numberTags.get("0028,0002") ?? 1;
@@ -626,7 +626,7 @@ export function parseDicomBuffer(buffer: ArrayBuffer, fileName = "exame.dcm"): D
   }
 
   if (!rawPixelData) {
-    throw new Error(`Tag PixelData (7FE0,0010) não encontrada em "${fileName}".`);
+    throw new Error("Tag PixelData (7FE0,0010) não encontrada.");
   }
 
   // Caso 2: PixelData descomprimido (1 ou N frames)
@@ -822,8 +822,10 @@ export function buildHudDisplayInfo(params: {
         .filter(Boolean)
         .join(" · ");
 
+  // Descrição de estudo/série fica de fora no modo anonimizado: o texto livre
+  // do cabeçalho às vezes traz o nome do paciente. Datas e instituição também.
   const studyLine = anonymized
-    ? [m.seriesDescription || m.studyDescription || "Estudo local", m.modality].filter(Boolean).join(" · ")
+    ? `Exame local${m.modality ? ` · ${m.modality}` : ""}`
     : [m.studyDescription, m.seriesDescription, m.studyDate, m.institutionName]
         .filter(Boolean)
         .join(" · ") || "Estudo local";

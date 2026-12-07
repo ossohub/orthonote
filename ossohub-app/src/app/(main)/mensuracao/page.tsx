@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Suspense } from "react";
 import { MEDIDAS, FONTE_RX } from "@/data/radiologia";
 import { MensuracaoClient } from "./MensuracaoClient";
@@ -19,6 +20,11 @@ export default function MensuracaoHub() {
         <p className="mt-2 max-w-2xl text-[15px] leading-relaxed text-[#A3B1C6]">
           Linhas, ângulos, índices e critérios por região anatômica — com valores normais e alterados, como medir,
           desvio aceitável de fraturas e referências de implantes.
+        </p>
+        <p className="mt-4">
+          <Link href="/dicom" className="text-[13.5px] font-semibold text-[#7FE7EE] hover:underline">
+            Medir ângulo e distância num exame DICOM deste aparelho
+          </Link>
         </p>
       </header>
       <Suspense fallback={null}>
