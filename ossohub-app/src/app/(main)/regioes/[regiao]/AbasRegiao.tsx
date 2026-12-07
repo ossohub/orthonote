@@ -68,10 +68,10 @@ export function AbasRegiao({ regiao, temas }: { regiao: string; temas: TemaRegia
                 {itens.map((t) => (
                   <li key={t.id}>
                     <Link href={`/regioes/${regiao}/${t.id}`}
-                      className="group flex h-full items-start justify-between gap-3 rounded-xl border border-[var(--line)] bg-[var(--film-2)] px-4 py-3 hover:border-[#38D5E0]/40">
+                      className="group flex h-full items-start justify-between gap-3 rounded-xl border border-[var(--line)] bg-[var(--film-2)] px-4 py-2.5 hover:border-[#38D5E0]/40">
                       <span className="min-w-0">
                         <span className="block text-[15px] font-semibold leading-snug text-white">{t.titulo}</span>
-                        <span className="mt-1 line-clamp-2 block text-[13px] leading-relaxed text-[#A3B1C6]">{t.resumo}</span>
+                        <span className="mt-1 line-clamp-1 text-[13px] leading-snug text-[#8C9AB0]" title={t.resumo}>{t.resumo}</span>
                       </span>
                       <ChevronRight className="mt-1 h-4 w-4 shrink-0 text-[#8C9AB0]" />
                     </Link>
