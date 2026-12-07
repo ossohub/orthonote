@@ -670,7 +670,17 @@
    "paginas": "245–266",
    "fonte": "SRIP",
    "alvo": "esporte",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-07",
+   "resumo": "Pliometria: incluído no corpo o teto da altura de queda (em geral até ~60 cm) e a regra de treinar descansado. Notas sobre taxa de desenvolvimento de força, contato curto x longo, dose por intensidade, cluster sets, supercompensação, ritmos de adaptação e destreino; divergências na faixa de resistência muscular e na % de lesões do LCA sem contato.",
+   "ids": [
+    "f-pliometria",
+    "f-forca",
+    "f-principios",
+    "l-overtraining",
+    "l-lca",
+    "r-principios"
+   ]
   },
   {
    "id": "ESP-02-02",

@@ -46,9 +46,9 @@ export const FISIOTERAPIA: Topico[] = [
     tags: ["pliometria", "salto", "ciclo alongamento-encurtamento", "potência"],
     resumo: "Usa o ciclo alongamento-encurtamento; contar contatos com o solo e progredir de baixa para alta intensidade.",
     secoes: [
-      { t: "Pré-requisitos e dose", itens: ["Base de força (ex.: agachar ~1,5x o peso corporal para pliometria intensa) e aterrissagem controlada.", "Volume por contatos: iniciante 80–100, intermediário 100–120, avançado 120–140 por sessão.", "1–3 sessões/semana com 48–72 h de intervalo; descanso de 5–10 s entre repetições e 2–3 min entre séries.", "Progressão: bipodal → unipodal; vertical → horizontal → lateral; baixa → alta altura de queda."] },
+      { t: "Pré-requisitos e dose", itens: ["Base de força (ex.: agachar ~1,5x o peso corporal para pliometria intensa) e aterrissagem controlada.", "Volume por contatos: iniciante 80–100, intermediário 100–120, avançado 120–140 por sessão.", "1–3 sessões/semana com 48–72 h de intervalo; descanso de 5–10 s entre repetições e 2–3 min entre séries.", "Progressão: bipodal → unipodal; vertical → horizontal → lateral; baixa → alta altura de queda.", "Altura de queda tem teto: subir só enquanto o salto seguinte melhora e o contato segue curto — acima do limiar o desempenho cai (em geral não passar de ~60 cm).", "Fazer descansado (no início da sessão): a pliometria tem alta exigência neural; qualidade e contato curto valem mais que altura ou distância."] },
     ],
-    fontes: ["HAFF", "SPBIO"],
+    fontes: ["HAFF", "SPBIO", "SRIP"],
   },
   {
     id: "f-tendao", titulo: "Treino para tendinopatias", area: "fisioterapia", grupo: "Tecidos",
