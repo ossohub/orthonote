@@ -166,7 +166,7 @@ export const NOVOS: Topico[] = [
     tags: ["idoso", "sarcopenia", "quedas", "core", "faixa elástica", "50+"],
     resumo: "Força 2–3x/semana, equilíbrio e potência reduzem sarcopenia e quedas; começar leve e progredir.",
     secoes: [
-      { t: "Prescrição", itens: ["Força 2–3x/semana em dias não consecutivos, grandes grupos musculares, 1–3 séries de 8–15 repetições.", "Equilíbrio e marcha (prevenção de quedas) e componentes de potência (subir rápido, descer devagar).", "Core: começar pela ativação do transverso e controle pélvico; evitar flexões repetidas de tronco em quem tem osteoporose.", "Faixas elásticas e peso corporal permitem treinar em casa com segurança."] },
+      { t: "Prescrição", itens: ["Força 2–3x/semana em dias não consecutivos, grandes grupos musculares, 1–3 séries de 8–15 repetições.", "Somar aeróbio de intensidade moderada: pelo menos 150 min por semana (ex.: 30 min, 5 dias), além da força.", "Equilíbrio e marcha (prevenção de quedas) e componentes de potência (subir rápido, descer devagar).", "Core: começar pela ativação do transverso e controle pélvico; evitar flexões repetidas de tronco em quem tem osteoporose.", "Faixas elásticas e peso corporal permitem treinar em casa com segurança."] },
       { t: "Cuidados", itens: ["Triagem de saúde antes de iniciar (PAR-Q+).", "Ajustar em artrose, osteoporose, hipertensão e uso de betabloqueador (usar escala de esforço em vez de FC)."] },
     ],
     fontes: ["CORE50", "BANDS", "EXSCI"],

@@ -656,7 +656,12 @@
    "fonte": "BANDS",
    "alvo": "esporte",
    "arquivo": "ESP-18.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-06",
+   "resumo": "Exercício para idosos: incluído aeróbio de pelo menos 150 min/semana na prescrição. Notas sobre progressão e segurança da faixa elástica e respiração; divergências sobre a curva de tensão do elástico e as taxas de perda muscular e óssea com a idade.",
+   "ids": [
+    "f-idosos"
+   ]
   },
   {
    "id": "ESP-01-13",
