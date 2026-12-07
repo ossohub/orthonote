@@ -264,6 +264,39 @@ test("Exportação .txt de Alta e TCLE respeita o toggle hideReviewTags", () => 
   assert.match(tcleTxtClean, /TERMO DE CONSENTIMENTO LIVRE E ESCLARECIDO/);
 });
 
+test("alta da medicina esportiva reaproveita o acervo e não inventa receita", () => {
+  const alta = buildAltaDraft({ origin: "esporte", esporteId: "r-fratura" });
+  assert.match(alta.tituloProcedimento, /fratura|imobiliza/i);
+  assert.ok(
+    alta.cuidadosEspecificos.some(
+      (l) => l.source === "esporte" && /isom/i.test(l.text) && !l.requiresReview,
+    ),
+  );
+  assert.ok(
+    alta.sinaisAlarme.some(
+      (l) => l.source === "index_html" && l.text.includes("perfusão") && !l.requiresReview,
+    ),
+  );
+  assert.equal(alta.medicacoesTexto, "");
+  assert.ok(alta.cuidadosFerida.every((l) => l.requiresReview && l.text.includes(MEDICAL_REVIEW_TAG)));
+
+  const conc = buildAltaDraft({ origin: "esporte", esporteId: "l-concussao" });
+  assert.ok(conc.sinaisAlarme.some((l) => l.source === "esporte" && /convuls/i.test(l.text)));
+});
+
+test("checklist não inclui dose de vancomicina nem de apixabana", () => {
+  const chk = buildChecklistDraft({
+    cirurgiaId: "atq-hibrida-nao-cimentada",
+    atbProfile: "alergia_betalactamico",
+    tevRisk: "alto",
+  });
+  const blob = chk.items.map((i) => i.label).join("\n");
+  assert.doesNotMatch(blob, /vancomicina 15/i);
+  assert.doesNotMatch(blob, /apixabana 2,5/i);
+  assert.match(blob, /rivaroxabana 10 mg/i);
+  assert.match(blob, /30 mg 12\/12h/);
+});
+
 test("rota /documentos-clinicos está na seção Consultório e protegida em src/proxy.ts", () => {
   const consultorio = getSection("consultorio");
   assert.ok(consultorio.items.some((item) => item.href === "/documentos-clinicos"));
