@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import Link from "next/link";
 import { toast } from "sonner";
 import {
   Contrast,
@@ -242,6 +243,12 @@ export function DicomViewerClient() {
   const [tool, setTool] = useState<ActiveTool>("wl");
   const [measurements, setMeasurements] = useState<Measurement[]>([]);
   const [draftPoints, setDraftPoints] = useState<Point2D[]>([]);
+  // O clique seguinte pode chegar antes do re-render. A ref guarda os pontos já marcados.
+  const draftRef = useRef<Point2D[]>([]);
+  function setDraft(pts: Point2D[]) {
+    draftRef.current = pts;
+    setDraftPoints(pts);
+  }
   const [hoverImagePt, setHoverImagePt] = useState<Point2D | null>(null);
   const [manualSpacing, setManualSpacing] = useState<PixelSpacing | null>(null);
   const [pendingCalibration, setPendingCalibration] = useState<PendingCalibration | null>(null);
@@ -321,7 +328,7 @@ export function DicomViewerClient() {
         return;
       }
       if (e.key === "Escape") {
-        setDraftPoints([]);
+        setDraft([]);
         setPendingCalibration(null);
       } else if ((e.key === "ArrowDown" || e.key === "ArrowRight") && slices.length > 1) {
         e.preventDefault();
@@ -340,7 +347,7 @@ export function DicomViewerClient() {
     if (!rawFiles.length) return;
     setLoading(true);
     setCinePlaying(false);
-    setDraftPoints([]);
+    setDraft([]);
     setPendingCalibration(null);
 
     try {
@@ -375,7 +382,10 @@ export function DicomViewerClient() {
           }
         } catch (err) {
           skipped++;
-          if (!firstError && err instanceof Error) firstError = err.message;
+          if (!firstError && err instanceof Error) {
+            // O nome do arquivo às vezes é o nome do paciente. Não vai para o toast.
+            firstError = err.message.replace(/"[^"\n]+"/g, "o arquivo").slice(0, 220);
+          }
         }
       }
 
@@ -410,6 +420,7 @@ export function DicomViewerClient() {
       setTransform(DEFAULT_VIEW_TRANSFORM);
       setMeasurements([]);
       setManualSpacing(null);
+      setAnonymized(true);
 
       const totalLoaded = Object.values(sortedRecord).reduce((a, b) => a + b.length, 0);
       toast.success(
@@ -437,9 +448,10 @@ export function DicomViewerClient() {
     setInvert(false);
     setTransform(DEFAULT_VIEW_TRANSFORM);
     setMeasurements([]);
-    setDraftPoints([]);
+    setDraft([]);
     setManualSpacing(null);
     setCinePlaying(false);
+    setAnonymized(true);
     toast.success("Série TC sintética (16 cortes, 0,5 mm/px) carregada em memória local.");
   }
 
@@ -737,14 +749,14 @@ export function DicomViewerClient() {
       transform,
     );
 
-    const nextPts = [...draftPoints, imgPt];
+    const nextPts = [...draftRef.current, imgPt];
     const targetCount =
       tool === "ruler" || tool === "calibrate" ? 2 : tool === "angle" ? 3 : 4;
 
     if (nextPts.length >= targetCount) {
       if (tool === "calibrate") {
         setPendingCalibration({ a: nextPts[0], b: nextPts[1] });
-        setDraftPoints([]);
+        setDraft([]);
       } else {
         const newM: Measurement = {
           id: `m_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
@@ -753,10 +765,10 @@ export function DicomViewerClient() {
           points: nextPts.slice(0, targetCount),
         };
         setMeasurements((prev) => [...prev, newM]);
-        setDraftPoints([]);
+        setDraft([]);
       }
     } else {
-      setDraftPoints(nextPts);
+      setDraft(nextPts);
     }
   }
 
@@ -873,6 +885,14 @@ export function DicomViewerClient() {
             </span>
           </div>
           <h1 className="text-2xl font-bold text-white">Visualizador DICOM (RX &amp; TC)</h1>
+          <p className="mt-1.5 max-w-xl text-[13px] leading-relaxed text-[#A3B1C6]">
+            <Link href="/mensuracao" className="font-semibold text-[#7FE7EE] hover:underline">
+              Consultar ângulos e índices da mensuração radiográfica
+            </Link>
+            <span className="mt-0.5 block text-[12px] text-[#8C9AB0]">
+              A imagem não é enviada. Ao abrir a mensuração, o exame sai da memória deste aparelho.
+            </span>
+          </p>
         </div>
 
         <div className="flex flex-wrap items-center gap-2">
@@ -941,11 +961,11 @@ export function DicomViewerClient() {
             type="button"
             onClick={() => {
               setTool(id);
-              setDraftPoints([]);
+              setDraft([]);
               setPendingCalibration(null);
             }}
             className={cn(
-              "inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition-colors",
+              "inline-flex min-h-11 items-center gap-1.5 rounded-lg px-3 py-2 text-xs font-semibold transition-colors",
               tool === id
                 ? "bg-[#38D5E0]/20 text-[#7FE7EE] border border-[#38D5E0]/45"
                 : "text-[#C9D3E1] border border-transparent hover:bg-white/[0.06] hover:text-white",
@@ -1079,7 +1099,7 @@ export function DicomViewerClient() {
             void collectFilesFromDataTransfer(e.dataTransfer).then(loadLocalFiles);
           }}
           className={cn(
-            "relative h-[62vh] min-h-[440px] max-h-[760px] rounded-2xl border overflow-hidden select-none bg-[#02060D]",
+            "relative h-[min(62dvh,760px)] min-h-[16rem] sm:min-h-[440px] rounded-2xl border overflow-hidden select-none bg-[#02060D]",
             isDraggingFiles ? "border-[#38D5E0] ring-2 ring-[#38D5E0]/30" : "border-[var(--line)]",
           )}
         >
@@ -1286,12 +1306,19 @@ export function DicomViewerClient() {
                     }
                   }}
                 >
-                  {seriesEntries.map(([uid, list], idx) => (
-                    <option key={uid} value={uid}>
-                      Série {idx + 1}: {list[0]?.metadata.seriesDescription || list[0]?.metadata.modality} (
-                      {list.length} cortes)
-                    </option>
-                  ))}
+                  {seriesEntries.map(([uid, list], idx) => {
+                    const modality = list[0]?.metadata.modality || "IMG";
+                    const countLabel = `${list.length} ${list.length === 1 ? "imagem" : "cortes"}`;
+                    const description = list[0]?.metadata.seriesDescription;
+                    const label = anonymized || !description
+                      ? `Série ${idx + 1} · ${modality} · ${countLabel}`
+                      : `Série ${idx + 1}: ${description} (${countLabel})`;
+                    return (
+                      <option key={uid} value={uid}>
+                        {label}
+                      </option>
+                    );
+                  })}
                 </select>
               </div>
             )}

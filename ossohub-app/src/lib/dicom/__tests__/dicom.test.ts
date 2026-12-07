@@ -210,8 +210,9 @@ test("HUD é anonimizado por padrão e nunca vaza nome/ID do paciente quando ano
   const buf = createSyntheticDicomBuffer({
     patientName: "MARIA^FERREIRA",
     patientId: "CPF-123456",
+    seriesDescription: "RM JOELHO SILVA",
   });
-  const slice = parseDicomBuffer(buf, "exame.dcm")[0];
+  const slice = parseDicomBuffer(buf, "SILVA_JOAO.dcm")[0];
 
   const anonHud = buildHudDisplayInfo({
     slice,
@@ -221,8 +222,13 @@ test("HUD é anonimizado por padrão e nunca vaza nome/ID do paciente quando ano
     anonymized: true,
   });
   assert.equal(anonHud.patientLine, "PACIENTE ANONIMIZADO");
-  assert.ok(!JSON.stringify(anonHud).includes("MARIA"));
-  assert.ok(!JSON.stringify(anonHud).includes("CPF-123456"));
+  assert.equal(anonHud.studyLine, "Exame local · CT");
+  const anonJson = JSON.stringify(anonHud);
+  assert.ok(!anonJson.includes("MARIA"));
+  assert.ok(!anonJson.includes("CPF-123456"));
+  assert.ok(!anonJson.includes("SILVA"));
+  assert.ok(!anonJson.includes("JOELHO"));
+  assert.ok(!anonJson.includes("SILVA_JOAO"));
 
   const revealedHud = buildHudDisplayInfo({
     slice,
@@ -233,6 +239,22 @@ test("HUD é anonimizado por padrão e nunca vaza nome/ID do paciente quando ano
   });
   assert.match(revealedHud.patientLine, /MARIA FERREIRA/);
   assert.match(revealedHud.patientLine, /CPF-123456/);
+  assert.match(revealedHud.studyLine, /RM JOELHO SILVA/);
+});
+
+test("mensagem de erro de leitura não repete o nome do arquivo", () => {
+  const buf = createSyntheticDicomBuffer({ rows: 8, columns: 8 });
+  const bytes = new Uint8Array(buf);
+  const truncated = bytes.slice(0, 180);
+  assert.throws(
+    () => parseDicomBuffer(truncated.buffer, "SILVA_JOAO.dcm"),
+    (err: unknown) => {
+      assert.ok(err instanceof Error);
+      assert.ok(!err.message.includes("SILVA"));
+      assert.ok(!err.message.includes(".dcm"));
+      return true;
+    },
+  );
 });
 
 test("rota /dicom está em Ortopedia Adulto, protegida em src/proxy.ts e 100% local (sem fetch/upload)", () => {
