@@ -30,6 +30,7 @@ import { useUser } from "@/hooks/useUser";
 import { SECOES_CIR } from "@/data/cirurgia";
 import { SECOES_INJ } from "@/data/infiltracoes";
 import {
+  ALTAS_ESPORTE,
   CIRURGIAS_DISPONIVEIS,
   DOCTOR_PROFILE_STORAGE_KEY,
   EMPTY_DOCTOR_PROFILE,
@@ -347,6 +348,7 @@ export function DocumentosClinicosClient() {
   const [altaInfiltracaoId, setAltaInfiltracaoId] = useState<string>(
     INFILTRACOES_PROCEDIMENTOS[0]?.id ?? "",
   );
+  const [altaEsporteId, setAltaEsporteId] = useState<string>(ALTAS_ESPORTE[0]?.id ?? "r-fratura");
   const [altaMedTpl, setAltaMedTpl] = useState<IndexTemplateKey>("posop");
   const [altaTitulo, setAltaTitulo] = useState<string>(initialAlta.tituloProcedimento);
   const [altaFontes, setAltaFontes] = useState<string[]>(initialAlta.fontesSite);
@@ -381,8 +383,9 @@ export function DocumentosClinicosClient() {
     cirurgiaId: string,
     infiltracaoId: string,
     templateMed: IndexTemplateKey,
+    esporteId: string = altaEsporteId,
   ) {
-    const draft = buildAltaDraft({ origin, cirurgiaId, infiltracaoId, templateMed });
+    const draft = buildAltaDraft({ origin, cirurgiaId, infiltracaoId, esporteId, templateMed });
     setAltaTitulo(draft.tituloProcedimento);
     setAltaFontes(draft.fontesSite);
     setAltaOrigemResumo(draft.origemResumo);
@@ -683,8 +686,8 @@ export function DocumentosClinicosClient() {
         <h1 className="text-2xl sm:text-3xl font-bold text-white">Documentos Clínicos</h1>
         <p className="mt-2 max-w-3xl text-sm sm:text-[15px] leading-relaxed text-[#A3B1C6]">
           Orientações de Alta, Termo de Consentimento Livre e Esclarecido (TCLE) e Checklist
-          Pré-operatório com profilaxia antibiótica e de TEV — alimentados pelo conteúdo cirúrgico,
-          de infiltrações e templates clínicos já presentes no OssoHub.
+          Pré-operatório com profilaxia antibiótica e de TEV. A alta também reaproveita conduta,
+          carga e retorno da medicina esportiva. O rascunho fica só neste navegador.
         </p>
       </header>
 
@@ -992,7 +995,7 @@ export function DocumentosClinicosClient() {
                 <button
                   type="button"
                   onClick={() =>
-                    applyAltaDraft(altaOrigin, altaCirurgiaId, altaInfiltracaoId, altaMedTpl)
+                    applyAltaDraft(altaOrigin, altaCirurgiaId, altaInfiltracaoId, altaMedTpl, altaEsporteId)
                   }
                   className="inline-flex items-center gap-1.5 rounded-lg border border-white/15 bg-white/[0.04] px-3 py-1.5 text-xs text-[#C9D3E1] hover:bg-white/[0.08]"
                 >
@@ -1009,11 +1012,12 @@ export function DocumentosClinicosClient() {
                     onChange={(e) => {
                       const next = e.target.value as OriginMode;
                       setAltaOrigin(next);
-                      applyAltaDraft(next, altaCirurgiaId, altaInfiltracaoId, altaMedTpl);
+                      applyAltaDraft(next, altaCirurgiaId, altaInfiltracaoId, altaMedTpl, altaEsporteId);
                     }}
                   >
                     <option value="cirurgia">Procedimento Cirúrgico (src/data/cirurgia)</option>
                     <option value="infiltracao">Infiltração (src/data/infiltracoes)</option>
+                    <option value="esporte">Medicina esportiva (conduta, carga e retorno)</option>
                     <option value="geral">Alta Ortopédica Geral (index.html)</option>
                   </select>
                 </div>
@@ -1037,6 +1041,26 @@ export function DocumentosClinicosClient() {
                             </option>
                           ))}
                         </optgroup>
+                      ))}
+                    </select>
+                  </div>
+                )}
+
+                {altaOrigin === "esporte" && (
+                  <div>
+                    <label className="block text-xs text-[#A3B1C6] mb-1">Lesão ou reabilitação</label>
+                    <select
+                      className="ossohub-input"
+                      value={altaEsporteId}
+                      onChange={(e) => {
+                        setAltaEsporteId(e.target.value);
+                        applyAltaDraft("esporte", altaCirurgiaId, altaInfiltracaoId, altaMedTpl, e.target.value);
+                      }}
+                    >
+                      {ALTAS_ESPORTE.map((t) => (
+                        <option key={t.id} value={t.id}>
+                          {t.grupo} — {t.titulo}
+                        </option>
                       ))}
                     </select>
                   </div>

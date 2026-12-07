@@ -1,5 +1,6 @@
 import { PROCEDIMENTOS, acharProcedimento, type Procedimento } from "@/data/cirurgia";
 import { INFILTRACOES, acharInfiltracao, type Infiltracao } from "@/data/infiltracoes";
+import { acharTopico, type Topico } from "@/data/esporte";
 
 export const DOCTOR_PROFILE_STORAGE_KEY = "ossohub_doc_perfil";
 export const MEDICAL_REVIEW_TAG = "[REVISÃO MÉDICA]";
@@ -163,7 +164,40 @@ export const INDEX_HTML_TEMPLATES = {
 
 export type IndexTemplateKey = "posop" | "dor" | "aine" | "opioide";
 
-export type DocSourceKind = "cirurgia" | "infiltracoes" | "index_html" | "novo";
+export type DocSourceKind = "cirurgia" | "infiltracoes" | "index_html" | "esporte" | "novo";
+
+/** Frase pronta da anamnese (chips de conduta). Não é texto novo. */
+export const ALARME_ANAMNESE =
+  "Sinais de alarme: retornar se febre, dor progressiva ou alteração de perfusão.";
+
+/**
+ * Temas de medicina esportiva que já trazem conduta, carga, imobilização ou retorno
+ * — a folha de alta só reaproveita esses trechos.
+ */
+export const ALTA_ESPORTE_IDS = [
+  "r-fratura",
+  "l-entorse-tornozelo",
+  "r-tornozelo",
+  "l-lca",
+  "r-lca",
+  "l-menisco",
+  "l-lcm",
+  "l-aquiles",
+  "l-concussao",
+  "r-concussao",
+  "l-isquios",
+  "l-fascite",
+  "l-manguito",
+  "l-epicondilite",
+  "r-tunel-carpo",
+] as const;
+
+export const ALTAS_ESPORTE: { id: string; titulo: string; grupo: string }[] = ALTA_ESPORTE_IDS.flatMap(
+  (id) => {
+    const t = acharTopico(id);
+    return t ? [{ id: t.id, titulo: t.titulo, grupo: t.grupo }] : [];
+  },
+);
 
 export interface DocLine {
   text: string;
@@ -179,7 +213,7 @@ export interface DocTabKindMap {
 }
 export type DocTabKind = keyof DocTabKindMap;
 
-export type OriginMode = "cirurgia" | "infiltracao" | "geral";
+export type OriginMode = "cirurgia" | "infiltracao" | "esporte" | "geral";
 export type Lateralidade = "Direito" | "Esquerdo" | "Bilateral" | "Linha média / Não se aplica";
 
 export function withReviewTag(text: string, requiresReview: boolean): string {
@@ -265,14 +299,83 @@ export interface AltaPatientFields {
   observacoesExtras: string;
 }
 
+function linhasEsporte(t: Topico): { cuidado: string[]; retorno: string[]; alarme: string[] } {
+  const cuidado: string[] = [];
+  const retorno: string[] = [];
+  const alarme: string[] = [];
+  const seen = new Set<string>();
+  const add = (bucket: string[], text: string) => {
+    const k = text.trim();
+    if (!k || seen.has(k)) return;
+    seen.add(k);
+    bucket.push(k);
+  };
+  const pularSecao = /^(exame|imagem|mecanismo|classifica|quadro|avalia|reconhecer|diferenciar)/;
+
+  for (const s of t.secoes) {
+    const titulo = s.t.toLowerCase();
+    const destinoRetorno = /retorno/.test(titulo);
+    for (const item of s.itens) {
+      const blob = `${titulo} ${item}`.toLowerCase();
+      if (/alerta|alarme|emergênc|vômitos repetidos|convulsão|rebaixamento/.test(blob)) {
+        add(alarme, item);
+        continue;
+      }
+      if (pularSecao.test(titulo)) continue;
+      if (destinoRetorno) add(retorno, item);
+      else add(cuidado, item);
+    }
+  }
+
+  for (const f of t.fases ?? []) {
+    const cab = [f.nome, f.tempo].filter(Boolean).join(" — ");
+    if (f.exercicios.length) add(cuidado, `${cab}: ${f.exercicios.join(" ")}`);
+    if (f.criterios.length) add(retorno, `${cab}: ${f.criterios.join(" ")}`);
+  }
+
+  return { cuidado, retorno, alarme };
+}
+
 export function buildAltaDraft(params: {
   origin: OriginMode;
   cirurgiaId?: string;
   infiltracaoId?: string;
+  esporteId?: string;
   templateMed?: IndexTemplateKey;
 }): AltaDraft {
   const templateKey = params.templateMed ?? "posop";
   const medTpl = INDEX_HTML_TEMPLATES[templateKey];
+
+  if (params.origin === "esporte") {
+    const escolhido =
+      (params.esporteId ? acharTopico(params.esporteId) : undefined) ??
+      acharTopico(ALTAS_ESPORTE[0]?.id ?? "");
+    if (!escolhido) {
+      return buildAltaDraft({ origin: "geral", templateMed: templateKey });
+    }
+    const partes = linhasEsporte(escolhido);
+    const ref = `src/data/esporte (${escolhido.id})`;
+    return {
+      tituloProcedimento: escolhido.titulo,
+      origemResumo: `Conduta, carga, imobilização e retorno puxados de Medicina Esportiva (${escolhido.id}). Sem receita automática.`,
+      fontesSite: [ref, "public/index.html · chips de conduta da anamnese"],
+      cuidadosEspecificos: partes.cuidado.map((item) => makeLine(item, "esporte", ref)),
+      cuidadosFerida: [
+        makeLine(
+          "Outros cuidados com tala ou gesso, se houver (molhar, coçar por dentro, mau cheiro) — completar: ___",
+          "novo",
+          "Campo em branco — higiene de tala/gesso não está descrita no acervo",
+        ),
+      ],
+      medicacoesTexto: "",
+      medicacoesFonte: "Sem prescrição automática. A medicina esportiva não traz receita nesta folha.",
+      sinaisAlarme: [
+        ...partes.alarme.map((item) => makeLine(item, "esporte", ref)),
+        makeLine(ALARME_ANAMNESE, "index_html", "public/index.html · chips de conduta da anamnese"),
+      ],
+      orientacoesRetorno: partes.retorno.map((item) => makeLine(item, "esporte", ref)),
+    };
+  }
 
   if (params.origin === "cirurgia") {
     const proc =
@@ -851,9 +954,9 @@ export function buildAtbLines(profile: AtbProfile): DocLine[] {
           INDEX_HTML_TEMPLATES.atbProfilatico.sourceLabel,
         ),
         makeLine(
-          "Em pacientes com peso ≥ 120 kg, considerar Cefazolina 3g IV; manter profilaxia pós-operatória por no máximo 24 horas conforme protocolo da CCIH institucional.",
+          "Ajuste de dose por peso ou duração depois da incisão: ___ (o receituário eletivo do site traz cefazolina 2 g, sem ajuste por peso).",
           "novo",
-          "Texto novo — ajuste de peso e duração de ATB profilático",
+          "Campo em branco — o acervo eletivo não fixa ajuste por peso",
         ),
       ];
     case "alergia_betalactamico":
@@ -864,9 +967,9 @@ export function buildAtbLines(profile: AtbProfile): DocLine[] {
           INDEX_HTML_TEMPLATES.atbProfilatico.sourceLabel,
         ),
         makeLine(
-          "Alternativa em risco de MRSA ou alergia grave (anafilaxia a beta-lactâmicos): Vancomicina 15 mg/kg IV iniciada 60–120 min antes da incisão (infusão lenta) conforme CCIH.",
+          "Outra alternativa, se a CCIH indicar (o receituário eletivo só traz clindamicina 600 mg): ___",
           "novo",
-          "Texto novo — alternativa vancomicina / MRSA",
+          "Campo em branco — vancomicina não está no receituário eletivo do site",
         ),
       ];
     case "fratura_exposta":
@@ -877,9 +980,24 @@ export function buildAtbLines(profile: AtbProfile): DocLine[] {
           "src/data/ps/adulto-3.ts (fratura exposta — Gustilo)",
         ),
         makeLine(
-          "Gustilo I–II: Cefazolina 2g IV (ataque) + 1g IV 8/8h; Gustilo III: associar cobertura Gram-negativa (ex.: Gentamicina ou Ceftriaxona) e considerar Penicilina/Metronidazol em contaminação rural/solo conforme CCIH.",
-          "novo",
-          "Texto novo — esquema de ATB em fratura exposta por grau de Gustilo",
+          "Cefazolina 1 g — 2 g EV (3 g se ≥ 120 kg), depois 1–2 g EV 8/8 h por 24–72 h.",
+          "cirurgia",
+          "src/data/ps/adulto-3.ts (fratura exposta — receita)",
+        ),
+        makeLine(
+          "Gentamicina 80 mg/2 mL — 5 mg/kg EV 1x/dia (Gustilo III).",
+          "cirurgia",
+          "src/data/ps/adulto-3.ts (fratura exposta — receita)",
+        ),
+        makeLine(
+          "Clindamicina 600 mg/4 mL — 900 mg EV 8/8 h. Alergia grave a betalactâmico.",
+          "cirurgia",
+          "src/data/ps/adulto-3.ts (fratura exposta — receita)",
+        ),
+        makeLine(
+          "Penicilina G cristalina 5.000.000 UI — 4–5 milhões UI EV 4/4 h. Contaminação com terra/fezes.",
+          "cirurgia",
+          "src/data/ps/adulto-3.ts (fratura exposta — receita)",
         ),
       ];
     case "sem_atb":
@@ -906,14 +1024,19 @@ export function buildTevLines(risk: TevRiskProfile): DocLine[] {
         "src/data/cirurgia/quadril.ts (ATQ — pós-operatório)",
       ),
       makeLine(
-        "Enoxaparina 40 mg SC 1x/dia (profilaxia de TEV — ajustar em insuficiência renal grave ou extremos de peso).",
+        "Enoxaparina 40 mg SC 1x/dia (profilaxia de TEV).",
         "cirurgia",
         "src/data/ps/adulto-2.ts (profilaxia de TEV)",
       ),
       makeLine(
-        "Alto risco ortopédico (ATQ, ATJ, fratura de quadril/fêmur): associar profilaxia mecânica (compressão pneumática intermitente / mobilização precoce) + farmacológica (ex.: Enoxaparina 40 mg SC 1x/dia iniciada 12h pós-op, Rivaroxabana 10 mg VO 1x/dia, Apixabana 2,5 mg VO 12/12h ou AAS conforme protocolo AAOS/ACCP/institucional) por 10–14 dias (ATJ) até 28–35 dias (ATQ / fratura de quadril), respeitando janela segura para bloqueio neuroaxial.",
-        "novo",
-        "Texto novo — duração e opções de profilaxia TEV em alto risco ortopédico",
+        "Enoxaparina 40 mg SC 1x/dia (ou 30 mg 12/12h se alto risco). Início: 6-12h pós-op em pacientes de baixo risco hemorrágico. Duração: mínimo 14 dias; até 35 dias em cirurgia de quadril. CPI: manter até deambulação total.",
+        "index_html",
+        "public/algoritmos.html · Profilaxia de TEV em Trauma (alto risco, cirurgia nas próximas 12 h)",
+      ),
+      makeLine(
+        "Alternativa: rivaroxabana 10 mg VO 1x/dia após cirurgia de quadril/joelho. Duração: 14-35 dias dependendo do procedimento. CPI: associar sempre.",
+        "index_html",
+        "public/algoritmos.html · Profilaxia de TEV em Trauma (início imediato)",
       ),
       ...anticoagLines.slice(1, 3),
     ];
@@ -922,14 +1045,14 @@ export function buildTevLines(risk: TevRiskProfile): DocLine[] {
   if (risk === "moderado") {
     return [
       makeLine(
-        "Enoxaparina 40 mg SC 1x/dia (profilaxia de TEV) quando fatores de risco adicionais ou imobilização prolongada.",
+        "Enoxaparina 40 mg SC 1x/dia (profilaxia de TEV).",
         "cirurgia",
         "src/data/ps/adulto-2.ts (profilaxia de TEV)",
       ),
       makeLine(
-        "Risco moderado (cirurgia maior de membro inferior, trauma de perna/tornozelo com imobilização ou fatores de risco individuais — TEV prévio, neoplasia ativa, obesidade, estrogênio, trombofilia): mobilização precoce + avaliar profilaxia farmacológica (HBPM ou DOAC) durante o período de imobilização/restrição de carga.",
-        "novo",
-        "Texto novo — estratificação de risco moderado de TEV",
+        "Profilaxia padrão no risco intermediário: enoxaparina 20-40 mg SC 1x/dia + compressão mecânica. Duração mínima de 7-14 dias. Estimular deambulação precoce.",
+        "index_html",
+        "public/algoritmos.html · Profilaxia de TEV em Trauma (risco intermediário)",
       ),
       ...anticoagLines.slice(1, 3),
     ];
@@ -937,9 +1060,9 @@ export function buildTevLines(risk: TevRiskProfile): DocLine[] {
 
   return [
     makeLine(
-      "Baixo risco (artroscopia simples de joelho, cirurgia de membro superior ou pé/tornozelo sem imobilização prolongada e sem fatores de risco adicionais para TEV): deambulação precoce e hidratação; profilaxia farmacológica geralmente não necessária de rotina, individualizar se múltiplos fatores de risco.",
-      "novo",
-      "Texto novo — conduta TEV em baixo risco ortopédico",
+      "Baixo risco: apenas medidas mecânicas + deambulação ativa precoce. CPI durante a internação. Deambulação no 1º dia pós-op se possível.",
+      "index_html",
+      "public/algoritmos.html · Profilaxia de TEV em Trauma (baixo risco)",
     ),
     anticoagLines[3],
   ];
@@ -1057,7 +1180,7 @@ export function buildChecklistDraft(params: {
 
   // 5. Profilaxia Tromboembólica (TEV)
   const tevResumo = buildTevLines(params.tevRisk);
-  tevResumo.slice(0, 3).forEach((line) =>
+  tevResumo.slice(0, 4).forEach((line) =>
     push("5. Profilaxia Tromboembólica (TEV)", stripReviewTags(line.text), line.source, line.sourceLabel),
   );
   push(
