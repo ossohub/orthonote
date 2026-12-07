@@ -93,6 +93,8 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "MPP", tipo: "diverge", texto: "O guia lista tramadol para crianças (1–2 mg/kg/dose de 4/4–6/6 h, máx. 400 mg/dia). Hoje se evita tramadol abaixo de 12 anos e após amigdalectomia até 18 anos (metabolizadores rápidos podem ter depressão respiratória grave). O site não o inclui na pediatria." },
     // PED-03-01 — HGWA (tabela de diluição do Hosp. Waldemar Alcântara)
     { fonte: "HGWA", tipo: "acrescenta", texto: "Cetoprofeno gotas 20 mg/mL (1 gota ≈ 1 mg): 1 gota/kg/dose VO de 8/8 h, a partir de 1 ano. Mesmos cuidados do ibuprofeno (desidratação, dengue, varicela)." },
+    // PS-03-02 (GPP) — planos A/B/C, CAD, exantemas, queimadura e recém-nascido
+    { fonte: "GPP", tipo: "diverge", texto: "O guia escreve paracetamol 750 mg + cafeína (Tylenol®) a 1 gota/kg. A dose de 1 gota/kg vale para as gotas de paracetamol 200 mg/mL, sem cafeína; o comprimido de 750 mg com cafeína é de adulto e não se usa em criança." },
   ],
   "paracetamol-intox": [
     // PED-01-01 (MPP)
@@ -118,6 +120,8 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "MPP", tipo: "acrescenta", texto: "Penicilina benzatina na criança pequena: o guia calcula 50.000 UI/kg em dose única até 27 kg, sem passar de 600.000 UI; acima de 27 kg, 1.200.000 UI. Na prática dá o mesmo teto do site, com dose menor no lactente e pré-escolar de baixo peso." },
     // PED-03-01 — HGWA (tabela de diluição do Hosp. Waldemar Alcântara)
     { fonte: "HGWA", tipo: "diverge", texto: "O hospital usa corte de 20 kg para a benzatina (600.000 UI até 20 kg; 1.200.000 UI acima), como a diretriz brasileira de febre reumática. O site segue o corte de 27 kg (AHA). As duas formas são aceitas." },
+    // PS-03-02 (GPP) — planos A/B/C, CAD, exantemas, queimadura e recém-nascido
+    { fonte: "GPP", tipo: "diverge", texto: "Na escarlatina (mesmo tratamento da faringite), o guia usa azitromicina 10 mg/kg/dia por 5 dias, eritromicina 40 mg/kg/dia por 10 dias ou claritromicina 7,5 mg/kg/dose 12/12 h por 10 dias, e troca a benzatina em 25 kg. O site usa azitromicina 12 mg/kg/dia (AHA, máx. 500 mg) e corte de 27 kg." },
   ],
   "p-itu": [
     { fonte: "GPP", tipo: "acrescenta", texto: "Cistite sem febre (criança maior): nitrofurantoína 5–7 mg/kg/dia ÷ 4 por 7–10 dias. Não serve para ITU febril nem pielonefrite (não atinge o rim)." },
@@ -132,12 +136,18 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "MPP", tipo: "acrescenta", texto: "Ampicilina na meningite (lactente e criança, ou para cobrir Listeria no < 3 meses): 200–400 mg/kg/dia EV ÷ 4 (6/6 h), máx. 12 g/dia. Fora da meningite, o guia usa 100–200 mg/kg/dia ÷ 4." },
     // PED-03-01 — HGWA (tabela de diluição do Hosp. Waldemar Alcântara)
     { fonte: "HGWA", tipo: "acrescenta", texto: "Ceftriaxona EV: reconstituir a 100 mg/mL, rediluir a 10 mg/mL em SF e correr em 30 min. O hospital faz 100 mg/kg/dia em dose única diária." },
+    // PS-03-02 (GPP) — planos A/B/C, CAD, exantemas, queimadura e recém-nascido
+    { fonte: "GPP", tipo: "diverge", texto: "O guia faz dexametasona 0,1 mg/kg EV 12/12 h. É dose baixa: o site usa 0,15 mg/kg 6/6 h por 2–4 dias (outro esquema aceito é 0,4 mg/kg 12/12 h por 2 dias), começando antes ou junto do antibiótico." },
+    { fonte: "GPP", tipo: "diverge", texto: "O guia lista fenitoína 20 mg/kg de 8/8 h como medicação de base. 20 mg/kg é dose de ataque, feita uma vez e só se houver crise; a manutenção é 5–8 mg/kg/dia dividida. Não há indicação de anticonvulsivante profilático de rotina na meningite." },
+    { fonte: "GPP", tipo: "acrescenta", texto: "Quimioprofilaxia: alternativas à rifampicina são ceftriaxona IM em dose única (125 mg < 12 anos; 250 mg ≥ 12 anos; útil em gestante) e ciprofloxacino 500 mg VO dose única no adulto. A ceftriaxona entrou na prescrição. Internar em isolamento respiratório (gotículas) nas primeiras 24 h de antibiótico." },
   ],
   "p-pneumonia": [
     { fonte: "GPP", tipo: "acrescenta", texto: "Alternativa à azitromicina na suspeita de atípica: claritromicina 15 mg/kg/dia ÷ 12/12 h (7,5 mg/kg/dose; máx. 500 mg/dose), a partir de 6 meses." },
     // PED-03-01 — HGWA (tabela de diluição do Hosp. Waldemar Alcântara)
     { fonte: "HGWA", tipo: "diverge", texto: "Penicilina cristalina 200.000 UI/kg/dia e oxacilina 200 mg/kg/dia: a tabela divide de 4/4 h (6 doses); o site divide de 6/6 h. Ambos os intervalos são usados; nos casos graves, preferir 4/4 h. Tempo de tratamento da pneumonia: 7–10 dias." },
     { fonte: "HGWA", tipo: "acrescenta", texto: "Diluição da penicilina cristalina: rediluir a 50.000 UI/mL abaixo de 1 ano e a 100.000 UI/mL acima de 1 ano. Sem acesso venoso, a penicilina procaína 50.000 UI/kg/dia IM 1x/dia é opção." },
+    // PS-03-02 (GPP) — planos A/B/C, CAD, exantemas, queimadura e recém-nascido
+    { fonte: "GPP", tipo: "acrescenta", texto: "Menor de 2 meses com pneumonia é sempre grave: internar e tratar com ampicilina (ou penicilina cristalina) + aminoglicosídeo (gentamicina ou amicacina). Pneumonia muito grave (cianose, dependente de O₂) acima de 2 meses: oxacilina + ceftriaxona. Ambulatorial: amoxicilina VO ou penicilina procaína IM." },
   ],
   "p-asma": [
     { fonte: "GPP", tipo: "diverge", texto: "O guia propõe adrenalina nebulizada na asma grave. As diretrizes de asma não a recomendam (ela é do crupe): na crise grave, manter beta-2 + ipratrópio, corticoide e sulfato de magnésio. Adrenalina/terbutalina SC 0,01 mg/kg só se não houver como inalar." },
@@ -179,6 +189,8 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "GPP", tipo: "acrescenta", texto: "Alternativa tópica à mupirocina: ácido fusídico 2% creme 2–3x/dia por 5–7 dias." },
     { fonte: "GPP", tipo: "diverge", texto: "O guia inclui neomicina + bacitracina (Nebacetim®) para impetigo. Essa associação tem eficácia menor e causa dermatite de contato; as diretrizes preferem mupirocina ou ácido fusídico." },
     { fonte: "MDR", tipo: "diverge", texto: "O guia sugere ácido fusídico com betametasona (Verutex® B). No impetigo, o corticoide não ajuda e pode piorar a infecção: usar só o antibiótico tópico." },
+    // PS-03-02 (GPP) — planos A/B/C, CAD, exantemas, queimadura e recém-nascido
+    { fonte: "GPP", tipo: "diverge", texto: "O guia trata o impetigo crostoso como estreptocócico (penicilina benzatina, penicilina V ou amoxicilina isolada). Hoje o S. aureus é o agente mais comum nas duas formas: essas opções não o cobrem. Preferir tópico (lesões poucas) ou cefalexina 50 mg/kg/dia ÷ 4 por 7 dias, como no site." },
   ],
   "p-parasitose": [
     { fonte: "GPP", tipo: "acrescenta", texto: "A suspensão pediátrica de metronidazol é benzoilmetronidazol 40 mg/mL, que equivale a 25 mg/mL de metronidazol. O cálculo do site usava 40 mg/mL e dava volume menor que o devido; foi corrigido." },
@@ -237,6 +249,14 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     // PED-03-01 — HGWA (tabela de diluição do Hosp. Waldemar Alcântara)
     { fonte: "HGWA", tipo: "acrescenta", texto: "A expansão de 20 mL/kg de SF 0,9% pode correr em 20–60 min conforme o quadro: mais rápido no choque, mais devagar em cardiopata ou desnutrido grave. Reavaliar após cada bolus." },
     { fonte: "HGWA", tipo: "diverge", texto: "Na hidratação de manutenção, o hospital acrescenta ao soro glicosado NaCl 20% (3,4 mEq/mL) para 3 mEq de Na e KCl 10% (1,34 mEq/mL) para 2–3 mEq de K a cada 100 mL do volume de Holliday-Segar, com teto de 2.000 mL/dia. Isso dá um soro hipotônico (≈ 30 mEq/L de Na). A AAP (2018) prefere soro isotônico (Na 130–154 mEq/L, com glicose e K) de 28 dias a 18 anos, pelo risco de hiponatremia. A calculadora do site não aplica teto: acima de ~45 kg, limitar em 2.000–2.400 mL/dia." },
+    // PS-03-02 (GPP) — planos A/B/C, CAD, exantemas, queimadura e recém-nascido
+    { fonte: "GPP", tipo: "acrescenta", texto: "Plano A: voltar na hora se piorar a diarreia, vomitar várias vezes, tiver muita sede, recusar comida, aparecer sangue nas fezes ou urinar menos; e também se não melhorar em 2 dias." },
+    { fonte: "GPP", tipo: "acrescenta", texto: "Plano B: lactente segue no peito; as demais crianças tomam só SRO até reidratar. Reavaliar com a mesma tabela durante a reidratação. Se seguir desidratada, gastróclise por sonda nasogástrica a 20–30 mL/kg/h (entrou no manejo); se piorar, Plano C." },
+    { fonte: "GPP", tipo: "diverge", texto: "Após a fase rápida, o guia faz a manutenção com SG 5% + SF 0,9% na proporção 4:1 (com KCl 10% 2 mL a cada 100 mL) e soma reposição de perdas com SG 5% + SF 1:1, começando em 50 mL/kg/dia e ajustando às perdas. A solução 4:1 é hipotônica: a AAP prefere soro isotônico na manutenção (ver nota HGWA)." },
+    { fonte: "GPP", tipo: "diverge", texto: "Disenteria com comprometimento do estado geral: o guia usa ciprofloxacino 15 mg/kg VO 12/12 h por 3 dias (esquema da OMS/Ministério) e, como alternativa, ceftriaxona 50–100 mg/kg IM 1x/dia por 2–5 dias. O site usa azitromicina ou ceftriaxona; as opções são aceitas. Sangue nas fezes após 48 h de antibiótico → internar." },
+    { fonte: "GPP", tipo: "diverge", texto: "Outra parte do guia amplia o antibiótico empírico (diarreia > 7 dias, > 8 evacuações/dia ou febre > 38,5 °C) e cita sulfametoxazol-trimetoprima e tetraciclina. A resistência a esses dois é alta, e as diretrizes reservam antibiótico para disenteria com toxemia ou cólera grave, como o site." },
+    { fonte: "GPP", tipo: "diverge", texto: "O guia lista loperamida a partir de 2 anos. A OMS e as sociedades de pediatria não indicam antidiarreico ou inibidor do peristaltismo na diarreia aguda da criança (risco de íleo e de esconder a perda de líquido); a bula proíbe abaixo de 2 anos." },
+    { fonte: "GPP", tipo: "acrescenta", texto: "Diarreia > 14 dias: internar se < 6 meses ou se houver desidratação; nos demais, investigar no ambulatório. Antiparasitário só em amebíase (trofozoítos com hemácias nas fezes ou falha do tratamento da Shigella) ou giardíase confirmada. Probiótico (ex.: Saccharomyces boulardii por 5 dias) é adjuvante opcional." },
   ],
   "p-bronquiolite": [
     // PED-03-01 — HGWA (tabela de diluição do Hosp. Waldemar Alcântara)
@@ -305,6 +325,35 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
   constipacao: [
     { fonte: "PRV", tipo: "acrescenta", texto: "Outras opções: psyllium 1–2 colheres de sopa em água 2x/dia (fibra, efeito em dias) e microenema de sorbitol (Minilax®) via retal. O guia usa lactulose 15 mL de 8/8 h na receita (faixa de 10–20 mL 3x/dia)." },
   ],
+  // PS-03-02 (GPP) — condições sem notas anteriores
+  "p-cad": [
+    { fonte: "GPP", tipo: "diverge", texto: "O guia começa a insulina com bolus de 0,1 U/kg EV. Na criança, o bolus aumenta o risco de edema cerebral e não é recomendado (ISPAD); o site usa só a infusão de 0,05–0,1 U/kg/h, 1 h após o início dos fluidos." },
+    { fonte: "GPP", tipo: "diverge", texto: "Com glicemia de 200–250 mg/dL, o guia entra com SG 5% 5–10 mL/kg/h (máx. 250 mL/h) e corta a insulina pela metade. A ISPAD mantém a insulina até a acidose resolver e sobe a glicose do soro (até 10–12,5%) para segurar a glicemia; reduzir para 0,05 U/kg/h só se a glicemia cair rápido mesmo assim. O guia mira queda de 50–75 mg/dL por hora e dobra a infusão se a glicemia não cair." },
+    { fonte: "GPP", tipo: "diverge", texto: "Potássio: o guia repõe 20–30 mEq/L com K de 3,3 a 5,2 e não repõe acima de 5,2 (checar a cada 2 h); com K < 3,3, repõe e adia a insulina. O site segue a ISPAD: 40 mEq/L no soro assim que K < 5,5 com diurese, e adia a insulina se K < 3." },
+    { fonte: "GPP", tipo: "diverge", texto: "O guia repõe bicarbonato se pH < 6,9. A ISPAD não indica bicarbonato de rotina (pode piorar o edema cerebral): só em acidose grave com instabilidade cardiovascular ou hipercalemia grave, 1–2 mEq/kg em 60 min." },
+    { fonte: "GPP", tipo: "acrescenta", texto: "Saída da CAD: com acidose resolvida e criança comendo, aplicar a insulina SC antes da refeição e desligar a infusão 15–30 min depois (ultrarrápida) ou 1–2 h depois (regular). Dose diária inicial no diagnóstico novo: 0,3–0,5 U/kg/dia; na puberdade pode chegar a 1–1,5 U/kg/dia. Com NPH + regular (SUS): 2/3 da dose de manhã (70% NPH, 30% regular) e 1/3 à noite (50%/50%)." },
+  ],
+  "p-sinusite": [
+    { fonte: "GPP", tipo: "diverge", texto: "O guia soma anti-histamínico e corticoide oral ao tratamento da rinossinusite. Na rinossinusite bacteriana aguda sem alergia, nenhum dos dois tem benefício comprovado. Lavagem nasal ajuda; corticoide nasal (budesonida ou mometasona) é opção, sobretudo se houver rinite alérgica associada." },
+  ],
+  "p-exantemas": [
+    { fonte: "GPP", tipo: "diverge", texto: "O guia indica aciclovir na varicela de forma geral, nas primeiras 24–48 h. Na criança saudável < 12 anos, o benefício é pequeno: as diretrizes reservam o aciclovir VO para > 12 anos, doença crônica de pele ou pulmão, uso de corticoide ou salicilato e caso secundário na mesma casa; imunossuprimido recebe EV." },
+    { fonte: "GPP", tipo: "acrescenta", texto: "Mononucleose: o rash após amoxicilina/ampicilina é muito comum e não significa alergia à penicilina. Corticoide só se obstrução de via aérea. Escarlatina trata como a faringite estreptocócica (ver essa condição)." },
+  ],
+  "p-resfriado": [
+    { fonte: "GPP", tipo: "diverge", texto: "O guia monta receita de resfriado com antitussígeno (dropropizina), mucolítico (ambroxol, acebrofilina, bromelina), anti-histamínico de 1ª geração e descongestionante (fenilefrina). Em criança, esses remédios não encurtam o quadro e têm risco de sedação, agitação e arritmia: não usar < 2 anos e evitar < 6 anos. O site fica com lavagem nasal, antitérmico e mel (> 1 ano)." },
+    { fonte: "GPP", tipo: "concorda", texto: "Mel e xaropes à base de mel são contraindicados abaixo de 1 ano (risco de botulismo)." },
+  ],
+  "p-queimadura": [
+    { fonte: "GPP", tipo: "diverge", texto: "O guia usa Parkland (4 mL × kg × % SCQ de Ringer lactato) também na criança. O ATLS 10ª ed. usa 3 mL × kg × % SCQ na criança e soma soro de manutenção com glicose em quem tem < 30 kg. Em ambos, metade nas primeiras 8 h contadas da queimadura e o volume é ajustado pela diurese (1 mL/kg/h na criança)." },
+    { fonte: "GPP", tipo: "diverge", texto: "A regra de começar com 2.000 mL de Ringer rápido é de adulto. Na criança, antes de calcular, o ATLS começa com 125 mL/h (≤ 5 anos) ou 250 mL/h (6–13 anos). A cefalexina 500 mg 6/6 h e a cefalotina 1 g do guia também são doses de adulto; antibiótico só se houver infecção." },
+  ],
+  "p-rn-sala-parto": [
+    { fonte: "GPP", tipo: "diverge", texto: "O guia diz que a BCG é subcutânea. A BCG é intradérmica, na inserção inferior do deltoide direito, em RN com ≥ 2.000 g." },
+    { fonte: "GPP", tipo: "diverge", texto: "Na VPP do prematuro < 34 semanas, o guia começa com O₂ a 40%. A SBP (2022) começa com 30% e titula pela oximetria; ≥ 34 semanas, ar ambiente (21%), como no guia." },
+    { fonte: "GPP", tipo: "diverge", texto: "O guia usa adrenalina 0,01 mg/kg (teto de 0,3 mg). A SBP (2022) usa 0,02 mg/kg EV pela veia umbilical (faixa 0,01–0,03 mg/kg = 0,1–0,3 mL/kg da solução 0,1 mg/mL), repetível a cada 3–5 min, e 0,05–0,1 mg/kg uma única vez pela cânula enquanto não há acesso." },
+    { fonte: "GPP", tipo: "acrescenta", texto: "Clampeamento do cordão: 1–3 min no RN a termo com boa vitalidade e 30–60 s no pré-termo. Se o RN não estiver bem (não respira, hipotônico), clampear logo e iniciar a reanimação." },
+  ],
 };
 
 export const NOVOS_PS: Condicao[] = [
@@ -324,6 +373,116 @@ export const NOVOS_PS: Condicao[] = [
         { m: "Óxido de zinco pomada/creme (com ou sem dexpantenol)", p: "Aplicar camada grossa a cada troca de fralda." },
         { m: "Hidrocortisona 1% creme", p: "Fina camada 2x/dia por até 5–7 dias, se inflamação intensa." },
         { m: "Nistatina creme (ou miconazol 2% / clotrimazol 1%)", p: "Aplicar 2–3x/dia por 7–14 dias se candidíase (manter 2–3 dias após melhorar)." },
+      ]},
+    ],
+    fontes: ["GPP"],
+  },
+  // PS-03-02 (GPP)
+  {
+    id: "p-exantemas", titulo: "Doenças exantemáticas (sarampo, varicela, rubéola e outras)", area: "pediatria", sistema: "Infecções",
+    tags: ["exantema", "sarampo", "varicela", "catapora", "rubéola", "escarlatina", "mononucleose", "roséola", "exantema súbito", "eritema infeccioso", "vitamina a", "aciclovir"],
+    resumo: "Reconhecer pelo tipo de lesão e pela história; sintomáticos na maioria; notificar sarampo/rubéola; aciclovir na varicela de risco; vitamina A no sarampo.",
+    manejo: [
+      "Sarampo: febre alta, tosse, coriza, conjuntivite com fotofobia, manchas na mucosa oral e exantema que desce da face para o corpo. Notificação imediata e isolamento por aerossol.",
+      "Rubéola: exantema mais rápido e discreto, gânglios retroauriculares/occipitais, conjuntivite sem fotofobia. Notificar; risco para gestantes contactantes.",
+      "Exantema súbito (roséola): < 2 anos, 3–5 dias de febre alta e exantema rosado no tronco quando a febre cede; pode causar convulsão febril.",
+      "Eritema infeccioso: face 'esbofeteada' e rendilhado nos membros; em anemia falciforme pode dar crise aplásica (internar/hemograma).",
+      "Varicela: lesões em fases diferentes (mácula → vesícula → crosta), muito pruriginosas. Sem AAS (Reye) e evitar ibuprofeno (infecção grave de pele). Afastar da escola até todas virarem crosta.",
+      "Mononucleose: febre, faringite exsudativa, gânglios, esplenomegalia; afastar de esporte de contato/colisão por pelo menos 3–4 semanas (risco de ruptura do baço).",
+      "Escarlatina: exantema áspero 'em lixa', palidez perioral, língua em framboesa → tratar como faringite estreptocócica.",
+      "Profilaxia pós-exposição: sarampo — vacina até 72 h (imunoglobulina até 6 dias em < 6 meses, gestante ou imunossuprimido); varicela — vacina até 3–5 dias (imunoglobulina específica até 10 dias nos grupos de risco).",
+    ],
+    alarme: ["Dispneia, rebaixamento, convulsão prolongada, lesões hemorrágicas, celulite sobre as vesículas, imunossuprimido ou RN → internar."],
+    rx: [
+      { t: "Sintomáticos", itens: [
+        { m: "Paracetamol gotas 200 mg/mL", p: "10–15 mg/kg/dose VO 6/6 h se febre.", k: { d: [10, 15], max: 750, c: 200, f: "gotas", gpm: 15 } },
+        { m: "Hidroxizina 2 mg/mL", p: "1–2 mg/kg/dia VO ÷ 3 se prurido (varicela).", k: { d: [1, 2], por: "dia", n: 3, max: 25, c: 2, f: "mL" } },
+      ]},
+      { t: "Sarampo — vitamina A", itens: [
+        { m: "Vitamina A (palmitato de retinol) VO", p: "< 6 meses: 50.000 UI; 6–11 meses: 100.000 UI; ≥ 12 meses: 200.000 UI — 1 dose por dia em 2 dias seguidos." },
+      ]},
+      { t: "Varicela — quando indicado", itens: [
+        { m: "Aciclovir 200 mg/5 mL", p: "20 mg/kg/dose VO 4x/dia por 5 dias (máx. 800 mg/dose), idealmente nas primeiras 24 h.", k: { d: 20, max: 800, c: 40, f: "mL" }, o: "> 12 anos, doença crônica de pele/pulmão, corticoide ou salicilato, caso secundário em casa." },
+        { m: "Aciclovir 250 mg (EV)", p: "10 mg/kg/dose EV 8/8 h por 7–10 dias (imunossuprimido ou varicela grave).", k: { d: 10, max: 800 } },
+      ]},
+    ],
+    fontes: ["GPP"],
+  },
+  {
+    id: "p-resfriado", titulo: "Resfriado comum / gripe (IVAS)", area: "pediatria", sistema: "Respiratório",
+    tags: ["resfriado", "gripe", "ivas", "tosse", "coriza", "xarope", "mel", "lavagem nasal"],
+    resumo: "Doença viral autolimitada (7–10 dias): lavagem nasal, hidratação e antitérmico. Sem xaropes para tosse, descongestionante ou anti-histamínico em criança pequena.",
+    manejo: [
+      "Lavagem nasal com SF várias vezes ao dia (antes das mamadas no lactente); manter hidratação e repouso.",
+      "Tosse acima de 1 ano: mel ½–1 colher de chá antes de dormir. Nunca mel < 1 ano (botulismo).",
+      "Antitussígeno, mucolítico, descongestionante e anti-histamínico: sem benefício em criança; não usar < 2 anos e evitar < 6 anos.",
+      "Antibiótico não trata resfriado: secreção amarela/verde por si só não indica bactéria.",
+    ],
+    alarme: ["Taquipneia ou tiragem, febre > 3 dias, otalgia, sintomas > 10 dias ou piora após melhora (sinusite), prostração, < 3 meses com febre → reavaliar."],
+    rx: [
+      { t: "Receita", itens: [
+        { m: "Soro fisiológico 0,9% nasal", p: "1–2 jatos ou 1–3 mL em cada narina, 4–6x/dia." },
+        { m: "Paracetamol gotas 200 mg/mL", p: "10–15 mg/kg/dose VO 6/6 h se febre ou dor.", k: { d: [10, 15], max: 750, c: 200, f: "gotas", gpm: 15 } },
+        { m: "Ibuprofeno gotas 50 mg/mL (1 gota = 5 mg)", p: "5–10 mg/kg/dose VO 6/6–8/8 h (≥ 6 meses).", k: { d: [5, 10], max: 400, c: 50, f: "gotas", gpm: 10 } },
+      ]},
+    ],
+    fontes: ["GPP"],
+  },
+  {
+    id: "p-queimadura", titulo: "Queimaduras", area: "pediatria", sistema: "Pele",
+    tags: ["queimadura", "parkland", "sulfadiazina", "ringer", "escarotomia", "scq"],
+    resumo: "ABCDE, calcular % de superfície corporal queimada (só 2º e 3º graus), Ringer lactato pela fórmula e diurese como guia; analgesia forte; transferir os graves.",
+    manejo: [
+      "ABCDE; retirar roupas e adornos; prevenir hipotermia. Suspeitar de lesão inalatória (face queimada, rouquidão, fuligem, estridor) → via aérea precoce.",
+      "% SCQ: na criança, usar a tabela de Lund-Browder ou a palma da mão do paciente (≈ 1%). Hidratação EV se SCQ ≥ 10% na criança (≥ 20% no adulto).",
+      "Ringer lactato (evitar SF em grande volume): metade do total nas primeiras 8 h contadas da hora da queimadura, o resto nas 16 h seguintes.",
+      "Ajustar pelo débito urinário: 1 mL/kg/h na criança < 30 kg; 0,5 mL/kg/h (30–50 mL/h) no adulto; queimadura elétrica 1–1,5 mL/kg/h até clarear a urina.",
+      "Limpar com SF, retirar pele solta; curativo com sulfadiazina de prata 1% (não usar < 2 meses) trocado a cada 1–2 dias. Sem antibiótico ou corticoide profilático; checar vacina antitetânica.",
+      "Queimadura circunferencial de tórax ou membro com restrição: escarotomia.",
+      "Transferir para centro de queimados: 2º grau > 10% SCQ em criança (> 20% no adulto), 3º grau > 5%, face/olhos/mãos/pés/períneo/grandes articulações, elétrica, química, inalatória, circunferencial, doença associada, suspeita de maus-tratos. Estabilizar antes e mandar relatório.",
+    ],
+    alarme: ["Suspeita de maus-tratos (padrão em luva/meia, história incompatível) → notificar e proteger a criança."],
+    rx: [
+      { t: "Hidratação (ATLS)", itens: [
+        { m: "Ringer lactato", p: "Criança: 3 mL × kg × % SCQ em 24 h (½ nas primeiras 8 h); adulto: 2 mL × kg × % SCQ (Parkland clássica: 4 mL). < 30 kg: somar manutenção com soro glicosado." },
+        { m: "Ringer lactato — início, antes do cálculo", p: "≤ 5 anos: 125 mL/h; 6–13 anos: 250 mL/h; ≥ 14 anos: 500 mL/h." },
+      ]},
+      { t: "Analgesia", itens: [
+        { m: "Dipirona 500 mg/mL", p: "15–25 mg/kg EV (máx. 1 g) 6/6 h.", k: { d: [15, 25], max: 1000, c: 500, f: "mL" } },
+        { m: "Morfina 10 mg/mL — diluir 1 mL + 9 mL SF (1 mg/mL)", p: "0,05–0,1 mg/kg EV lenta, repetir conforme dor (máx. 5 mg por dose).", k: { d: [0.05, 0.1], max: 5, c: 1, f: "mL" } },
+      ]},
+      { t: "Curativo", itens: [
+        { m: "Sulfadiazina de prata 1% creme", p: "Camada fina sob gaze, trocar a cada 1–2 dias (≥ 2 meses)." },
+      ]},
+    ],
+    fontes: ["GPP"],
+  },
+  {
+    id: "p-rn-sala-parto", titulo: "Recém-nascido: sala de parto e reanimação neonatal", area: "pediatria", sistema: "Suporte avançado",
+    tags: ["recém-nascido", "rn", "reanimação neonatal", "vpp", "apgar", "vitamina k", "golden minute", "sepse neonatal"],
+    resumo: "3 perguntas ao nascer (termo? respira/chora? tônus bom?). Não → passos iniciais em até 30 s, VPP se apneia ou FC < 100 no 1º minuto, massagem 3:1 se FC < 60, depois adrenalina.",
+    manejo: [
+      "Sala a 23–26 °C. RN a termo, respirando e com bom tônus: clampear o cordão com 1–3 min, contato pele a pele com a mãe.",
+      "Se não: clampear, berço aquecido, secar, cabeça em leve extensão, aspirar boca e depois narinas só se houver secreção. < 1.500 g: saco plástico e touca.",
+      "Avaliar respiração e FC (ausculta). Apneia, respiração irregular ou FC < 100 → VPP com máscara em até 60 s de vida (Golden Minute), 40–60 ventilações/min.",
+      "VPP: ≥ 34 semanas com ar ambiente (21%); < 34 semanas com O₂ 30%. Oxímetro no pulso/palma direita. O melhor sinal de sucesso é a FC subir.",
+      "FC < 100 após VPP: corrigir técnica, depois cânula traqueal ou máscara laríngea. FC < 60 após 30 s de VPP eficaz → massagem 3:1 (1/3 do tórax) com O₂ 100%, reavaliar a cada 60 s.",
+      "FC < 60 apesar de massagem + ventilação → adrenalina pela veia umbilical; suspeita de perda de sangue → SF 10 mL/kg.",
+      "Cuidados de rotina: vitamina K, vacina de hepatite B nas primeiras 12–24 h, BCG intradérmica (≥ 2.000 g), Apgar no 1º e 5º minuto.",
+      "Suspeita de sepse precoce: dieta zero, soro (TIG 4–6 mg/kg/min no termo; 6–8 no pré-termo), ampicilina + gentamicina, glicemia seriada (≤ 40 mg/dL → corrigir) e monitorização.",
+    ],
+    alarme: ["Ventilar bem é a medida mais importante: a maioria dos RN responde só à VPP."],
+    rx: [
+      { t: "Reanimação", itens: [
+        { m: "Adrenalina 1 mg/mL diluída 1 mL + 9 mL SF (0,1 mg/mL)", p: "EV (veia umbilical): 0,02 mg/kg (0,01–0,03) = 0,2 mL/kg; repetir a cada 3–5 min. Cânula: 0,05–0,1 mg/kg (0,5–1 mL/kg), 1 vez, enquanto não há acesso.", k: { d: [0.01, 0.03], c: 0.1, f: "mL" } },
+        { m: "Soro fisiológico 0,9%", p: "10 mL/kg EV em 5–10 min se suspeita de hipovolemia; pode repetir.", k: { d: 10, u: "mL" } },
+      ]},
+      { t: "Rotina ao nascer", itens: [
+        { m: "Vitamina K1 10 mg/mL", p: "1 mg (0,1 mL) IM na coxa na 1ª hora; pré-termo de baixo peso: 0,5 mg." },
+      ]},
+      { t: "Sepse neonatal precoce", itens: [
+        { m: "Ampicilina 500 mg", p: "50 mg/kg/dose EV; intervalo pela idade gestacional e dias de vida (12/12 h no pré-termo na 1ª semana; 8/8 h no termo). Dose maior se meningite.", k: { d: 50 } },
+        { m: "Gentamicina (conferir a ampola: 10, 20 ou 40 mg/mL)", p: "4–5 mg/kg/dose EV de 24/24 h (termo) a 36–48 h (pré-termo).", k: { d: [4, 5] } },
       ]},
     ],
     fontes: ["GPP"],

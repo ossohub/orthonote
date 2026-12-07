@@ -745,7 +745,7 @@
    "paginas": "19–35",
    "fonte": "GPP",
    "alvo": "ps",
-   "status": "pendente"
+   "status": "feito", "data": "2026-12-07", "resumo": "Acrescentados gastróclise no Plano B, SRO durante o Plano C e ceftriaxona IM na quimioprofilaxia da meningite. 4 condições novas (doenças exantemáticas, resfriado/IVAS, queimaduras, sala de parto e reanimação neonatal); 30 notas GPP (21 diverge, 8 acrescenta, 1 concorda) em desidratação, CAD, febre, faringite, impetigo, meningite, pneumonia e sinusite.", "ids": ["p-desidratacao", "p-meningite", "p-cad", "p-febre", "p-faringo", "p-impetigo", "p-pneumonia", "p-sinusite", "p-exantemas", "p-resfriado", "p-queimadura", "p-rn-sala-parto"]
   },
   {
    "id": "PS-04-02",

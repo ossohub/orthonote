@@ -36,8 +36,10 @@ export const PEDIATRIA: Condicao[] = [
     manejo: [
       "Sem desidratação → Plano A (casa): mais líquido, SRO após cada evacuação, manter alimentação, zinco.",
       "Com desidratação (irritado, sede, olhos fundos, sinal da prega desaparece lentamente) → Plano B: SRO 50–100 mL/kg em 4–6 h na unidade.",
+      "Plano B sem melhora (segue desidratado ou vomita tudo): gastróclise com SRO por sonda nasogástrica, 20–30 mL/kg/h.",
       "Desidratação grave (letárgico, não bebe, prega muito lenta, TEC > 3 s) → Plano C: fase rápida EV.",
       "Plano C (< 5 anos): SF 0,9% 20 mL/kg em 30 min, repetir até hidratar; depois manutenção + reposição.",
+      "No Plano C, oferecer SRO (≈ 5 mL/kg/h) assim que a criança conseguir beber, junto com o soro EV.",
       "Antibiótico apenas em disenteria (sangue) com comprometimento do estado geral, ou cólera.",
       "Use a calculadora de hidratação (Holliday-Segar) na aba Calculadoras.",
     ],
@@ -413,6 +415,7 @@ export const PEDIATRIA: Condicao[] = [
       ]},
       { t: "Quimioprofilaxia (meningococo)", itens: [
         { m: "Rifampicina 20 mg/mL", p: "< 1 mês: 5 mg/kg; ≥ 1 mês: 10 mg/kg VO 12/12 h por 2 dias (máx. 600 mg/dose).", k: { d: 10, max: 600, c: 20, f: "mL" } },
+        { m: "Ceftriaxona IM (alternativa à rifampicina)", p: "< 12 anos: 125 mg IM; ≥ 12 anos: 250 mg IM, dose única." },
       ]},
     ],
     fontes: ["PSZ", "GPP", "MPP", "HGWA"],
