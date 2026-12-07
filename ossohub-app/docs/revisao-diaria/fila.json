@@ -689,7 +689,21 @@
    "paginas": "39–52",
    "fonte": "READ",
    "alvo": "esporte",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-07",
+   "resumo": "Tópico novo 'Queixas menores do atleta' (bolhas, calos, ralados, micoses, verrugas, hematoma, miosite ossificante, câimbra, pontada, costela deslizante, carrapato/Lyme). 15 notas READ (10 diverge, 5 acrescenta): aspirina na lesão aguda, corticoide injetável e diuréticos no antidoping, ultrassom/laser, radiação da cintilografia, epidural no isquiotibial, proloterapia, costelas flutuantes, curativo do ralado e potássio na câimbra; acrescenta joelheira preventiva, bandagem pós-entorse, colapso no esforço, descongestionante nasal e agulha estéril na bolha.",
+   "ids": [
+    "l-queixas-menores",
+    "r-agudo",
+    "n-suplementos",
+    "f-modalidades",
+    "l-canelite",
+    "l-isquios",
+    "r-lombar",
+    "l-lca",
+    "l-entorse-tornozelo",
+    "f-triagem"
+   ]
   },
   {
    "id": "PS-01-02",
