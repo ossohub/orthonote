@@ -41,11 +41,18 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "PRV", tipo: "diverge", texto: "O guia considera hipotensão para contraindicar nitrato com PAS < 110 mmHg; as diretrizes usuais usam PAS < 90 mmHg (ou queda ≥ 30 mmHg do basal). O site segue as diretrizes." },
     { fonte: "PRV", tipo: "acrescenta", texto: "IECA nas primeiras 24 h para quem tem DM, HAS ou IC com FE reduzida (BRA se intolerância). O guia usa enalapril 10 mg 12/12 h; as diretrizes preferem começar baixo (2,5–5 mg 12/12 h) e subir conforme PA e função renal." },
     { fonte: "PRV", tipo: "acrescenta", texto: "Glicemia capilar 6/6 h com alvo 70–180 mg/dL; corrigir com insulina regular SC em escala (ex.: 181–200 → 2 UI, subindo 2 UI a cada faixa de 50 mg/dL até 12 UI se ≥ 400). Estatina alternativa: rosuvastatina 40 mg/dia." },
+    // PS-02-02 (PRV)
+    { fonte: "PRV", tipo: "diverge", texto: "Enoxaparina na trombólise: o guia soma o bolus EV e a 1ª dose SC e não deixa o total passar de 100 mg (ex.: 80 kg → 30 mg EV + 70 mg SC, e 80 mg a partir da 2ª dose). As diretrizes limitam a 100 mg cada uma das 2 primeiras doses SC, sem contar o bolus. O site segue as diretrizes." },
+    { fonte: "PRV", tipo: "acrescenta", texto: "Tenecteplase é a 1ª opção por ser bolus único (tabela por peso, de 30 a 50 mg). Acima de 75 anos, considerar metade da dose. A tabela de tenecteplase e a alteplase em dose fixa para > 65 kg entraram na prescrição." },
   ],
   "sca-ssst": [
     { fonte: "PSZ", tipo: "acrescenta", texto: "Prasugrel (60 mg de ataque → 10 mg/dia) só depois de conhecer a anatomia coronária; evitar se < 60 kg, AVC prévio ou > 75 anos. Betabloqueador oral pode ser carvedilol 3,125 mg 12/12 h; O₂ só se SpO₂ < 90%." },
     // PS-02-01 (PRV)
     { fonte: "PRV", tipo: "acrescenta", texto: "Nitrato SL do PS é o dinitrato de isossorbida 5 mg (Isordil®); o mononitrato não existe em forma sublingual. O site foi corrigido." },
+    // PS-02-02 (PRV)
+    { fonte: "PRV", tipo: "acrescenta", texto: "Clopidogrel: não dar no PS se o cateterismo for acontecer em menos de 24 h (o 2º antiagregante fica para depois da anatomia). Dieta zero se o cateterismo for em menos de 12 h." },
+    { fonte: "PRV", tipo: "acrescenta", texto: "Nitroglicerina: o guia usa 50 mg (2 ampolas de 25 mg/5 mL) em SG 5% até 250 mL; começar com 3 mL/h e subir 3 mL/h a cada 5 min até aliviar a dor ou baixar a PA. Indicação: dor que não cedeu ao nitrato SL ou PA elevada." },
+    { fonte: "PRV", tipo: "acrescenta", texto: "Betabloqueador oral alternativo: atenolol 25 mg 12/12 h. Não usar se bradicardia, hipotensão ou risco de choque cardiogênico. IECA, glicemia (alvo 70–180) e estatina de alta potência seguem as mesmas regras do IAM com supra." },
     // PS-04-01 (PSZ 1ª ed.)
     { fonte: "PSZ", tipo: "acrescenta", texto: "O Tridil® também existe em ampola de 25 mg/5 mL. Uma ampola em cerca de 245 mL dá 100 mcg/mL, metade da solução feita com a ampola de 50 mg: conferir a ampola antes de usar a velocidade (mL/h) da prescrição." },
     { fonte: "PSZ", tipo: "diverge", texto: "O guia escreve metoprolol 5 mg a cada 5 min (até 3 doses), que é o esquema EV. As diretrizes atuais não usam betabloqueador EV de rotina na SCA; o site prefere metoprolol VO 25–50 mg 12/12 h nas primeiras 24 h, se não houver IC, choque ou BAV." },
@@ -268,6 +275,35 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
   ],
   asma: [
     { fonte: "PSZ", tipo: "acrescenta", texto: "Opção ao fenoterol na nebulização: salbutamol 5 mg (20 gotas da solução de 5 mg/mL) em 3–4 mL de SF a cada 20 min na 1ª hora. Corticoide de alta no guia: prednisolona 40 mg pela manhã por 5 dias." },
+  ],
+  // PS-02-02 (PRV) — alergia, celulite, CAD, hipoglicemia, cólica e constipação
+  alergia: [
+    { fonte: "PRV", tipo: "acrescenta", texto: "Anti-histamínico não sedante é a 1ª escolha: loratadina 10 mg, desloratadina 5 mg, fexofenadina 120 mg ou bilastina 20 mg, todos 1x/dia. Sedantes (prometazina 25 mg, dexclorfeniramina 2 mg, hidroxizina 25 mg) de 8/8 h, se o sono ou o prurido pedirem." },
+    { fonte: "PRV", tipo: "acrescenta", texto: "Quadro moderado no PS: prometazina 50 mg IM profundo (máx. 100 mg/dia) + hidrocortisona 200 mg EV em 15 min, ou metilprednisolona 125 mg EV em 30 min." },
+    { fonte: "PRV", tipo: "diverge", texto: "Na alta do quadro moderado, o guia usa prednisona 20 mg 1x/dia por 5 dias (com loratadina 5 dias); o site usa 40 mg/dia por 5 dias. As duas doses são usadas; quadros mais extensos tendem a pedir a dose maior." },
+  ],
+  celulite: [
+    { fonte: "PRV", tipo: "diverge", texto: "O guia usa cefalexina 500 mg 6/6 h; o site usa 1 g 6/6 h. A dose de 500 mg é a de bula e basta na maioria dos casos; 1 g serve para obesos ou quadros mais extensos." },
+    { fonte: "PRV", tipo: "acrescenta", texto: "Outras opções VO por 7 dias: amoxicilina + clavulanato 875/125 mg 12/12 h ou cefadroxila 500 mg 12/12 h. EV: ceftriaxona 1 g 12/12 h ou 2 g 1x/dia (boa para hospital-dia) e clindamicina 600 mg 8/8 h." },
+  ],
+  cad: [
+    { fonte: "PRV", tipo: "acrescenta", texto: "Enquanto espera os exames: SF 0,9% 1.500 mL na 1ª hora, depois 500 mL/h, monitor e glicemia 1/1 h. Pedir gasometria, hemograma, PCR, Na/K/Cl, ureia e creatinina, urina e RX de tórax, e procurar o fator desencadeante." },
+    { fonte: "PRV", tipo: "acrescenta", texto: "KCl prático: 10 mL de KCl 19,1% (ou 20 mL de KCl 10%) em cada 1 L de soro. Com K < 3,3, correr esse litro em 1 h antes da insulina; com K 3,3–5,0, junto com a insulina em 2 h; com K > 5,0, soro sem potássio." },
+    { fonte: "PRV", tipo: "diverge", texto: "Faixas de potássio: o guia usa 3,3 e 5,0 mEq/L; o site usa 3,3 e 5,2 (consenso ADA clássico). O consenso internacional de 2024 subiu o corte para segurar a insulina para K < 3,5. Na dúvida, repor potássio antes de começar a insulina." },
+  ],
+  hiperglicemia: [
+    { fonte: "PRV", tipo: "diverge", texto: "Para a hiperglicemia sem sintomas (descompensação crônica), o guia não recomenda insulina no PS: ajustar o tratamento de casa, reforçar adesão, orientar sinais de alarme de CAD/EHH e encaminhar para a atenção primária. O site traz escala de insulina SC; reservá-la para o paciente sintomático ou desidratado." },
+  ],
+  hipoglicemia: [
+    { fonte: "PRV", tipo: "acrescenta", texto: "Exemplos de 15 g de carboidrato: 1 colher de sopa rasa de açúcar ou mel, 150 mL de refrigerante comum ou de suco de laranja, ou 3 balas. Depois de reverter (> 70 mg/dL), oferecer um lanche." },
+    { fonte: "PRV", tipo: "diverge", texto: "Hipoglicemia grave = glicemia < 54 mg/dL ou sem condição de engolir. O guia mantém SG 5% a 100 mL/h após a glicose 50%, com glicemia de 15/15 min; o site usa SG 10%, preferível quando a causa é sulfonilureia ou insulina de ação longa." },
+  ],
+  "colica-abd": [
+    { fonte: "PRV", tipo: "acrescenta", texto: "No PS, dá para dar separado: dipirona 1 g + escopolamina 20 mg EV (40 mg se cólica moderada/intensa), cada uma diluída em água destilada até 10–20 mL. Escopolamina: máximo de 100 mg/dia." },
+    { fonte: "PRV", tipo: "acrescenta", texto: "Alta para quem não pode usar dipirona: escopolamina 10 mg + paracetamol 500 mg (Buscoduo®) 1–2 cp 3x/dia por até 3 dias." },
+  ],
+  constipacao: [
+    { fonte: "PRV", tipo: "acrescenta", texto: "Outras opções: psyllium 1–2 colheres de sopa em água 2x/dia (fibra, efeito em dias) e microenema de sorbitol (Minilax®) via retal. O guia usa lactulose 15 mL de 8/8 h na receita (faixa de 10–20 mL 3x/dia)." },
   ],
 };
 

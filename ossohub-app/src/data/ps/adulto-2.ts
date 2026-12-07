@@ -294,7 +294,8 @@ export const ADULTO_2: Condicao[] = [
       "1ª hora: SF 0,9% 15–20 mL/kg (1–1,5 L).",
       "Depois: Na corrigido normal/alto → SF 0,45%; baixo → SF 0,9%, 250–500 mL/h.",
       "K < 3,3: NÃO iniciar insulina, repor KCl primeiro. K 3,3–5,2: 20–30 mEq em cada litro. K > 5,2: insulina sem K, dosar a cada 2 h.",
-      "Insulina regular 0,1 U/kg/h (ou bolus 0,1 + 0,1/h). Queda esperada de glicemia 50–75 mg/dL/h.",
+      "Insulina regular 0,1 U/kg/h (ou bolus 0,1 + 0,1/h). Queda esperada de glicemia 50–75 mg/dL/h: caiu > 75 → reduzir a BIC à metade; caiu < 50 → dobrar.",
+      "Na corrigido = Na medido + 0,016 × (glicose − 100): é ele que decide entre SF 0,9% e NaCl 0,45%.",
       "Glicemia ≤ 200 (CAD) ou ≤ 300 (EHH): SG 5% + reduzir insulina para 0,02–0,05 U/kg/h.",
       "Resolução: pH > 7,3, HCO₃ ≥ 15–18, AG ≤ 12. Sobrepor insulina SC 1–2 h antes de desligar a BIC.",
       "Bicarbonato só se pH < 6,9.",
@@ -309,7 +310,7 @@ export const ADULTO_2: Condicao[] = [
         { m: "Cloreto de potássio 19,1% (2,5 mEq/mL)", p: "K 3,3–5,2: 20–30 mEq (8–12 mL) em cada 1 L de soro. K < 3,3: 20–40 mEq/h antes da insulina." },
       ]},
       { t: "Glicemia ≤ 200–250", itens: [
-        { m: "Soro glicosado 5% + NaCl 0,45%", p: "150–250 mL/h EV." },
+        { m: "Soro glicosado 5% + NaCl 0,45%", p: "150–250 mL/h EV.", o: "Sem NaCl 0,45% pronto: SF 0,9% + água destilada em partes iguais (ex.: 250 + 250 mL)." },
         { m: "Insulina regular em BIC", p: "Reduzir para 0,02–0,05 UI/kg/h, manter glicemia 150–200 até resolver a acidose." },
       ]},
     ],

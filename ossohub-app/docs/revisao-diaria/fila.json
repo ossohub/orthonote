@@ -736,7 +736,7 @@
    "paginas": "21–40",
    "fonte": "PRV",
    "alvo": "ps",
-   "status": "pendente"
+   "status": "feito", "data": "2026-12-07", "resumo": "IAM com supra: tabela de tenecteplase por peso, alteplase em dose fixa > 65 kg e teto de 100 mg nas 1ªs doses de enoxaparina; CAD: regra de ajuste da insulina e fórmula do Na corrigido. Notas PRV em IAM, SCA sem supra, alergia, celulite, CAD, hiperglicemia, hipoglicemia, cólica e constipação.", "ids": ["iam-supra", "sca-ssst", "alergia", "celulite", "cad", "hiperglicemia", "hipoglicemia", "colica-abd", "constipacao"]
   },
   {
    "id": "PS-03-02",

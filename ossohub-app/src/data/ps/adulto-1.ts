@@ -121,8 +121,9 @@ export const ADULTO_1: Condicao[] = [
       { t: "Trombólise", itens: [
         { m: "AAS 100 mg", p: "300 mg VO mastigados." },
         { m: "Clopidogrel 75 mg", p: "300 mg (4 cp) VO; se > 75 anos, apenas 75 mg." },
-        { m: "Enoxaparina", p: "< 75 anos: 30 mg EV em bolus + 1 mg/kg SC 12/12 h (1ª dose 15 min após). ≥ 75 anos: sem bolus, 0,75 mg/kg SC 12/12 h.", o: "ClCr < 30: 1 mg/kg 1x/dia." },
-        { m: "Alteplase 50 mg (1 mg/mL)", p: "15 mg EV em bolus; 0,75 mg/kg em 30 min (máx. 50 mg); 0,5 mg/kg em 60 min (máx. 35 mg). Máximo total 100 mg.", o: "Alternativa: tenecteplase dose única por peso." },
+        { m: "Enoxaparina", p: "< 75 anos: 30 mg EV em bolus + 1 mg/kg SC 12/12 h (1ª dose 15 min após). ≥ 75 anos: sem bolus, 0,75 mg/kg SC 12/12 h.", o: "Teto de 100 mg por dose SC nas 2 primeiras doses (75 mg se ≥ 75 anos). ClCr < 30: 1 mg/kg 1x/dia." },
+        { m: "Tenecteplase 50 mg (5 mg/mL)", p: "Dose única EV em bolus (5–10 s) pelo peso: < 60 kg 30 mg (6 mL); 60–69 kg 35 mg (7 mL); 70–79 kg 40 mg (8 mL); 80–89 kg 45 mg (9 mL); ≥ 90 kg 50 mg (10 mL).", o: "≥ 75 anos: considerar metade da dose." },
+        { m: "Alteplase 50 mg (1 mg/mL)", p: "> 65 kg: 15 mg EV em bolus + 50 mg em 30 min + 35 mg em 60 min. ≤ 65 kg: 15 mg em bolus; 0,75 mg/kg em 30 min (máx. 50 mg); 0,5 mg/kg em 60 min (máx. 35 mg). Máximo total 100 mg.", o: "Usar se não houver tenecteplase." },
         { m: "Atorvastatina 80 mg", p: "1 cp VO 1x/dia." },
       ]},
     ],
