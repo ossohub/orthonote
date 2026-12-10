@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight, Activity, Apple, Bone, HeartPulse, Dumbbell, Footprints, Calculator } from "lucide-react";
 import { AREAS_ESP, TOPICOS } from "@/data/esporte";
+import { TEMAS_MUSC } from "@/data/musculacao";
 
 export const metadata: Metadata = { title: "Medicina Esportiva" };
 
@@ -44,6 +45,18 @@ export default function EsporteHub() {
             </li>
           );
         })}
+        <li>
+          <Link href="/esporte/musculacao" className="group oh-hub-card h-full">
+            <div className="flex items-center justify-between">
+              <span className="grid h-10 w-10 place-items-center rounded-xl bg-[#10B981]/15 text-[#6EE7B7]"><Dumbbell className="h-5 w-5" /></span>
+              <span className="oh-mono text-[11px] text-[#8C9AB0]">{TEMAS_MUSC.length} temas · prescrição</span>
+            </div>
+            <div>
+              <h2 className="flex items-center gap-1.5 text-base font-semibold text-white">Musculação <ArrowUpRight className="h-4 w-4 text-[#8C9AB0]" /></h2>
+              <p className="mt-1 text-sm leading-relaxed text-[#A3B1C6]">Treinos por gênero e por tipo, exercícios por grupo muscular e ferramenta de prescrição.</p>
+            </div>
+          </Link>
+        </li>
         <li>
           <Link href="/esporte/calculadoras" className="group oh-hub-card h-full">
             <div className="flex items-center justify-between">
