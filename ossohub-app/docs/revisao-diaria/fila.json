@@ -799,7 +799,15 @@
    "fonte": "INTEG",
    "alvo": "esporte",
    "arquivo": "ESP-04.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-10",
+   "resumo": "Sem erros no site. 4 notas INTEG: resposta individual à cafeína pelo gene CYP1A2 (dose menor para metabolizador lento; diverge da faixa do site), papel limitado do teste genético, genes do colágeno e risco de lesão (evidência inconsistente) e horário do treino conforme o cronotipo.",
+   "ids": [
+    "n-suplementos",
+    "n-energia",
+    "f-triagem-msk",
+    "f-periodizacao"
+   ]
   },
   {
    "id": "ESP-05-02",
