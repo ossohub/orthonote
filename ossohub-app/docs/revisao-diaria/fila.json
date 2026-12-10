@@ -763,7 +763,14 @@
    "paginas": "19–36",
    "fonte": "MPP",
    "alvo": "ps",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-10",
+   "resumo": "Antieméticos e penicilinas do manual: 9 notas MPP (3 diverge, 6 acrescenta) sobre ondansetrona na gastroenterite, tetos atuais de metoclopramida e domperidona, dimenidrinato por idade, bromoprida na insuficiência renal, alergia a AINE e potássio da penicilina cristalina. Vômitos ganhou sinais de alarme.",
+   "ids": [
+    "p-vomitos",
+    "p-febre",
+    "p-pneumonia"
+   ]
   },
   {
    "id": "ESP-03-02",

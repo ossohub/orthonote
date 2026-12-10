@@ -94,6 +94,8 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     // PED-03-01 — HGWA (tabela de diluição do Hosp. Waldemar Alcântara)
     { fonte: "HGWA", tipo: "acrescenta", texto: "Cetoprofeno gotas 20 mg/mL (1 gota ≈ 1 mg): 1 gota/kg/dose VO de 8/8 h, a partir de 1 ano. Mesmos cuidados do ibuprofeno (desidratação, dengue, varicela)." },
     // PS-03-02 (GPP) — planos A/B/C, CAD, exantemas, queimadura e recém-nascido
+    // PED-01-02 (MPP) — fim do capítulo de anti-inflamatórios
+    { fonte: "MPP", tipo: "acrescenta", texto: "Suspeita de alergia a AINE: história detalhada e, quando possível, teste de provocação com especialista (é o padrão-ouro). Confirmada, tratar dor e febre com paracetamol, medidas físicas, corticoide em dose anti-inflamatória, inibidor seletivo da COX-2 (se disponível) ou opioide se preciso." },
     { fonte: "GPP", tipo: "diverge", texto: "O guia escreve paracetamol 750 mg + cafeína (Tylenol®) a 1 gota/kg. A dose de 1 gota/kg vale para as gotas de paracetamol 200 mg/mL, sem cafeína; o comprimido de 750 mg com cafeína é de adulto e não se usa em criança." },
   ],
   "paracetamol-intox": [
@@ -108,6 +110,14 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "MDR", tipo: "concorda", texto: "Bromoprida a partir de 1 ano: gotas 4 mg/mL, 3–5 gotas/kg/dia divididas (cerca de 0,5–0,8 mg/kg/dia), máx. 30 gotas por dose." },
     // PED-03-01 — HGWA (tabela de diluição do Hosp. Waldemar Alcântara)
     { fonte: "HGWA", tipo: "acrescenta", texto: "Bromoprida EV (5 mg/mL): 0,1 mg/kg/dose = 0,02 mL/kg, até de 8/8 h. As gotas (1 gota/kg/dose 8/8 h) dão a mesma faixa do site. Vale o mesmo alerta de distonia; ondansetrona segue como 1ª escolha." },
+    // PED-01-02 — Manual de Prescrição Pediátrica (MPP): antieméticos
+    { fonte: "MPP", tipo: "diverge", texto: "O manual diz que não há evidência para antiemético na gastroenterite infantil. Estudos mais recentes mostram que uma dose de ondansetrona reduz os vômitos, a necessidade de soro EV e a internação. O site mantém ondansetrona como 1ª escolha para permitir a reidratação oral." },
+    { fonte: "MPP", tipo: "acrescenta", texto: "Ondansetrona: a partir de 4 anos pode-se usar dose fixa de 4 mg até de 8/8 h; até 8 mg por dose só em casos especiais (quimioterapia). Evitar em QT longo. O comprimido de dissolver na boca tem fenilalanina: cuidado na fenilcetonúria." },
+    { fonte: "MPP", tipo: "diverge", texto: "O manual usa metoclopramida 0,1–0,2 mg/kg/dose até 4 vezes ao dia (com difenidramina). Hoje o teto é 0,1–0,15 mg/kg/dose até 3 vezes ao dia (máx. 0,5 mg/kg/dia), por no máximo 5 dias, proibida abaixo de 1 ano e só como 2ª linha até 18 anos. Na insuficiência renal, dar 75%, 50% ou 25% da dose conforme o ClCr (o texto do manual inverte a conta)." },
+    { fonte: "MPP", tipo: "diverge", texto: "Domperidona: o manual aceita 0,25 mg/kg/dose com teto de 1 mg/kg/dia abaixo de 35 kg. As agências reduziram o teto para 0,75 mg/kg/dia (0,25 mg/kg até 3 vezes), por até 7 dias, pelo risco de arritmia. Não usar com QT longo; o próprio manual lembra que a eficácia não foi provada abaixo de 12 anos e 35 kg." },
+    { fonte: "MPP", tipo: "acrescenta", texto: "Dimenidrinato: teto de 5 mg/kg/dia; 2–5 anos até 75 mg/dia; 6–12 anos até 150 mg/dia; adolescente 50–100 mg a cada 4–6 h (máx. 400 mg/dia). IM: 1,25 mg/kg (2–12 anos). Não usar em glaucoma de ângulo fechado ou retenção urinária; soma sono com outros sedativos." },
+    { fonte: "MPP", tipo: "acrescenta", texto: "Bromoprida: dose igual à do site (0,5–1 mg/kg/dia ÷ 3, antes das refeições). Dar metade da dose se ClCr < 40 mL/min. Não usar com levodopa ou neurolépticos, nem se houver sangramento, obstrução ou perfuração digestiva, feocromocitoma ou epilepsia." },
+    { fonte: "MPP", tipo: "acrescenta", texto: "Outros antieméticos: meclizina só a partir de 12 anos (cinetose e vertigem); granisetrona e droperidol são de uso hospitalar (quimioterapia e pós-operatório), e o droperidol é proibido com QT longo. Antes do remédio: porções pequenas, alimentos frios e ambiente sem cheiros fortes." },
   ],
   "p-oma": [
     { fonte: "GPP", tipo: "diverge", texto: "O guia usa amoxicilina 50 mg/kg/dia (até 90). O site parte de 80–90 mg/kg/dia (dose alta, pela resistência do pneumococo). Em região de baixa resistência e sem fatores de risco, 50 mg/kg/dia é aceito." },
@@ -146,6 +156,8 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     // PED-03-01 — HGWA (tabela de diluição do Hosp. Waldemar Alcântara)
     { fonte: "HGWA", tipo: "diverge", texto: "Penicilina cristalina 200.000 UI/kg/dia e oxacilina 200 mg/kg/dia: a tabela divide de 4/4 h (6 doses); o site divide de 6/6 h. Ambos os intervalos são usados; nos casos graves, preferir 4/4 h. Tempo de tratamento da pneumonia: 7–10 dias." },
     { fonte: "HGWA", tipo: "acrescenta", texto: "Diluição da penicilina cristalina: rediluir a 50.000 UI/mL abaixo de 1 ano e a 100.000 UI/mL acima de 1 ano. Sem acesso venoso, a penicilina procaína 50.000 UI/kg/dia IM 1x/dia é opção." },
+    // PED-01-02 (MPP) — penicilinas
+    { fonte: "MPP", tipo: "acrescenta", texto: "Penicilina cristalina potássica leva cerca de 1,7 mEq de potássio por milhão de UI: atenção em insuficiência renal e hipercalemia. Acima de 20 milhões de UI/dia pode causar convulsões e mioclonias. O manual usa oxacilina 100–150 mg/kg/dia ÷ 4; o site sobe a 150–200 mg/kg/dia quando há suspeita de estafilococo ou empiema." },
     // PS-03-02 (GPP) — planos A/B/C, CAD, exantemas, queimadura e recém-nascido
     { fonte: "GPP", tipo: "acrescenta", texto: "Menor de 2 meses com pneumonia é sempre grave: internar e tratar com ampicilina (ou penicilina cristalina) + aminoglicosídeo (gentamicina ou amicacina). Pneumonia muito grave (cianose, dependente de O₂) acima de 2 meses: oxacilina + ceftriaxona. Ambulatorial: amoxicilina VO ou penicilina procaína IM." },
   ],

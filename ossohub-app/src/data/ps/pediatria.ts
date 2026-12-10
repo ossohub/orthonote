@@ -72,6 +72,7 @@ export const PEDIATRIA: Condicao[] = [
       "Avaliar desidratação, abdome (invaginação, apendicite, estenose de piloro), sinais meníngeos e glicemia.",
       "Após antiemético: teste de tolerância oral com SRO em pequenas quantidades.",
     ],
+    alarme: ["Vômito bilioso (verde), com sangue ou em jato, letargia, fontanela abaulada, rigidez de nuca, dor ou distensão abdominal, febre persistente → investigar causa grave antes de só tratar o sintoma."],
     rx: [
       { t: "PS", itens: [
         { m: "Ondansetrona 2 mg/mL (ampola)", p: "0,15 mg/kg EV/IM (máx. 4 mg).", k: { d: 0.15, max: 4, c: 2, f: "mL" } },
@@ -154,7 +155,7 @@ export const PEDIATRIA: Condicao[] = [
         { m: "Oxacilina 500 mg", p: "150–200 mg/kg/dia EV ÷ 4 (suspeita de estafilococo/empiema).", k: { d: [150, 200], por: "dia", n: 4, max: 2000 } },
       ]},
     ],
-    fontes: ["GPP", "PSZ", "HGWA"],
+    fontes: ["GPP", "PSZ", "HGWA", "MPP"],
   },
   {
     id: "p-asma", titulo: "Crise de asma / sibilância", area: "pediatria", sistema: "Respiratório",
