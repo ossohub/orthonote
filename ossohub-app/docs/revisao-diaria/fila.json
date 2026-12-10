@@ -780,7 +780,16 @@
    "fonte": "KAPOOR",
    "alvo": "esporte",
    "arquivo": "ESP-03.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-10",
+   "resumo": "Reabilitação após fratura ganhou o alerta de gesso apertado (abrir o gesso, risco de síndrome compartimental) e notas com tempos aproximados de consolidação, causas de atraso, locais de necrose avascular e embolia gordurosa. Acrescentados exame da suspeita de fratura, imobilização no campo, fratura da marcha dos metatarsos e fraturas-avulsão; nota diverge sobre o esquema antigo de analgesia/choque do livro.",
+   "ids": [
+    "r-fratura",
+    "r-agudo",
+    "r-equipe-campo",
+    "l-antepe",
+    "l-lesao-muscular"
+   ]
   },
   {
    "id": "ESP-04-03",
