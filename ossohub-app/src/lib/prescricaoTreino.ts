@@ -21,7 +21,7 @@ export type EntradaTreino = {
   semente?: number;
 };
 
-type Vaga = { g?: GrupoMusc[]; p?: Padrao[]; composto?: boolean };
+type Vaga = { g?: GrupoMusc[]; p?: Padrao[]; composto?: boolean; /** padrão preferido (tenta primeiro) */ pref?: Padrao[]; /** some se não houver opção */ opcional?: boolean };
 type ModeloDia = { nome: string; foco: string; vagas: Vaga[]; extras?: Partial<Record<Enfase, Vaga[]>> };
 
 export type ItemTreino = { vaga: Vaga; ex: Exercicio | null; aviso?: string };
@@ -45,21 +45,19 @@ const V = {
   puxH: { p: ["puxar-horizontal"] as Padrao[] },
   puxV: { p: ["puxar-vertical"] as Padrao[] },
   core: { p: ["core-anti", "core-flexao"] as Padrao[] },
-  potencia: { p: ["potencia"] as Padrao[] },
+  potencia: { p: ["potencia"] as Padrao[], opcional: true },
   gluteo: { g: ["gluteos"] as GrupoMusc[] },
-  posterior: { g: ["posteriores"] as GrupoMusc[] },
-  quad: { g: ["quadriceps"] as GrupoMusc[] },
+  posterior: { g: ["posteriores"] as GrupoMusc[], pref: ["isolador"] as Padrao[] },
+  quad: { g: ["quadriceps"] as GrupoMusc[], pref: ["isolador"] as Padrao[] },
   pant: { g: ["panturrilha"] as GrupoMusc[] },
   adut: { g: ["adutores"] as GrupoMusc[] },
   peito: { g: ["peito"] as GrupoMusc[] },
   costas: { g: ["costas"] as GrupoMusc[] },
-  ombro: { g: ["ombros"] as GrupoMusc[] },
+  ombro: { g: ["ombros"] as GrupoMusc[], pref: ["isolador"] as Padrao[] },
   biceps: { g: ["biceps"] as GrupoMusc[] },
   triceps: { g: ["triceps"] as GrupoMusc[] },
 };
 
-const SUP_EXTRA: Vaga[] = [V.peito, V.costas, V.ombro];
-const INF_EXTRA: Vaga[] = [V.gluteo, V.posterior, V.adut];
 
 const CORPO_A: ModeloDia = { nome: "Corpo todo A", foco: "Agachar, empurrar e puxar", vagas: [V.agachar, V.empH, V.puxV, V.dobradica, V.empV, V.core, V.biceps, V.pant], extras: { inferiores: [V.gluteo], superiores: [V.costas] } };
 const CORPO_B: ModeloDia = { nome: "Corpo todo B", foco: "Quadril, avanço e remadas", vagas: [V.dobradica, V.puxH, V.avanco, V.empH, V.core, V.triceps, V.ombro, V.pant], extras: { inferiores: [V.gluteo], superiores: [V.peito] } };
@@ -125,8 +123,9 @@ export function montarTreino(e: EntradaTreino): PlanoTreino {
       [(x) => comEquip(x), "acima do nível escolhido — ensinar com cuidado"],
       [(x) => x.nivel <= nivelMax, "precisa de equipamento que não foi marcado"],
     ];
-    for (const [filtro, aviso] of tentativas) {
-      const op = EXERCICIOS.filter((x) => serve(x, v) && permitido(x) && filtro(x) && !jaNoDia.has(x.id));
+    const formas: Vaga[] = v.pref ? [{ ...v, p: v.pref }, v] : [v];
+    for (const [filtro, aviso] of tentativas) for (const vv of formas) {
+      const op = EXERCICIOS.filter((x) => serve(x, vv) && permitido(x) && filtro(x) && !jaNoDia.has(x.id));
       if (!op.length) continue;
       // varia ao longo da semana: prefere o menos usado, depois roda pela posição do dia
       op.sort((a, b) => (usados.get(a.id) ?? 0) - (usados.get(b.id) ?? 0) || Number(b.composto) - Number(a.composto));
@@ -144,10 +143,10 @@ export function montarTreino(e: EntradaTreino): PlanoTreino {
   if (e.faixa === "idoso") qtd = Math.min(qtd, 6);
   const dias: DiaTreino[] = div.dias.map((m, i) => {
     const base = [...(e.objetivo === "potencia" ? [V.potencia] : []), ...m.vagas];
-    const extra = e.enfase === "equilibrado" ? [] : (m.extras?.[e.enfase] ?? (e.enfase === "inferiores" ? INF_EXTRA : SUP_EXTRA).slice(0, 1));
+    const extra = e.enfase === "equilibrado" ? [] : (m.extras?.[e.enfase] ?? []);
     const vagas = [...base.slice(0, Math.max(3, qtd - extra.length)), ...extra].slice(0, qtd);
     const ja = new Set<string>();
-    const itens = vagas.map((v) => escolher(v, i, ja));
+    const itens = vagas.map((v) => escolher(v, i, ja)).filter((it) => it.ex || !it.vaga.opcional);
     return { nome: div.dias.length > 1 ? `Dia ${i + 1} — ${m.nome}` : m.nome, foco: m.foco, itens };
   });
 

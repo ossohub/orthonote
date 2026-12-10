@@ -10,7 +10,7 @@ export type FonteMusc =
   | "CORE50" | "SENIOR" | "STRETCH" | "MORAN";
 
 export const FONTES_MUSC: Record<FonteMusc, string> = {
-  NSCA: "Haff & Triplett (eds.) — Essentials of Strength Training and Conditioning (NSCA, 4ª ed.)",
+  NSCA: "Haff & Triplett (eds.) — Essentials of Strength Training and Conditioning (NSCA, 5ª ed., 2027)",
   FOUND: "Swimmer Strength — Foundations of Strength Training (2020)",
   NEWANAT: "Vella — New Anatomy for Strength & Fitness Training: An Illustrated Guide",
   W90: "The 90-Day Weight Training Plan: An Effective Workout and Nutrition Program (Rockridge, 2020)",
