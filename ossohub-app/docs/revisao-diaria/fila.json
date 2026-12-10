@@ -754,7 +754,7 @@
    "paginas": "21–40",
    "fonte": "PSZ",
    "alvo": "ps",
-   "status": "pendente"
+   "status": "feito", "data": "2026-12-09", "resumo": "Nova condição: anemia ferropriva (ferro VO e EV). Acrescentados alta da DPOC (LABA + LAMA), meropenem na pancreatite infectada, sulfametoxazol-trimetoprima na cistite e medidas não farmacológicas da DRGE; azitromicina corrigida para 1,5 g no total (OMA, DPOC, pneumonia). 34 notas da 1ª edição: corticoide e duração na sinusite/DPOC, amoxicilina-clavulanato na faringite, hidratação agressiva na pancreatite, quinolona isolada na colangite, quinolonas na cistite, terlipressina, transição da CAD.", "ids": ["oma-adulto", "sinusite", "faringo", "asma", "dpoc", "pac", "tep-tvp", "diarreia", "hda", "encef-hep", "pancreatite", "biliar", "dispepsia", "cad", "hiperglicemia", "cistite", "anemia-ferropriva"]
   },
   {
    "id": "PED-01-02",

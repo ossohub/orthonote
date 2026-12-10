@@ -276,6 +276,8 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
   "tep-tvp": [
     { fonte: "PSZ", tipo: "acrescenta", texto: "O guia traz a profilaxia com enoxaparina 40 mg SC 1x/dia e o alvo de TTPa da heparina (1,5–2,3 vezes o normal); os dois entraram na prescrição do site." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "Alteplase no TEP: 100 mg em 2 h, mas sem passar de 1,5 mg/kg no paciente com menos de 65 kg. Estreptoquinase tem dois esquemas: 1.500.000 UI em 2 h, ou 250.000 UI em 30 min seguidas de 100.000 UI/h por 24 h." },
+    // PS-04-02 (PSZ 1ª ed.)
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Dose plena de enoxaparina é pelo peso (1 mg/kg 12/12 h). A receita pronta de 2 seringas de 40 mg (80 mg) 12/12 h só acerta para quem pesa cerca de 80 kg. Na profilaxia do obeso grave (IMC ≥ 40), o guia lembra a opção de 0,5 mg/kg 1x/dia." },
   ],
   enxaqueca: [
     { fonte: "PSZ", tipo: "diverge", texto: "Clorpromazina: o guia faz 0,1 mg/kg EV em 3 min e depois 0,7 mg/kg em BIC em 30 min (até 3 vezes). Uma dose de 0,7 mg/kg (cerca de 50 mg em 70 kg) aumenta muito o risco de hipotensão; o site mantém 0,1 mg/kg repetível a cada 15 min (até 3 doses), com hidratação." },
@@ -295,6 +297,9 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
   ],
   asma: [
     { fonte: "PSZ", tipo: "acrescenta", texto: "Opção ao fenoterol na nebulização: salbutamol 5 mg (20 gotas da solução de 5 mg/mL) em 3–4 mL de SF a cada 20 min na 1ª hora. Corticoide de alta no guia: prednisolona 40 mg pela manhã por 5 dias." },
+    // PS-04-02 (PSZ 1ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "Na crise grave, o guia faz hidrocortisona 500 mg EV de ataque. A GINA usa 100–200 mg EV (ou corticoide VO equivalente); doses maiores não trazem ganho. O site usa 200–300 mg." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "A crise grave também pode ser tratada só com spray e espaçador: salbutamol 4–10 jatos + ipratrópio 4 jatos de 20/20 min na 1ª hora, de 1/1 h se o broncoespasmo seguir intenso e de 2/2 a 6/6 h após o controle. Conferir o frasco do ipratrópio: no Brasil o spray costuma ter 20 mcg/jato." },
   ],
   // PS-02-02 (PRV) — alergia, celulite, CAD, hipoglicemia, cólica e constipação
   alergia: [
@@ -310,9 +315,14 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "PRV", tipo: "acrescenta", texto: "Enquanto espera os exames: SF 0,9% 1.500 mL na 1ª hora, depois 500 mL/h, monitor e glicemia 1/1 h. Pedir gasometria, hemograma, PCR, Na/K/Cl, ureia e creatinina, urina e RX de tórax, e procurar o fator desencadeante." },
     { fonte: "PRV", tipo: "acrescenta", texto: "KCl prático: 10 mL de KCl 19,1% (ou 20 mL de KCl 10%) em cada 1 L de soro. Com K < 3,3, correr esse litro em 1 h antes da insulina; com K 3,3–5,0, junto com a insulina em 2 h; com K > 5,0, soro sem potássio." },
     { fonte: "PRV", tipo: "diverge", texto: "Faixas de potássio: o guia usa 3,3 e 5,0 mEq/L; o site usa 3,3 e 5,2 (consenso ADA clássico). O consenso internacional de 2024 subiu o corte para segurar a insulina para K < 3,5. Na dúvida, repor potássio antes de começar a insulina." },
+    // PS-04-02 (PSZ 1ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "Com K < 3,3, o guia repõe 10–30 mEq por litro de soro. A ADA repõe mais rápido, 20–40 mEq/h com monitor, e só começa a insulina com K > 3,3 (é o que o site usa)." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Saída da BIC: o guia aplica 10 U de insulina regular SC e desliga a bomba 1 h depois. Sem esquema prévio, começar basal-bolus com 0,2–0,5 U/kg/dia: metade NPH (2/3 de manhã, 1/3 à noite) e metade regular dividida nas 3 refeições." },
   ],
   hiperglicemia: [
     { fonte: "PRV", tipo: "diverge", texto: "Para a hiperglicemia sem sintomas (descompensação crônica), o guia não recomenda insulina no PS: ajustar o tratamento de casa, reforçar adesão, orientar sinais de alarme de CAD/EHH e encaminhar para a atenção primária. O site traz escala de insulina SC; reservá-la para o paciente sintomático ou desidratado." },
+    // PS-04-02 (PSZ 1ª ed.)
+    { fonte: "PSZ", tipo: "acrescenta", texto: "No paciente internado, a meta é glicemia de 140–180 mg/dL; começar insulina quando 2 medidas passam de 180. Insulina EV contínua fica para o paciente grave ou de difícil controle, com glicemia de 1/1 h: abaixo de 100, desligar; abaixo de 70, desligar e dar glicose 50%." },
   ],
   hipoglicemia: [
     { fonte: "PRV", tipo: "acrescenta", texto: "Exemplos de 15 g de carboidrato: 1 colher de sopa rasa de açúcar ou mel, 150 mL de refrigerante comum ou de suco de laranja, ou 3 balas. Depois de reverter (> 70 mg/dL), oferecer um lanche." },
@@ -353,6 +363,61 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "GPP", tipo: "diverge", texto: "Na VPP do prematuro < 34 semanas, o guia começa com O₂ a 40%. A SBP (2022) começa com 30% e titula pela oximetria; ≥ 34 semanas, ar ambiente (21%), como no guia." },
     { fonte: "GPP", tipo: "diverge", texto: "O guia usa adrenalina 0,01 mg/kg (teto de 0,3 mg). A SBP (2022) usa 0,02 mg/kg EV pela veia umbilical (faixa 0,01–0,03 mg/kg = 0,1–0,3 mL/kg da solução 0,1 mg/mL), repetível a cada 3–5 min, e 0,05–0,1 mg/kg uma única vez pela cânula enquanto não há acesso." },
     { fonte: "GPP", tipo: "acrescenta", texto: "Clampeamento do cordão: 1–3 min no RN a termo com boa vitalidade e 30–60 s no pré-termo. Se o RN não estiver bem (não respira, hipotônico), clampear logo e iniciar a reanimação." },
+  ],
+  // PS-04-02 (PSZ 1ª ed.) — otorrino, respiratório, gastro, endócrino e urinário
+  "oma-adulto": [
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Falha do tratamento = febre, otalgia ou otorreia que persistem 48–72 h após o início do antibiótico. Nesse caso, o guia troca para cefuroxima 500 mg 12/12 h por 10 dias. Somar lavagem nasal com SF 2–4x/dia e analgesia." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Outras opções do guia para alergia à penicilina: claritromicina 500 mg 12/12 h por 10 dias ou levofloxacino 750 mg 1x/dia por 5 dias (quinolona fica de reserva)." },
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia dá azitromicina 500 mg por 5 dias (2,5 g no total). Os esquemas usuais somam 1,5 g: 500 mg por 3 dias, ou 500 mg no 1º dia e 250 mg do 2º ao 5º. O site passou a escrever assim (também na DPOC e na pneumonia)." },
+  ],
+  sinusite: [
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia trata por 10 dias com amoxicilina + clavulanato. No adulto, 5–7 dias bastam (IDSA), como no site. Para alergia, o guia usa levofloxacino de 1ª linha; o site prefere doxiciclina e guarda a quinolona para a falha." },
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia soma prednisolona 40 mg por 5 dias. Corticoide oral não tem benefício consistente na rinossinusite aguda; se usar, só curto, na dor intensa ou com pólipos, e junto do tratamento principal." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Critério europeu (EPOS) para pensar em bactéria: 3 de 5 — secreção com cor alterada, dor local forte (muitas vezes de um lado), febre > 38 °C, PCR/VHS alta e piora depois de melhora. A budesonida do guia (32 mcg, 2 jatos por narina 12/12 h) dá a mesma dose diária do site." },
+  ],
+  faringo: [
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia trata com amoxicilina + clavulanato 875/125 mg 12/12 h por 10 dias. O estreptococo do grupo A continua sensível à penicilina: amoxicilina sozinha basta (site); o clavulanato só soma diarreia e custo." },
+    { fonte: "PSZ", tipo: "diverge", texto: "Corticoide: o guia usa prednisolona 60 mg por 3 dias; o site usa dexametasona 10 mg em dose única. Os dois aliviam a dor; uma dose costuma bastar." },
+  ],
+  dpoc: [
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia mantém prednisolona 40 mg por 7 dias. A GOLD usa 5 dias (o estudo REDUCE mostrou que 5 dias equivalem a 14), como o site." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Alta: broncodilatador de resgate (salbutamol) e, no guia, ipratrópio 2 jatos 6/6 h por 7 dias. Manutenção pela GOLD: grupo A, um broncodilatador; grupo B, LABA + LAMA (ex.: formoterol 12 mcg 12/12 h + tiotrópio 2,5 mcg 2 jatos 1x/dia). Entrou um bloco de alta no site. Com LAMA, suspender o ipratrópio." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Claritromicina 500 mg 12/12 h por 7 dias é outra opção oral do guia. Levofloxacino fica para quem tem risco de Pseudomonas, como no site." },
+  ],
+  pac: [
+    { fonte: "PSZ", tipo: "diverge", texto: "Com comorbidade, o guia associa amoxicilina + clavulanato a azitromicina 500 mg por 7 dias. No combinado, o macrolídeo precisa só de 3–5 dias (1,5 g no total). Sem comorbidade, amoxicilina 1 g 8/8 h basta; o clavulanato fica para quem tem comorbidade ou usou antibiótico há pouco." },
+  ],
+  diarreia: [
+    { fonte: "PSZ", tipo: "diverge", texto: "Na diarreia infecciosa, o guia soma ciprofloxacino 5 dias + metronidazol 7 dias para todos. O site só usa antibiótico na disenteria com febre ou toxemia (ciprofloxacino 3 dias ou azitromicina). Metronidazol só se suspeita de giárdia, ameba ou C. difficile." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "O guia dilui o soro de reidratação comercial em 500 mL; o envelope do SUS vai em 1 L. Seguir a embalagem: diluir errado deixa a solução concentrada demais. Suspender café, leite e remédios que soltam o intestino; probiótico encurta a diarreia em 1–2 dias." },
+  ],
+  hda: [
+    { fonte: "PSZ", tipo: "diverge", texto: "Terlipressina: o guia faz 2 mg de ataque e depois 1 mg 4/4 h. O Baveno VII mantém 2 mg 4/4 h nas primeiras 48 h (1 mg se < 50 kg) e só depois reduz para 1 mg, como o site." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Octreotide com ampola de 0,5 mg/mL: 1 ampola (500 mcg) em 250 mL de SF dá 2 mcg/mL; bolus de 50 mcg = 25 mL e manutenção de 50 mcg/h = 25 mL/h. Conferir a ampola (há de 0,1 mg/mL)." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Profilaxia de PBE: outras opções do guia por 7 dias são ciprofloxacino 400 mg EV 12/12 h ou norfloxacino 400 mg VO 12/12 h; na cirrose avançada, a ceftriaxona é preferida. Lactulose 20–40 mL 12/12 h ajuda a prevenir encefalopatia no cirrótico que sangra. IBP pode parar após a EDA se não houver úlcera." },
+  ],
+  "encef-hep": [
+    { fonte: "PSZ", tipo: "acrescenta", texto: "O guia usa metronidazol 400 mg 8/8 h ou rifaximina 550 mg 12/12 h por 14 dias. Metronidazol só por pouco tempo (uso longo causa neuropatia). Casos refratários: L-ornitina L-aspartato 5 g VO 1–2x/dia. Cabeceira elevada, curva térmica e sinais vitais 6/6 h." },
+  ],
+  pancreatite: [
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia hidrata com SF 3 mL/kg/h por 8–12 h, mantém jejum por 48 h e estratifica por Ranson. O estudo WATERFALL (2022) mostrou que hidratação agressiva causa mais sobrecarga sem benefício: o site usa Ringer moderado (1,5 mL/kg/h) e dieta oral assim que tolerar. Ranson só fecha em 48 h; BISAP e falência orgânica ajudam antes." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Antibiótico só se infecção comprovada ou provável: o guia usa meropenem 1 g 8/8 h. Entrou na prescrição do site." },
+  ],
+  biliar: [
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia usa ciprofloxacino EV sozinho na colangite. A quinolona não cobre anaeróbios: o Tokyo Guidelines 2018 a associa a metronidazol. Duração: o guia faz 7–10 dias; o TG18 faz 4–7 dias depois de drenar a via biliar. Piperacilina + tazobactam é 4,5 g 6/6 h (o guia escreve 8/8 h)." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Colangite grave (choque, confusão — pêntade de Reynolds): cefepima 2 g 8/8 h + metronidazol 500 mg 8/8 h, ou piperacilina + tazobactam, com drenagem biliar urgente. Balanço hídrico e sinais vitais seriados." },
+  ],
+  dispepsia: [
+    { fonte: "PSZ", tipo: "diverge", texto: "Na DRGE, o guia soma domperidona ou bromoprida 10 mg 8/8 h ao IBP. As diretrizes não recomendam procinético de rotina: não melhora o refluxo e traz risco de arritmia (domperidona) e de efeito extrapiramidal (bromoprida)." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Tratamento empírico de 4–12 semanas; esomeprazol 20–40 mg é opção ao omeprazol. Medidas sem remédio (cabeceira elevada, não comer antes de deitar, perder peso, parar de fumar) entraram no manejo do site." },
+  ],
+  cistite: [
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia usa ciprofloxacino por 5 dias e levofloxacino 750 mg por 5 dias, doses e tempos de pielonefrite. Na cistite, poupar quinolonas; se precisar, 3 dias (ciprofloxacino 250–500 mg 12/12 h ou levofloxacino 250 mg 1x/dia). Nitrofurantoína: o guia faz 7 dias; 5 dias bastam." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Sulfametoxazol + trimetoprima 800/160 mg 12/12 h por 3 dias, se a resistência local for < 20%, entrou no site. Amoxicilina + clavulanato 500/125 mg 8/8 h é 2ª linha (menos eficaz)." },
+  ],
+  "anemia-ferropriva": [
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia dá sulfato ferroso 300 mg (60 mg de ferro) 3x/dia. Estudos de absorção mostram que 1 tomada ao dia ou em dias alternados aproveita o ferro igual ou melhor, com menos náusea e constipação; o site usa 1x/dia." },
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia dilui 5–10 mL de Noripurum® EV em 250 mL de SF. A bula limita a diluição a 1 mL para 20 mL (até 100 mL para 100 mg; até 200 mL para 200 mg), por estabilidade; o tempo mínimo de 30 min para 200 mg vale nos dois." },
   ],
 };
 
@@ -486,5 +551,29 @@ export const NOVOS_PS: Condicao[] = [
       ]},
     ],
     fontes: ["GPP"],
+  },
+  // PS-04-02 (PSZ 1ª ed.)
+  {
+    id: "anemia-ferropriva", titulo: "Anemia ferropriva — ferro oral e endovenoso", area: "adulto", sistema: "Suporte avançado",
+    tags: ["anemia", "ferro", "ferropenia", "sulfato ferroso", "noripurum", "sacarato de hidróxido férrico", "ganzoni"],
+    resumo: "Achar a causa (sangramento, dieta, má absorção); ferro VO 1x/dia ou em dias alternados; ferro EV se intolerância, má absorção ou pressa; transfundir só se instável ou Hb < 7.",
+    manejo: [
+      "Confirmar: Hb baixa com VCM/HCM baixos e ferritina baixa (< 30 ng/mL; até 100 se inflamação). Procurar a causa: perda menstrual, sangramento digestivo (EDA/colonoscopia no homem e na mulher após a menopausa), dieta, cirurgia bariátrica, doença celíaca.",
+      "Sintomas graves, instabilidade, isquemia ou Hb < 7 (< 8 em coronariopata) → concentrado de hemácias (ver Hemocomponentes). Fora disso, ferro e não sangue.",
+      "Ferro oral: 1x/dia ou em dias alternados absorve tão bem quanto várias tomadas e dá menos efeito no estômago. Tomar longe de leite, café, chá e antiácido; suco cítrico ajuda.",
+      "Ferro EV: intolerância ou falha do oral, má absorção (bariátrica, doença inflamatória), perda contínua, gestação avançada ou pré-operatório próximo.",
+      "Déficit total de ferro (Ganzoni): peso (kg) × (Hb alvo − Hb atual) × 2,4 + 500 mg de reserva. Dividir em aplicações.",
+      "Resposta esperada: reticulócitos sobem em 7–10 dias e Hb sobe cerca de 1–2 g/dL em 3–4 semanas. Manter o ferro oral por cerca de 3 meses após normalizar a Hb, para repor a reserva.",
+    ],
+    alarme: ["Anemia com sangramento ativo, dor torácica, dispneia em repouso ou síncope → tratar como urgência.", "Ferro EV: observar reação durante a infusão; não aplicar em infecção ativa grave."],
+    rx: [
+      { t: "Alta — ferro oral", itens: [
+        { m: "Sulfato ferroso 40 mg de ferro elementar (cp)", p: "1–2 cp VO 1x/dia (ou em dias alternados), 1 h antes de refeição, com suco cítrico.", o: "Fezes escuras são esperadas. Conferir o ferro elementar do comprimido (há de 40 e de 60 mg)." },
+      ]},
+      { t: "Ferro endovenoso", itens: [
+        { m: "Sacarato de hidróxido férrico 100 mg/5 mL (Noripurum® EV)", p: "100–200 mg (5–10 mL) por aplicação, até 3x/semana, até completar o déficit calculado. Diluir só em SF 0,9% e infundir devagar (200 mg em pelo menos 30 min).", o: "Pela bula, não diluir mais que 1 mL para 20 mL de SF (100 mg em até 100 mL; 200 mg em até 200 mL)." },
+      ]},
+    ],
+    fontes: ["PSZ"],
   },
 ];

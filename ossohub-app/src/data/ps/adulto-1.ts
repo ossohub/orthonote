@@ -480,9 +480,14 @@ export const ADULTO_1: Condicao[] = [
         { m: "Ipratrópio 0,25 mg/mL", p: "40 gotas (500 mcg) em 3–5 mL SF por nebulização de 4/4–6/6 h." },
         { m: "Prednisona 20 mg", p: "40 mg VO 1x/dia por 5 dias.", o: "Ou metilprednisolona 40 mg EV/dia." },
       ]},
+      { t: "Alta — receita", itens: [
+        { m: "Prednisona 20 mg", p: "40 mg VO 1x/dia pela manhã, completando 5 dias." },
+        { m: "Salbutamol 100 mcg/jato", p: "2–4 jatos com espaçador de 4/4–6/6 h se falta de ar." },
+        { m: "Tiotrópio 2,5 mcg/jato + formoterol 12 mcg/cápsula", p: "Tiotrópio 2 jatos 1x/dia + formoterol 1 cápsula inalada 12/12 h (manutenção LABA + LAMA).", o: "Ou associação fixa LABA + LAMA. Com LAMA, não manter ipratrópio. Encaminhar para ajuste." },
+      ]},
       { t: "Antibiótico (ambulatorial)", itens: [
         { m: "Amoxicilina + clavulanato 875/125 mg", p: "1 cp VO 12/12 h por 5–7 dias." },
-        { m: "Azitromicina 500 mg", p: "1 cp VO 1x/dia por 3–5 dias.", o: "Alérgicos a betalactâmico." },
+        { m: "Azitromicina 500 mg", p: "500 mg VO 1x/dia por 3 dias (ou 500 mg no 1º dia e 250 mg do 2º ao 5º).", o: "Alérgicos a betalactâmico." },
         { m: "Levofloxacino 750 mg", p: "1 cp VO 1x/dia por 5 dias.", o: "Risco de Pseudomonas/falha prévia." },
       ]},
       { t: "Antibiótico (internação)", itens: [
@@ -506,7 +511,7 @@ export const ADULTO_1: Condicao[] = [
       { t: "Ambulatorial", itens: [
         { m: "Amoxicilina 500 mg", p: "1 g VO 8/8 h por 5–7 dias (sem comorbidades)." },
         { m: "Amoxicilina + clavulanato 875/125 mg", p: "1 cp VO 12/12 h por 7 dias." },
-        { m: "Azitromicina 500 mg", p: "1 cp VO 1x/dia por 3–5 dias." },
+        { m: "Azitromicina 500 mg", p: "500 mg VO 1x/dia por 3 dias (ou 500 mg no 1º dia e 250 mg do 2º ao 5º)." },
         { m: "Claritromicina 500 mg", p: "1 cp VO 12/12 h por 7 dias.", o: "Alternativa ao azitro." },
         { m: "Levofloxacino 750 mg", p: "1 cp VO 1x/dia por 5 dias.", o: "Alérgicos/comorbidades." },
       ]},
@@ -616,7 +621,7 @@ export const ADULTO_1: Condicao[] = [
       { t: "Alta — receita", itens: [
         { m: "Amoxicilina + clavulanato 875/125 mg", p: "1 cp VO 12/12 h por 7–10 dias." },
         { m: "Cefuroxima 500 mg", p: "1 cp VO 12/12 h por 7–10 dias.", o: "Alergia não grave a penicilina." },
-        { m: "Azitromicina 500 mg", p: "1 cp VO 1x/dia por 3–5 dias.", o: "Alergia grave a penicilina." },
+        { m: "Azitromicina 500 mg", p: "500 mg VO 1x/dia por 3 dias (ou 500 mg no 1º dia e 250 mg do 2º ao 5º).", o: "Alergia grave a penicilina." },
         { m: "Ibuprofeno 600 mg", p: "1 cp VO 8/8 h por 3–5 dias." },
       ]},
     ],

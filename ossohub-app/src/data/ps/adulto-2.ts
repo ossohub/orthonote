@@ -79,6 +79,7 @@ export const ADULTO_2: Condicao[] = [
       "Excluir causa cardíaca em dor epigástrica (ECG se fator de risco).",
       "Sinais de alarme: perda de peso, disfagia, anemia, sangramento, vômitos persistentes, massa.",
       "Pesquisar e tratar H. pylori; suspender AINE.",
+      "DRGE: cabeceira elevada, não comer 2–3 h antes de deitar, evitar refeições volumosas e o que piora (café, chocolate, refrigerante, condimentos), perder peso e parar de fumar.",
     ],
     rx: [
       { t: "No PS", itens: [
@@ -172,6 +173,7 @@ export const ADULTO_2: Condicao[] = [
         { m: "Morfina 10 mg/mL", p: "2–4 mg EV 4/4 h se dor intensa." },
         { m: "Ondansetrona 4 mg/2 mL", p: "4–8 mg EV 8/8 h se náuseas." },
         { m: "Enoxaparina 40 mg", p: "40 mg SC 1x/dia (profilaxia de TEV)." },
+        { m: "Meropenem 1 g", p: "1 g EV 8/8 h.", o: "Só se necrose infectada (ou colangite associada); não usar como profilaxia." },
       ]},
     ],
     fontes: ["PSZ"],
@@ -371,6 +373,7 @@ export const ADULTO_2: Condicao[] = [
         { m: "Fosfomicina 3 g", p: "1 envelope em ½ copo de água à noite, dose única." },
         { m: "Nitrofurantoína 100 mg", p: "1 cp VO 6/6 h por 5 dias.", o: "Evitar se TFG < 30." },
         { m: "Cefalexina 500 mg", p: "1 cp VO 6/6 h por 5–7 dias.", o: "Opção na gestante." },
+        { m: "Sulfametoxazol + trimetoprima 800/160 mg", p: "1 cp VO 12/12 h por 3 dias.", o: "Só se a resistência local for < 20%. Evitar no 1º trimestre e no fim da gestação." },
         { m: "Fenazopiridina 200 mg", p: "1 cp VO 8/8 h por 2 dias se disúria intensa.", o: "Urina fica alaranjada." },
       ]},
     ],
