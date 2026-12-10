@@ -109,6 +109,8 @@ export const NAV_SECTIONS: NavSection[] = [
       { href: "/anatomia/perna-pe",     label: "Perna, tornozelo e pé", icon: Bone,  desc: "Anatomia e exame físico do tornozelo e pé." },
       { href: "/anatomia/cervical",     label: "Coluna cervical e torácica", icon: Bone, desc: "Anatomia e exame físico da coluna cervical." },
       { href: "/anatomia/toracolombar", label: "Coluna lombar e sacroilíaca", icon: Bone, desc: "Anatomia e exame físico da coluna lombar." },
+      { href: "/anatomia/neuro",        label: "Nervos periféricos",  icon: Bone,      desc: "Plexos, dermátomos, miótomos, reflexos e força muscular." },
+      { href: "/anatomia/pediatria",    label: "Criança",             icon: Bone,      desc: "Exame ortopédico da criança." },
     ],
   },
   {

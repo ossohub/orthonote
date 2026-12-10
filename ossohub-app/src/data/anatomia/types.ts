@@ -4,7 +4,7 @@
 
 export type RegiaoAnat =
   | "ombro" | "cotovelo" | "mao-punho" | "quadril" | "joelho" | "perna-pe"
-  | "cervical" | "toracolombar" | "geral";
+  | "cervical" | "toracolombar" | "neuro" | "pediatria" | "geral";
 
 export const REGIOES_ANAT: { id: RegiaoAnat; titulo: string; desc: string }[] = [
   { id: "ombro", titulo: "Ombro e braço", desc: "Cintura escapular, manguito, plexo braquial proximal." },
@@ -15,16 +15,37 @@ export const REGIOES_ANAT: { id: RegiaoAnat; titulo: string; desc: string }[] = 
   { id: "perna-pe", titulo: "Perna, tornozelo e pé", desc: "Compartimentos, ligamentos do tornozelo, pé." },
   { id: "cervical", titulo: "Coluna cervical e torácica", desc: "Vértebras, raízes, miótomos e dermátomos do membro superior." },
   { id: "toracolombar", titulo: "Coluna lombar e sacroilíaca", desc: "Lombar, sacroilíaca, raízes do membro inferior." },
-  { id: "geral", titulo: "Geral", desc: "Terminologia, planos, princípios do exame." },
+  { id: "neuro", titulo: "Nervos periféricos", desc: "Plexos, nervos, dermátomos, miótomos, reflexos e força muscular (MRC)." },
+  { id: "pediatria", titulo: "Criança", desc: "Exame ortopédico da criança: marcha, quadril, pés, coluna." },
+  { id: "geral", titulo: "Princípios do exame", desc: "Terminologia, sequência do exame, inspeção, palpação, ADM." },
 ];
 
 /** Fontes próprias da aba (as duplicadas trazem a citação pronta em `fontesTexto`). */
-export type FonteAnat = "REIDER" | "COOK" | "EXAMSH";
+export type FonteAnat =
+  | "REIDER" | "COOK" | "EXAMSH" | "NETTERMSK" | "NETTEREX" | "EXAMDIAG" | "PEDEXAM" | "MSKHAND" | "SPECIAL"
+  | "LAWRY" | "SHULTZ" | "SEIDEL" | "JARVIS" | "EVANS" | "NMSK" | "MIN3" | "OXFORD" | "CHILD" | "CLINTEST" | "AIDS";
 
 export const FONTES_ANAT: Record<FonteAnat, string> = {
-  REIDER: "Reider — The Orthopaedic Physical Examination (2ª ed., Elsevier)",
-  COOK: "Cook & Hegedus — Orthopedic Physical Examination Tests: An Evidence-Based Approach (2ª ed.)",
+  REIDER: "Reider — The Orthopaedic Physical Examination (2ª ed., Elsevier, 2005)",
+  COOK: "Cook & Hegedus — Orthopedic Physical Examination Tests: An Evidence-Based Approach (2ª ed., 2013)",
   EXAMSH: "Warth & Millett — Physical Examination of the Shoulder: An Evidence-Based Approach (Springer 2015)",
+  NETTERMSK: "Ward — Netter's Integrated Musculoskeletal System: Clinical Anatomy Explained (2022)",
+  NETTEREX: "Cleland, Koppenhaver & Su — Netter's Orthopaedic Clinical Examination: An Evidence-Based Approach (3ª ed., 2016)",
+  EXAMDIAG: "Bohndorf, Imhof & Fischer (orgs.) — Examination and Diagnosis of Musculoskeletal Disorders (Thieme, 2001)",
+  PEDEXAM: "Duderstadt — Pediatric Physical Examination: An Illustrated Handbook (2ª ed., 2014)",
+  MSKHAND: "Petty & Ryder — Musculoskeletal Examination and Assessment: A Handbook for Therapists (5ª ed.)",
+  SPECIAL: "Konin et al. — Special Tests for Orthopedic Examination",
+  LAWRY: "Lawry — Systematic Musculoskeletal Examinations (McGraw-Hill, 2012)",
+  SHULTZ: "Shultz, Houglum & Perrin — Examination of Musculoskeletal Injuries (4ª ed., 2016)",
+  SEIDEL: "Ball et al. — Seidel's Guide to Physical Examination: An Interprofessional Approach (9ª ed., 2019)",
+  JARVIS: "Jarvis — Physical Examination and Health Assessment (4ª ed. canadense)",
+  EVANS: "Evans — Illustrated Orthopedic Physical Assessment (Mosby)",
+  NMSK: "Petty — Neuromusculoskeletal Examination and Assessment: A Handbook for Therapists (4ª ed., 2011)",
+  MIN3: "Malanga & Nadler — The 3-Minute Musculoskeletal & Peripheral Nerve Exam (2009)",
+  OXFORD: "Thomas & Monaghan — Oxford Handbook of Clinical Examination and Practical Skills (2ª ed.)",
+  CHILD: "Gopinathan (org.) — Clinical Orthopedic Examination of a Child (1ª ed., 2021)",
+  CLINTEST: "Buckup — Clinical Tests for the Musculoskeletal System (2ª ed., Thieme, 2008)",
+  AIDS: "O'Brien (Guarantors of Brain) — Aids to the Examination of the Peripheral Nervous System (6ª ed., 2023)",
 };
 
 export type RefFonteAnat = { f: FonteAnat; ref: string };
@@ -52,6 +73,7 @@ export type SecaoAnat = {
   texto?: string;
   itens?: string[];
   tabela?: { cab: string[]; linhas: string[][] };
+  /** "<FONTE> p. <página do PDF>" ou "<FONTE> p. <N> | <rótulo>" (rótulo = como o texto cita, ex.: "2" em "(Fig. 2)"). */
   figs?: string[];
 };
 

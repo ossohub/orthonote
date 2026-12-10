@@ -4,8 +4,7 @@ import { MUSCULOS, type Musculo } from "@/data/musculos";
 import type { RegiaoAnat, TemaAnat, TesteExame } from "./types";
 import { FONTES_ANAT, REGIOES_ANAT, type RefFonteAnat } from "./types";
 import { TESTES_REIDER } from "./exame-reider";
-import { TEMAS_ANAT_NOVOS } from "./temas-novos";
-import { TESTES_NOVOS } from "./exame-novos";
+import { REGIOES_CONTEUDO } from "./regioes";
 
 export * from "./types";
 
@@ -45,8 +44,14 @@ const DE_ESPORTE: TemaAnat[] = TOPICOS.anatomia.map((t) => ({
   fontesTexto: t.fontes.map((f) => FONTES_ESP[f]),
 }));
 
-export const TEMAS_ANAT: TemaAnat[] = [...TEMAS_ANAT_NOVOS, ...DE_ESPORTE, ...DE_REGIOES];
-export const TESTES: TesteExame[] = [...TESTES_NOVOS, ...TESTES_REIDER];
+const NOVOS_TEMAS = REGIOES_CONTEUDO.flatMap((r) => r.temas);
+const NOVOS_TESTES = REGIOES_CONTEUDO.flatMap((r) => r.testes);
+export const TEMAS_ANAT: TemaAnat[] = [...NOVOS_TEMAS, ...DE_ESPORTE, ...DE_REGIOES];
+// Testes novos ou revistos substituem os do Reider com o mesmo id
+export const TESTES: TesteExame[] = [
+  ...TESTES_REIDER.map((t) => NOVOS_TESTES.find((n) => n.id === t.id) ?? t),
+  ...NOVOS_TESTES.filter((n) => !TESTES_REIDER.some((t) => t.id === n.id)),
+];
 
 // Músculos (piloto do membro superior) agrupados por região
 const REG_MUSC: Record<string, RegiaoAnat> = {
