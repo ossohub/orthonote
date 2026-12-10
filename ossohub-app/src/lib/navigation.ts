@@ -132,6 +132,7 @@ export const NAV_SECTIONS: NavSection[] = [
       { href: "/esporte/biomecanica",  label: "Biomecânica",         icon: Activity,   desc: "Forças, corrida, salto, arremesso e coluna." },
       { href: "/esporte/anatomia",     label: "Anatomia funcional",  icon: Bone,       desc: "Músculos, ações, inervação e testes por região." },
       { href: "/esporte/nutricao",     label: "Nutrição esportiva",  icon: Apple,      desc: "Energia, macros, hidratação, suplementos e RED-S." },
+      { href: "/esporte/musculacao",   label: "Musculação",          icon: Dumbbell,   desc: "Treinos por gênero e tipo, exercícios e prescrição." },
       { href: "/esporte/calculadoras", label: "Calculadoras do esporte", icon: CalcIcon, desc: "Gasto energético, macros, 1RM, FC, sudorese e carga." },
     ],
   },
