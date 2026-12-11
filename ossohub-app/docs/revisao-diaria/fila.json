@@ -876,7 +876,12 @@
    "fonte": "WOMEN",
    "alvo": "esporte",
    "arquivo": "ESP-09.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-11",
+   "resumo": "Capítulo de gestão esportiva (vias de participação feminina). Acrescentado em 'A mulher e a menina no esporte' o abandono maior das meninas por volta dos 14 anos e como abordar isso na consulta, além de tratar gestação e pós-parto como pausa com retorno.",
+   "ids": [
+    "f-mulher"
+   ]
   },
   {
    "id": "ESP-10-02",

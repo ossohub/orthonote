@@ -177,7 +177,7 @@ export const NOVOS: Topico[] = [
     resumo: "Pontos específicos: risco de LCA, RED-S e saúde menstrual, gestação, assoalho pélvico e proteção da atleta.",
     secoes: [
       { t: "Saúde e desempenho", itens: ["Amenorreia (> 3 ciclos seguidos sem menstruar) não é 'normal do treino': investigar RED-S.", "Risco de lesão do LCA 2–8x maior: programas neuromusculares desde a adolescência.", "Gestação sem complicações: manter atividade moderada regular (cerca de 150 min/semana), evitando contato/queda e decúbito dorsal prolongado após o 1º trimestre.", "Assoalho pélvico: incontinência ao saltar é comum em atletas de impacto — fisioterapia pélvica."] },
-      { t: "Participação", itens: ["Barreiras específicas (maternidade, envelhecimento, deficiência) reduzem a participação — adaptar horários e programas.", "Proteção da atleta (safeguarding): ambiente seguro, prevenção de assédio e abuso, dever de cuidado das equipes."] },
+      { t: "Participação", itens: ["Barreiras específicas (maternidade, envelhecimento, deficiência) reduzem a participação — adaptar horários e programas.", "Meninas abandonam o esporte mais na adolescência (perto dos 14 anos, cerca do dobro do ritmo dos meninos): acolher vergonha do corpo e medo do julgamento e deixar a porta aberta para voltar depois.", "Proteção da atleta (safeguarding): ambiente seguro, prevenção de assédio e abuso, dever de cuidado das equipes."] },
     ],
     ver: ["n-reds", "l-lca"],
     fontes: ["WOMEN", "SPINJ"],

@@ -330,6 +330,7 @@ export const NOTAS_DIARIA: Record<string, Nota[]> = {
   "f-mulher": [
     { fonte: "READ", tipo: "diverge", texto: "O livro trata a falta de menstruação em corredoras e o atraso da menarca em ginastas como 'não sendo um problema em si', só alertando para a perda óssea. Hoje a amenorreia da atleta é sinal de deficiência energética (RED-S) e exige investigação e ajuste de energia — ver 'RED-S'. Cálcio sozinho não resolve." },
     { fonte: "READ", tipo: "acrescenta", texto: "Adiar a menstruação para uma competição: com orientação médica, emendar as cartelas do anticoncepcional combinado sem a pausa de 7 dias; planejar com meses de antecedência e testar antes. Na gestação, parar o exercício e procurar o obstetra se houver sangramento ou dor no baixo ventre ou na lombar." },
+    { fonte: "WOMEN", tipo: "acrescenta", texto: "Na consulta da adolescente atleta, perguntar se pensa em largar o esporte e por quê (imagem corporal, cobrança sobre feminilidade, falta de confiança). Abordar autoestima e mostrar caminhos de menor exigência ou de retorno futuro ajuda a mantê-la ativa. Na atleta adulta, gestação e pós-parto devem ser planejados como pausa com retorno, não como fim da carreira." },
   ],
   "n-cho": [
     { fonte: "READ", tipo: "diverge", texto: "O livro descreve a supercompensação clássica: 3–4 dias de treino forte com dieta pobre em carboidrato e depois 3 dias de treino leve com dieta rica. A fase de depleção caiu em desuso (mal-estar, risco de lesão, sem ganho extra): hoje basta 10–12 g/kg/dia por 36–48 h com redução do treino, como na tabela." },
