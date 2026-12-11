@@ -861,7 +861,12 @@
    "fonte": "SUPPAZ",
    "alvo": "esporte",
    "arquivo": "ESP-08.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-11",
+   "resumo": "Acrescentado em Suplementos o alerta de que promessa de ganho enorme sugere droga escondida. 2 notas SUPPAZ (acrescenta): drogas mais achadas em suplementos (nomes disfarçados no rótulo e riscos à saúde) e como julgar a evidência de um suplemento (níveis de evidência, placebo, menor efeito relevante, custos e riscos).",
+   "ids": [
+    "n-suplementos"
+   ]
   },
   {
    "id": "ESP-09-02",
