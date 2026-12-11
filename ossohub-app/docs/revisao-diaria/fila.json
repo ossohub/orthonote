@@ -845,7 +845,13 @@
    "fonte": "PTR",
    "alvo": "esporte",
    "arquivo": "ESP-07.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-11",
+   "resumo": "Parte final do capítulo sobre a base neural do exercício; nenhum erro no site. No tópico 'Exercício nas doenças neurológicas' entraram os princípios da plasticidade aplicados à prescrição e o monitoramento (FC, esforço, teste da fala, intervalos na fadiga). 4 notas PTR (acrescenta): dose para saúde do cérebro, início precoce do treino após AVC, adesão e tecnologias, e efeito do aeróbio na ansiedade e na memória.",
+   "ids": [
+    "f-neuro",
+    "f-aerobio"
+   ]
   },
   {
    "id": "ESP-08-02",
