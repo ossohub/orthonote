@@ -817,7 +817,12 @@
    "fonte": "METAB",
    "alvo": "esporte",
    "arquivo": "ESP-05.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-11",
+   "resumo": "Metabolismo energético: acrescentado no corpo que a queima de gordura é máxima em ~60–65% do VO₂máx. Nota de divergência (aeróbio já predomina após ~1 min de esforço máximo), duas notas novas (potência x capacidade dos sistemas; papel da proteína, do lactato e do glicogênio nas adaptações) e nota de fadiga aprofundada (troca de combustível ao longo da prova; carboidrato adia, não elimina a fadiga).",
+   "ids": [
+    "n-metabolismo"
+   ]
   },
   {
    "id": "ESP-06-02",
