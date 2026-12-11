@@ -4,7 +4,353 @@ import type { TemaAnat, TesteExame } from "../types";
 // Texto em palavras próprias; números (ADM, sensibilidade, especificidade, LR) apenas das fontes citadas.
 // figs: "<FONTE> p. <página do PDF>"; o rótulo é a letra/número que o texto cita.
 
-export const TEMAS_COTOVELO: TemaAnat[] = [];
+const FT_NETTERMSK = "Ward — Netter's Integrated Musculoskeletal System: Clinical Anatomy Explained (2022), cap. 10, pp. 220–272";
+const FT_NETTEREX = "Cleland, Koppenhaver & Su — Netter's Orthopaedic Clinical Examination, 3ª ed. (2016), cap. 10, pp. 533–552";
+const FT_REIDER = "Reider — The Orthopaedic Physical Examination, 2ª ed. (2005), cap. 3 (Cotovelo e antebraço), pp. 76–106 do PDF";
+const FT_AIDS = "O'Brien — Aids to the Examination of the Peripheral Nervous System, 6ª ed. (2023), pp. 12, 24–45";
+
+export const TEMAS_COTOVELO: TemaAnat[] = [
+  // ───────────────────────── a) Osteologia, articulações e ligamentos ─────────────────────────
+  {
+    id: "an-cotovelo-osteologia-ligamentos",
+    regiao: "cotovelo",
+    grupo: "Anatomia",
+    titulo: "Osteologia, articulações e ligamentos do cotovelo",
+    resumo:
+      "Três articulações numa só cápsula — umeroulnar, umerorradial e radioulnar proximal. A estabilidade vem da congruência umeroulnar, do LCM (feixe anterior contra o valgo) e do complexo lateral (LCUL contra a instabilidade rotatória posterolateral). Pontos de referência palpáveis guiam o exame e os acessos.",
+    tags: ["úmero distal", "capítulo", "tróclea", "olécrano", "coronoide", "cabeça do rádio", "LCM", "LCUL", "ligamento anular", "ângulo de carregamento", "cúbito valgo", "cúbito varo", "membrana interóssea"],
+    secoes: [
+      {
+        t: "Visão geral das articulações",
+        itens: [
+          "Umeroulnar (tróclea × incisura troclear): gínglimo — flexo-extensão. A flexão termina quando o processo coronoide chega à fossa coronóidea; a extensão, quando o olécrano entra na fossa olecraniana.",
+          "Umerorradial (capítulo × fóvea da cabeça do rádio): a cabeça gira sobre o capítulo na prono-supinação e acompanha a flexo-extensão.",
+          "Radioulnar proximal (circunferência da cabeça do rádio × incisura radial da ulna): trocóidea; a cabeça é contida pelo ligamento anular. Trabalha em conjunto com a radioulnar distal.",
+          "Posição de congruência máxima: umeroulnar em extensão; umerorradial em 0° de flexão e 5° de supinação; radioulnares em 5° de supinação. Padrão capsular: flexão mais limitada que extensão (umeroulnar/umerorradial); pronação = supinação (radioulnares) (NETTEREX p. 535).",
+          "Bolsa sinovial comum às três: derrame em qualquer uma distende toda a cápsula (cotovelo fica semifletido, perto de 70°). Coxins gordurosos anterior e posterior ficam entre cápsula e sinovial (Fig. 2).",
+        ],
+        figs: ["NETTEREX p. 534", "NETTEREX p. 535 | 2"],
+      },
+      {
+        t: "Úmero distal",
+        itens: [
+          "Epicôndilo medial: grande e subcutâneo — origem flexo-pronadora comum e do LCM; o nervo ulnar passa no sulco atrás dele. Tem apófise própria (avulsão na luxação da criança; apofisite do arremessador).",
+          "Epicôndilo lateral: origem extensora comum (ERCC, extensor dos dedos, extensor do dedo mínimo, EUC), do supinador, do ancôneo e do colateral lateral.",
+          "Cristas supraepicondilares: lateral para braquiorradial e ERLC; medial para parte do pronador redondo.",
+          "Superfícies articulares: capítulo (lateral, hemisférico) e tróclea (medial, em carretel). Fossas coronóidea e radial anteriores; fossa olecraniana posterior.",
+          "Variante: processo supracondilar na face anteromedial da diáfise, ligado ao epicôndilo medial pelo ligamento de Struthers — sítio raro de compressão do nervo mediano (NETTERMSK p. 263).",
+        ],
+        figs: ["NETTEREX p. 534", "NETTERMSK p. 222"],
+      },
+      {
+        t: "Ulna e rádio proximais; antebraço",
+        itens: [
+          "Ulna: olécrano (inserção do tríceps; subcutâneo), incisura troclear, processo coronoide (com a tuberosidade da ulna logo abaixo, inserção do braquial; cabeça ulnar do pronador redondo e parte do flexor superficial se originam medialmente), incisura radial e crista do supinador.",
+          "Rádio: cabeça (fóvea + circunferência articular), colo estreito e tuberosidade do rádio (inserção do bíceps).",
+          "Membrana interóssea e corda oblíqua: transferem carga do rádio para a ulna e mantêm os dois ossos unidos. Por essa ligação, fratura de um osso do antebraço costuma acompanhar lesão do outro ou de uma radioulnar.",
+          "Borda subcutânea da ulna palpável do olécrano ao estiloide — fratura isolada por trauma direto (“do cassetete”) dá dor localizada e, às vezes, degrau.",
+        ],
+        figs: ["NETTEREX p. 537", "NETTERMSK p. 223"],
+      },
+      {
+        t: "Ligamentos e estabilizadores",
+        itens: [
+          "Congruência óssea: estabilizador importante (umeroulnar sobretudo); a cabeça do rádio é estabilizador secundário em valgo.",
+          "LCM (colateral ulnar) — principal estabilizador ligamentar contra o valgo. Feixe anterior (o mais importante): do epicôndilo medial, profundo à origem flexo-pronadora, a um pequeno tubérculo na borda medial do coronoide; palpável logo anterior ao nervo ulnar com 30–60° de flexão (Fig. 3). Feixe posterior: do epicôndilo ao olécrano medial — forma o assoalho do túnel cubital.",
+          "Complexo lateral: colateral radial (epicôndilo lateral → ligamento anular; resiste ao varo); ligamento anular (envolve cabeça e colo do rádio, preso às margens da incisura radial); ligamento quadrado (incisura radial → colo; limita prono-supinação excessiva); porção ulnar do colateral lateral (LCUL), cuja insuficiência causa instabilidade rotatória posterolateral.",
+          "Teste em valgo com o antebraço pronado isola o feixe anterior do LCM; frouxidão só em supinação pode vir do LCUL.",
+          "Estabilizadores dinâmicos: massa flexo-pronadora (medial); ancôneo (estabiliza o olécrano contra a abdução e traciona a cápsula para não pinçá-la em extensão).",
+        ],
+        figs: ["NETTEREX p. 536", "NETTERMSK p. 224", "REIDER p. 96 | 3"],
+      },
+      {
+        t: "Pontos de referência palpáveis",
+        itens: [
+          "Triângulo lateral: ponta do olécrano, epicôndilo lateral e cabeça do rádio formam um triângulo aproximadamente equilátero — o centro é o ponto de punção articular e onde se vê o derrame (Fig. 4). A cabeça do rádio é confirmada palpando-a enquanto se roda o antebraço (Fig. 5).",
+          "Face medial: epicôndilo medial; nervo ulnar no sulco (cordão mole); feixe anterior do LCM anterior ao nervo (Fig. 6).",
+          "Face anterior: tendão distal do bíceps e lacerto fibroso (mais salientes na flexão/supinação resistidas); artéria braquial medial ao tendão; massa pronadora.",
+          "Face posterior: olécrano, fossa olecraniana sob o tendão do tríceps (cotovelo fletido), bolsa olecraniana, borda subcutânea da ulna.",
+          "Distâncias úteis (Reider): arco de Frohse ≈ 4 dedos transversos distal ao epicôndilo lateral; ponto de compressão do pronador ≈ 3 dedos transversos distal à prega do cotovelo.",
+        ],
+        figs: ["REIDER p. 82 | 4", "REIDER p. 94 | 5", "REIDER p. 83 | 6", "REIDER p. 79"],
+      },
+      {
+        t: "Alinhamento — ângulo de carregamento",
+        itens: [
+          "Em extensão e supinação, o antebraço desvia em valgo em relação ao braço. Médias relatadas: 13° nas mulheres e 10° nos homens (REIDER p. 84); faixas de 5–10° nos homens e 10–15° nas mulheres (MSKHAND p. 295). O ângulo desaparece em flexão (Fig. 7).",
+          "Acima de 15°: cúbito valgo (tração do nervo ulnar). Abaixo de 5–10°: cúbito varo — típico após consolidação viciosa de fratura supracondiliana (deformidade “em coronha de espingarda”) (Fig. 8). Ambos podem resultar também de instabilidade colateral.",
+          "Hiperextensão de até 10° é comum (às vezes até 30°) e entra nos critérios de hiperfrouxidão generalizada.",
+        ],
+        figs: ["REIDER p. 85 | 7", "REIDER p. 86 | 8"],
+      },
+      {
+        t: "Correlação clínica",
+        itens: [
+          "Ruptura do LCM no arremessador: sobrecarga em valgo repetida nas fases de armação tardia/aceleração; reconstrução (“Tommy John”) com enxerto de palmar longo ou plantar passado por túneis no epicôndilo medial e na ulna proximal (NETTERMSK p. 224).",
+          "Fratura da cabeça do rádio após queda com a mão espalmada: dor à palpação da cabeça que piora com a rotação do antebraço.",
+          "Adolescente arremessador ou ginasta com dor lateral: osteocondrite dissecante do capítulo. Dor medial: apofisite do epicôndilo medial.",
+          "Sobrecarga em extensão-valgo: dor nas bordas superior e medial do olécrano (impacto posteromedial).",
+          "Triagem de fratura: extensão completa ativa torna fratura improvável (ver ef-cotovelo-extensao-fratura).",
+        ],
+      },
+    ],
+    figuras: { regiao: "anatomia", tema: "an-cotovelo-osteologia-ligamentos" },
+    fontesTexto: [FT_NETTERMSK, FT_NETTEREX, FT_REIDER, "Petty & Ryder — Musculoskeletal Examination and Assessment, 5ª ed., cap. 10, pp. 278–301"],
+  },
+
+  // ───────────────────────── b) Músculos ─────────────────────────
+  {
+    id: "an-cotovelo-musculos",
+    regiao: "cotovelo",
+    grupo: "Anatomia",
+    titulo: "Músculos que cruzam o cotovelo — origem, inserção, ação, inervação e vascularização",
+    resumo:
+      "Flexores (bíceps, braquial, braquiorradial), extensores (tríceps, ancôneo), rotadores (supinador, pronador redondo, bíceps) e as massas epicondilares (flexo-pronadora medial, extensora lateral). Inervação por musculocutâneo, radial/NIP, mediano e ulnar — o padrão de fraqueza localiza a lesão.",
+    tags: ["bíceps", "braquial", "braquiorradial", "tríceps", "ancôneo", "supinador", "pronador redondo", "massa flexo-pronadora", "origem extensora comum", "MRC", "vascularização"],
+    secoes: [
+      {
+        t: "Grupos funcionais",
+        itens: [
+          "Flexores do cotovelo: bíceps braquial (também o supinador mais potente com o cotovelo fletido), braquial (flexor “puro”, em qualquer rotação) e braquiorradial (máximo em posição neutra).",
+          "Extensores: tríceps braquial (principal) e ancôneo (auxiliar e estabilizador).",
+          "Supinação: bíceps (cotovelo fletido) e supinador (único eficaz com cotovelo estendido). Pronação: pronador redondo (com qualquer flexão) e pronador quadrado (isolado com o cotovelo em flexão total).",
+          "Massa flexo-pronadora (epicôndilo medial): pronador redondo, flexor radial do carpo, palmar longo, flexor superficial dos dedos, flexor ulnar do carpo. Massa extensora (epicôndilo lateral e crista): braquiorradial, ERLC, ERCC, extensor dos dedos, extensor do dedo mínimo, EUC.",
+        ],
+        figs: ["NETTERMSK p. 237", "NETTERMSK p. 238", "NETTERMSK p. 240", "NETTERMSK p. 243"],
+      },
+      {
+        t: "Tabela — músculos que cruzam o cotovelo",
+        texto:
+          "Raízes: pelos testes do AIDS quando o músculo está lá; senão pela NETTEREX/NETTERMSK (quando as fontes divergem, as duas aparecem). Vascularização: NETTERMSK.",
+        tabela: {
+          cab: ["Músculo", "Origem", "Inserção", "Ação", "Inervação (raízes)", "Vascularização"],
+          linhas: [
+            ["Bíceps braquial", "Cabeça curta: ápice do processo coracoide. Cabeça longa: tubérculo supraglenoidal", "Tuberosidade do rádio; aponeurose bicipital (lacerto fibroso) na fáscia antebraquial medial", "Supina o antebraço fletido; flete o cotovelo; cabeça longa flete o ombro", "N. musculocutâneo (C5, C6)", "Ramos das aa. axilar e braquial"],
+            ["Braquial", "Face anterior da metade distal do úmero", "Tuberosidade da ulna e processo coronoide", "Flexão do cotovelo em qualquer posição do antebraço", "N. musculocutâneo (C5, C6)", "Ramos das aa. braquial, radial, recorrente radial, ulnar e recorrente ulnar"],
+            ["Braquiorradial", "Crista supraepicondilar lateral do úmero", "Face lateral do rádio distal, proximal ao estiloide", "Flexão do cotovelo, sobretudo com antebraço em posição neutra", "N. radial (C5, C6); pode receber fibras do musculocutâneo", "Ramos das aa. braquial profunda, recorrente radial e radial"],
+            ["Tríceps braquial", "Longa: tubérculo infraglenoidal. Lateral: face posterolateral do úmero acima do sulco radial. Medial: face posterior medial/abaixo do sulco radial (profunda)", "Face posterossuperior do olécrano", "Extensão do cotovelo; cabeça longa estende e aduz o ombro", "N. radial (C6, C7, C8)", "Aa. circunflexas umerais anterior e posterior, circunflexa da escápula, braquial profunda, colateral ulnar, recorrente radial e ramos da braquial"],
+            ["Ancôneo", "Face posterior do epicôndilo lateral", "Face lateral do olécrano e ulna posterior; cápsula posterior", "Auxilia a extensão; estabiliza o olécrano contra a abdução; traciona a cápsula", "N. radial (C7, C8, T1)", "Ramos das aa. braquial profunda e recorrente radial"],
+            ["Supinador", "Epicôndilo lateral; fossa e crista do supinador da ulna", "Face anterolateral do terço proximal do rádio", "Supinação, sobretudo com o cotovelo estendido", "Ramo profundo do radial/NIP (C6, C7 no AIDS; C5, C6 na NETTEREX)", "Aa. recorrente radial e recorrente interóssea"],
+            ["Pronador redondo", "Cabeça umeral: origem flexora comum (epicôndilo medial). Cabeça ulnar: borda medial do coronoide", "Face lateral do rádio, no meio da diáfise", "Pronação; auxilia a flexão do cotovelo", "N. mediano (C6, C7)", "Aa. colateral ulnar, recorrente ulnar, ulnar e radial"],
+            ["Flexor radial do carpo", "Origem flexora comum (epicôndilo medial)", "Base do 2º metacarpo (palmar)", "Flexão e desvio radial do punho", "N. mediano (C6, C7)", "Aa. colateral ulnar, recorrente ulnar, ulnar e radial"],
+            ["Palmar longo", "Origem flexora comum", "Retináculo dos flexores e aponeurose palmar", "Flexão fraca do punho; ausente em cerca de 14% (fonte de enxerto)", "N. mediano (raízes não individualizadas nas fontes)", "Aa. colateral ulnar, recorrente ulnar e ulnar"],
+            ["Flexor ulnar do carpo", "Cabeça umeral: origem flexora comum. Cabeça ulnar: olécrano medial e borda posterior da ulna até a metade", "Pisiforme, hâmulo do hamato e base do 5º metacarpo", "Flexão e desvio ulnar do punho", "N. ulnar (C7, C8)", "Aa. colateral ulnar, recorrente ulnar e ulnar"],
+            ["Flexor superficial dos dedos", "Cabeça umeroulnar: origem flexora comum e coronoide. Cabeça radial: borda anterior do rádio (tuberosidade → meio da diáfise)", "Faces laterais das falanges médias do 2º ao 5º dedos", "Flexão das IFP e MCF; depois do punho", "N. mediano (C7, C8, T1)", "Aa. recorrente ulnar, ulnar e radial"],
+            ["Extensor radial longo do carpo", "Crista supraepicondilar lateral, logo acima do epicôndilo", "Base do 2º metacarpo (dorsal)", "Extensão e desvio radial do punho; estabiliza o punho na preensão", "N. radial (C5, C6)", "Aa. braquial profunda, recorrente radial e radial"],
+            ["Extensor radial curto do carpo", "Origem extensora comum (epicôndilo lateral)", "Base do 3º metacarpo (dorsal)", "Extensão e desvio radial do punho; estabiliza o punho na preensão", "Ramo profundo do radial (C7, C8)", "Aa. braquial profunda, recorrente radial e radial"],
+            ["Extensor dos dedos", "Origem extensora comum", "Expansões extensoras do 2º ao 5º dedos", "Extensão das MCF do 2º ao 5º dedos", "NIP (C7, C8)", "Aa. braquial profunda, recorrente radial e radial"],
+            ["Extensor do dedo mínimo", "Origem extensora comum", "Expansão extensora do 5º dedo", "Extensão da MCF do 5º dedo", "NIP (C7, C8)", "Aa. braquial profunda, recorrente radial e radial"],
+            ["Extensor ulnar do carpo", "Origem extensora comum e ulna proximal", "Base do 5º metacarpo (dorsal)", "Extensão e desvio ulnar do punho", "NIP (C7, C8)", "Aa. braquial profunda e recorrente radial"],
+          ],
+        },
+      },
+      {
+        t: "Função clínica — flexores e extensores do cotovelo",
+        itens: [
+          "Bíceps: flexão do antebraço supinado contra resistência; o ventre é visto e palpado (Fig. 1). Fraqueza: musculocutâneo ou C5–C6. Ruptura distal derruba a supinação de forma dramática; a da cabeça longa no ombro reduz pouco.",
+          "Braquiorradial: flexão com o antebraço em posição neutra (polegar para cima) — o ventre salta (Fig. 2). Denervado com os extensores na lesão do radial no braço (fratura da diáfise); preservado na lesão do NIP.",
+          "Tríceps: extensão do cotovelo contra resistência (Fig. 3). Na fratura espiral da diáfise o tríceps costuma ser poupado, porque seus ramos saem antes do sulco radial.",
+          "Braquial: não se isola do bíceps; é testado junto na flexão.",
+          "Força: compare sempre os lados (variação individual grande). Graduação MRC 0–5 (AIDS p. 12): 0 sem contração; 1 esboço; 2 movimento sem gravidade; 3 contra a gravidade; 4 contra resistência (4−/4/4+ para leve/moderada/forte); 5 normal.",
+        ],
+        figs: ["AIDS p. 25 | 1", "AIDS p. 31 | 2", "AIDS p. 30 | 3", "REIDER p. 96"],
+      },
+      {
+        t: "Função clínica — rotadores e massas epicondilares",
+        itens: [
+          "Supinador: supinação contra resistência com o cotovelo estendido, para tirar o bíceps (Fig. 4). Supinação normal é cerca de 15% mais forte que a pronação; o lado dominante, 5–10% mais forte (Reider).",
+          "Pronador redondo: pronação contra resistência, palpando o ventre (Fig. 5). Pronador quadrado: pronação com o cotovelo em flexão total.",
+          "Localização da lesão radial: braquiorradial, ERLC e ERCC recebem ramos proximais ao túnel radial; extensor dos dedos, EUC e extensores do polegar são do NIP. Na lesão do NIP o punho desvia para radial na extensão ativa (ERLC íntegro, EUC paralisado) (Fig. 6).",
+          "Localização da lesão ulnar: fraqueza do flexor ulnar do carpo e do flexor profundo do 4º–5º dedos indica lesão proximal ao punho (Fig. 7); lesão só no punho poupa esses músculos.",
+          "Tendinoses: epicondilite lateral acomete principalmente o extensor radial curto do carpo; epicondilite medial, pronador redondo e flexor radial do carpo (NETTERMSK p. 241, 245).",
+        ],
+        figs: ["AIDS p. 32 | 4", "AIDS p. 38 | 5", "AIDS p. 33 | 6", "AIDS p. 45 | 7"],
+      },
+    ],
+    figuras: { regiao: "anatomia", tema: "an-cotovelo-musculos" },
+    fontesTexto: [FT_NETTERMSK, FT_NETTEREX, FT_AIDS, FT_REIDER],
+  },
+
+  // ───────────────────────── c) Nervos e vasos ─────────────────────────
+  {
+    id: "an-cotovelo-nervos-vasos",
+    regiao: "cotovelo",
+    grupo: "Neurovascular",
+    titulo: "Nervos e vasos do cotovelo — trajetos, pontos de compressão e riscos",
+    resumo:
+      "Radial/NIP (túnel radial, arco de Frohse), mediano/NIA (Struthers, lacerto, pronador redondo, arcada do flexor superficial), ulnar (túnel cubital) e artéria braquial com sua rede anastomótica. Território sensitivo e padrão motor definem o nível da lesão.",
+    tags: ["nervo radial", "NIP", "arco de Frohse", "túnel radial", "nervo mediano", "NIA", "síndrome do pronador", "ligamento de Struthers", "lacerto fibroso", "nervo ulnar", "túnel cubital", "artéria braquial", "fossa cubital", "anastomoses"],
+    secoes: [
+      {
+        t: "Nervo radial e NIP",
+        itens: [
+          "Trajeto: passa posterior pelo intervalo triangular, contorna o úmero no sulco radial com a a. braquial profunda (entre as cabeças lateral e medial do tríceps), perfura o septo intermuscular lateral e chega à frente do epicôndilo lateral, entre braquial e braquiorradial.",
+          "Divide-se no cotovelo: ramo superficial (sensitivo — dorso radial da mão e dorso dos dedos 1–3, primeiro espaço) e ramo profundo (inerva ERCC e supinador, atravessa o supinador e segue como NIP para extensor dos dedos, extensor do dedo mínimo, EUC, abdutor longo e extensores do polegar, extensor do indicador).",
+          "Compressão: túnel radial (da cabeça do rádio ao supinador), principalmente no arco de Frohse — borda proximal fibrosa do supinador, ≈ 4 dedos transversos (cerca de 5 cm) distal ao epicôndilo lateral. Causas: aderências, anomalias musculares e vasculares, bandas fibrosas, inflamação, tumores, fraturas.",
+          "Túnel radial: dor na massa extensora proximal, sem parestesia e em geral sem fraqueza. Paralisia do NIP: fraqueza de extensão dos dedos e do EUC sem perda sensitiva.",
+          "Fratura espiral da diáfise do úmero: queda do punho e anestesia no dorso radial da mão; tríceps geralmente poupado.",
+        ],
+        figs: ["NETTERMSK p. 257", "AIDS p. 28", "REIDER p. 99", "REIDER p. 92"],
+      },
+      {
+        t: "Nervo mediano e NIA",
+        itens: [
+          "No braço acompanha a a. braquial (anterior a ela, depois medial). Na fossa cubital fica medial à artéria — a artéria serve de referência; o nervo não é palpável. Entra no antebraço entre as cabeças do pronador redondo e passa sob a arcada do flexor superficial dos dedos.",
+          "Pontos de compressão proximais: ligamento de Struthers (processo supracondilar), lacerto fibroso, entre as cabeças do pronador redondo (o mais comum) e arcada do flexor superficial.",
+          "Síndrome do pronador: dor vaga no antebraço proximal, piora com esforço repetido; parestesia no território do mediano. Diferente do túnel do carpo, altera a sensibilidade da base da eminência tênar (ramo cutâneo palmar sai antes do carpo).",
+          "NIA (ramo motor puro): flexor longo do polegar, flexor profundo do indicador (e médio) e pronador quadrado — fraqueza da pinça polpa a polpa, sem déficit sensitivo (sinal do “O”).",
+          "Lesão alta do mediano (acima do cotovelo): perde flexão do punho, dos dedos e do polegar e a oponência; ao fechar a mão surge a mão em bênção.",
+        ],
+        figs: ["NETTERMSK p. 262", "AIDS p. 36", "AIDS p. 37", "REIDER p. 102"],
+      },
+      {
+        t: "Nervo ulnar",
+        itens: [
+          "Desce na face medial do braço, atravessa o septo intermuscular medial, passa atrás do epicôndilo medial no túnel cubital (assoalho = feixe posterior do LCM; teto = arcada entre as cabeças do flexor ulnar do carpo) e entra no antebraço entre as duas cabeças do FUC.",
+          "Não dá ramos motores no braço; no antebraço inerva FUC e flexor profundo do 4º–5º dedos. O ramo cutâneo dorsal sai antes do punho: lesão no cotovelo altera também o dorso ulnar da mão; lesão no punho, não.",
+          "Causas de neuropatia no cotovelo: compressão na entrada do FUC, apoio prolongado, subluxação habitual, tração por cúbito valgo ou instabilidade em valgo, artrose, artrite reumatoide, fraturas/luxações, avulsão do epicôndilo medial e, raramente, ancôneo epitroclear anômalo.",
+          "Quadro: dor surda na face medial do antebraço e parestesias no 4º–5º dedos; tardiamente fraqueza/atrofia intrínseca. Desvio radial persistente do punho quando o FUC está paralisado.",
+        ],
+        figs: ["NETTERMSK p. 260", "AIDS p. 42", "AIDS p. 43", "REIDER p. 99"],
+      },
+      {
+        t: "Nervos musculocutâneo e cutâneos do antebraço",
+        itens: [
+          "Musculocutâneo (C5–C7): perfura o coracobraquial, desce entre bíceps e braquial (inerva os dois) e emerge lateral ao tendão do bíceps como nervo cutâneo lateral do antebraço — sensibilidade da face lateral do antebraço até o punho.",
+          "Cutâneo medial do antebraço (C8–T1, do fascículo medial): face medial do antebraço; acompanha a veia basílica — risco em acessos mediais.",
+        ],
+        figs: ["AIDS p. 24", "AIDS p. 25", "NETTERMSK p. 259"],
+      },
+      {
+        t: "Artéria braquial, fossa cubital e anastomoses",
+        itens: [
+          "Fossa cubital: triângulo com ápice distal, limitado pelos flexores (medial), extensores (lateral) e pela linha entre os epicôndilos (proximal); assoalho = braquial e supinador. Conteúdo: tendão do bíceps, a. braquial e seus ramos, n. mediano; superficialmente a veia intermédia do cotovelo.",
+          "A a. braquial fica medial ao tendão do bíceps e passa sob o lacerto fibroso; o pulso é palpado logo acima da prega, com o cotovelo relaxado em leve flexão (Fig. 1). Divide-se logo distal à articulação em radial e ulnar.",
+          "Variantes: radial de origem alta (braquiorradial) em cerca de 9%; a. mediana persistente em cerca de 10% (NETTERMSK p. 268).",
+          "Rede anastomótica: colateral ulnar superior + recorrente ulnar posterior; colateral ulnar inferior + recorrente ulnar anterior; colateral radial (da braquial profunda) + recorrente radial; colateral média + recorrente interóssea. Com oclusão prolongada da braquial essas vias podem perfundir o antebraço.",
+          "Riscos: luxação e fratura supracondiliana podem lesar a braquial e o mediano; feixe ulnar exposto em lacerações sobre o FUC no punho.",
+        ],
+        figs: ["REIDER p. 90 | 1", "NETTERMSK p. 268", "NETTERMSK p. 270"],
+      },
+      {
+        t: "Território sensitivo na mão (localização)",
+        itens: [
+          "Mediano: face palmar do polegar, indicador, médio e metade radial do anular; lesão proximal ao carpo inclui a base da eminência tênar.",
+          "Ulnar: 5º dedo e metade ulnar do 4º; lesão no cotovelo inclui o dorso ulnar da mão.",
+          "Radial: dorso da mão, sobretudo o primeiro espaço — lesão no cotovelo ou acima.",
+          "NIA e NIP: sem território sensitivo.",
+        ],
+        figs: ["REIDER p. 98", "REIDER p. 99", "AIDS p. 37", "AIDS p. 43"],
+      },
+    ],
+    figuras: { regiao: "anatomia", tema: "an-cotovelo-nervos-vasos" },
+    fontesTexto: [FT_NETTERMSK, FT_REIDER, FT_AIDS, "Shultz, Houglum & Perrin — Examination of Musculoskeletal Injuries, 4ª ed. (2016), cap. 13, pp. 322–323"],
+  },
+
+  // ───────────────────────── d) Exame sistemático ─────────────────────────
+  {
+    id: "an-cotovelo-exame-sistematico",
+    regiao: "cotovelo",
+    grupo: "Exame sistemático",
+    titulo: "Exame físico sistemático do cotovelo e antebraço",
+    resumo:
+      "Sequência: história orientada → inspeção (ângulo de carregamento, derrame, bolsa) → palpação por face → ADM ativa e passiva comparada → força (MRC) → neurológico (reflexos, miótomos, sensibilidade por nervo) → testes especiais conforme a suspeita.",
+    tags: ["inspeção", "palpação", "ADM", "goniometria", "força", "MRC", "reflexos", "dermátomos", "testes especiais", "epicondilite", "túnel cubital", "instabilidade", "bíceps distal"],
+    secoes: [
+      {
+        t: "Hipóteses pela história",
+        itens: [
+          "Dor lateral ao segurar objetos: epicondilite lateral ou túnel radial.",
+          "Dor medial com flexão do punho e pronação: epicondilite medial.",
+          "Dormência/formigamento no território ulnar distal ao cotovelo: túnel cubital.",
+          "Dor anterior no cotovelo/antebraço que piora com flexão do punho + flexão do cotovelo + pronação: síndrome do pronador.",
+          "Travamento, estalos ou sensação de instabilidade: instabilidade rotatória.",
+          "Dor posterior na hiperextensão (arremessador): sobrecarga em extensão-valgo.",
+          "Estalo súbito anterior ao levantar peso com o cotovelo fletido: ruptura do bíceps distal.",
+        ],
+        figs: ["NETTEREX p. 542"],
+      },
+      {
+        t: "Inspeção",
+        itens: [
+          "Ângulo de carregamento comparado (ver tema de osteologia): cúbito valgo ou varo (Fig. 1).",
+          "Derrame: abaulamento no triângulo cabeça do rádio–epicôndilo lateral–olécrano e perda da depressão lateral; cotovelo mantido semifletido (Fig. 2).",
+          "Bursite olecraniana (tumefação posterior bem delimitada; se quente e eritematosa, pense em infecção) e nódulos reumatoides na borda ulnar (Fig. 3).",
+          "Ruptura do bíceps distal: ventre retraído (“bola”) e equimose; atrofia muscular; posição de conforto.",
+          "Função: levar a mão à boca exige cerca de 120° de flexão e supinação — revela déficits rapidamente.",
+        ],
+        figs: ["REIDER p. 85 | 1", "REIDER p. 83 | 2", "REIDER p. 80 | 3", "REIDER p. 77"],
+      },
+      {
+        t: "Palpação por face",
+        itens: [
+          "Anterior: tendão do bíceps enganchado pela borda lateral do lacerto (tenso; dor = tendinopatia; ausente = ruptura) (Fig. 1); pulso braquial medial ao tendão; massa pronadora 3 dedos transversos distal à prega (síndrome do pronador).",
+          "Lateral: cabeça do rádio rodando o antebraço; epicôndilo lateral e logo distal a ele (epicondilite) (Fig. 2); arco de Frohse 4 dedos transversos distal (túnel radial).",
+          "Medial: epicôndilo medial (apofisite no adolescente); origem flexo-pronadora logo distal (epicondilite medial); nervo ulnar no sulco — Tinel e instabilidade; feixe anterior do LCM com 30–60° de flexão (Fig. 3).",
+          "Posterior: olécrano (fratura, apofisite); fossa olecraniana e tendão do tríceps com o cotovelo fletido (corpos livres, tendinopatia); bolsa olecraniana — paredes espessas e nódulos em bursite crônica (Fig. 4); borda subcutânea da ulna.",
+        ],
+        figs: ["REIDER p. 90 | 1", "REIDER p. 94 | 2", "REIDER p. 96 | 3", "REIDER p. 91 | 4"],
+      },
+      {
+        t: "Amplitude de movimento (valores normais)",
+        itens: [
+          "Neutro (0°): antebraço alinhado ao braço. Arco médio de flexo-extensão 0–140°; 30–130° bastam para a maioria das AVD (Reider).",
+          "Extensão: pelo menos 0° é normal; hiperextensão de até 10° é comum (variantes maiores existem). Meça em perfil e compare os lados (Fig. 1). Hiperextensão de −5 a −10° pode ser normal, sobretudo em mulheres (MSKHAND).",
+          "Flexão ativa: 130–140°; se assimétrica, teste a passiva segurando acima e abaixo do cotovelo (Fig. 2).",
+          "Prono-supinação: cotovelos a 90° e junto ao tronco, polegar para cima = neutro; medir o ângulo da palma com a vertical. Pronação 70–80° e supinação 85° em média; 50° de cada bastam para AVD (Fig. 3). Não deixe o ombro compensar (abdução/adução mascaram déficit).",
+          "Sensação final: flexão — partes moles; extensão — óssea. Goniometria do cotovelo e da prono-supinação tem confiabilidade boa a alta (ICC até 0,99) (NETTEREX p. 543–544).",
+          "Trauma: extensão ativa completa torna fratura improvável (ef-cotovelo-extensao-fratura).",
+        ],
+        figs: ["REIDER p. 87 | 1", "REIDER p. 88 | 2", "REIDER p. 89 | 3", "NETTEREX p. 543"],
+      },
+      {
+        t: "Força (MRC)",
+        itens: [
+          "Flexão (bíceps/braquial): examinador de frente, estabiliza o braço atrás do cotovelo e tenta estender o antebraço contra resistência máxima (Fig. 1). Braquiorradial: mesma manobra com o antebraço neutro.",
+          "Extensão (tríceps): mesma estabilização, resistência na ulna (Fig. 2).",
+          "Supinação e pronação: cotovelo a 90°, braço colado ao tronco; o examinador segura a mão com as duas mãos e resiste à rotação (Fig. 3, Fig. 4). Pronação com o cotovelo em flexão total isola o pronador quadrado.",
+          "Grade MRC 0–5 (AIDS p. 12); compare com o lado oposto. Força de preensão com dinamômetro é muito reprodutível na epicondilite lateral (ICC 0,97–0,98; NETTEREX p. 545).",
+        ],
+        figs: ["REIDER p. 96 | 1", "REIDER p. 97 | 2", "REIDER p. 97 | 3", "REIDER p. 97 | 4"],
+      },
+      {
+        t: "Exame neurológico",
+        itens: [
+          "Reflexos: bicipital (C5), braquiorradial (C6), tricipital (C7) — compare os lados (Fig. 1).",
+          "Miótomos: abdução do ombro (C5), flexão do cotovelo (C6), extensão do cotovelo (C7), abdução dos dedos (C8) (LAWRY).",
+          "Dermátomos-chave: face lateral do ombro (C5), polegar e indicador (C6), dedo médio (C7), anular e mínimo (C8) (Fig. 2).",
+          "Nervos periféricos: mediano, ulnar e radial pela sensibilidade na mão (discriminação de dois pontos nas polpas; tato/dor no restante) e pelos músculos-chave — ver tema de nervos e vasos (Fig. 3).",
+          "Sempre examine coluna cervical, ombro e punho quando a dor não for bem localizada: são fontes frequentes de dor referida ao cotovelo.",
+        ],
+        figs: ["LAWRY p. 220 | 1", "NETTERMSK p. 254 | 2", "REIDER p. 98 | 3"],
+      },
+      {
+        t: "Testes especiais por suspeita",
+        itens: [
+          "Epicondilite lateral: ef-cotovelo-extensao-punho-resistida, ef-cotovelo-cozen, ef-cotovelo-mill, ef-cotovelo-maudsley, ef-cotovelo-cadeira (nenhum com estudo de acurácia).",
+          "Epicondilite medial / apófise: ef-cotovelo-flexao-punho-resistida, ef-cotovelo-pronacao-resistida, ef-cotovelo-cozen-reverso, ef-cotovelo-estresse-epicondilo-medial.",
+          "LCM / valgo: ef-cotovelo-moving-valgus (melhor acurácia), ef-cotovelo-valgo, ef-cotovelo-milking.",
+          "Complexo lateral / instabilidade rotatória posterolateral: ef-cotovelo-pivot-shift, ef-cotovelo-varo.",
+          "Bíceps distal: ef-cotovelo-hook, ef-cotovelo-squeeze-biceps, ef-cotovelo-aponeurose-bicipital, ef-cotovelo-intervalo-prega-biceps (hook + pronação passiva + intervalo, todos positivos: sens e esp 1,0).",
+          "Nervo ulnar: ef-cotovelo-compressao-ulnar (mais acurado), ef-cotovelo-flexao-cubital, ef-cotovelo-tinel, ef-cotovelo-rotacao-interna-ombro, ef-cotovelo-ulnar-instabilidade, ef-cotovelo-bouvier.",
+          "Nervo radial/NIP: ef-cotovelo-compressao-supinador, ef-cotovelo-extensao-dedo-longo.",
+          "Nervo mediano: ef-cotovelo-compressao-pronador, ef-cotovelo-flexao-dedo-longo, ef-cotovelo-ain.",
+          "Trauma: ef-cotovelo-extensao-fratura.",
+        ],
+        figs: ["NETTEREX p. 549", "REIDER p. 100", "REIDER p. 106"],
+      },
+    ],
+    figuras: { regiao: "anatomia", tema: "an-cotovelo-exame-sistematico" },
+    fontesTexto: [
+      FT_REIDER,
+      FT_NETTEREX,
+      FT_AIDS,
+      "Lawry — Systematic Musculoskeletal Examinations (2012), cap. 6, pp. 220, 234",
+      "Petty & Ryder — Musculoskeletal Examination and Assessment, 5ª ed., cap. 10, pp. 282–288",
+      FT_NETTERMSK,
+    ],
+  },
+];
 
 /** Testes desta região: mesmo id do Reider (ef-...) substitui o original; ids novos entram como novos. */
 export const TESTES_COTOVELO: TesteExame[] = [
@@ -59,7 +405,7 @@ export const TESTES_COTOVELO: TesteExame[] = [
     nome: "Teste de flexão do cotovelo (síndrome do túnel cubital)",
     resumo: "Flexão máxima sustentada aumenta a tração e a pressão sobre o nervo ulnar no túnel cubital.",
     tecnica:
-      "O examinador flete passivamente o cotovelo do paciente ao máximo e mantém a posição por 1 minuto ou mais (Fig. A). Variantes publicadas: antebraço em supinação total e punho neutro por 60 s (versão com melhor acurácia); punho estendido por 3 min; punho fletido por até 5 min, com o paciente mantendo a posição ativamente (Fig. B).",
+      "O examinador flete passivamente o cotovelo do paciente ao máximo e mantém a posição por 1 minuto ou mais (Fig. A). Variantes publicadas: antebraço em supinação total e punho neutro por 60 s (versão com melhor acurácia); punho estendido por 3 min; punho fletido por até 5 min, com o paciente mantendo a posição ativamente (Fig. B); Evans descreve a versão ativa mantida o máximo possível (teste de Wadsworth, Fig. C).",
     positivo:
       "Parestesia progressiva no 5º dedo e na metade ulnar do 4º (às vezes dor na face medial do antebraço). Sugere síndrome do túnel cubital; acrescentar pressão digital sobre o nervo transforma o teste no de compressão ulnar (mais sensível).",
     negativo: "Nenhuma parestesia após o tempo completo de flexão.",
@@ -70,9 +416,11 @@ export const TESTES_COTOVELO: TesteExame[] = [
     figs: [
       { ref: "REIDER p. 100", rotulo: "A" },
       { ref: "CLINTEST p. 152", rotulo: "B" },
+      { ref: "EVANS p. 367", rotulo: "C" },
     ],
     fontes: [
       { f: "REIDER", ref: "cap. 3, p. 91-92" },
+      { f: "EVANS", ref: "cap. 5, p. 364-367" },
       { f: "NETTEREX", ref: "cap. 10, p. 547" },
       { f: "COOK", ref: "cap. 7, p. 235-236" },
       { f: "CLINTEST", ref: "cap. 3, p. 152-153" },
@@ -270,14 +618,18 @@ export const TESTES_COTOVELO: TesteExame[] = [
     nome: "Teste de Cozen",
     resumo: "Extensão resistida do punho com antebraço pronado e desvio radial, palpando o epicôndilo lateral.",
     tecnica:
-      "Paciente sentado. O polegar do examinador fica sobre o epicôndilo lateral, estabilizando o cotovelo; o paciente fecha a mão com antebraço pronado e punho em desvio radial e estende o punho contra a resistência da outra mão do examinador, apoiada no dorso da mão fechada (Fig. A). Alternativa: o paciente mantém o punho estendido e o examinador tenta fleti-lo.",
+      "Paciente sentado. O polegar do examinador fica sobre o epicôndilo lateral, estabilizando o cotovelo; o paciente fecha a mão com antebraço pronado e punho em desvio radial e estende o punho contra a resistência da outra mão do examinador, apoiada no dorso da mão fechada (Fig. A; mesma posição em Evans, Fig. B). Alternativa: o paciente mantém o punho estendido e o examinador tenta fleti-lo.",
     positivo: "Dor localizada no epicôndilo lateral ou na massa extensora. Sugere epicondilite lateral.",
     negativo: "Sem dor no epicôndilo durante a extensão resistida.",
     alerta: "Estabilize bem o cotovelo; a pronação com desvio radial põe em tensão máxima o extensor radial curto do carpo.",
     acuracia: "Sem estudo de acurácia diagnóstica (COOK p. 245-247).",
-    figs: [{ ref: "CLINTEST p. 149", rotulo: "A" }],
+    figs: [
+      { ref: "CLINTEST p. 149", rotulo: "A" },
+      { ref: "EVANS p. 363", rotulo: "B" },
+    ],
     fontes: [
       { f: "CLINTEST", ref: "cap. 3, p. 149-150" },
+      { f: "EVANS", ref: "cap. 5, p. 361-363" },
       { f: "COOK", ref: "cap. 7, p. 245" },
     ],
   },
@@ -288,17 +640,21 @@ export const TESTES_COTOVELO: TesteExame[] = [
     nome: "Teste de Mill (estiramento passivo dos extensores)",
     resumo: "Alongamento passivo máximo da origem extensora: cotovelo estendido, antebraço pronado e punho fletido.",
     tecnica:
-      "Clássico: paciente sentado, cotovelo em extensão total; o examinador prona passivamente o antebraço e leva o punho (e os dedos) à flexão máxima. Variante descrita por Buckup: cotovelo fletido, antebraço levemente pronado e punho em leve extensão; o paciente supina contra a resistência do examinador, que segura o antebraço distal (Fig. A).",
+      "Clássico: paciente sentado, cotovelo em extensão total; o examinador leva punho e dedos à flexão máxima e, em extensão máxima do cotovelo, prona o antebraço (Fig. B). Variante descrita por Buckup: cotovelo fletido, antebraço levemente pronado e punho em leve extensão; o paciente supina contra a resistência do examinador, que segura o antebraço distal (Fig. A).",
     positivo: "Dor no epicôndilo lateral e/ou nos extensores laterais. Sugere epicondilite lateral.",
     negativo: "Alongamento indolor e com amplitude simétrica.",
     alerta:
       "A posição clássica também tensiona o nervo radial: se positiva, acrescente sensibilizadores neurais (depressão da cintura escapular) para separar componente neural de tendíneo.",
     acuracia: "Sem estudo de acurácia diagnóstica (COOK p. 246; MSKHAND p. 299).",
-    figs: [{ ref: "CLINTEST p. 148", rotulo: "A" }],
+    figs: [
+      { ref: "CLINTEST p. 148", rotulo: "A" },
+      { ref: "EVANS p. 378", rotulo: "B" },
+    ],
     fontes: [
       { f: "COOK", ref: "cap. 7, p. 246" },
       { f: "MSKHAND", ref: "cap. 10, p. 286, 288" },
       { f: "CLINTEST", ref: "cap. 3, p. 148" },
+      { f: "EVANS", ref: "cap. 5, p. 377-378" },
     ],
   },
   {
@@ -413,7 +769,7 @@ export const TESTES_COTOVELO: TesteExame[] = [
     nome: "Teste de estresse em valgo (LCM)",
     resumo: "Avalia o ligamento colateral medial (ulnar), principal estabilizador ligamentar contra o valgo.",
     tecnica:
-      "Ombro em rotação externa máxima (evita que o úmero gire), cotovelo a cerca de 15° de flexão — relaxa a cápsula anterior e desencaixa o olécrano da fossa — e antebraço pronado. O examinador segura o antebraço com as duas mãos ou com uma acima e outra abaixo do cotovelo e aplica valgo suave (Fig. A, seta). Variantes: em extensão total e a 20–30° de flexão, palpando o LCM (Fig. B). Palpe também o feixe anterior do LCM, logo anterior ao nervo ulnar, com 30–60° de flexão (Fig. C).",
+      "Ombro em rotação externa máxima (evita que o úmero gire), cotovelo a cerca de 15° de flexão — relaxa a cápsula anterior e desencaixa o olécrano da fossa — e antebraço pronado. O examinador segura o antebraço com as duas mãos ou com uma acima e outra abaixo do cotovelo e aplica valgo suave (Fig. A, seta). Variantes: em extensão total e a 20–30° de flexão, palpando o LCM (Fig. B); Evans faz a 20–30° com antebraço supinado (Fig. D). Palpe também o feixe anterior do LCM, logo anterior ao nervo ulnar, com 30–60° de flexão (Fig. C).",
     positivo:
       "Os ossos se afastam discretamente sob o estresse e voltam com um “clunk” ao soltar, ou há dor medial. Frouxidão em pronação reflete lesão do feixe anterior do LCM; em supinação, pode ser o LCM anterior ou a porção ulnar do colateral lateral (instabilidade posterolateral).",
     negativo: "Praticamente nenhuma abertura em valgo, simétrica ao outro lado.",
@@ -425,12 +781,14 @@ export const TESTES_COTOVELO: TesteExame[] = [
       { ref: "REIDER p. 104", rotulo: "A" },
       { ref: "CLINTEST p. 145", rotulo: "B" },
       { ref: "REIDER p. 96", rotulo: "C" },
+      { ref: "EVANS p. 376", rotulo: "D" },
     ],
     fontes: [
       { f: "REIDER", ref: "cap. 3, p. 87, 96" },
       { f: "NETTEREX", ref: "cap. 10, p. 549" },
       { f: "COOK", ref: "cap. 7, p. 242" },
       { f: "CLINTEST", ref: "cap. 3, p. 144-145" },
+      { f: "EVANS", ref: "cap. 5, p. 375-376" },
     ],
   },
   {

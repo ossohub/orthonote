@@ -6,7 +6,341 @@ import type { TemaAnat, TesteExame } from "../types";
 // Referências de página em `fontes`: REIDER e COOK/CLINTEST = página impressa do livro (PDF entre parênteses quando útil);
 // NETTEREX, SHULTZ, NETTERMSK e AIDS = página do PDF.
 
-export const TEMAS_JOELHO: TemaAnat[] = [];
+export const TEMAS_JOELHO: TemaAnat[] = [
+  // ─────────────────── 1. PONTOS DE REFERÊNCIA E ESTABILIZADORES ───────────────────
+  {
+    id: "an-joelho-referencias-estabilizadores",
+    regiao: "joelho",
+    grupo: "Anatomia",
+    titulo: "Joelho no exame: pontos de referência palpáveis e estabilizadores",
+    resumo:
+      "Visão de exame (a anatomia detalhada está em Regiões › Joelho). O que se vê e se palpa em cada face do joelho, e quais estruturas seguram cada direção de instabilidade — o mapa que orienta palpação e testes ligamentares.",
+    tags: ["pontos de referência", "palpação", "interlinha", "tubérculo de Gerdy", "pata de ganso", "LCA", "LCP", "LCM", "LCL", "canto posterolateral", "meniscos", "retináculos", "alinhamento"],
+    secoes: [
+      {
+        t: "Articulações e superfícies",
+        itens: [
+          "Duas articulações num só espaço sinovial: patelofemoral (face posterior da patela sobre a tróclea) e tibiofemoral (côndilos femorais sobre platôs tibiais quase planos), estabilizada sobretudo por partes moles (Fig. 11.5).",
+          "As bordas anteriores dos côndilos femorais formam os relevos da tróclea, que contêm a patela; a patela é mantida entre o tendão quadricipital acima e o ligamento patelar abaixo.",
+          "Meniscos: discos de fibrocartilagem em C, triangulares no corte, que aprofundam a superfície tibial. Presos à tíbia pelos ligamentos coronários (meniscotibiais); o lateral, mais móvel, tem os ligamentos meniscofemorais anterior e posterior; o transverso une os cornos anteriores (Fig. 11.5).",
+          "Bolsas: suprapatelar (comunica com a articulação — derrame a enche), pré-patelar e infrapatelar subcutâneas, infrapatelar profunda, anserina, do semimembranáceo e sob a banda iliotibial (Fig. 11.6).",
+        ],
+        figs: ["NETTERMSK p. 280 | 11.5", "NETTERMSK p. 281 | 11.6"],
+      },
+      {
+        t: "Face anterior — o que palpar",
+        itens: [
+          "Patela: bordas, polos superior e inferior e facetas medial e lateral (deslocando a patela para expor cada faceta). Patela bipartida: entalhe superolateral palpável (Fig. 6-1).",
+          "Tendão quadricipital acima da patela e ligamento patelar abaixo, até a tuberosidade tibial. Pontos de dor: tuberosidade (Osgood-Schlatter), polo inferior (Sinding-Larsen-Johansson, tendinopatia patelar) e polo superior (tendinopatia quadricipital).",
+          "Na elevação da perna estendida o ligamento patelar fica tenso; flácido com falha palpável = ruptura do aparelho extensor.",
+          "Retináculos medial e lateral ao lado da patela (expansões do vasto medial e do vasto lateral); ligamento patelofemoral lateral tenso e doloroso na hiperpressão lateral.",
+        ],
+        figs: ["REIDER p. 210 | 6-1"],
+      },
+      {
+        t: "Faces medial, lateral e posterior — o que palpar",
+        itens: [
+          "Medial (Fig. 6-9): interlinha medial (palpar com o joelho a 90°, de anterior para posterior); LCM do epicôndilo medial e tubérculo adutor até a tíbia, obliquamente; inserção do semimembranáceo posteromedial logo abaixo da interlinha; pata de ganso (sartório, grácil, semitendíneo) e sua bolsa sobre a tíbia proximal medial.",
+          "Lateral (Fig. 6-11): interlinha lateral; LCL como um cordão entre epicôndilo lateral e cabeça da fíbula, bem palpável na posição em “4”; tubérculo de Gerdy (inserção da banda iliotibial) na face anterolateral da tíbia; tendão do bíceps femoral na cabeça da fíbula; n. fibular comum palpável atrás da cabeça e em torno do colo da fíbula.",
+          "Posterior (Fig. 6-15): fossa poplítea em losango — limites superiores semimembranáceo/semitendíneo (medial) e bíceps femoral (lateral), inferiores as cabeças do gastrocnêmio. Procure cisto poplíteo (Baker) medial e o pulso poplíteo, mais fácil com o joelho fletido e relaxado.",
+          "A fabela (sesamoide na cabeça lateral do gastrocnêmio) existe em cerca de 23% das pessoas — não confundir com corpo livre (NETTERMSK cap. 11).",
+        ],
+        figs: ["REIDER p. 213 | 6-9", "REIDER p. 215 | 6-11", "REIDER p. 217 | 6-15"],
+      },
+      {
+        t: "Estabilizadores por direção de instabilidade",
+        tabela: {
+          cab: ["Direção / estresse", "Estabilizador primário", "Secundários", "Teste clínico (id)"],
+          linhas: [
+            ["Translação anterior da tíbia", "LCA (área intercondilar anterior da tíbia → face posterolateral da fossa intercondilar)", "Menisco medial (corno posterior), cápsula, banda iliotibial", "ef-joelho-lachman, ef-joelho-gaveta-anterior, ef-joelho-pivot-shift"],
+            ["Translação posterior da tíbia", "LCP (área intercondilar posterior da tíbia → face anterolateral da fossa intercondilar, no côndilo medial)", "Ligamentos meniscofemorais, canto posterolateral, cápsula posterior", "ef-joelho-afundamento-posterior, ef-joelho-gaveta-posterior, ef-joelho-quadriceps-ativo"],
+            ["Valgo", "LCM (intracapsular, ligado ao menisco medial)", "Cápsula posteromedial / ligamento oblíquo posterior, LCA/LCP em extensão", "ef-joelho-valgo-stress"],
+            ["Varo", "LCL (extracapsular, separado da cápsula pelo tendão do poplíteo)", "Canto posterolateral, banda iliotibial, cruzados em extensão", "ef-joelho-varo-stress"],
+            ["Rotação externa / posterolateral", "Canto posterolateral: tendão do poplíteo, ligamento popliteofibular, ligamento arqueado, LCL", "LCP (sobretudo a 90°)", "ef-joelho-rotacao-externa, ef-joelho-varo-recurvatum, ef-joelho-reverse-pivot-shift"],
+            ["Lateralização da patela", "Retináculo medial (ligamento patelofemoral medial), vasto medial, relevo lateral da tróclea", "Altura patelar, posição da tuberosidade tibial", "ef-joelho-apreensao-patelar, ef-joelho-glide-patelar, ef-joelho-sinal-j"],
+          ],
+        },
+        texto:
+          "Os cruzados ficam fora do espaço sinovial (a sinovial os contorna). O LCM, intracapsular, cicatriza junto com a cápsula; o LCL, extracapsular, não cicatriza na ruptura completa sem cirurgia (NETTERMSK, correlação clínica 11.5). Tríade “terrível” clássica: LCA + LCM + menisco medial; a de O’Donoghue (LCA + LCM + menisco lateral) é a mais frequente nas séries retrospectivas (Fig. CC11.5).",
+        figs: ["NETTERMSK p. 283 | CC11.5"],
+      },
+      {
+        t: "Estabilizadores dinâmicos",
+        itens: [
+          "Quadríceps: extensor e principal estabilizador dinâmico anterior; o vasto medial (fibras oblíquas) contrapõe a tração lateral sobre a patela.",
+          "Isquiotibiais: agonistas do LCA (puxam a tíbia para trás); o semimembranáceo reforça o canto posteromedial e o ligamento poplíteo oblíquo.",
+          "Poplíteo: “destrava” o joelho em extensão (roda lateralmente o fêmur sobre a tíbia), roda medialmente a perna com o joelho fletido e ajuda a manter o menisco lateral; impede o deslizamento anterior do fêmur sobre a tíbia.",
+          "Banda iliotibial: tensa sobre o epicôndilo lateral; cruza o côndilo por volta de 30° de flexão (síndrome do atrito — ef-joelho-noble).",
+        ],
+      },
+      {
+        t: "Alinhamento — valores de referência",
+        itens: [
+          "Valgo fisiológico femorotibial: média de cerca de 7° nas mulheres e 5° nos homens, medido na radiografia (REIDER cap. 6). Em pé, pés juntos: joelhos e tornozelos devem se tocar ao mesmo tempo (Fig. 6-17).",
+          "Ângulo tubérculo-sulco (sentado, joelho a 90°): normalmente < 8° nas mulheres e < 5° nos homens; aumento = tuberosidade lateralizada (REIDER cap. 6).",
+          "Patela alta: com o joelho a 90° a patela olha para o teto; patela baixa parece afundada no sulco intercondilar — compare os lados.",
+          "Varo é mais comum que valgo patológico; na artrose o colapso medial predomina. Coxas volumosas simulam valgo.",
+        ],
+        figs: ["REIDER p. 219 | 6-17"],
+      },
+    ],
+    figuras: { regiao: "anatomia", tema: "an-joelho-referencias-estabilizadores" },
+    fontesTexto: [
+      "Ward — Netter's Integrated Musculoskeletal System: Clinical Anatomy Explained (2022), cap. 11, pp. 271–275 e 288–289 (PDF 279–283, 296–297)",
+      "Reider — The Orthopaedic Physical Examination (2ª ed., 2005), cap. 6, pp. 202–223 (PDF 210–231)",
+    ],
+  },
+
+  // ─────────────────────────── 2. MÚSCULOS QUE CRUZAM O JOELHO ───────────────────────────
+  {
+    id: "an-joelho-musculos",
+    regiao: "joelho",
+    grupo: "Anatomia",
+    titulo: "Músculos que cruzam o joelho: inserções, inervação, vascularização e função clínica",
+    resumo:
+      "Extensores (quadríceps), flexores (isquiotibiais, gastrocnêmio, pata de ganso), rotadores (poplíteo, bíceps femoral, pata de ganso) e a banda iliotibial. Tabela completa com raízes e vascularização e como testar a força de cada grupo.",
+    tags: ["quadríceps", "isquiotibiais", "gastrocnêmio", "poplíteo", "pata de ganso", "sartório", "grácil", "semitendíneo", "semimembranáceo", "bíceps femoral", "banda iliotibial", "MRC", "vascularização"],
+    secoes: [
+      {
+        t: "Tabela — músculos do joelho",
+        tabela: {
+          cab: ["Músculo", "Origem", "Inserção", "Ação no joelho (e outras)", "Inervação (raízes)", "Vascularização"],
+          linhas: [
+            ["Reto femoral", "Espinha ilíaca anteroinferior e borda superior do acetábulo", "Tendão quadricipital → patela → ligamento patelar → tuberosidade tibial", "Extensão do joelho; flexão do quadril (fraco extensor do joelho com quadril fletido)", "N. femoral (L2–L4)", "Ramos da a. femoral, circunflexas femorais medial e lateral, genicular descendente, geniculares medial e lateral"],
+            ["Vasto lateral", "Base do trocanter maior e lábio lateral da linha áspera", "Tendão quadricipital; retináculo patelar lateral", "Extensão do joelho; tração lateral da patela", "N. femoral (L2–L4)", "Idem quadríceps"],
+            ["Vasto medial", "Linha intertrocantérica e lábio medial da linha áspera", "Tendão quadricipital; retináculo patelar medial", "Extensão do joelho; estabilização medial da patela", "N. femoral (L2–L4)", "Idem quadríceps"],
+            ["Vasto intermédio (+ m. articular do joelho)", "Face anterior da diáfise femoral, sob o reto femoral e o vasto lateral", "Tendão quadricipital; fascículos profundos na cápsula (articular do joelho)", "Extensão; o articular do joelho traciona a cápsula/bolsa suprapatelar para não ser pinçada", "N. femoral (L2–L4)", "Idem quadríceps"],
+            ["Sartório", "Espinha ilíaca anterossuperior", "Côndilo medial da tíbia (pata de ganso)", "Auxilia flexão do joelho; flexão e rotação lateral do quadril", "N. femoral (L2–L4)", "Ramos da a. femoral, genicular descendente e genicular medial"],
+            ["Grácil", "Corpo do púbis e ramo inferior do púbis", "Côndilo medial da tíbia (pata de ganso)", "Flexão do joelho; adução e leve rotação medial do quadril", "N. obturatório (L2–L4)", "A. obturatória, genicular descendente e genicular medial"],
+            ["Semitendíneo", "Túber isquiático (tendão comum com a cabeça longa do bíceps)", "Côndilo medial da tíbia (pata de ganso)", "Flexão do joelho; rotação medial da perna com joelho fletido; extensão do quadril", "Divisão tibial do n. isquiático (L4–S3)", "Perfurantes da a. femoral profunda; geniculares lateral e medial"],
+            ["Semimembranáceo", "Face lateral do túber isquiático", "Côndilo medial da tíbia (posteromedial), fáscia do poplíteo e ligamento poplíteo oblíquo", "Flexão do joelho; rotação medial da perna; reforço do canto posteromedial; extensão do quadril", "Divisão tibial do n. isquiático (L4–S3)", "Perfurantes da a. femoral profunda; geniculares lateral e medial"],
+            ["Bíceps femoral — cabeça longa", "Túber isquiático (com o semitendíneo)", "Face lateral da cabeça da fíbula (tendão comum às duas cabeças)", "Flexão do joelho; rotação lateral da perna com joelho fletido; extensão do quadril", "Divisão tibial do n. isquiático (L4–S3)", "Perfurantes da a. femoral profunda; geniculares lateral e medial"],
+            ["Bíceps femoral — cabeça curta", "Linha áspera (parte inferior) e linha supracondilar lateral", "Cabeça da fíbula", "Flexão do joelho; rotação lateral da perna", "Divisão fibular comum do n. isquiático (L4–S2) — único isquiotibial por ela", "Perfurantes da a. femoral profunda; geniculares"],
+            ["Gastrocnêmio", "Cabeça medial: face poplítea do fêmur acima do côndilo medial; lateral: côndilo femoral lateral", "Face posterior do calcâneo (tendão calcâneo)", "Flexão plantar (sobretudo com joelho estendido); auxilia a flexão do joelho, mais com tornozelo dorsifletido", "N. tibial (L4–S3)", "Aa. geniculares e surais (da a. poplítea)"],
+            ["Plantar", "Face poplítea do fêmur acima do côndilo lateral", "Face posteromedial da tuberosidade do calcâneo, medial ao tendão calcâneo", "Contribuição desprezível; função proprioceptiva — tendão usado como enxerto", "N. tibial (L4–S3)", "A. genicular superior lateral e aa. surais"],
+            ["Poplíteo", "Logo acima do côndilo femoral lateral, abaixo da inserção do LCL (intra-articular); ligações ao menisco lateral e à cabeça da fíbula (lig. popliteofibular)", "Face posterior da tíbia acima da linha solear", "Destrava o joelho estendido (roda o fêmur lateralmente); roda a perna medialmente com joelho fletido; estabiliza o menisco lateral", "N. tibial (ramo para o poplíteo)", "Ramos das aa. poplítea, tibial posterior e fibular"],
+            ["Tensor da fáscia lata / banda iliotibial", "Faixa da face glútea do ílio, anterior ao glúteo médio", "Tubérculo anterolateral da tíbia (Gerdy) via trato iliotibial", "Estabilização lateral; a banda passa à frente do eixo em extensão e atrás dele em flexão", "N. glúteo superior (L4–S1)", "Não detalhada na fonte para o TFL (grupo glúteo: vasos glúteos)"],
+          ],
+        },
+        texto:
+          "Inervação e vascularização segundo NETTERMSK (quadros musculares do cap. 11). As raízes clínicas para o teste muscular (AIDS) são: quadríceps L2, L3, L4; isquiotibiais L5, S1, S2; gastrocnêmio S1, S2; tensor da fáscia lata L4, L5, S1; adutores/grácil L2, L3, L4.",
+      },
+      {
+        t: "Função clínica — o que a fraqueza produz",
+        itens: [
+          "Quadríceps: déficit de extensão ativa com extensão passiva normal (lag) = fraqueza ou dor patelofemoral; incapacidade de estender contra a gravidade = ruptura do aparelho extensor (tendão quadricipital, patela, ligamento patelar). Fraqueza com atrofia: dor/derrame (inibição), lesão do n. femoral ou radiculopatia L3–L4. Na marcha, o joelho não sustenta a fase de apoio (o paciente trava o joelho em hiperextensão com a mão ou usa muletas).",
+          "Isquiotibiais: fraqueza na flexão do joelho e na fase inicial do balanço; contratura limita a extensão (cuidado ao medir déficit de extensão sentado) e simula “joelho rígido”. Ruptura proximal: equimose e degrau no túber isquiático.",
+          "Gastrocnêmio/tríceps sural: perda isolada do gastrocnêmio enfraquece o impulso (toe-off) sem abolir a flexão plantar (sóleo); ruptura do tendão calcâneo abole ambos.",
+          "Poplíteo: lesão faz parte da instabilidade posterolateral (rotação externa aumentada a 30°); dor posterolateral à rotação externa resistida sugere tendinopatia.",
+          "Pata de ganso: bursite/tendinopatia dói na flexão-extensão e na rotação medial; fraqueza isolada é difícil de demonstrar.",
+        ],
+      },
+      {
+        t: "Como testar a força (MRC 0–5)",
+        itens: [
+          "Quadríceps (Fig. 73): paciente com quadril e joelho fletidos estende a perna contra resistência; para detectar fraqueza leve, comece com o joelho em flexão completa. O ventre do reto femoral é visto e palpado.",
+          "Isquiotibiais em decúbito dorsal (Fig. 78): quadril e joelho fletidos, o paciente flete o joelho contra resistência.",
+          "Isquiotibiais em decúbito ventral (Fig. 79): flexão do joelho contra resistência; palpe o tendão do bíceps (lateral) e do semitendíneo (medial). Teste com a tíbia em rotação externa (ênfase no bíceps) e interna (ênfase no semimembranáceo/semitendíneo) (SHULTZ tabela 17.2).",
+          "Gastrocnêmio (Fig. 80): flexão plantar contra resistência com o joelho estendido; fraqueza leve = incapacidade de sustentar a ponta do pé em apoio monopodal.",
+        ],
+        figs: ["AIDS p. 58 | 73", "AIDS p. 61 | 78", "AIDS p. 61 | 79", "AIDS p. 62 | 80"],
+      },
+      {
+        t: "Força e trofismo no consultório",
+        itens: [
+          "Quadríceps sentado (Fig. 6-38): joelho em extensão máxima, o examinador empurra a perna para baixo; normalmente não consegue (ou mal consegue) iniciar a flexão. Dor patelofemoral dá falsa impressão de fraqueza.",
+          "Isquiotibiais em decúbito ventral (Fig. 6-40): o examinador vence a flexão com dificuldade no indivíduo normal; inspecione e palpe os três músculos para confirmar que todos contraem.",
+          "Perímetro da coxa a 10–15 cm acima da patela, a partir de um ponto simétrico (polo superior da patela ou tuberosidade): diferença ≥ 1 cm costuma indicar atrofia significativa, em geral do quadríceps (REIDER cap. 6).",
+          "Teste manual de extensão do joelho vs. dinamômetro (déficit de 15%): sens. 0,63; esp. 0,89; LR+ 5,7; LR− 0,42 (NETTEREX p. 357) — o teste manual deixa passar déficits moderados.",
+        ],
+        figs: ["REIDER p. 232 | 6-38", "REIDER p. 233 | 6-40"],
+      },
+    ],
+    figuras: { regiao: "anatomia", tema: "an-joelho-musculos" },
+    fontesTexto: [
+      "Ward — Netter's Integrated Musculoskeletal System (2022), cap. 11, pp. 288–298 (PDF 296–306)",
+      "O'Brien — Aids to the Examination of the Peripheral Nervous System (6ª ed., 2023), pp. 48–52 (PDF 58–62), Figs. 73, 78–80",
+      "Reider — The Orthopaedic Physical Examination (2ª ed., 2005), cap. 6, pp. 224–225 (PDF 232–233)",
+      "Shultz, Houglum & Perrin — Examination of Musculoskeletal Injuries (4ª ed., 2016), cap. 17, tabela 17.2 (PDF 485)",
+      "Cleland et al. — Netter's Orthopaedic Clinical Examination (3ª ed., 2016), cap. 7 (PDF 357)",
+    ],
+  },
+
+  // ─────────────────────────────── 3. NERVOS E VASOS ───────────────────────────────
+  {
+    id: "an-joelho-nervos-vasos",
+    regiao: "joelho",
+    grupo: "Neurovascular",
+    titulo: "Nervos e vasos do joelho: fibular comum, tibial, safeno e artéria poplítea",
+    resumo:
+      "Trajeto, território e riscos das estruturas neurovasculares que passam pelo joelho — o que examinar em toda luxação, lesão multiligamentar, fratura do planalto/fíbula proximal e antes/depois de cirurgia.",
+    tags: ["nervo fibular comum", "nervo tibial", "nervo safeno", "ramo infrapatelar", "artéria poplítea", "geniculares", "fossa poplítea", "luxação do joelho", "pé caído"],
+    secoes: [
+      {
+        t: "Nervo fibular comum (L4–S2)",
+        itens: [
+          "Divisão lateral do n. isquiático; separa-se do tibial no terço distal da coxa/parte superior da fossa poplítea, desce junto à borda medial do bíceps femoral, passa atrás da cabeça da fíbula e contorna lateralmente o colo da fíbula, onde se divide em superficial (L5–S2; fibulares longo e curto, pele da face anterolateral da perna e do dorso do pé) e profundo (compartimento anterior; 1º espaço interdigital) (Fig. 11.27).",
+          "Dá o n. cutâneo sural lateral (pele lateral do joelho e da perna proximal) e ramos articulares para o joelho.",
+          "Riscos: é o nervo mais superficial e fixo do joelho — fratura da cabeça/colo da fíbula, lesão do LCL/canto posterolateral (estresse em varo), luxação do joelho, gesso ou órtese comprimindo o colo da fíbula, posicionamento cirúrgico, cruzar as pernas.",
+          "Lesão: pé caído com marcha escarvante, fraqueza de dorsiflexão do tornozelo e do hálux (fibular profundo) e da eversão (fibular superficial); entorses em inversão; alteração sensitiva na face anterolateral da perna e no dorso do pé (Fig. 67). Se proximal à saída do sural lateral, perde-se também a sensibilidade posterolateral do joelho.",
+          "Exame rápido: dorsiflexão do tornozelo e do hálux, eversão, sensibilidade do 1º espaço (profundo) e do dorso do pé (superficial); Tinel atrás da cabeça da fíbula.",
+        ],
+        figs: ["NETTERMSK p. 324 | 11.27", "AIDS p. 55 | 67"],
+      },
+      {
+        t: "Nervo tibial (L4–S3)",
+        itens: [
+          "Divisão medial do isquiático; na fossa poplítea é a estrutura mais superficial do feixe, com a artéria e a veia poplíteas profundas a ele; desce entre as cabeças do gastrocnêmio e passa sob o arco tendíneo do sóleo para o compartimento posterior profundo (Fig. 11.28).",
+          "Inerva gastrocnêmio, plantar, sóleo, poplíteo e os músculos posteriores profundos; dá o n. cutâneo sural medial (que forma o sural) e ramos articulares ao joelho.",
+          "Riscos: trauma penetrante da fossa poplítea, luxação posterior do joelho, aneurisma da a. poplítea (massa pulsátil que o comprime), cisto de Baker volumoso.",
+          "Lesão: fraqueza da flexão plantar e da flexão dos dedos, perda do reflexo aquileu, anestesia plantar (Fig. 70); a sensibilidade medial da perna (safeno) é poupada.",
+        ],
+        figs: ["NETTERMSK p. 325 | 11.28", "AIDS p. 56 | 70"],
+      },
+      {
+        t: "Nervo safeno (L3–L4) e ramo infrapatelar",
+        itens: [
+          "Ramo sensitivo terminal do n. femoral; acompanha os vasos femorais no canal dos adutores, sai medialmente no joelho entre sartório e grácil e desce com a veia safena magna, inervando a face medial da perna até o maléolo medial (Fig. 11.24).",
+          "O ramo infrapatelar cruza a face anteromedial do joelho abaixo da patela; é cortado com frequência em incisões anteriores e anteromediais (artroscopia, retirada de enxerto, artroplastia), deixando área de anestesia/disestesia lateral à incisão, na face anterolateral do joelho (Fig. 6-41).",
+          "Território do n. femoral (cutâneos intermédio e medial da coxa + safeno): Fig. 62. Neuroma do infrapatelar pode causar dor anteromedial com Tinel positivo sobre a cicatriz.",
+        ],
+        figs: ["NETTERMSK p. 320 | 11.24", "REIDER p. 233 | 6-41", "AIDS p. 52 | 62"],
+      },
+      {
+        t: "Artéria poplítea e anastomose genicular",
+        itens: [
+          "Continuação da a. femoral após o hiato dos adutores; entra na fossa poplítea entre semimembranáceo e bíceps femoral, desce colada à face poplítea do fêmur distal e à cápsula posterior, entre as cabeças do gastrocnêmio, medial ao plantar e posterior ao poplíteo; termina abaixo do arco tendíneo do sóleo em aa. tibial anterior e tibial posterior (Fig. 11.33).",
+          "Ramos geniculares: superior lateral, superior medial, médio (cruzados), inferior lateral (sob o LCL) e inferior medial, que com a genicular descendente e a recorrente tibial formam a anastomose genicular e a rede patelar — mantêm o fluxo com o joelho fletido, mas não suprem a perna se a poplítea for ocluída de forma aguda.",
+          "Riscos: fixa proximal (hiato dos adutores) e distalmente (arco do sóleo), estira-se e rompe na luxação do joelho e na fratura do fêmur distal/planalto; hemorragia ou oclusão exigem controle rápido para evitar necrose da perna (NETTERMSK correlação clínica 11.28). Na artroplastia e na cirurgia do LCP fica muito próxima da cápsula posterior.",
+          "Exame: pulso poplíteo com o joelho fletido e relaxado, dedos alinhados ao eixo do membro pressionando progressivamente o centro da fossa (decúbito dorsal, Fig. 6-37; ou ventral). Na suspeita de luxação, palpe pediosa e tibial posterior e meça o índice tornozelo-braquial — pulso presente não exclui lesão da íntima.",
+        ],
+        figs: ["NETTERMSK p. 330 | 11.33", "REIDER p. 232 | 6-37"],
+      },
+    ],
+    figuras: { regiao: "anatomia", tema: "an-joelho-nervos-vasos" },
+    fontesTexto: [
+      "Ward — Netter's Integrated Musculoskeletal System (2022), cap. 11, pp. 312–323 (PDF 320–331), Figs. 11.24, 11.27, 11.28 e 11.33",
+      "O'Brien — Aids to the Examination of the Peripheral Nervous System (6ª ed., 2023), pp. 42–46 (PDF 52–56), Figs. 62, 67 e 70",
+      "Reider — The Orthopaedic Physical Examination (2ª ed., 2005), cap. 6, pp. 223–225 (PDF 231–233)",
+    ],
+  },
+
+  // ─────────────────────────── 4. EXAME SISTEMÁTICO DO JOELHO ───────────────────────────
+  {
+    id: "an-joelho-exame-sistematico",
+    regiao: "joelho",
+    grupo: "Exame sistemático",
+    titulo: "Exame físico sistemático do joelho",
+    resumo:
+      "Sequência prática: inspeção e marcha → derrame → ADM → palpação → força e neurovascular → patela → ligamentos → meniscos. Valores normais com fonte e os ids dos testes por suspeita.",
+    tags: ["exame sistemático", "derrame", "ADM", "goniometria", "eixo", "patela", "ligamentos", "meniscos", "MRC", "dermátomos", "reflexo patelar"],
+    secoes: [
+      {
+        t: "1. Inspeção e marcha (em pé e andando)",
+        itens: [
+          "Em pé, pés juntos e paralelos, de frente: eixo (valgo/varo; varo-valgo assimétrico = deformidade em “ventania”), patelas convergentes (anteversão femoral aumentada com torção tibial externa) ou divergentes, atrofia do quadríceps (Fig. 6-17).",
+          "Perfil: recurvato (até cerca de 10° de hiperextensão pode ser fisiológico — REIDER), flexo, tuberosidade proeminente (Osgood-Schlatter).",
+          "Marcha: claudicação antálgica; flexo ≥ 10° quase sempre altera a marcha (REIDER); thrust em varo (canto posterolateral/artrose medial); joelho rígido por dor patelofemoral.",
+          "Sentado, joelhos a 90°: altura patelar (patela alta olha para o teto) e ângulo tubérculo-sulco (Fig. 6-24).",
+          "Pele e partes moles: cicatrizes, equimose, abaulamento pré-patelar (bursite) vs. derrame articular (preenche as goteiras e a bolsa suprapatelar), cisto meniscal lateral, cisto poplíteo.",
+        ],
+        figs: ["REIDER p. 219 | 6-17", "REIDER p. 223 | 6-24"],
+      },
+      {
+        t: "2. Derrame",
+        itens: [
+          "Pequeno: onda de líquido visível/stroke test (ef-joelho-onda-fluido-visivel) ou palpável no obeso (ef-joelho-onda-fluido-palpavel).",
+          "Moderado/grande: balotamento patelar (ef-joelho-ballotement-patelar).",
+          "Tempo de instalação: horas após trauma = hemartrose (LCA, luxação patelar, fratura osteocondral, fratura); instalação lenta = menisco, lesão condral, sinovial; sem trauma = artrose, inflamatória, séptica, cristais.",
+        ],
+      },
+      {
+        t: "3. Amplitude de movimento",
+        tabela: {
+          cab: ["Movimento", "Normal", "Fonte"],
+          linhas: [
+            ["Flexão", "0–135° (goniômetro, decúbito dorsal; Fig. 17.7)", "SHULTZ tab. 17.1 (PDF 483)"],
+            ["Flexão (calcanhar ao glúteo)", "Cerca de 130–150°, conforme o biotipo; 110° bastam para descer escadas e atividades diárias", "REIDER cap. 6, p. 217"],
+            ["Extensão", "0°; hiperextensão até −5° (SHULTZ) ou até cerca de 10° (REIDER) pode ser normal", "SHULTZ tab. 17.1; REIDER p. 217"],
+            ["Rotação medial da tíbia (joelho a 90°)", "10–20° (SHULTZ); cerca de 10° (CLINTEST)", "SHULTZ p. 481; CLINTEST Fig. 6.1"],
+            ["Rotação lateral da tíbia (joelho a 90°)", "20–30° (SHULTZ); até 25° (CLINTEST); não há rotação em extensão", "SHULTZ p. 481; CLINTEST Fig. 6.1"],
+          ],
+        },
+        itens: [
+          "Extensão: em decúbito dorsal compare os dois lados levantando o calcanhar; o prone hanging test (decúbito ventral, pernas pendentes fora da maca) mostra déficits pequenos pelo desnível dos calcanhares.",
+          "Lag de extensão (ativa < passiva) = aparelho extensor/quadríceps; flexo passivo = dor, derrame, artrose ou bloqueio mecânico (alça de balde, coto de LCA — ef-joelho-extensao-passiva, ef-joelho-perda-extensao).",
+          "Flexão: distância calcanhar-glúteo é a forma mais sensível de comparar pequenas perdas (Fig. 6-29). Limitação por derrame, artrose, cisto poplíteo, contratura do quadríceps.",
+          "Ponto final: flexão = partes moles (panturrilha contra coxa); extensão e rotações = firme. Goniometria tem boa confiabilidade na maioria dos estudos (flexão mais confiável que extensão) (NETTEREX p. 353-354).",
+        ],
+        figs: ["SHULTZ p. 482 | 17.7", "CLINTEST p. 216 | 6.1", "REIDER p. 226 | 6-29"],
+      },
+      {
+        t: "4. Palpação (joelho a 90° para as interlinhas)",
+        itens: [
+          "Anterior: patela e facetas, tendões quadricipital e patelar, tuberosidade, retináculos, plica medial.",
+          "Medial: interlinha (ef-joelho-palpacao-interlinha), LCM de proximal a distal, semimembranáceo, pata de ganso.",
+          "Lateral: interlinha, LCL em “4”, banda iliotibial no epicôndilo (ef-joelho-noble), bíceps e cabeça da fíbula, n. fibular comum.",
+          "Posterior: cisto poplíteo, pulso poplíteo.",
+          "Detalhes dos pontos de referência em an-joelho-referencias-estabilizadores.",
+        ],
+      },
+      {
+        t: "5. Força, neurológico e vascular",
+        itens: [
+          "Força MRC 0–5: extensão (quadríceps, n. femoral) e flexão (isquiotibiais, n. isquiático), rotações da tíbia; perímetro da coxa (ver an-joelho-musculos) (Fig. 17.13).",
+          "Reflexos: patelar (L3–L4; contribuição de L2), isquiotibial medial (L5), isquiotibial lateral (S1–S2), aquileu (S1) (SHULTZ tab. 8.7).",
+          "Miótomos úteis: L3 extensão do joelho; L4 dorsiflexão/inversão; L5 extensão do hálux; S1 flexão plantar/eversão; S1–S2 flexão do joelho (SHULTZ tab. 8.7).",
+          "Dermátomos (Fig. 95): L3 face anterior da coxa e medial do joelho; L4 face medial da perna; L5 face lateral da perna e dorso do pé; S1 borda lateral e planta do pé (SHULTZ tab. 8.7; AIDS).",
+          "Nervos periféricos e pulsos: fibular comum, tibial, safeno; pulsos poplíteo, pedioso e tibial posterior (ver an-joelho-nervos-vasos). Lesão multiligamentar = examinar sempre e documentar.",
+          "Dor referida: sempre examine quadril (dor no joelho por coxartrose/epifisiólise) e coluna lombar.",
+        ],
+        figs: ["SHULTZ p. 486 | 17.13", "AIDS p. 72 | 95"],
+      },
+      {
+        t: "6. Patela — por suspeita",
+        itens: [
+          "Instabilidade: ef-joelho-sinal-j → ef-joelho-glide-patelar → ef-joelho-apreensao-patelar → ef-joelho-apreensao-patelar-dinamica (mais acurado).",
+          "Dor anterior / condral: palpação das facetas, ef-joelho-grinding-ativo, ef-joelho-grinding-passivo, ef-joelho-step-up-down, ef-joelho-clarke (baixa acurácia).",
+        ],
+      },
+      {
+        t: "7. Ligamentos — ordem sugerida",
+        itens: [
+          "Sempre primeiro: inspecione o afundamento posterior (ef-joelho-afundamento-posterior, ef-joelho-godfrey) para não ler uma tíbia posteriorizada como gaveta anterior.",
+          "LCA: ef-joelho-lachman (melhor sensibilidade) → ef-joelho-gaveta-anterior → ef-joelho-flexao-rotacao-gaveta / ef-joelho-pivot-shift (melhor especificidade) / ef-joelho-losse; no agudo, ef-joelho-perda-extensao.",
+          "LCP: ef-joelho-gaveta-posterior, ef-joelho-quadriceps-ativo, ef-joelho-shift-posterior-dinamico.",
+          "Colaterais: ef-joelho-valgo-stress e ef-joelho-varo-stress, sempre em 0° e 30°.",
+          "Canto posterolateral: ef-joelho-rotacao-externa (dial 30°/90°), ef-joelho-varo-recurvatum, ef-joelho-reverse-pivot-shift, ef-joelho-gaveta-posterolateral.",
+          "Relaxamento e comparação bilateral são obrigatórios; em dor/derrame tenso, repita depois (ou sob anestesia: pivot e Lachman ganham muita sensibilidade).",
+        ],
+      },
+      {
+        t: "8. Meniscos — combinar, não isolar",
+        itens: [
+          "Base: ef-joelho-palpacao-interlinha. Provocativos: ef-joelho-mcmurray, ef-joelho-thessaly, ef-joelho-apley, ef-joelho-ege, ef-joelho-childress; bloqueio: ef-joelho-extensao-passiva.",
+          "Nenhum teste isolado é decisivo; combinações aumentam muito a acurácia: dor na interlinha + McMurray positivos (menisco medial) — sens. 0,91; esp. 0,91; LR+ 10,1; LR− 0,10; dor na interlinha + Thessaly a 20° — sens. 0,93; esp. 0,92; LR+ 11,6; LR− 0,08 (NETTEREX p. 384).",
+          "Avaliação clínica global de examinador experiente (698 artroscopias): menisco medial sens. 0,92; esp. 0,79; LCA sens. 0,86; esp. 0,98 (NETTEREX p. 386).",
+        ],
+      },
+      {
+        t: "9. Outros",
+        itens: [
+          "Banda iliotibial: ef-joelho-noble, ef-joelho-renne.",
+          "Osteocondrite dissecante: ef-joelho-wilson (baixa sensibilidade — imagem na suspeita).",
+          "Trauma agudo: aplique uma regra de decisão para radiografia (Ottawa/Pittsburgh) antes de testes provocativos dolorosos.",
+        ],
+      },
+    ],
+    figuras: { regiao: "anatomia", tema: "an-joelho-exame-sistematico" },
+    fontesTexto: [
+      "Reider — The Orthopaedic Physical Examination (2ª ed., 2005), cap. 6 (PDF 209–252)",
+      "Shultz, Houglum & Perrin — Examination of Musculoskeletal Injuries (4ª ed., 2016), cap. 17 (PDF 481–486) e tabela 8.7 (PDF 145)",
+      "Cleland et al. — Netter's Orthopaedic Clinical Examination (3ª ed., 2016), cap. 7 (PDF 352–386)",
+      "Buckup — Clinical Tests for the Musculoskeletal System (2ª ed., 2008), cap. 6, p. 199 (Fig. 6.1)",
+      "O'Brien — Aids to the Examination of the Peripheral Nervous System (6ª ed., 2023), Fig. 95",
+    ],
+  },
+];
 
 /** Testes desta região: mesmo id do Reider (ef-...) substitui o original; ids novos entram como novos. */
 export const TESTES_JOELHO: TesteExame[] = [

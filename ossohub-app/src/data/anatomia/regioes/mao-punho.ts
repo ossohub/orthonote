@@ -370,7 +370,7 @@ export const TEMAS_MAO_PUNHO: TemaAnat[] = [
       },
       {
         t: "Amplitude de movimento (valores normais)",
-        texto: "Punho medido com cotovelo a 90°; desvios com o antebraço pronado. Compare sempre com o lado contralateral; registre ativo e passivo (diferença sugere lesão tendínea/neurológica; limitação igual sugere rigidez capsular).",
+        texto: "Punho medido com cotovelo a 90°; desvios com o antebraço pronado. Compare sempre com o lado contralateral; registre ativo e passivo (Fig. 1, 2) (diferença sugere lesão tendínea/neurológica; limitação igual sugere rigidez capsular).",
         tabela: {
           cab: ["Movimento", "Reider", "Bohndorf (EXAMDIAG)"],
           linhas: [
@@ -1073,7 +1073,7 @@ export const TESTES_MAO_PUNHO: TesteExame[] = [
     grupo: "Tendões",
     nome: "Teste do flexor profundo dos dedos (FDP)",
     resumo: "Flexão isolada da IFD com a IFP bloqueada — integridade do tendão flexor profundo (avulsão em jersey finger, lacerações).",
-    tecnica: "O examinador mantém a falange média em extensão (bloqueando a IFP) e pede ao paciente que flexione apenas a IFD (Fig. A). Repetir em cada dedo.",
+    tecnica: "O examinador mantém a falange média em extensão (bloqueando a IFP) e pede ao paciente que flexione apenas a IFD (Fig. A, B). Repetir em cada dedo.",
     positivo: "Incapacidade de fletir a IFD = ruptura do FDP; flexão dolorosa sugere tenossinovite.",
     negativo: "Flexão ativa completa da IFD.",
     alerta: "Diferencie de artrose da IFD com contratura dolorosa. No jersey finger, palpe a palma e o dedo à procura do coto retraído.",

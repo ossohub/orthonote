@@ -636,7 +636,586 @@ export const TEMAS_NEURO_GERAL: TemaAnat[] = [
       "Buckup — Clinical Tests for the Musculoskeletal System, 2ª ed. (Thieme, 2008), caps. 3, 4 e 7, pp. 135–136, 158–164 e 284–285",
     ],
   },
+  // ─────────────────────────────────────────────────────────────────────────────
+  // 7. SEQUÊNCIA DO EXAME MUSCULOESQUELÉTICO
+  // ─────────────────────────────────────────────────────────────────────────────
+  {
+    id: "an-geral-sequencia",
+    regiao: "geral",
+    grupo: "Exame sistemático",
+    titulo: "Sequência do exame musculoesquelético: inspeção, palpação, ADM, força, neurológico, testes especiais",
+    resumo:
+      "Roteiro fixo para qualquer articulação: olhar, palpar, mover (ativo e passivo), testar força, fazer o exame neurológico e só então os testes especiais e a função. Comparar com o lado são, examinar a articulação acima e abaixo e conhecer a ADM normal de cada articulação.",
+    tags: ["sequência do exame", "inspeção", "palpação", "ADM", "amplitude de movimento", "goniometria", "sensação final", "end-feel", "força", "teste de quebra", "testes especiais", "entorse", "graduação ligamentar", "ADM normal"],
+    secoes: [
+      {
+        t: "Estrutura",
+        itens: [
+          "Olhar → palpar → mover (ativo, depois passivo) → testes especiais → função (OXFORD p. 381). Mesma ordem em MIN3: inspeção, palpação, ADM e por fim testes especiais e manobras provocativas (MIN3 p. 25).",
+          "Versão detalhada (MSKHAND p. 50): observação; movimentos fisiológicos ativos e passivos; testes de integridade articular; testes musculares (força, controle, comprimento); testes neurológicos (integridade e neurossensibilidade); testes especiais (vasculares, partes moles); palpação; movimentos acessórios.",
+          "Examine a articulação acima e a abaixo da queixa (ex.: cotovelo → ombro e punho) (OXFORD p. 381).",
+          "A história gera as hipóteses; o exame confirma ou refuta — e quase todo diagnóstico musculoesquelético depende de achado objetivo (LAWRY p. 15).",
+          "Escolha a profundidade pelo contexto: rastreio rápido, exame geral (pesquisa de sinovite em várias articulações) ou exame regional com testes especiais (LAWRY p. 16).",
+        ],
+        figs: ["MSKHAND p. 50", "OXFORD p. 381"],
+      },
+      {
+        t: "Inspeção",
+        itens: [
+          "Comece pela observação informal desde a entrada: como se move, se evita mover, se parece com dor, se muda de posição o tempo todo; órteses e auxílios de marcha e se estão bem usados (MSKHAND p. 50).",
+          "Postura de frente, de lado e de costas; volume e simetria musculares, atrofia, fasciculação, deformidade, alinhamento, edema e lesões de pele (SEIDEL p. 543; MSKHAND p. 50).",
+          "Simetria bilateral não é absoluta: o antebraço dominante de quem pratica esporte de raquete ou trabalho braçal é maior (SEIDEL p. 543).",
+        ],
+      },
+      {
+        t: "Palpação",
+        itens: [
+          "Palpe ossos, articulações, tendões e músculos; deixe por último as articulações inflamadas ou dolorosas (SEIDEL p. 543; OXFORD p. 385).",
+          "Procure calor, dor à pressão, aumento de volume, crepitação, espessamento sinovial e resistência ao movimento (SEIDEL p. 543).",
+          "Dor à palpação isolada é subjetiva; precisa de achado objetivo (edema, calor, sinovite) que a corrobore (LAWRY p. 41).",
+        ],
+      },
+      {
+        t: "Amplitude de movimento (ADM)",
+        itens: [
+          "Ativa antes da passiva. Limitação só ativa → músculo ou tendão; ativa e passiva limitadas → problema intrínseco da articulação (OXFORD p. 381).",
+          "A passiva costuma exceder a ativa em cerca de 5°; discrepância maior sugere fraqueza verdadeira ou lesão articular (SEIDEL p. 543).",
+          "Estabilize o segmento proximal; sem isso o paciente substitui com movimento de outras articulações (ex.: hiperestender a coluna para ‘ganhar’ flexão do ombro) (SHULTZ p. 100). Use goniômetro com o eixo sobre o eixo articular e confira os braços antes de ler (SHULTZ p. 100; SEIDEL p. 543) (Fig. A).",
+          "Sobrepressão no fim do arco: se a resistência é normal e não reproduz sintomas, a articulação está ‘liberada’ (MSKHAND p. 60).",
+          "Sensação final (end-feel) normal: aproximação de partes moles (flexão do joelho), capsular/firme (rotações do ombro e do quadril), osso com osso (extensão do cotovelo). Anormal: vazia (dor intensa — fratura, inflamação aguda, neoplasia), elástica com rebote (menisco bloqueando a extensão) e espasmo (MSKHAND p. 61).",
+        ],
+        figs: ["SEIDEL p. 543 | A", "MSKHAND p. 61"],
+      },
+      {
+        t: "ADM normal por articulação",
+        tabela: {
+          cab: ["Articulação", "Movimento", "ADM normal", "Fonte"],
+          linhas: [
+            ["Coluna cervical", "Flexão / extensão", "0–45° / 0–45°", "MIN3 p. 29"],
+            ["Coluna cervical", "Rotação / inclinação lateral", "0–70° / 0–40°", "MIN3 p. 29"],
+            ["Ombro", "Flexão / extensão", "0–180° / 0–45°", "MIN3 p. 29"],
+            ["Ombro", "Abdução / adução", "0–170° / 0–45°", "MIN3 p. 29"],
+            ["Ombro", "Rotação externa / interna", "0–90° / 0–90°", "MIN3 p. 29"],
+            ["Cotovelo", "Flexão / extensão", "0–150° / 0–10°", "MIN3 p. 45"],
+            ["Antebraço (cotovelo a 90°)", "Supinação / pronação", "0–80° / 0–70°", "MIN3 p. 45"],
+            ["Punho", "Flexão / extensão", "0–80° / 0–70°", "MIN3 p. 54"],
+            ["Punho", "Desvio radial / ulnar", "0–20° / 0–30°", "MIN3 p. 54"],
+            ["Dedos", "Flexão MCF / IFP / IFD", "0–90° / 0–100° / 0–80°", "MIN3 p. 54"],
+            ["Coluna toracolombar", "Flexão", "0–110° ou tocar os pés", "MIN3 p. 66"],
+            ["Coluna lombar", "Extensão / rotação", "0–30° / 0–20°", "MIN3 p. 66"],
+            ["Coluna toracolombar", "Inclinação lateral", "≈30° para cada lado", "MIN3 p. 67"],
+            ["Quadril", "Flexão / extensão", "0–125° / 0–30°", "MIN3 p. 68–69"],
+            ["Quadril", "Rotação interna / externa", "0–40° / 0–60°", "MIN3 p. 67–68"],
+            ["Joelho", "Flexão / extensão", "0–140° / 0–10°", "MIN3 p. 85"],
+            ["Tornozelo", "Flexão plantar / dorsiflexão", "0–45° / 0–20°", "MIN3 p. 97"],
+            ["Tornozelo/pé", "Inversão / eversão", "Comparar com o lado oposto", "MIN3 p. 97"],
+          ],
+        },
+        itens: [
+          "A ADM média varia com idade, sexo e outros fatores; a coluna toracolombar do idoso pode ser limitada por cifose ou lordose (MIN3 p. 25). Compare sempre com o lado são.",
+        ],
+        figs: ["MIN3 p. 29", "MIN3 p. 45", "MIN3 p. 54", "MIN3 p. 85"],
+      },
+      {
+        t: "Força e exame neurológico",
+        itens: [
+          "Gradue pela escala MRC (ver tema “Exame neurológico periférico”). Teste de quebra: posição intermediária, estabilização proximal, resistência crescente em 3–5 s (SHULTZ p. 112) (Fig. A).",
+          "Forte e doloroso = lesão musculotendínea; fraco e indolor = nervo ou ruptura completa (SHULTZ p. 112).",
+          "Neurológico do segmento: miótomos, dermátomos e reflexos da região (ver “Dermátomos, miótomos e reflexos”). Nunca encerre um exame de coluna ou de membro com déficit sem ele.",
+        ],
+        figs: ["SHULTZ p. 112 | A"],
+      },
+      {
+        t: "Testes especiais e testes ligamentares",
+        itens: [
+          "Faça primeiro no lado não acometido: relaxa o paciente e mostra o ‘normal’ dele, já que a frouxidão varia entre pessoas (SHULTZ p. 105).",
+          "Explique antes, estabilize o segmento proximal e aplique a força com firmeza, sem agravar a lesão (SHULTZ p. 105).",
+          "Graduação da entorse pelo teste de estresse: grau I — dor e sensação final firme, sem frouxidão; grau II — algum deslocamento, dor importante e final inicialmente frouxo que firma; grau III — final aberto (sem parada) (SHULTZ p. 104).",
+          "Escolha os testes pela hipótese e pela acurácia (LR+ alto para confirmar, LR− baixo para excluir) — ver tema “Como interpretar a acurácia dos testes”.",
+        ],
+        figs: ["SHULTZ p. 104"],
+      },
+      {
+        t: "Lista de verificação (por articulação)",
+        itens: [
+          "1) Inspecionar tamanho, contorno, pele. 2) Palpar pele, músculos, saliências ósseas e cápsula. 3) ADM ativa; passiva se a ativa estiver limitada. 4) Testar músculos. 5) Orientar e promover saúde (JARVIS p. 1292).",
+          "Registre de forma padronizada; no rastreio: MMSS, MMII, coluna e marcha — ‘normais’ ou cada achado (deformidade, aumento de volume, atrofia, ADM em graus) (LAWRY p. 38).",
+        ],
+      },
+    ],
+    figuras: { regiao: "anatomia", tema: "an-geral-sequencia" },
+    fontesTexto: [
+      "Lawry — Systematic Musculoskeletal Examinations (McGraw-Hill, 2012), caps. 1–3",
+      "Miller, Heckert & Davis — The 3-Minute Musculoskeletal & Peripheral Nerve Exam (2009), cap. 1, pp. 6–78",
+      "Shultz, Houglum & Perrin — Examination of Musculoskeletal Injuries, 4ª ed. (2016), caps. 6–7, pp. 82–95",
+      "Petty & Ryder — Musculoskeletal Examination and Assessment, 5ª ed., cap. 3, pp. 37–48",
+      "Ball et al. — Seidel's Guide to Physical Examination, 9ª ed. (2019), cap. 22, p. 533",
+      "Jarvis — Physical Examination and Health Assessment, 4ª ed. canadense, cap. 24 (lista de verificação)",
+      "Thomas & Monaghan — Oxford Handbook of Clinical Examination and Practical Skills, 2ª ed., cap. 10, pp. 362–366",
+    ],
+  },
+
+  // ─────────────────────────────────────────────────────────────────────────────
+  // 8. RASTREIO RÁPIDO (GALS / 3 MINUTOS)
+  // ─────────────────────────────────────────────────────────────────────────────
+  {
+    id: "an-geral-gals",
+    regiao: "geral",
+    grupo: "Exame sistemático",
+    titulo: "Rastreio rápido do aparelho locomotor (GALS e exame de 3 minutos)",
+    resumo:
+      "GALS (marcha, membros superiores, membros inferiores, coluna) e o exame de rastreio musculoesquelético de Lawry, feito em 3 a 4 minutos, detectam rapidamente qual articulação ou região merece exame detalhado. Servem para o paciente sem queixa localizada, para o pré-participação esportiva e para o politraumatizado estável.",
+    tags: ["GALS", "rastreio", "triagem", "exame de 3 minutos", "screening", "marcha", "sinal da prece", "compressão das metacarpofalângicas", "pré-participação"],
+    secoes: [
+      {
+        t: "Quando usar",
+        itens: [
+          "GALS: rastreio de anormalidade na ausência de sintomas e para decidir quais articulações examinar em detalhe (OXFORD p. 381–382).",
+          "Exame de rastreio musculoesquelético (SMSE) de Lawry: componente musculoesquelético do exame clínico completo ou do pré-participação esportiva; leva cerca de 3 a 4 minutos com prática. O exame geral (pesquisa de sinovite) leva 6 a 8 minutos (LAWRY p. 16).",
+          "Achado anormal no rastreio → exame regional completo daquela articulação.",
+        ],
+        figs: ["LAWRY p. 16"],
+      },
+      {
+        t: "GALS — componentes",
+        itens: [
+          "G — Marcha: andar, virar e voltar. Esperado: movimento simétrico e suave, balanço dos braços, sem inclinação pélvica, passo normal, capacidade de iniciar, parar e virar rápido (OXFORD p. 382).",
+          "A — Braços (sentado): inspecionar atrofia e deformidade de ombros, cotovelos, punhos e dedos; comprimir transversalmente as 2ª–5ª metacarpofalângicas (dor sugere sinovite); abdução acima da cabeça; mãos na nuca (rotação externa) e na região lombar (rotação interna); extensão do cotovelo; sinal da prece e da prece invertida (extensão e flexão do punho); preensão de força (fechar o punho escondendo as unhas) e de precisão (polpas no polegar) (OXFORD p. 382).",
+          "L — Pernas (deitado): inspecionar joelho, tornozelo e pé e atrofia do quadríceps; comprimir transversalmente os metatarsos; flexão de quadril e joelho ativa e passiva; rotação interna do quadril; pesquisa de derrame no joelho (onda e choque patelar); dorsiflexão e flexão plantar do tornozelo (OXFORD p. 382).",
+          "S — Coluna (em pé): de costas, escoliose, volume paravertebral, glúteo e ombros, nível das cristas ilíacas; de lado, cifose torácica e lordoses; palpar o ponto médio do supraespinal; flexão lombar (tocar os pés; Schober); inclinação lateral cervical (orelha no ombro) (OXFORD p. 382).",
+          "Valores de referência de ADM: use a tabela do tema “Sequência do exame musculoesquelético” (MIN3).",
+        ],
+        figs: ["OXFORD p. 382"],
+      },
+      {
+        t: "Exame de rastreio de Lawry (SMSE) — sequência",
+        itens: [
+          "Sentado — membros superiores: dorso e palma das mãos; abrir os dedos e fechar o punho; inspecionar os punhos fechados em supinação e pronação; extensão e flexão do punho; flexão e extensão do cotovelo; deltoides; flexão do ombro (braços à frente e acima da cabeça); rotação interna (mãos nas costas) e externa (mãos atrás da cabeça) (LAWRY p. 23 e 37) (Fig. A).",
+          "Deitado — membros inferiores: flexão do quadril (coxa ao tórax); com quadril e joelho a 90°, levar o tornozelo medialmente (rotação externa) e lateralmente (rotação interna); quadríceps; flexão e extensão dos joelhos; dorsiflexão e flexão plantar; mediopé, dedos e planta (LAWRY p. 23 e 37).",
+          "Em pé — alinhamento de joelhos, panturrilhas, calcanhares e pés por trás; coluna cervical (flexão, extensão, rotação, inclinação lateral); toracolombar (inclinação lateral, flexão, extensão) — na flexão, observar de trás para rastrear escoliose (LAWRY p. 23 e 35).",
+          "Marcha: claudicação, ritmo irregular, assimetria; fases de apoio e balanço (LAWRY p. 23 e 36).",
+          "Registro: ‘MS: rastreio de MMSS, MMII, coluna e marcha normal’ ou listar deformidade, aumento de volume, atrofia e ADM alterada (LAWRY p. 38).",
+        ],
+        figs: ["LAWRY p. 37 | A", "LAWRY p. 38"],
+      },
+      {
+        t: "Armadilhas",
+        itens: [
+          "Rastreio normal não exclui lesão localizada se há queixa focal: nesse caso faça o exame regional (LAWRY p. 16).",
+          "Na criança e no adolescente, acrescente o teste de inclinação anterior (Adams) e o exame de 14 pontos do pré-participação esportiva (PEDEXAM p. 289–290).",
+          "Faça a pesquisa de sinovite (compressão das MCF e MTF) sempre — é a forma mais rápida de não perder artrite inflamatória (OXFORD p. 382).",
+        ],
+        figs: ["PEDEXAM p. 290"],
+      },
+    ],
+    figuras: { regiao: "anatomia", tema: "an-geral-gals" },
+    fontesTexto: [
+      "Thomas & Monaghan — Oxford Handbook of Clinical Examination and Practical Skills, 2ª ed., cap. 10, pp. 362–363 (GALS modificado, a partir de Doherty et al., 1992)",
+      "Lawry — Systematic Musculoskeletal Examinations (McGraw-Hill, 2012), cap. 2 (Screening Musculoskeletal Examination)",
+      "Miller, Heckert & Davis — The 3-Minute Musculoskeletal & Peripheral Nerve Exam (2009), Introdução e cap. 1",
+      "Duderstadt — Pediatric Physical Examination, 2ª ed. (2014), cap. 18, pp. 277–278",
+    ],
+  },
+
+  // ─────────────────────────────────────────────────────────────────────────────
+  // 9. ACURÁCIA DOS TESTES
+  // ─────────────────────────────────────────────────────────────────────────────
+  {
+    id: "an-geral-acuracia",
+    regiao: "geral",
+    grupo: "Princípios",
+    titulo: "Como interpretar a acurácia dos testes: sensibilidade, especificidade, razões de verossimilhança",
+    resumo:
+      "Nenhum teste confirma ou exclui com certeza; ele muda a probabilidade. Sensibilidade e especificidade descrevem o teste; razões de verossimilhança (LR) dizem quanto o resultado muda a probabilidade no seu paciente. Confiabilidade (kappa, ICC) e qualidade do estudo (QUADAS) vêm antes de tudo.",
+    tags: ["acurácia", "sensibilidade", "especificidade", "razão de verossimilhança", "LR+", "LR−", "valor preditivo", "SnNout", "SpPin", "nomograma de Fagan", "probabilidade pré-teste", "kappa", "ICC", "QUADAS", "QAREL", "confiabilidade"],
+    secoes: [
+      {
+        t: "Confiabilidade antes da acurácia",
+        itens: [
+          "Um teste só serve se for reprodutível. Intraexaminador: o mesmo examinador repete o resultado; interexaminador: examinadores diferentes concordam (NETTEREX p. 11).",
+          "Kappa (κ) para resultados categóricos (positivo/negativo): concordância além do acaso. ICC para dados contínuos (ex.: ADM) (NETTEREX p. 11).",
+          "Uma leitura usada no NETTEREX (Shrout): < 0,10 sem confiabilidade; 0,11–0,40 leve; 0,41–0,60 razoável; 0,61–0,80 moderada; > 0,81 substancial (NETTEREX p. 12).",
+        ],
+      },
+      {
+        t: "Tabela 2×2",
+        tabela: {
+          cab: ["", "Doença presente (padrão de referência +)", "Doença ausente (padrão de referência −)", "Medida na linha"],
+          linhas: [
+            ["Teste +", "a — verdadeiro positivo", "b — falso positivo", "VPP = a/(a+b)"],
+            ["Teste −", "c — falso negativo", "d — verdadeiro negativo", "VPN = d/(c+d)"],
+            ["Medida na coluna", "Sensibilidade = a/(a+c)", "Especificidade = d/(b+d)", "Acurácia global = (a+d)/(a+b+c+d)"],
+          ],
+        },
+        itens: [
+          "O padrão de referência (artroscopia, cirurgia, RM, eletroneuromiografia) e a população estudada determinam os números — sempre confira ambos (NETTEREX p. 12).",
+          "Valores preditivos e acurácia global dependem da prevalência; por isso o NETTEREX não os relata (NETTEREX p. 13).",
+          "Exemplo do livro (teste de crank × artroscopia): 10 de 12 lesões detectadas (sens. 83%) e 3 de 3 sem lesão negativos (esp. 100%) — amostra pequena, intervalo de confiança largo (NETTEREX p. 17).",
+        ],
+        figs: ["NETTEREX p. 13"],
+      },
+      {
+        t: "Sensibilidade e especificidade",
+        itens: [
+          "Sensibilidade: proporção de doentes com teste positivo (taxa de verdadeiros positivos). Teste muito sensível e negativo exclui — SnNout (NETTEREX p. 13) (Fig. A).",
+          "Especificidade: proporção de não doentes com teste negativo. Teste muito específico e positivo confirma — SpPin (NETTEREX p. 14) (Fig. B).",
+          "Poucos testes clínicos têm as duas altas; e nenhuma delas diz, sozinha, quanto a probabilidade muda no paciente (NETTEREX p. 15).",
+          "COOK resume: testes de alta sensibilidade servem de rastreio para excluir quando negativos (COOK p. 16).",
+        ],
+        figs: ["NETTEREX p. 14 | A", "NETTEREX p. 15 | B"],
+      },
+      {
+        t: "Razões de verossimilhança (LR)",
+        itens: [
+          "LR+ = sensibilidade / (1 − especificidade). LR− = (1 − sensibilidade) / especificidade (NETTEREX p. 15).",
+          "LR+ > 1 aumenta e LR− < 1 diminui a chance de doença; LR = 1 não muda nada (NETTEREX p. 15).",
+          "Quando o estudo só traz sensibilidade e especificidade, as LR podem ser calculadas; com especificidade de 100% a LR+ é indefinida (‘infinita’) (NETTEREX p. 15; COOK p. 17).",
+        ],
+        tabela: {
+          cab: ["LR+", "LR−", "Efeito na probabilidade"],
+          linhas: [
+            ["> 10", "< 0,1", "Grande, muitas vezes conclusivo"],
+            ["5 a 10", "0,1 a 0,2", "Moderado"],
+            ["2 a 5", "0,2 a 0,5", "Pequeno, às vezes importante"],
+            ["1 a 2", "0,5 a 1,0", "Mínimo, raramente importante"],
+          ],
+        },
+        figs: ["NETTEREX p. 16"],
+      },
+      {
+        t: "Da probabilidade pré-teste à pós-teste",
+        itens: [
+          "Estime a probabilidade pré-teste (prevalência no seu cenário + história + exame já feito). Aplique a LR do resultado no nomograma de Fagan (Fig. A) ou pela conta: odds pré = p/(1−p); odds pós = odds pré × LR; p pós = odds pós/(1+odds pós).",
+          "Exemplo do NETTEREX: pré-teste 42% e LR+ 4,2 → pós-teste 71% (NETTEREX p. 18).",
+          "Limiar de tratamento: o objetivo do exame não é a certeza, mas levar a probabilidade além do ponto em que se decide tratar (ou abaixo do ponto em que se descarta) (NETTEREX p. 11 e 19) (Fig. B).",
+          "Testes em sequência: a pós-teste de um vira a pré-teste do seguinte — desde que sejam razoavelmente independentes.",
+        ],
+        figs: ["NETTEREX p. 18 | A", "NETTEREX p. 19 | B"],
+      },
+      {
+        t: "Qualidade dos estudos",
+        itens: [
+          "QUADAS: 14 critérios para julgar estudos de acurácia; uso qualitativo, para identificar fraquezas (NETTEREX p. 19). No NETTEREX, verde = boa qualidade; amarelo = interpretar com cautela; vermelho = cautela forte (NETTEREX p. 19).",
+          "QAREL: 11 itens para estudos de confiabilidade (NETTEREX p. 19).",
+          "COOK: estudos antigos usavam 7 de 14 ‘sim’ no QUADAS como corte de boa qualidade; os autores consideram 10 ou mais ‘sim’ inequívocos como marca de estudo bem desenhado (COOK p. 15).",
+          "Desconfie de estudos que comparam doentes graves com voluntários saudáveis (viés de espectro): especificidade e LR+ saem infladas.",
+        ],
+        figs: ["COOK p. 15"],
+      },
+    ],
+    figuras: { regiao: "anatomia", tema: "an-geral-acuracia" },
+    fontesTexto: [
+      "Cleland, Koppenhaver & Su — Netter's Orthopaedic Clinical Examination: An Evidence-Based Approach, 3ª ed. (2016), cap. 1, pp. 1–11",
+      "Cook & Hegedus — Orthopedic Physical Examination Tests: An Evidence-Based Approach, 2ª ed. (2013), cap. 1, pp. 3–5",
+    ],
+  },
+
+  // ─────────────────────────────────────────────────────────────────────────────
+  // 10. EXAME ORTOPÉDICO DA CRIANÇA
+  // ─────────────────────────────────────────────────────────────────────────────
+  {
+    id: "an-crianca-exame",
+    regiao: "pediatria",
+    grupo: "Criança",
+    titulo: "Exame ortopédico da criança: abordagem, marcos e marcha",
+    resumo:
+      "Na criança o exame começa antes de tocar: observe brincar, andar e correr. Examine da cabeça aos pés (disrafismo, manchas café com leite, hemi-hipertrofia), conheça os marcos motores e a evolução fisiológica do alinhamento (varo → valgo) e das torções antes de rotular uma variação normal como doença.",
+    tags: ["criança", "pediatria", "marcos do desenvolvimento", "marcha", "genu varum", "genu valgum", "ângulo tibiofemoral", "teste de cobertura", "pés planos", "andar na ponta dos pés", "frouxidão ligamentar", "Beighton", "Gowers", "café com leite", "disrafismo"],
+    secoes: [
+      {
+        t: "Abordagem",
+        itens: [
+          "Ambiente amplo e calmo; converse com os pais sem pressa; explique o que será feito (CHILD p. 18–19).",
+          "Comece sem tocar: observe a criança entrando, andando, correndo, subindo na cadeira — coordenação e uso dos membros. Na PC hemiplégica o membro superior afetado não balança e fica fletido ao correr (CHILD p. 19).",
+          "Examine sempre na presença dos pais; respeite a privacidade (cubra genitais; adolescente com avental) (CHILD p. 19; PEDEXAM p. 278).",
+          "Evite as palavras ‘dor’ e ‘machucar’; deixe o mais doloroso para o fim; se a criança não colabora, examine no colo dos pais, durante a mamada ou o sono — e não presuma achados de um exame incompleto (CHILD p. 20).",
+          "Use goniômetro e fita métrica sempre; não estime deformidade angular e discrepância ‘a olho’ (CHILD p. 20).",
+          "Lactente só de fralda; criança só de roupa íntima — meias e sapatos escondem achados (PEDEXAM p. 278).",
+        ],
+      },
+      {
+        t: "Da cabeça aos pés",
+        itens: [
+          "Deformidade progressiva do pé pode ser disrafismo espinal: procure tufo de pelos, cicatriz, aumento de volume ou apêndice cutâneo na linha média do dorso (CHILD p. 20–21) (Fig. A).",
+          "Manchas café com leite: seis ou mais com > 5 mm antes da puberdade ou > 15 mm depois sugerem neurofibromatose; mancha única grande, de borda irregular, que não cruza a linha média sugere McCune–Albright (CHILD p. 23).",
+          "Hemi-hipertrofia exige rastreio de tumor embrionário (Wilms, hepatoblastoma) (CHILD p. 23).",
+          "Hematomas em nádegas, pescoço, face e lóbulo da orelha, e fraturas de costela posterior, escápula, esterno, processos espinhosos e lesões metafisárias levantam suspeita de maus-tratos (PEDEXAM p. 278 e 281).",
+          "Frouxidão ligamentar: critérios de Wynne-Davies (3 de 5 pares) ou escore de Beighton (CHILD p. 32).",
+        ],
+        figs: ["CHILD p. 21 | A", "CHILD p. 23"],
+      },
+      {
+        t: "Marcos motores",
+        tabela: {
+          cab: ["Marco", "Idade esperada", "Sinal de alerta"],
+          linhas: [
+            ["Controle cervical", "3–6 meses", "Mau controle da cabeça sentado aos 4–6 meses"],
+            ["Sentar", "6–9 meses", "Não senta aos 9 meses"],
+            ["Engatinhar", "9 meses", "—"],
+            ["Ficar em pé e andar com apoio", "10–12 meses", "—"],
+            ["Andar", "12–18 meses", "Não anda sozinho aos 18 meses"],
+            ["Dominância manual", "Ambidestro até 18 meses–3 anos", "Mão dominante antes de 18 meses (PC, lesão do plexo braquial do outro lado)"],
+          ],
+        },
+        itens: [
+          "Idades: CHILD p. 197 (corrigir para prematuridade). Sinais de alerta: PEDEXAM p. 40 e CHILD p. 26. Reflexos primitivos que persistem após 6 meses também são alerta (PEDEXAM p. 40).",
+          "Pais costumam acertar quando acham que o filho está atrasado — investigue (PEDEXAM p. 40).",
+        ],
+        figs: ["CHILD p. 197", "PEDEXAM p. 40"],
+      },
+      {
+        t: "Alinhamento dos membros inferiores com a idade",
+        itens: [
+          "Ângulo tibiofemoral: cerca de 15° de varo ao nascer → 0° por volta de 18–20 meses → cerca de 10° de valgo aos 3 anos → estabiliza em 6–7° de valgo aos 8–10 anos (Salenius e Vankka; CHILD p. 30) (Fig. A). Há variação étnica no momento do pico de valgo (CHILD p. 30).",
+          "Genu varum fisiológico até 2½–3 anos; genu valgum fisiológico até cerca de 7 anos (PEDEXAM p. 281–282).",
+          "Distâncias em pé: intermaleolar < 8 cm e intercondilar < 6 cm são consideradas normais (CHILD p. 30). Em obesos as coxas se tocam antes e falseiam a medida.",
+          "Teste de cobertura (cover-up) para o varo: criança em decúbito dorsal, cubra a perna abaixo do terço proximal da tíbia; se o eixo femoral e o da tíbia visível formam valgo, o arqueamento é diafisário (fisiológico); ausência de valgo na criança que anda é patológica (ex.: Blount) (CHILD p. 30–31) (Fig. B).",
+        ],
+        figs: ["CHILD p. 30 | A", "CHILD p. 31 | B"],
+      },
+      {
+        t: "Marcha",
+        itens: [
+          "Local iluminado, espaço para andar livremente; membros inferiores expostos das cristas ilíacas para baixo; examinador sentado ou ajoelhado, olhos na altura das cristas ilíacas; observar de frente, de lado e de costas; pedir para correr; se usa auxílio, examinar com e sem ele (CHILD p. 38).",
+          "Vídeos gravados em casa pelos pais ajudam quando a criança não colabora (CHILD p. 38).",
+          "Parâmetros: comprimento do passo e da passada, cadência, velocidade e ângulo de progressão do pé (CHILD p. 37).",
+          "Marcha em rotação interna (in-toeing): ângulo de progressão negativo; em geral benigna e melhora com a idade se bilateral, simétrica e indolor; investigar anteversão femoral, torção tibial interna, consolidação viciosa e metatarso aduto (CHILD p. 38).",
+          "Marcha na ponta dos pés: afastar diplegia espástica leve, paraparesia espástica hereditária, encurtamento do tendão do calcâneo; unilateral → pensar em discrepância de comprimento (CHILD p. 38).",
+          "Pé plano: quase todos nascem com pé plano; o arco adulto forma-se até os 10 anos; flexível e indolor é variante normal (CHILD p. 38). O arco reaparece na ponta dos pés no pé plano flexível (PEDEXAM p. 283).",
+          "Sinal de Gowers: para levantar do chão a criança vira de bruços e ‘sobe’ apoiando as mãos nas pernas — fraqueza proximal, ex.: distrofia de Duchenne (PEDEXAM p. 282).",
+        ],
+        figs: ["CHILD p. 37", "PEDEXAM p. 283"],
+      },
+    ],
+    figuras: { regiao: "anatomia", tema: "an-crianca-exame" },
+    fontesTexto: [
+      "Gopinathan (org.) — Clinical Orthopedic Examination of a Child (2021), caps. 1–3 e 13, pp. 1–21 e 180",
+      "Duderstadt — Pediatric Physical Examination: An Illustrated Handbook, 2ª ed. (2014), caps. 3 e 18, pp. 26–29 e 264–271",
+    ],
+  },
+
+  // ─────────────────────────────────────────────────────────────────────────────
+  // 11. QUADRIL DA CRIANÇA (DDQ)
+  // ─────────────────────────────────────────────────────────────────────────────
+  {
+    id: "an-crianca-quadril",
+    regiao: "pediatria",
+    grupo: "Criança",
+    titulo: "Quadril da criança: Ortolani, Barlow, Galeazzi, limitação da abdução",
+    resumo:
+      "Rastreio clínico da displasia do desenvolvimento do quadril (DDQ) em todo recém-nascido e até a criança andar com marcha normal. Ortolani reduz um quadril luxado; Barlow luxa um quadril instável; depois de algumas semanas, a limitação da abdução e o Galeazzi passam a ser os sinais mais úteis.",
+    tags: ["DDQ", "displasia do desenvolvimento do quadril", "Ortolani", "Barlow", "Galeazzi", "Allis", "limitação da abdução", "Klisic", "Tönnis", "pregas glúteas", "Trendelenburg", "Ludloff", "recém-nascido"],
+    secoes: [
+      {
+        t: "Quem examinar e até quando",
+        itens: [
+          "Todos os recém-nascidos devem ter os quadris examinados; ultrassonografia universal não é recomendada; repetir o exame até a criança andar com marcha estabelecida e registrar os achados (PEDEXAM p. 285).",
+          "Fatores de risco: apresentação pélvica, sexo feminino, história familiar, exame positivo (PEDEXAM p. 284); também primiparidade e outras anomalias congênitas (PEDEXAM p. 286).",
+          "Com fatores de risco a incidência é de 1% a 10%; 60% a 80% dos quadris com exame positivo no berçário estabilizam em 2 a 8 semanas (PEDEXAM p. 284).",
+          "Peso a longo prazo: 9% das artroplastias primárias de quadril — e até 29% das feitas antes dos 60 anos — são por DDQ (PEDEXAM p. 284).",
+        ],
+      },
+      {
+        t: "Manobras de instabilidade (recém-nascido e lactente jovem)",
+        itens: [
+          "Ortolani (redução): quadris e joelhos fletidos a 90°, polegares na face medial da coxa e dedos no trocânter maior; abduzir e empurrar o trocânter para a frente — ‘ressalto’ de redução (clunk) = quadril luxado e redutível (CHILD p. 132–133; teste ef-pediatria-ortolani) (Fig. A).",
+          "Barlow (provocação): quadril em adução, pressão axial posterior (para trás e para fora) com o polegar; o quadril que sai e volta é instável — luxável, não luxado (CHILD p. 133; teste ef-pediatria-barlow) (Fig. B).",
+          "Examine um quadril de cada vez, estabilizando a pelve e o outro fêmur. Barlow vale até cerca de 6 meses e não deve ser repetido muitas vezes (risco à cartilagem da cabeça femoral) (CHILD p. 133).",
+          "Estalido ‘seco’ sem luxação é comum nos primeiros dias e desaparece; estalido que irradia do joelho costuma ser normal (CLINTEST p. 206; PEDEXAM p. 284).",
+          "Graus de Tönnis pelo exame: I — instável sem ressalto; II — luxável, reduz com abdução (com ressalto); III — luxa e reduz; IV — luxado irredutível (acetábulo vazio, cabeça palpável atrás, abdução muito limitada) (CLINTEST p. 206).",
+          "Em lactente um pouco maior, alternativa: Ludloff–Hohmann — com quadril fletido e abduzido o joelho normalmente flete pela tensão dos isquiotibiais; joelho que estende totalmente sugere quadril instável (CLINTEST p. 206).",
+        ],
+        figs: ["CHILD p. 133 | A", "CHILD p. 134 | B", "CLINTEST p. 205", "PEDEXAM p. 284"],
+      },
+      {
+        t: "Sinais do quadril luxado estabelecido",
+        itens: [
+          "Limitação da abdução: sinal confiável; abduzir os dois quadris ao mesmo tempo, criança em superfície firme — redução visível do lado afetado (CHILD p. 118–119) (Fig. A). Comparar sempre; na luxação bilateral a limitação é simétrica.",
+          "Galeazzi (Allis): quadris e joelhos fletidos a 90°, pés na mesa — joelho mais baixo do lado luxado (fêmur aparentemente curto) (CHILD p. 126–127; CLINTEST p. 206; teste ef-pediatria-galeazzi) (Fig. B). Falso negativo na luxação bilateral (CLINTEST p. 207).",
+          "Pregas da coxa: assimetria deve ser anotada, mas correlaciona-se pouco com doença do quadril (PEDEXAM p. 285).",
+          "Klisic: dedo médio no trocânter maior e indicador na EIAS; a linha entre eles aponta para a cicatriz umbilical; no quadril luxado (trocânter alto) passa abaixo do umbigo, entre umbigo e púbis (CHILD p. 133–134) (Fig. C).",
+          "Na criança que anda: claudicação indolor (unilateral) ou marcha anserina (bilateral); Trendelenburg positivo (CHILD p. 95; PEDEXAM p. 285).",
+        ],
+        figs: ["CHILD p. 119 | A", "CHILD p. 127 | B", "CHILD p. 134 | C"],
+      },
+      {
+        t: "Quadril da criança maior: lembrar",
+        itens: [
+          "Perthes: 4–8 anos, mais em meninos, claudicação que piora ao fim do dia. Escorregamento epifisário: 12–15 anos em meninos e 11–13 em meninas, claudicação dolorosa súbita ou progressiva; na criança mais nova, pensar em endocrinopatia (CHILD p. 95).",
+          "ADM indolor praticamente afasta artrite séptica (CHILD p. 118).",
+          "Rotação do quadril em decúbito ventral para estimar a anteversão — ver tema dos pés, eixos e torções.",
+        ],
+      },
+    ],
+    figuras: { regiao: "anatomia", tema: "an-crianca-quadril" },
+    fontesTexto: [
+      "Gopinathan (org.) — Clinical Orthopedic Examination of a Child (2021), cap. 9 (Examination of Hip Joint in a Child), pp. 95–117",
+      "Duderstadt — Pediatric Physical Examination: An Illustrated Handbook, 2ª ed. (2014), cap. 18, pp. 272–274",
+      "Buckup — Clinical Tests for the Musculoskeletal System, 2ª ed. (Thieme, 2008), cap. 5, pp. 188–190",
+    ],
+  },
+
+  // ─────────────────────────────────────────────────────────────────────────────
+  // 12. PÉS, EIXOS E COLUNA NA CRIANÇA
+  // ─────────────────────────────────────────────────────────────────────────────
+  {
+    id: "an-crianca-pes-coluna",
+    regiao: "pediatria",
+    grupo: "Criança",
+    titulo: "Pés, eixos dos membros e coluna na criança: pé torto, metatarso aduto, torções, Adams",
+    resumo:
+      "Perfil torcional (ângulo de progressão do pé, rotação do quadril, ângulo coxa-pé), avaliação do pé torto congênito e do metatarso aduto, teste de Silfverskiöld e rastreio da escoliose pelo teste de inclinação anterior de Adams — com os valores normais por idade.",
+    tags: ["pé torto congênito", "metatarso aduto", "bissetriz do calcanhar", "perfil torcional", "ângulo coxa-pé", "ângulo de progressão do pé", "anteversão femoral", "torção tibial", "Staheli", "Silfverskiöld", "Adams", "escoliose", "escoliômetro", "gibosidade", "Craig"],
+    secoes: [
+      {
+        t: "Perfil torcional (Staheli)",
+        itens: [
+          "Ângulo de progressão do pé (marcha): normal para fora, média de 6° (−5° a +15°) entre 1 e 3 anos e 4° (−2° a +12°) acima de 4 anos (CHILD p. 31–32) (Fig. A).",
+          "Rotação do quadril em decúbito ventral (estima a anteversão): lactente — RI média 40° (10°–60°) e RE 70° (45°–90°); aos 10 anos — RI 50° (25°–65°) e RE 45° (25°–65°). RI > 70° aos 10 anos indica torção femoral aumentada (CHILD p. 27).",
+          "Anteversão femoral média: 40° aos 3–12 meses; 31° aos 2 anos; queda de 1–2° por ano dos 3 aos 10 anos; cerca de 20° aos 10–14 anos; cerca de 16° aos 16 anos (CHILD p. 28). Clinicamente estimada pelo teste de Craig (CHILD p. 27 e 203).",
+          "Ângulo coxa-pé (decúbito ventral, joelho a 90°): lactente — média −5° (−30° a +20°), ou seja, torção interna; a mudança para externa ocorre sobretudo entre 1 e 5 anos; aos 8–10 anos +10° (−5° a +30°) (CHILD p. 32) (Fig. B).",
+          "Eixo transmaleolar: média 25° (0°–45°); o maléolo lateral fica cerca de 25° posterior ao medial por volta dos 8 anos (CHILD p. 31 e 204). Útil quando o pé é deformado e o ângulo coxa-pé não é confiável.",
+          "Critérios de Staheli para osteotomia na anteversão: > 8 anos, deformidade com prejuízo estético e funcional significativo, anteversão > 50°, RI > 85° e RE < 10° (CHILD p. 28).",
+        ],
+        figs: ["CHILD p. 32 | A", "CHILD p. 203 | B", "CHILD p. 28"],
+      },
+      {
+        t: "Pé torto congênito",
+        itens: [
+          "Inspeção: borda lateral curva, equino (vista lateral), varo do retropé (vista posterior), aduto (vista plantar) (CHILD p. 172) (Fig. A).",
+          "Palpe a cabeça do tálus: a partir do maléolo lateral, deslize o polegar para baixo e em direção ao dorso (não para a planta) (CHILD p. 172).",
+          "Pé torto complexo: pé curto, hálux estendido, dorso edemaciado e prega transversa medial a lateral na planta (CHILD p. 172).",
+          "No recém-nascido, dorsiflexão limitada ou retropé fixo e adução do antepé são anormais e podem indicar pé torto (PEDEXAM p. 282).",
+          "Bilateral ou associado a outras deformidades → pense em artrogripose, disrafismo ou síndrome; examine a coluna (CHILD p. 157–158) (Fig. B).",
+        ],
+        figs: ["CHILD p. 172 | A", "CHILD p. 158 | B"],
+      },
+      {
+        t: "Metatarso aduto",
+        itens: [
+          "Método da bissetriz do calcanhar: a linha que divide o calcanhar ao meio normalmente passa entre o 2º e o 3º dedos; quanto mais lateral, maior o aduto (CHILD p. 171; figura em p. 203) (Fig. A).",
+          "Flexibilidade: rígido — o antepé não abduz passivamente até retificar a borda lateral; parcialmente flexível — retifica; flexível — abduz além da borda reta (CHILD p. 171).",
+          "Com o lactente em decúbito dorsal e joelhos a 90°, observe o ângulo coxa-pé e se o antepé passa da linha média (PEDEXAM p. 282–283) (Fig. B). Pé rígido requer avaliação; leve e flexível, alongamento passivo (PEDEXAM p. 282).",
+        ],
+        figs: ["CHILD p. 203 | A", "PEDEXAM p. 283 | B"],
+      },
+      {
+        t: "Equino e Silfverskiöld",
+        itens: [
+          "O tornozelo deve ter ao menos 10° de dorsiflexão com o joelho estendido e a subtalar neutra (CHILD p. 171).",
+          "Silfverskiöld: com a subtalar alinhada (polegar na face plantar medial da talonavicular), medir a dorsiflexão com o joelho fletido e depois estendido. 10° só com o joelho fletido = contratura isolada do gastrocnêmio; sem 10° nas duas posições = contratura do tríceps sural (CHILD p. 171) (Fig. A).",
+          "Meça pela borda plantar lateral, não pela medial — pronação ou supinação do antepé falseiam o ângulo (CHILD p. 171).",
+          "No pé cavo, isole o retropé (esconda o antepé com a mão) para avaliar o equino (CHILD p. 171–172).",
+        ],
+        figs: ["CHILD p. 171 | A"],
+      },
+      {
+        t: "Coluna: inspeção e teste de inclinação anterior (Adams)",
+        itens: [
+          "Inspeção de costas: simetria dos ombros, proeminência das escápulas e das costelas, cintura e cristas ilíacas; cabeça alinhada sobre o sacro (PEDEXAM p. 288) (Fig. A). Procure tufos de pelos, fossetas, seio sacral e hemangiomas na linha média (PEDEXAM p. 288).",
+          "Adams: inclinar-se à frente com joelhos estendidos e braços pendentes; observar de trás e de lado; a gibosidade costal aparece do lado convexo da curva (CHILD p. 185; teste ef-pediatria-adams) (Fig. B).",
+          "Curva que some ou diminui na flexão = escoliose não estrutural (postural ou por discrepância de membros); curva que persiste com a mesma rotação = estrutural (CHILD p. 185–186; CLINTEST p. 45).",
+          "Escoliômetro no ápice da curva durante a flexão: rotação de 5° a 7° deve ser investigada (PEDEXAM p. 285 e 289).",
+          "Escoliose por discrepância de comprimento desaparece sentado ou com calço; a estrutural persiste (CHILD p. 127).",
+          "Cifose: no teste em quatro apoios com braços estendidos à frente, a cifose flexível corrige e a fixa permanece (CLINTEST p. 45).",
+        ],
+        figs: ["PEDEXAM p. 288 | A", "CHILD p. 186 | B", "CLINTEST p. 45"],
+      },
+    ],
+    figuras: { regiao: "anatomia", tema: "an-crianca-pes-coluna" },
+    fontesTexto: [
+      "Gopinathan (org.) — Clinical Orthopedic Examination of a Child (2021), caps. 2, 11, 12 e 13, pp. 9–15, 140–155, 168–169 e 185–187",
+      "Duderstadt — Pediatric Physical Examination: An Illustrated Handbook, 2ª ed. (2014), cap. 18, pp. 269–277",
+      "Buckup — Clinical Tests for the Musculoskeletal System, 2ª ed. (Thieme, 2008), cap. 1, pp. 27–28",
+    ],
+  },
+
 ];
 
 /** Testes desta(s) região(ões): mesmo id do Reider (ef-...) substitui o original; ids novos entram como novos. */
-export const TESTES_NEURO_GERAL: TesteExame[] = [];
+export const TESTES_NEURO_GERAL: TesteExame[] = [
+  {
+    id: "ef-pediatria-ortolani",
+    regiao: "pediatria",
+    grupo: "Quadril da criança (DDQ)",
+    nome: "Manobra de Ortolani",
+    resumo: "Reduz um quadril luxado no recém-nascido e no lactente jovem; o ‘ressalto’ de entrada da cabeça femoral no acetábulo é o achado positivo.",
+    tecnica: "Lactente em decúbito dorsal, relaxado, em superfície firme. Examine um quadril de cada vez, estabilizando a pelve e o fêmur oposto. Quadril e joelho fletidos a 90°, quadril em leve rotação interna; o joelho fica na palma da mão, o polegar na face medial da coxa e os dedos indicador/médio sobre o trocânter maior (Fig. A; Fig. C). A partir da adução, abduza e rode externamente a coxa enquanto os dedos empurram o trocânter maior para a frente e medialmente (Fig. A). Na sequência combinada de Barlow e Ortolani, a fase de redução parte da abdução sob compressão axial mantida (Fig. B, parte c). Repita do outro lado.",
+    positivo: "Ressalto palpável (às vezes audível) de redução quando a cabeça femoral ultrapassa o lábio acetabular e volta ao acetábulo, com liberação da abdução antes limitada (Fig. A). Indica quadril luxado e redutível (Tönnis grau II–III).",
+    negativo: "Abdução completa e simétrica, sem ressalto. Estalido ‘seco’, sem sensação de deslocamento, é comum nos primeiros dias de vida e desaparece; estalido que vem do joelho costuma ser normal.",
+    alerta: "Perde sensibilidade após as primeiras semanas, quando a contratura dos adutores impede a redução: no lactente maior, valorize a limitação da abdução e o Galeazzi. Luxação irredutível (Tönnis IV) dá Ortolani negativo com abdução muito limitada. Manobra suave — nunca forçar.",
+    figs: [
+      { ref: "CHILD p. 133", rotulo: "A" },
+      { ref: "CLINTEST p. 205", rotulo: "B" },
+      { ref: "PEDEXAM p. 284", rotulo: "C" },
+    ],
+    fontes: [
+      { f: "CHILD", ref: "cap. 9, pp. 115–116 (PDF pp. 132–133)" },
+      { f: "CLINTEST", ref: "cap. 5, pp. 188–189 (PDF pp. 205–206)" },
+      { f: "PEDEXAM", ref: "cap. 18, pp. 272–273 (PDF pp. 284–285)" },
+    ],
+  },
+  {
+    id: "ef-pediatria-barlow",
+    regiao: "pediatria",
+    grupo: "Quadril da criança (DDQ)",
+    nome: "Manobra de Barlow",
+    resumo: "Teste de provocação: tenta luxar um quadril reduzido porém instável no recém-nascido e no lactente até cerca de 6 meses.",
+    tecnica: "Lactente em decúbito dorsal; examinador aos pés. Quadril fletido a 90° e joelho fletido; a outra mão estabiliza a pelve e o fêmur oposto. Dedo médio sobre o trocânter maior e polegar na face medial da coxa, junto ao trocânter menor (Fig. A). Com a coxa em adução, aplique com o polegar pressão axial para trás e para fora, como se empurrasse a cabeça sobre o lábio posterior do acetábulo (Fig. A; Fig. C). Na sequência descrita por Buckup, a coxa parte da adução extrema com compressão axial e é levada à abdução, sentindo a mudança de direção da força entre dedos e polegar (Fig. B, partes a e b). Solte a pressão e observe se o quadril volta.",
+    positivo: "A cabeça femoral sai sobre o lábio posterior com ressalto e volta ao soltar a pressão: quadril instável, luxável mas não luxado (Fig. A).",
+    negativo: "Nenhum deslocamento perceptível sob pressão axial em adução; a cabeça permanece centrada.",
+    alerta: "Não repetir muitas vezes nem com força: pode lesar a cartilagem da cabeça femoral. Útil até cerca de 6 meses. Barlow positivo no berçário frequentemente estabiliza em 2 a 8 semanas — exige reexame e seguimento, não apenas o registro.",
+    figs: [
+      { ref: "CHILD p. 134", rotulo: "A" },
+      { ref: "CLINTEST p. 205", rotulo: "B" },
+      { ref: "PEDEXAM p. 284", rotulo: "C" },
+    ],
+    fontes: [
+      { f: "CHILD", ref: "cap. 9, p. 116 (PDF pp. 133–134)" },
+      { f: "CLINTEST", ref: "cap. 5, pp. 188–189 (PDF pp. 205–206)" },
+      { f: "PEDEXAM", ref: "cap. 18, p. 272 (PDF p. 284)" },
+    ],
+  },
+  {
+    id: "ef-pediatria-galeazzi",
+    regiao: "pediatria",
+    grupo: "Quadril da criança (DDQ)",
+    nome: "Teste de Galeazzi (sinal de Allis)",
+    resumo: "Compara a altura dos joelhos com quadris e joelhos fletidos: sinal de encurtamento aparente da coxa na luxação unilateral do quadril e triagem de discrepância de comprimento.",
+    tecnica: "Criança em decúbito dorsal em mesa firme, pelve nivelada. Flexione quadris e joelhos a 90°, com os pés juntos e apoiados na mesa, maléolos alinhados (Fig. A). Olhe os joelhos pela extremidade da mesa (altura) e pelo lado (quanto cada joelho se projeta à frente) (Fig. B).",
+    positivo: "Joelho mais baixo de um lado (Fig. A). No quadril luxado o fêmur tem o mesmo comprimento, mas a coxa parece curta porque a cabeça está deslocada para cima e para trás. Fora da DDQ, joelho mais alto sugere tíbia mais longa daquele lado ou mais curta do outro; joelho mais anterior sugere fêmur mais longo daquele lado (Fig. B, parte a = perna curta; parte b = coxa curta).",
+    negativo: "Joelhos na mesma altura e no mesmo plano anteroposterior.",
+    alerta: "Falso negativo na luxação bilateral (simétrica). Pelve rodada ou pés desalinhados falseiam o resultado. Para separar fêmur de tíbia, complete com a criança em decúbito ventral e joelhos a 90° (altura das plantas).",
+    figs: [
+      { ref: "CHILD p. 127", rotulo: "A" },
+      { ref: "CLINTEST p. 207", rotulo: "B" },
+    ],
+    fontes: [
+      { f: "CHILD", ref: "cap. 9, pp. 109–110 (PDF pp. 126–127)" },
+      { f: "CLINTEST", ref: "cap. 5, pp. 189–190 (PDF pp. 206–207)" },
+      { f: "PEDEXAM", ref: "cap. 18, p. 273, Tabela 18-2 (PDF p. 285)" },
+    ],
+  },
+  {
+    id: "ef-pediatria-adams",
+    regiao: "pediatria",
+    grupo: "Coluna da criança",
+    nome: "Teste de inclinação anterior de Adams",
+    resumo: "Rastreio de escoliose: a flexão do tronco evidencia a rotação vertebral como gibosidade costal ou lombar e separa curva estrutural de postural.",
+    tecnica: "Criança ou adolescente descalço, com roupa que exponha o dorso (meninas de roupa íntima e avental). Primeiro inspecione de pé, por trás: ombros, escápulas, cintura e cristas ilíacas (Fig. C, parte a). Peça que se incline para a frente com joelhos estendidos, pés afastados na largura dos ombros e braços pendentes ou mãos juntas ‘em mergulho’ (Fig. A; Fig. C, parte b). Observe por trás e de lado, olhando ao longo do dorso. Se disponível, apoie o escoliômetro no ápice da gibosidade para medir o ângulo de rotação do tronco (Fig. A).",
+    positivo: "Assimetria do dorso na flexão — gibosidade costal do lado convexo da curva torácica ou proeminência paravertebral lombar — que persiste com a mesma rotação: escoliose estrutural (Fig. B). Rotação de 5° a 7° no escoliômetro deve ser investigada (radiografia/encaminhamento).",
+    negativo: "Dorso simétrico na flexão. Curva vista em pé que desaparece ou diminui na flexão = escoliose não estrutural (postural ou por discrepância de membros) (Fig. B, partes a e b).",
+    alerta: "Antes de concluir, compense a discrepância de membros (calço) ou examine sentado: a curva secundária desaparece. Procure sinais de disrafismo e manchas café com leite. A acurácia foi estudada (Côté et al., 1998, citado em COOK), mas os valores não puderam ser lidos na fonte disponível — não use o teste isolado para excluir curva pequena.",
+    figs: [
+      { ref: "PEDEXAM p. 288", rotulo: "A" },
+      { ref: "CHILD p. 186", rotulo: "B" },
+      { ref: "CLINTEST p. 44", rotulo: "C" },
+    ],
+    fontes: [
+      { f: "PEDEXAM", ref: "cap. 18, pp. 273 e 276–277 (PDF pp. 285, 288–289)" },
+      { f: "CHILD", ref: "cap. 12, pp. 168–169 (PDF pp. 185–186)" },
+      { f: "CLINTEST", ref: "cap. 1, pp. 27–28 (PDF pp. 44–45)" },
+      { f: "COOK", ref: "cap. 9, p. 290 (PDF p. 302)" },
+    ],
+  },
+];

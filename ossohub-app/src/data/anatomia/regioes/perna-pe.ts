@@ -17,7 +17,7 @@ export const TEMAS_PERNA_PE: TemaAnat[] = [
       {
         t: "Ossos e divisão funcional",
         itens: [
-          "Sete ossos do tarso: tálus e calcâneo (retropé); navicular, cuboide e três cuneiformes (mediopé). Metatarsos e falanges formam o antepé; o hálux tem duas falanges, os demais dedos três (Fig. 1).",
+          "Sete ossos do tarso: tálus e calcâneo (retropé); navicular, cuboide e três cuneiformes (mediopé). Metatarsos e falanges formam o antepé; o hálux tem duas falanges, os demais dedos três (Fig. 1; vistas dorsal, plantar e lateral na Fig. 2).",
           "Tálus: corpo (tróclea articulada com tíbia e fíbula), colo e cabeça (articula com o navicular). A tróclea é mais larga anteriormente — em dorsiflexão a porção larga encaixa na pinça (posição de máxima congruência); em flexão plantar a porção estreita deixa o tornozelo mais móvel e vulnerável à entorse.",
           "Calcâneo: tuberosidade posterior com processos medial e lateral (origem da fáscia plantar e dos músculos intrínsecos), sustentáculo do tálus medial (sulco do flexor longo do hálux por baixo), tróclea fibular lateral separando fibular curto (acima) e longo (abaixo), processo anterior (fratura por torção que a radiografia de rotina costuma perder).",
           "Maléolo lateral desce mais que o medial — limita a eversão e explica por que a entorse em inversão é a mais comum. Sulco maleolar posterior da fíbula aloja os tendões fibulares sob o retináculo fibular superior.",
@@ -131,7 +131,7 @@ export const TEMAS_PERNA_PE: TemaAnat[] = [
             ["Interósseos plantares (3) e dorsais (4)", "Metatarsos 3–5 / entre os metatarsos", "Falanges proximais (plantares: medial dos dedos 3–5; dorsais: dedos 2–4)", "Plantares aduzem (PAD), dorsais abduzem (DAB) em relação ao 2º dedo; flexão das MTF", "N. plantar lateral (S1, S2)", "Aa. plantares medial e lateral"],
           ],
         },
-        texto: "Raízes S1, S2 para os pequenos músculos do pé segundo o AIDS; NETTERMSK cita S2–S3. Camadas plantares (da superficial à profunda): 1) abdutor do hálux, flexor curto dos dedos, abdutor do dedo mínimo; 2) quadrado plantar, lumbricais, tendão do flexor longo dos dedos; 3) flexor curto do hálux, adutor do hálux, flexor curto do dedo mínimo; 4) interósseos e tendão do fibular longo.",
+        texto: "Raízes S1, S2 para os pequenos músculos do pé segundo o AIDS; NETTERMSK cita S2–S3. Camadas plantares (da superficial à profunda): 1) abdutor do hálux, flexor curto dos dedos, abdutor do dedo mínimo; 2) quadrado plantar, lumbricais, tendão do flexor longo dos dedos; 3) flexor curto do hálux, adutor do hálux, flexor curto do dedo mínimo; 4) interósseos e tendão do fibular longo. Primeira camada na Fig. 4; dissecção plantar com vasos e nervos na Fig. 5.",
         figs: ["NETTEREX p. 418 | 4", "NETTERMSK p. 313 | 5"],
       },
       {
@@ -197,7 +197,7 @@ export const TEMAS_PERNA_PE: TemaAnat[] = [
           "N. tibial (L4–S3): desce do oco poplíteo sob o arco tendíneo do sóleo, no compartimento posterior profundo com a a. tibial posterior; inerva tríceps sural, poplíteo, tibial posterior e flexores longos. Lesão alta: flexão plantar e inversão fracas, perda sensitiva plantar (Fig. 70).",
           "Túnel do tarso: atrás do maléolo medial, sob o retináculo dos flexores; de anterior para posterior: tibial posterior, flexor longo dos dedos, a./vv. tibiais posteriores, n. tibial, flexor longo do hálux. Compressão por gânglio, varizes, tenossinovite, deformidade em valgo, cicatriz. Testes: ef-perna-tinel-tarsal, ef-perna-dorsiflexao-eversao, ef-perna-compressao-tripla.",
           "Ramos: n. calcâneo medial (face medial e plantar do calcanhar); n. plantar medial (dois terços mediais da planta e 3½ dedos; abdutor e flexor curto do hálux, flexor curto dos dedos, 1º lumbrical); n. plantar lateral (terço lateral da planta e 1½ dedos; demais intrínsecos) (Fig. 71).",
-          "1º ramo do n. plantar lateral (nervo do abdutor do dedo mínimo, de Baxter): comprimido entre o abdutor do hálux e o quadrado plantar — dor no calcanhar medial que imita fasciite; pressão digital no ponto reproduz a dor.",
+          "1º ramo do n. plantar lateral (nervo do abdutor do dedo mínimo, de Baxter): comprimido entre o abdutor do hálux e o quadrado plantar — dor no calcanhar medial que imita fasciite; pressão digital no ponto reproduz a dor (Fig. 1).",
           "Nervos digitais plantares comuns: neuroma interdigital no 3º espaço (ramos dos dois plantares se unem) — ef-perna-morton, ef-perna-mulder.",
         ],
         figs: ["AIDS p. 56 | Fig. 70", "AIDS p. 57 | Fig. 71", "REIDER p. 293 | 1"],
