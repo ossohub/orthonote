@@ -950,7 +950,10 @@
    "fonte": "RUSIN",
    "alvo": "esporte",
    "arquivo": "ESP-14.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-12",
+   "resumo": "Nada errado no site; 5 notas novas da Rusin (3 diverge, 2 acrescenta): atalho de cálculo da manutenção calórica, ritmo de perda de gordura, superávit e expectativa realista de ganho de massa, BFR no treino com pressão controlada e preferência pelo afundo reverso/split squat.",
+   "ids": ["n-energia", "n-composicao", "f-modalidades", "f-peso-corporal"]
   },
   {
    "id": "ESP-15-02",
