@@ -919,7 +919,12 @@
    "fonte": "CORE50",
    "alvo": "esporte",
    "arquivo": "ESP-12.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-12",
+   "resumo": "Capítulo de orientações gerais (dicas de treino de core, postura, coluna neutra, equipamentos): nada errado no site. Em Lombalgia mecânica, nota com regras práticas de segurança (regra das 2 h, respiração, descer/subir do chão em bloco) e nota \"diverge\" restringindo o \"não treinar core de manhã\" à flexão repetida na primeira hora.",
+   "ids": [
+    "r-lombar"
+   ]
   },
   {
    "id": "ESP-13-02",
