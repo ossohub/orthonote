@@ -904,7 +904,12 @@
    "fonte": "MOVBODY",
    "alvo": "esporte",
    "arquivo": "ESP-11.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-12",
+   "resumo": "Capítulos de base do crânio, face, mandíbula, laringe e língua (foco em voz): nada errado no site. Três notas \"acrescenta\" em Coluna cervical: equilíbrio da cabeça e sistemas musculares da base do crânio, músculos supra e infra-hióideos e anatomia funcional da ATM.",
+   "ids": [
+    "a-cervical"
+   ]
   },
   {
    "id": "ESP-12-02",
