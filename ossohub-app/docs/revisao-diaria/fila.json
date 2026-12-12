@@ -891,7 +891,10 @@
    "fonte": "PTRAIN",
    "alvo": "esporte",
    "arquivo": "ESP-10.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-11",
+   "resumo": "Sem alterações necessárias",
+   "ids": []
   },
   {
    "id": "ESP-11-02",
