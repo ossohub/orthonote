@@ -934,7 +934,13 @@
    "fonte": "ANTRO",
    "alvo": "esporte",
    "arquivo": "ESP-13.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-12",
+   "resumo": "Fim da revisão sobre síndrome metabólica pediátrica (ensaios e recomendações). Nada errado no site; 3 notas novas (acrescenta): metas de 5–10–15% e tempo de contato, metformina com efeito incerto em crianças e força somada ao aeróbio no adolescente com obesidade.",
+   "ids": [
+    "n-composicao",
+    "f-forca"
+   ]
   },
   {
    "id": "ESP-14-02",
