@@ -963,7 +963,10 @@
    "fonte": "ACL5",
    "alvo": "esporte",
    "arquivo": "ESP-15.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-12",
+   "resumo": "Reabilitação do LCA: nota de divergência sobre a profundidade do agachamento na 2ª fase (1/4, até 40°) e notas com doses dos exercícios da 2ª fase, progressão do equilíbrio, bicicleta, metas e regra de carga da 3ª fase. Acrescentada a extensão terminal com elástico no corpo da fase 2.",
+   "ids": ["r-lca"]
   },
   {
    "id": "ESP-16-02",
