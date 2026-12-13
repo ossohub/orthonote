@@ -992,7 +992,14 @@
    "fonte": "CUT",
    "alvo": "esporte",
    "arquivo": "ESP-17.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-13",
+   "resumo": "Guia Cut (parte 2, subalimentação e uso do treino): rastreio laboratorial do RED-S ampliado (T3 livre, LH, FSH, estradiol/testosterona); 9 notas sobre triagem de alimentação restritiva, quando não iniciar um corte, RED-S intencional x não intencional, exames e recuperação óssea, PNL sem evidência, subida gradual da manutenção, gasto real do músculo, escolha de carga/descanso e orientação ao iniciante.",
+   "ids": [
+    "n-reds",
+    "n-composicao",
+    "f-forca"
+   ]
   },
   {
    "id": "ESP-18-02",

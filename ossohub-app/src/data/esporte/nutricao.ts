@@ -81,7 +81,7 @@ export const NUTRICAO: Topico[] = [
     tags: ["red-s", "tríade da mulher atleta", "amenorreia", "baixa densidade óssea", "fratura de estresse"],
     resumo: "Baixa disponibilidade energética afeta hormônios, osso, imunidade e desempenho em mulheres e homens.",
     secoes: [
-      { t: "Suspeitar", itens: ["Amenorreia/irregularidade menstrual, fraturas por estresse, lesões recorrentes, queda de desempenho, fadiga, perda de peso, baixa libido (homens).", "Rastreio: histórico alimentar, ciclo menstrual, densitometria (Z-score < −1 é preocupante em atletas de impacto), ferritina, vitamina D, TSH."] },
+      { t: "Suspeitar", itens: ["Amenorreia/irregularidade menstrual, fraturas por estresse, lesões recorrentes, queda de desempenho, fadiga, perda de peso, baixa libido (homens).", "Rastreio: histórico alimentar, ciclo menstrual, densitometria (Z-score < −1 é preocupante em atletas de impacto), ferritina, vitamina D, TSH e T3 livre; LH, FSH e estradiol (testosterona no homem) se houver alteração menstrual ou de libido."] },
       { t: "Conduta", itens: ["Aumentar ingestão energética (300–600 kcal/dia) e/ou reduzir carga de treino.", "Equipe: médico, nutricionista e psicólogo (rastrear transtornos alimentares).", "Contracepção hormonal não trata a causa nem protege o osso."] },
     ],
     ver: ["l-canelite"],
