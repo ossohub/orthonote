@@ -177,7 +177,7 @@ export const LESOES: Topico[] = [
       { t: "Reconhecer", itens: ["Sintomas: cefaleia, tontura, confusão, amnésia, náusea, sensação de 'nevoeiro', alteração de humor.", "Avaliação estruturada (SCAT6 / Child SCAT6).", "Sinais de alerta (TC/emergência): piora da cefaleia, vômitos repetidos, convulsão, déficit focal, rebaixamento, dor cervical intensa."] },
       { t: "Conduta", itens: ["Afastar do jogo no mesmo dia, sempre.", "Repouso relativo por 24–48 h; atividade leve que não piore os sintomas é benéfica.", "Retorno escolar/trabalho antes do retorno ao esporte."] },
     ],
-    ver: ["r-concussao"],
+    ver: ["r-concussao", "l-face-olho-dente-ouvido"],
     fontes: ["REHAB"],
   },
   {

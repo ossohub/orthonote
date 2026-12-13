@@ -1041,7 +1041,18 @@
    "paginas": "53–70",
    "fonte": "READ",
    "alvo": "esporte",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-13",
+   "resumo": "Tópico novo de trauma de face, olhos, dentes e ouvidos (dente arrancado, hifema, fratura da órbita, hematoma de septo, orelha em couve-flor, surdez súbita). 14 notas (6 diverge, 7 acrescenta, 1 concorda) em concussão (vigilância AVPU, imagem só com sinais de alerta), atendimento em campo (RCP com compressões e DEA), cervicalgia, prevenção de fratura cervical e neurite braquial.",
+   "ids": [
+    "l-face-olho-dente-ouvido",
+    "l-concussao",
+    "r-concussao",
+    "r-equipe-campo",
+    "r-cervical",
+    "b-trauma-cabeca",
+    "l-nervos-atleta"
+   ]
   },
   {
    "id": "PS-01-03",
