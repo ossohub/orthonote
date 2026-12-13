@@ -123,6 +123,9 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "GPP", tipo: "diverge", texto: "O guia usa amoxicilina 50 mg/kg/dia (até 90). O site parte de 80–90 mg/kg/dia (dose alta, pela resistência do pneumococo). Em região de baixa resistência e sem fatores de risco, 50 mg/kg/dia é aceito." },
     { fonte: "GPP", tipo: "diverge", texto: "Para amoxicilina-clavulanato, o guia cita 25 mg/kg/dia ÷ 8/8 h (dose baixa da bula). Na otite, essa dose fica fraca: usar 45 mg/kg/dia ou mais (até 90 mg/kg/dia com a apresentação 400/57)." },
     { fonte: "GPP", tipo: "acrescenta", texto: "Azitromicina pode ser feita em 3 dias: 10 mg/kg/dia 1x/dia (máx. 500 mg). Suspensão 200 mg/5 mL: peso ÷ 4 = mL por dia." },
+    // PS-01-03 (PSZ 2ª ed.) — asma/DPOC, pneumonia, TB, pneumotórax, otorrino
+    { fonte: "PSZ", tipo: "concorda", texto: "A SBP reserva amoxicilina + clavulanato para a falha ou para quem usou amoxicilina nos últimos 30 dias, como no site. Ceftriaxona 50 mg/kg IM/EV por 3 dias quando não dá para usar a via oral." },
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia lista levofloxacino na criança (8–10 mg/kg/dose 12/12 h de 6 meses a 5 anos; 10 mg/kg 1x/dia acima). Quinolona em criança fica só para alergia grave sem outra saída, por decisão do especialista." },
   ],
   "p-faringo": [
     { fonte: "GPP", tipo: "diverge", texto: "O guia troca a dose da penicilina benzatina em 20 kg (até 20 kg: 600.000 UI; acima: 1.200.000 UI), como muitos protocolos brasileiros. O site usa o corte de 27 kg (AHA). Entre 20 e 27 kg, os dois esquemas são aceitos." },
@@ -160,6 +163,9 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "MPP", tipo: "acrescenta", texto: "Penicilina cristalina potássica leva cerca de 1,7 mEq de potássio por milhão de UI: atenção em insuficiência renal e hipercalemia. Acima de 20 milhões de UI/dia pode causar convulsões e mioclonias. O manual usa oxacilina 100–150 mg/kg/dia ÷ 4; o site sobe a 150–200 mg/kg/dia quando há suspeita de estafilococo ou empiema." },
     // PS-03-02 (GPP) — planos A/B/C, CAD, exantemas, queimadura e recém-nascido
     { fonte: "GPP", tipo: "acrescenta", texto: "Menor de 2 meses com pneumonia é sempre grave: internar e tratar com ampicilina (ou penicilina cristalina) + aminoglicosídeo (gentamicina ou amicacina). Pneumonia muito grave (cianose, dependente de O₂) acima de 2 meses: oxacilina + ceftriaxona. Ambulatorial: amoxicilina VO ou penicilina procaína IM." },
+    // PS-01-03 (PSZ 2ª ed.) — asma/DPOC, pneumonia, TB, pneumotórax, otorrino
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia põe amoxicilina + clavulanato (50 mg/kg/dia) como 1ª opção oral na pneumonia sem comorbidade. Na criança, a amoxicilina sozinha é a escolha (SBP/OMS), como no site; o clavulanato fica para falha ou uso recente de antibiótico." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Pneumonia complicada (EV), opções do guia: penicilina cristalina até 250.000 UI/kg/dia de 4/4 ou 6/6 h, ceftriaxona 50–100 mg/kg/dia (pode dividir 12/12 h), amoxicilina + clavulanato 75 mg/kg/dia ÷ 8/8 h e vancomicina 40–60 mg/kg/dia ÷ 6/6–8/8 h se houver suspeita de estafilococo resistente (pneumonia necrotizante, empiema grave). Azitromicina EV: 10 mg/kg nos dias 1 e 2 e 5 mg/kg depois." },
   ],
   "p-asma": [
     { fonte: "GPP", tipo: "diverge", texto: "O guia propõe adrenalina nebulizada na asma grave. As diretrizes de asma não a recomendam (ela é do crupe): na crise grave, manter beta-2 + ipratrópio, corticoide e sulfato de magnésio. Adrenalina/terbutalina SC 0,01 mg/kg só se não houver como inalar." },
@@ -312,6 +318,9 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     // PS-04-02 (PSZ 1ª ed.)
     { fonte: "PSZ", tipo: "diverge", texto: "Na crise grave, o guia faz hidrocortisona 500 mg EV de ataque. A GINA usa 100–200 mg EV (ou corticoide VO equivalente); doses maiores não trazem ganho. O site usa 200–300 mg." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "A crise grave também pode ser tratada só com spray e espaçador: salbutamol 4–10 jatos + ipratrópio 4 jatos de 20/20 min na 1ª hora, de 1/1 h se o broncoespasmo seguir intenso e de 2/2 a 6/6 h após o controle. Conferir o frasco do ipratrópio: no Brasil o spray costuma ter 20 mcg/jato." },
+    // PS-01-03 (PSZ 2ª ed.) — asma/DPOC, pneumonia, TB, pneumotórax, otorrino
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Com salbutamol em dose alta e repetida, monitorizar e dosar potássio: o beta-2 baixa o K⁺. Na crise grave, o guia lembra que essas doses podem ser ultrapassadas sob monitorização." },
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia escreve ipratrópio spray 2–3 jatos como 400–600 mcg. O spray vendido no Brasil tem 20 mcg/jato: 2–3 jatos dão só 40–60 mcg. Na crise, usar 4–8 jatos com espaçador ou a nebulização de 500 mcg." },
   ],
   // PS-02-02 (PRV) — alergia, celulite, CAD, hipoglicemia, cólica e constipação
   alergia: [
@@ -381,11 +390,15 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "PSZ", tipo: "acrescenta", texto: "Falha do tratamento = febre, otalgia ou otorreia que persistem 48–72 h após o início do antibiótico. Nesse caso, o guia troca para cefuroxima 500 mg 12/12 h por 10 dias. Somar lavagem nasal com SF 2–4x/dia e analgesia." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "Outras opções do guia para alergia à penicilina: claritromicina 500 mg 12/12 h por 10 dias ou levofloxacino 750 mg 1x/dia por 5 dias (quinolona fica de reserva)." },
     { fonte: "PSZ", tipo: "diverge", texto: "O guia dá azitromicina 500 mg por 5 dias (2,5 g no total). Os esquemas usuais somam 1,5 g: 500 mg por 3 dias, ou 500 mg no 1º dia e 250 mg do 2º ao 5º. O site passou a escrever assim (também na DPOC e na pneumonia)." },
+    // PS-01-03 (PSZ 2ª ed.) — asma/DPOC, pneumonia, TB, pneumotórax, otorrino
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Com critério de internação (mastoidite, toxemia), o guia usa ceftriaxona 1 g IM/EV 1x/dia. Ceftazidima, cefepima ou carbapenêmico só se houver suspeita de Pseudomonas (diabético, imunossuprimido, otite externa necrotizante). Doxiciclina 100 mg 12/12 h por 7 dias é mais uma opção oral para alérgicos." },
   ],
   sinusite: [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia trata por 10 dias com amoxicilina + clavulanato. No adulto, 5–7 dias bastam (IDSA), como no site. Para alergia, o guia usa levofloxacino de 1ª linha; o site prefere doxiciclina e guarda a quinolona para a falha." },
     { fonte: "PSZ", tipo: "diverge", texto: "O guia soma prednisolona 40 mg por 5 dias. Corticoide oral não tem benefício consistente na rinossinusite aguda; se usar, só curto, na dor intensa ou com pólipos, e junto do tratamento principal." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "Critério europeu (EPOS) para pensar em bactéria: 3 de 5 — secreção com cor alterada, dor local forte (muitas vezes de um lado), febre > 38 °C, PCR/VHS alta e piora depois de melhora. A budesonida do guia (32 mcg, 2 jatos por narina 12/12 h) dá a mesma dose diária do site." },
+    // PS-01-03 (PSZ 2ª ed.) — asma/DPOC, pneumonia, TB, pneumotórax, otorrino
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Outras opções orais do guia: cefuroxima 500 mg 12/12 h por 7 dias (alergia não grave à penicilina) e clindamicina 300 mg 8/8 h. A clindamicina sozinha não cobre Haemophilus nem Moraxella: na falha, preferir doxiciclina ou levofloxacino." },
   ],
   faringo: [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia trata com amoxicilina + clavulanato 875/125 mg 12/12 h por 10 dias. O estreptococo do grupo A continua sensível à penicilina: amoxicilina sozinha basta (site); o clavulanato só soma diarreia e custo." },
@@ -395,6 +408,10 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "PSZ", tipo: "diverge", texto: "O guia mantém prednisolona 40 mg por 7 dias. A GOLD usa 5 dias (o estudo REDUCE mostrou que 5 dias equivalem a 14), como o site." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "Alta: broncodilatador de resgate (salbutamol) e, no guia, ipratrópio 2 jatos 6/6 h por 7 dias. Manutenção pela GOLD: grupo A, um broncodilatador; grupo B, LABA + LAMA (ex.: formoterol 12 mcg 12/12 h + tiotrópio 2,5 mcg 2 jatos 1x/dia). Entrou um bloco de alta no site. Com LAMA, suspender o ipratrópio." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "Claritromicina 500 mg 12/12 h por 7 dias é outra opção oral do guia. Levofloxacino fica para quem tem risco de Pseudomonas, como no site." },
+    // PS-01-03 (PSZ 2ª ed.) — asma/DPOC, pneumonia, TB, pneumotórax, otorrino
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia usa na DPOC os mesmos corticoides da asma grave (metilprednisolona 125 mg em bolus, depois 40–60 mg/dia; ou prednisona 40–80 mg/dia). A GOLD usa o equivalente a prednisona 40 mg/dia por 5 dias: dose maior não melhora o desfecho e dá mais hiperglicemia." },
+    { fonte: "PSZ", tipo: "diverge", texto: "Na exacerbação grave, o guia faz ceftriaxona 1 g EV 12/12 h por 7–10 dias. O site usa 1–2 g 1x/dia (mesma dose diária, uma aplicação só) e, em geral, 5–7 dias bastam." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Com risco de Pseudomonas, além da piperacilina + tazobactam, o guia aceita cefepima 2 g 8/8 h, ceftazidima 2 g 8/8 h ou meropenem 1 g 8/8 h. A cefepima entrou na prescrição do site, com ajuste renal (o da piperacilina + tazobactam também)." },
   ],
   pac: [
     { fonte: "PSZ", tipo: "diverge", texto: "Com comorbidade, o guia associa amoxicilina + clavulanato a azitromicina 500 mg por 7 dias. No combinado, o macrolídeo precisa só de 3–5 dias (1,5 g no total). Sem comorbidade, amoxicilina 1 g 8/8 h basta; o clavulanato fica para quem tem comorbidade ou usou antibiótico há pouco." },
@@ -430,6 +447,16 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
   "anemia-ferropriva": [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia dá sulfato ferroso 300 mg (60 mg de ferro) 3x/dia. Estudos de absorção mostram que 1 tomada ao dia ou em dias alternados aproveita o ferro igual ou melhor, com menos náusea e constipação; o site usa 1x/dia." },
     { fonte: "PSZ", tipo: "diverge", texto: "O guia dilui 5–10 mL de Noripurum® EV em 250 mL de SF. A bula limita a diluição a 1 mL para 20 mL (até 100 mL para 100 mg; até 200 mL para 200 mg), por estabilidade; o tempo mínimo de 30 min para 200 mg vale nos dois." },
+  ],
+    // PS-01-03 (PSZ 2ª ed.) — asma/DPOC, pneumonia, TB, pneumotórax, otorrino
+  pneumotorax: [
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia faz midazolam 5 mg EV de início. Para sedar a drenagem, o site começa com 1–2 mg e repete conforme a resposta; em idoso ou hipotenso, doses menores." },
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia escreve escetamina 1 mL (5 mg) da ampola de 50 mg/mL, mas 1 mL dessa ampola tem 50 mg. Usar pelo peso: cetamina 0,25–0,5 mg/kg EV para analgesia (escetamina é cerca de 2x mais potente: metade da dose)." },
+    { fonte: "PSZ", tipo: "concorda", texto: "Cefazolina 2 g EV antes da drenagem no trauma e analgesia com dipirona, cetoprofeno e tramadol, como no site." },
+  ],
+  epistaxe: [
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia manda suspender anticoagulante e antiplaquetário. As diretrizes (AAO-HNS 2020) não suspendem de rotina: primeiro compressão, vasoconstritor e tampão; parar ou reverter só no sangramento grave ou que não cede, pesando o risco de trombose." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Compressão por 15 min seguidos, sentado e com a cabeça para frente; gelo no dorso do nariz é medida auxiliar." },
   ],
 };
 
@@ -584,6 +611,29 @@ export const NOVOS_PS: Condicao[] = [
       ]},
       { t: "Ferro endovenoso", itens: [
         { m: "Sacarato de hidróxido férrico 100 mg/5 mL (Noripurum® EV)", p: "100–200 mg (5–10 mL) por aplicação, até 3x/semana, até completar o déficit calculado. Diluir só em SF 0,9% e infundir devagar (200 mg em pelo menos 30 min).", o: "Pela bula, não diluir mais que 1 mL para 20 mL de SF (100 mg em até 100 mL; 200 mg em até 200 mL)." },
+      ]},
+    ],
+    fontes: ["PSZ"],
+  },
+  // PS-01-03 (PSZ 2ª ed.)
+  {
+    id: "tuberculose", titulo: "Tuberculose pulmonar — esquema básico", area: "adulto", sistema: "Infecções",
+    tags: ["tuberculose", "tb", "ripe", "rhze", "baar", "bacilífero", "isoniazida", "rifampicina"],
+    resumo: "Tosse ≥ 3 semanas (ou qualquer tempo em populações de risco): isolar, colher escarro (TRM-TB/BAAR) e notificar. Esquema RHZE 2 meses + RH 4 meses, com dose pelo peso.",
+    manejo: [
+      "Suspeita: tosse persistente, febre vespertina, sudorese noturna, emagrecimento, hemoptise. No PS, máscara cirúrgica no paciente e N95 na equipe; isolamento respiratório se internar.",
+      "Diagnóstico: teste rápido molecular (TRM-TB) ou baciloscopia (BAAR) no escarro, radiografia de tórax e teste de HIV para todos.",
+      "Notificação compulsória. O tratamento segue na Unidade Básica (tratamento diretamente observado); o PS só inicia se o diagnóstico estiver confirmado e o seguimento garantido.",
+      "Esquema básico (> 10 anos): fase de ataque com RHZE por 2 meses e fase de manutenção com RH por 4 meses, tomada única em jejum.",
+      "Antes de começar: função hepática; avisar que a urina fica alaranjada. Pedir apoio do especialista em gestante, hepatopata, HIV ou TB fora do pulmão.",
+    ],
+    alarme: ["Hemoptise volumosa, insuficiência respiratória, icterícia ou vômitos com o esquema (hepatite medicamentosa) → internar."],
+    rx: [
+      { t: "Fase de ataque — 2 meses", itens: [
+        { m: "RHZE (rifampicina 150 + isoniazida 75 + pirazinamida 400 + etambutol 275 mg) — comprimido", p: "20–35 kg: 2 cp; 36–50 kg: 3 cp; 51–70 kg: 4 cp; > 70 kg: 5 cp — VO 1x/dia em jejum." },
+      ]},
+      { t: "Fase de manutenção — 4 meses", itens: [
+        { m: "RH (rifampicina + isoniazida) 150/75 mg ou 300/150 mg", p: "Com 150/75 mg: 20–35 kg 2 cp; 36–50 kg 3 cp; 51–70 kg 4 cp; > 70 kg 5 cp — VO 1x/dia em jejum.", o: "20–35 kg pode usar 1 cp de 300/150 mg." },
       ]},
     ],
     fontes: ["PSZ"],

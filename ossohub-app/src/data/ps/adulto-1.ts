@@ -492,7 +492,8 @@ export const ADULTO_1: Condicao[] = [
       ]},
       { t: "Antibiótico (internação)", itens: [
         { m: "Ceftriaxona 1 g", p: "1–2 g EV 1x/dia." },
-        { m: "Piperacilina + tazobactam 4,5 g", p: "4,5 g EV 6/6 h.", o: "Risco de Pseudomonas." },
+        { m: "Piperacilina + tazobactam 4,5 g", p: "4,5 g EV 6/6 h.", o: "Risco de Pseudomonas. ClCr 20–40: 4,5 g 8/8 h; < 20: 4,5 g 12/12 h." },
+        { m: "Cefepima 2 g", p: "2 g EV 8/8 h.", o: "Alternativa com risco de Pseudomonas. ClCr 30–50: 2 g 12/12 h; 11–29: 2 g 1x/dia." },
       ]},
     ],
     fontes: ["PSZ"],

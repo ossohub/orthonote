@@ -1061,7 +1061,7 @@
    "paginas": "41–60",
    "fonte": "PSZ",
    "alvo": "ps",
-   "status": "pendente"
+   "status": "feito", "data": "2026-12-13", "resumo": "Acrescentados na DPOC a cefepima para risco de Pseudomonas e o ajuste renal da piperacilina + tazobactam. Nova condição: tuberculose pulmonar (esquema RHZE/RH por peso). 16 notas PSZ (8 diverge, 6 acrescenta, 2 concorda): corticoide em dose de asma na DPOC, dose errada do ipratrópio spray no guia, midazolam e escetamina na drenagem, suspensão de anticoagulante na epistaxe, quinolona em criança e opções EV na pneumonia pediátrica.", "ids": ["asma", "dpoc", "pneumotorax", "oma-adulto", "sinusite", "epistaxe", "p-pneumonia", "p-oma", "tuberculose"]
   },
   {
    "id": "PS-02-03",
