@@ -976,7 +976,13 @@
    "fonte": "SWIM",
    "alvo": "esporte",
    "arquivo": "ESP-16.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-12",
+   "resumo": "Natação: acrescentada mobilidade para o streamline (tórax, escápula, pelve, tornozelo), diferença entre saída explosiva e virada pliométrica e progressão da potência no seco por idade; nota de divergência sobre alongamento passivo do tornozelo. Pliometria: distinção pliométrico x explosivo, cargas e salto na caixa seguro.",
+   "ids": [
+    "f-natacao",
+    "f-pliometria"
+   ]
   },
   {
    "id": "ESP-17-02",
