@@ -1023,7 +1023,16 @@
    "paginas": "267–296",
    "fonte": "SRIP",
    "alvo": "esporte",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-13",
+   "resumo": "Nutrição (SRIP cap. 14): 13 notas novas — carboidrato (faixas diárias até 13 g/kg, limite de 60 g/h durante, supercompensação, jogo semanal, recuperação, fadiga e lesão), hidratação (volumes fixos x taxa de sudorese, sódio pós-treino, bebida caseira), lesão (ajuste calórico e proteína), ferro/antioxidantes e cálcio + vitamina D na fratura por estresse. Acrescentada no corpo de Carboidratos a concentração ideal da bebida esportiva (6–8%).",
+   "ids": [
+    "n-cho",
+    "n-hidratacao",
+    "n-lesao",
+    "n-gordura",
+    "l-canelite"
+   ]
   },
   {
    "id": "ESP-02-03",

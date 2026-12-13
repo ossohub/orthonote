@@ -28,7 +28,7 @@ export const NUTRICAO: Topico[] = [
         ["Recuperação rápida (< 8 h entre sessões)", "1–1,2 g/kg/h nas primeiras 4 h"],
       ],
     },
-    secoes: [{ t: "Dicas", itens: ["Refeição pré-treino 1–4 h antes: 1–4 g/kg, pouca gordura e fibra.", "Treinar o intestino: testar géis e bebidas nos treinos, nunca pela 1ª vez na prova."] }],
+    secoes: [{ t: "Dicas", itens: ["Refeição pré-treino 1–4 h antes: 1–4 g/kg, pouca gordura e fibra.", "Treinar o intestino: testar géis e bebidas nos treinos, nunca pela 1ª vez na prova.", "Bebida esportiva: 6–8% de carboidrato (60–80 g/L) com sódio; acima de 8% esvazia mais devagar e dá mais desconforto intestinal."] }],
     fontes: ["NUTRI", "METAB", "INTEG"],
   },
   {
