@@ -1009,7 +1009,12 @@
    "fonte": "BANDS",
    "alvo": "esporte",
    "arquivo": "ESP-18.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-13",
+   "resumo": "Capítulo sobre tipos e cores de faixa elástica. Nota \"diverge\" sobre o código de cores (não há padrão entre marcas; a ordem da linha clínica mais usada difere da do livro) e nota \"acrescenta\" sobre qual tipo de faixa usar em cada exercício, em Exercício no idoso.",
+   "ids": [
+    "f-idosos"
+   ]
   },
   {
    "id": "ESP-01-14",
