@@ -1108,7 +1108,14 @@
    "fonte": "INTEG",
    "alvo": "esporte",
    "arquivo": "ESP-04.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-14",
+   "resumo": "Capítulo é um caso clínico de nutrição personalizada; sem erros no site. 4 notas INTEG: o quadro de cansaço, ciclo irregular e déficit calórico pede rastrear RED-S e excesso de treino (não \"fadiga adrenal\"), AST alta em atleta pode ser muscular ou por remédio, sorologia para celíaca antes de tirar o glúten e como orientar o atleta que não reduz a carga.",
+   "ids": [
+    "n-reds",
+    "l-overtraining",
+    "n-cho"
+   ]
   },
   {
    "id": "ESP-05-03",
