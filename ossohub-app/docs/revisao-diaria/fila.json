@@ -1070,7 +1070,7 @@
    "paginas": "41–60",
    "fonte": "PRV",
    "alvo": "ps",
-   "status": "pendente"
+   "status": "feito", "data": "2026-12-13", "resumo": "Corrigida a ampola EV de Dramin B6 DL na vertigem (30 mg/10 mL, não 50 mg). Entraram loperamida e metronidazol (giárdia/ameba) na diarreia, anti-hipertensivos pré-trombólise e enoxaparina no AVC, vias sem acesso venoso na convulsão, sumatriptano VO na enxaqueca e ofloxacino na conjuntivite; 23 notas e condição nova de hordéolo.", "ids": ["diarreia", "dispepsia", "nausea", "vertigem", "avc", "enxaqueca", "convulsao", "conjuntivite", "hordeolo"]
   },
   {
    "id": "PS-04-03",

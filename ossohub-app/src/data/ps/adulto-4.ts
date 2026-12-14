@@ -127,11 +127,12 @@ export const ADULTO_4: Condicao[] = [
       { t: "Alta — receita", itens: [
         { m: "Compressas frias + lubrificante (carmelose 0,5%)", p: "1 gota 4–6x/dia." },
         { m: "Tobramicina 0,3% colírio", p: "1 gota no olho afetado 4/4 h por 7 dias (bacteriana)." },
+        { m: "Ofloxacino 0,3% colírio", p: "1 gota no olho afetado 6/6 h por 7 dias (bacteriana).", o: "Alternativa." },
         { m: "Moxifloxacino 0,5% colírio", p: "1 gota 8/8 h por 7 dias (usuário de lente/grave)." },
         { m: "Olopatadina 0,1% colírio", p: "1 gota 12/12 h (alérgica)." },
       ]},
     ],
-    fontes: ["PSZ"],
+    fontes: ["PSZ", "PRV"],
   },
   {
     id: "tetano", titulo: "Profilaxia do tétano em ferimentos", area: "adulto", sistema: "Infecções",

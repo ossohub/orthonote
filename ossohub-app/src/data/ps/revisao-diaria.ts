@@ -240,10 +240,16 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "PSZ", tipo: "concorda", texto: "A 2ª edição do guia já usa fenitoína 20 mg/kg (ex.: 6 ampolas em 250 mL de SF em 1 h para 68 kg), como o site. O fenobarbital continua em 10 mg/kg no guia; o site mantém 15–20 mg/kg." },
     { fonte: "PSZ", tipo: "diverge", texto: "O guia dilui o propofol em SF a 1 mg/mL e usa manutenção de 5–10 mg/kg/h. Pela bula, o propofol se usa puro (10 mg/mL) ou diluído só em SG 5%, sem passar de 2 mg/mL. O site usa 2–10 mg/kg/h e começa baixo por causa da hipotensão." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "Midazolam em BIC no estado de mal: 3 ampolas de 50 mg/10 mL em 120 mL de SF dão 150 mL a 1 mg/mL; assim o valor em mL/h é igual à dose em mg/h." },
+    // PS-02-03 (PRV)
+    { fonte: "PRV", tipo: "diverge", texto: "O guia repete diazepam 10 mg EV a cada 3–5 min até 30 mg. As diretrizes param após 2 doses (20 mg): passar disso aumenta a depressão respiratória sem ganho; depois disso, ir para a 2ª linha, como no site." },
+    { fonte: "PRV", tipo: "acrescenta", texto: "Sem acesso venoso: midazolam 0,2 mg/kg (máx. 10 mg) IM ou pelo nariz, ou diazepam 20 mg via retal. Entraram na prescrição do site." },
+    { fonte: "PRV", tipo: "diverge", texto: "O guia faz fenitoína em dose fixa de 1.000 mg (20 mL em 250 mL de SF em 20–30 min). Em adulto de 70 kg isso dá cerca de 14 mg/kg, abaixo dos 20 mg/kg das diretrizes. O site calcula pelo peso (máx. 1.500 mg)." },
   ],
   vertigem: [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia prescreve meclizina 50 mg 8/8 h (150 mg/dia). A bula vai até 100 mg/dia, divididos; o site mantém 25–50 mg/dia por poucos dias." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "Benzodiazepínico em dose baixa também suprime o vestíbulo e pode ajudar na crise intensa, junto com antiemético. Usar só por 1–3 dias: atrasa a compensação e dá sono e queda em idoso." },
+    // PS-02-03 (PRV)
+    { fonte: "PRV", tipo: "acrescenta", texto: "A ampola EV de Dramin B6 DL tem 10 mL com 30 mg de dimenidrinato; a IM tem 50 mg em 1 mL. O site trazia 50 mg/10 mL e foi corrigido." },
   ],
   // Guia do Plantonista 2013 (MedResumos) — pediatria
   "p-crupe": [
@@ -302,6 +308,10 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "PSZ", tipo: "acrescenta", texto: "Outras opções do guia: cetorolaco 10–30 mg VO/EV; bromoprida 10 mg ou ondansetrona 4–8 mg se não puder usar metoclopramida. Hidratar bem: vômitos, gastroparesia e poliúria da fase inicial desidratam. Clorpromazina 4% em gotas (3–10 gotas até 6/6–8/8 h, só na dor) é opção que não leva a cefaleia por abuso de analgésico." },
     { fonte: "PSZ", tipo: "diverge", texto: "O guia reserva a dexametasona para crise com mais de 48 h (estado migranoso). O site a usa também para reduzir a volta da dor nas 72 h seguintes, como mostram estudos no PS; as duas condutas são aceitas." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "Melhorou com a 1ª medida: alta com seguimento. Não melhorou: trocar de classe de remédio, pensar em causa secundária e, se preciso, internar." },
+    // PS-02-03 (PRV)
+    { fonte: "PRV", tipo: "diverge", texto: "Na dor refratária, o guia usa clorpromazina 10 mg IM (2 mL da ampola de 25 mg/5 mL); o site usa 25 mg IM ou 0,1 mg/kg EV. A dose menor causa menos hipotensão e sono." },
+    { fonte: "PRV", tipo: "diverge", texto: "O guia permite até 3 cp de rizatriptano 10 mg por dia (30 mg, bula americana). O site mantém 20 mg/dia (bula europeia), mais seguro. Sumatriptano 50 mg VO (máx. 200 mg/dia) e zolmitriptano 2,5 mg (máx. 4 cp/dia) são opções; sumatriptano entrou na receita." },
+    { fonte: "PRV", tipo: "acrescenta", texto: "Orientar repouso em quarto escuro e silencioso e compressa gelada na têmpora por 20 min. Na alta, ondansetrona 4 mg 8/8 h se náusea." },
   ],
   bell: [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia dá aciclovir 400 mg de 4/4 h (pulando a dose da madrugada) por 10 dias a todos, com prednisona 1 mg/kg/dia por 7–10 dias. O antiviral sozinho não funciona e somado ao corticoide traz pouco ganho; o site o reserva para casos graves ou Ramsay Hunt, por 7 dias." },
@@ -419,6 +429,11 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
   diarreia: [
     { fonte: "PSZ", tipo: "diverge", texto: "Na diarreia infecciosa, o guia soma ciprofloxacino 5 dias + metronidazol 7 dias para todos. O site só usa antibiótico na disenteria com febre ou toxemia (ciprofloxacino 3 dias ou azitromicina). Metronidazol só se suspeita de giárdia, ameba ou C. difficile." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "O guia dilui o soro de reidratação comercial em 500 mL; o envelope do SUS vai em 1 L. Seguir a embalagem: diluir errado deixa a solução concentrada demais. Suspender café, leite e remédios que soltam o intestino; probiótico encurta a diarreia em 1–2 dias." },
+    // PS-02-03 (PRV)
+    { fonte: "PRV", tipo: "acrescenta", texto: "Loperamida: 4 mg após a 1ª evacuação e 2 mg após cada nova, por até 2 dias (máx. 16 mg/dia). Não usar com sangue ou muco, febre, distensão, mais de 6–10 evacuações/dia ou estado geral ruim, nem em criança. Entrou na receita do site." },
+    { fonte: "PRV", tipo: "diverge", texto: "O guia diz que probiótico não tem eficácia comprovada em adultos, e as diretrizes atuais (ACG, AGA) não o recomendam de rotina. O site manteve o Saccharomyces só como opcional." },
+    { fonte: "PRV", tipo: "diverge", texto: "O guia dá ciprofloxacino 3 dias diante de qualquer sinal de disenteria (sangue/muco, febre ou distensão). O site reserva o antibiótico para disenteria com febre ou toxemia, pois a maioria melhora sozinha." },
+    { fonte: "PRV", tipo: "acrescenta", texto: "Suspeita ou confirmação de giárdia ou ameba: metronidazol 500 mg 8/8 h (5 dias na giardíase, 10 na amebíase). Na giardíase, dose única de tinidazol ou secnidazol 2 g também serve. Entrou na receita do site." },
   ],
   hda: [
     { fonte: "PSZ", tipo: "diverge", texto: "Terlipressina: o guia faz 2 mg de ataque e depois 1 mg 4/4 h. O Baveno VII mantém 2 mg 4/4 h nas primeiras 48 h (1 mg se < 50 kg) e só depois reduz para 1 mg, como o site." },
@@ -439,6 +454,10 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
   dispepsia: [
     { fonte: "PSZ", tipo: "diverge", texto: "Na DRGE, o guia soma domperidona ou bromoprida 10 mg 8/8 h ao IBP. As diretrizes não recomendam procinético de rotina: não melhora o refluxo e traz risco de arritmia (domperidona) e de efeito extrapiramidal (bromoprida)." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "Tratamento empírico de 4–12 semanas; esomeprazol 20–40 mg é opção ao omeprazol. Medidas sem remédio (cabeceira elevada, não comer antes de deitar, perder peso, parar de fumar) entraram no manejo do site." },
+    // PS-02-03 (PRV)
+    { fonte: "PRV", tipo: "acrescenta", texto: "Dor em cólica no PS: o guia associa escopolamina + dipirona EV (1 ampola diluída) à bromoprida ou metoclopramida." },
+    { fonte: "PRV", tipo: "diverge", texto: "Na alta, o guia junta ao omeprazol (1 mês) um procinético antes das refeições (domperidona 10 mg ou metoclopramida com dimeticona) se plenitude. Pode ajudar na plenitude pós-prandial, mas por poucos dias: domperidona alarga o QT e a metoclopramida causa efeito extrapiramidal." },
+    { fonte: "PRV", tipo: "acrescenta", texto: "Pirose: hidróxido de alumínio 10–15 mL em meio copo de água 1 h após as refeições ou hidróxido de magnésio 10–15 mL até 3x/dia. O alumínio prende o intestino e o magnésio solta; evitar os dois na doença renal avançada." },
   ],
   cistite: [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia usa ciprofloxacino por 5 dias e levofloxacino 750 mg por 5 dias, doses e tempos de pielonefrite. Na cistite, poupar quinolonas; se precisar, 3 dias (ciprofloxacino 250–500 mg 12/12 h ou levofloxacino 250 mg 1x/dia). Nitrofurantoína: o guia faz 7 dias; 5 dias bastam." },
@@ -457,6 +476,21 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
   epistaxe: [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia manda suspender anticoagulante e antiplaquetário. As diretrizes (AAO-HNS 2020) não suspendem de rotina: primeiro compressão, vasoconstritor e tampão; parar ou reverter só no sangramento grave ou que não cede, pesando o risco de trombose." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "Compressão por 15 min seguidos, sentado e com a cabeça para frente; gelo no dorso do nariz é medida auxiliar." },
+  ],
+  // PS-02-03 (PRV) — gastro, AVC, cefaleia, convulsão e olhos
+  nausea: [
+    { fonte: "PRV", tipo: "acrescenta", texto: "Metoclopramida em 50 mL de SF correndo em 15 min dá menos acatisia que o bolus rápido. Bromoprida diluída em 18 mL de AD em 3–5 min; ondansetrona 4 mg EV em 2–5 min (8 mg em 50 mL de SF em 15 min)." },
+    { fonte: "PRV", tipo: "acrescenta", texto: "Outra opção: dimenidrinato. EV com a ampola DL (30 mg/10 mL) + 10 mL de SF em 2 min; VO 1–2 cp de 50 mg 6/6 h. Dá sono: cuidado em idoso e ao dirigir." },
+  ],
+  avc: [
+    { fonte: "PRV", tipo: "acrescenta", texto: "PA > 185/110 antes de trombolisar: metoprolol 5 mg EV (repetir a cada 10 min, máx. 20 mg), nitroprussiato em BIC (50 mg em 250 mL de SG 5%, 5–10 mL/h, máx. 45 mL/h) ou hidralazina 5 mg EV a cada 15 min até 3 vezes. Esmolol em bolus + BIC é outra opção. Entrou na prescrição do site." },
+    { fonte: "PRV", tipo: "acrescenta", texto: "Suporte na 1ª hora: dieta zero, monitor, PA a cada 15 min, O₂ se SpO₂ < 95%, dipirona se febre, glicemia alvo 140–180 (insulina regular SC em escala se ≥ 180; glicose 50% 20 mL se ≤ 70). Alteplase em acesso exclusivo no braço; em 70 kg: 6,3 mL em bolus + 56,7 mL em 1 h." },
+    { fonte: "PRV", tipo: "diverge", texto: "Sem trombólise, o guia usa sinvastatina 40 mg. O site prefere estatina de alta potência (atorvastatina 40–80 mg), como pedem as diretrizes de prevenção secundária do AVC." },
+    { fonte: "PRV", tipo: "acrescenta", texto: "Sem trombólise: dieta zero até testar a deglutição e enoxaparina 40 mg SC 1x/dia para prevenir TVP no acamado. Anti-hipertensivo só se PA > 220/120 nas primeiras 48 h. Enoxaparina entrou na prescrição do site." },
+  ],
+  conjuntivite: [
+    { fonte: "PRV", tipo: "diverge", texto: "Bacteriana: o guia usa tobramicina ou ofloxacino 1 gota 6/6 h por 7 dias; o site usa tobramicina de 4/4 h. As duas frequências estão na bula. Ofloxacino entrou como opção." },
+    { fonte: "PRV", tipo: "concorda", texto: "Viral: lubrificante (carmelose) guardado na geladeira, compressa gelada 15 min 4x/dia e lavar os olhos com SF gelado." },
   ],
 };
 
@@ -637,5 +671,28 @@ export const NOVOS_PS: Condicao[] = [
       ]},
     ],
     fontes: ["PSZ"],
+  },
+  // PS-02-03 (PRV)
+  {
+    id: "hordeolo", titulo: "Hordéolo (terçol) e calázio", area: "adulto", sistema: "Infecções",
+    tags: ["terçol", "hordéolo", "calázio", "pálpebra", "olho", "compressa morna"],
+    resumo: "Nódulo doloroso na borda da pálpebra: compressa morna e massagem são a base; pomada só em casos selecionados.",
+    manejo: [
+      "Compressa morna (calor úmido) 5–10 min, 3–5x/dia, seguida de massagem leve para drenar; costuma resolver em 1–2 semanas.",
+      "Não espremer nem furar. Higiene da borda palpebral; suspender maquiagem e lente de contato até melhorar.",
+      "Pomada antibiótica só se secreção ou blefarite associada; o benefício é pequeno.",
+      "Nódulo indolor e persistente (calázio) ou que volta sempre no mesmo lugar → oftalmologia.",
+    ],
+    alarme: ["Edema e vermelhidão que se espalham pela pálpebra, febre, dor ao mexer o olho ou baixa da visão → celulite periorbitária/orbitária: avaliar com urgência."],
+    rx: [
+      { t: "Alta — receita", itens: [
+        { m: "Compressa morna + massagem", p: "Calor úmido no local por 5–10 min, 3–5x/dia; depois, massagem suave." },
+        { m: "Tobramicina 0,3% pomada oftálmica (Tobrex®)", p: "Fina camada no saco conjuntival 3x/dia por 5–7 dias, se secreção ou blefarite.", o: "O guia usa pomada com corticoide (tobramicina + dexametasona); evitar corticoide no olho sem avaliação oftalmológica." },
+      ]},
+    ],
+    notas: [
+      { fonte: "PRV", tipo: "diverge", texto: "O guia trata todo hordéolo com pomada de antibiótico + corticoide (Tobradex® ou Maxiflox D®) 3x/dia por 5 dias, além de compressa e massagem. O site prefere só compressa e massagem e, se preciso, antibiótico sem corticoide: corticoide no olho sem lâmpada de fenda pode piorar herpes e subir a pressão ocular." },
+    ],
+    fontes: ["PRV"],
   },
 ];

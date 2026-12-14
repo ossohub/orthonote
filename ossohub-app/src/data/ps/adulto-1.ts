@@ -311,6 +311,7 @@ export const ADULTO_1: Condicao[] = [
         { m: "Naproxeno 500 mg", p: "1 cp VO de 12/12 h por 3–5 dias." },
         { m: "Sumatriptano + naproxeno 50/500 mg (Sumaxpro®)", p: "1 cp VO no início da crise; repetir após 2 h se necessário (máx. 2 cp/dia)." },
         { m: "Rizatriptano 10 mg", p: "1 cp VO na crise; repetir após 2 h (máx. 20 mg/dia)." },
+        { m: "Sumatriptano 50 mg", p: "1 cp VO na crise se não ceder ao analgésico; repetir após 2 h se preciso (máx. 4 cp = 200 mg/dia).", o: "Evitar em coronariopata e HAS não controlada." },
       ]},
     ],
     fontes: ["PSZ", "PRV"],
@@ -328,11 +329,11 @@ export const ADULTO_1: Condicao[] = [
     alarme: ["Cefaleia occipital, ataxia de tronco, diplopia, disartria ou fatores de risco vascular → AVC de fossa posterior."],
     rx: [
       { t: "No PS", itens: [
-        { m: "Dimenidrato + piridoxina (Dramin B6®) 50 mg/10 mL", p: "1 ampola diluída em 100 mL SF EV; até 6/6 h." },
+        { m: "Dimenidrinato 30 mg + piridoxina 50 mg (Dramin B6 DL®) — ampola 10 mL", p: "1 ampola EV diluída (em 10 mL de SF em 2 min ou em 100 mL de SF); até 6/6 h.", o: "A ampola EV (DL) é diferente da IM (50 mg/1 mL): conferir a apresentação." },
         { m: "Metoclopramida 10 mg/2 mL", p: "10 mg EV se náuseas." },
       ]},
       { t: "Alta — receita", itens: [
-        { m: "Dimenidrato + piridoxina 50/10 mg", p: "1 cp VO de 6/6 h se tontura, por até 3 dias (máx. 400 mg/dia)." },
+        { m: "Dimenidrinato + piridoxina 50/10 mg", p: "1 cp VO de 6/6 h se tontura, por até 3 dias (máx. 400 mg/dia)." },
         { m: "Meclizina 25/50 mg", p: "25–50 mg VO 1x/dia por até 5 dias." },
         { m: "Cinarizina 25 mg", p: "1 cp VO de 8/8 h por curto período.", o: "Evitar em idosos (parkinsonismo)." },
       ]},
@@ -352,12 +353,18 @@ export const ADULTO_1: Condicao[] = [
     ],
     alarme: ["Piora neurológica, cefaleia intensa ou vômitos durante a infusão: parar o trombolítico e repetir TC."],
     rx: [
+      { t: "PA > 185/110 antes da trombólise", itens: [
+        { m: "Metoprolol 5 mg/5 mL", p: "5 mg EV em 5 min; medir PA a cada 10 min e repetir se preciso (máx. 20 mg)." },
+        { m: "Nitroprussiato 50 mg/2 mL", p: "1 ampola em SG 5% 248 mL (200 mcg/mL) EV em BIC a 5–10 mL/h; medir PA a cada 5 min e ajustar 2 mL/h (máx. 45 mL/h).", o: "Equipo protegido da luz." },
+        { m: "Hidralazina 20 mg/mL", p: "1 mL + 9 mL de SF (2 mg/mL): 2,5 mL (5 mg) EV; repetir a cada 15 min até 3 vezes." },
+      ]},
       { t: "Trombólise", itens: [
         { m: "Alteplase 50 mg/50 mL", p: "0,9 mg/kg (máx. 90 mg): 10% em bolus EV em 1 min, restante em 60 min.", k: { d: 0.9, max: 90, c: 1, f: "mL" } },
       ]},
       { t: "Sem trombólise", itens: [
         { m: "AAS 100 mg", p: "300 mg VO na 1ª dose (após excluir hemorragia); depois 100 mg/dia." },
         { m: "Atorvastatina 40/80 mg", p: "40–80 mg VO 1x/dia." },
+        { m: "Enoxaparina 40 mg/0,4 mL", p: "40 mg SC 1x/dia (profilaxia de TVP no paciente acamado).", o: "Não usar nas 24 h após trombólise." },
       ]},
     ],
     fontes: ["PSZ", "PRV"],
@@ -376,7 +383,8 @@ export const ADULTO_1: Condicao[] = [
     rx: [
       { t: "1ª linha", itens: [
         { m: "Diazepam 10 mg/2 mL", p: "10 mg EV lento, sem diluir (0,15–0,2 mg/kg); repetir 1x em 5 min.", k: { d: 0.2, max: 10, c: 5, f: "mL" } },
-        { m: "Midazolam 15 mg/3 mL", p: "10 mg IM (se > 40 kg) quando não houver acesso venoso." },
+        { m: "Midazolam 15 mg/3 mL", p: "10 mg IM (se > 40 kg) quando não houver acesso venoso.", o: "Também pode ir pelo nariz (0,2 mg/kg, máx. 10 mg)." },
+        { m: "Diazepam 10 mg/2 mL", p: "20 mg (4 mL) via retal, se sem acesso venoso e sem midazolam." },
       ]},
       { t: "2ª linha", itens: [
         { m: "Fenitoína 250 mg/5 mL", p: "20 mg/kg em SF 0,9% (nunca SG), velocidade ≤ 50 mg/min; manutenção 100 mg EV 8/8 h.", k: { d: 20, max: 1500, c: 50, f: "mL" }, o: "Monitorar ECG e PA (arritmia/hipotensão)." },

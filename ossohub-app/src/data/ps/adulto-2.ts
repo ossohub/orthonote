@@ -45,8 +45,10 @@ export const ADULTO_2: Condicao[] = [
       { t: "Alta — receita", itens: [
         { m: "Sais de reidratação oral", p: "1 envelope em 1 L de água filtrada; beber após cada evacuação (200–400 mL) e ao longo do dia." },
         { m: "Racecadotrila 100 mg", p: "1 cp VO 8/8 h até 2 evacuações normais (máx. 7 dias)." },
-        { m: "Saccharomyces boulardii 200 mg", p: "1 cp VO 12/12 h por 5 dias." },
+        { m: "Loperamida 2 mg", p: "2 cp VO após a 1ª evacuação líquida e 1 cp após cada nova evacuação, por até 2 dias (máx. 8 cp/dia).", o: "Só sem sangue/muco, sem febre e sem distensão. Não usar em criança." },
+        { m: "Saccharomyces boulardii 200 mg", p: "1 cp VO 12/12 h por 5 dias.", o: "Opcional: benefício pouco comprovado em adultos." },
         { m: "Ciprofloxacino 500 mg", p: "1 cp VO 12/12 h por 3 dias.", o: "Só disenteria febril/toxemia. Alternativa: azitromicina 500 mg 1x/dia 3 dias." },
+        { m: "Metronidazol 250 mg", p: "2 cp (500 mg) VO 8/8 h: 5 dias na giardíase, 10 dias na amebíase.", o: "Só com suspeita forte ou exame confirmando. Sem álcool durante e até 48 h depois." },
       ]},
     ],
     fontes: ["PSZ", "PRV"],
