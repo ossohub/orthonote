@@ -1088,7 +1088,7 @@
    "paginas": "37–54",
    "fonte": "MPP",
    "alvo": "ps",
-   "status": "pendente"
+   "status": "feito", "data": "2026-12-14", "resumo": "Antibióticos do manual (cefalosporinas a macrolídeos): cefotaxima com doses de meningite entrou na prescrição da meningite pediátrica. 12 notas MPP (4 diverge, 8 acrescenta): cefotaxima neonatal baixa, cefuroxima fora da meningite, ceftriaxona no RN, vancomicina, meropenem/cefepima, cefazolina e clindamicina na pele, aminoglicosídeos, quinolona de reserva, erro na concentração da azitromicina e linezolida.", "ids": ["p-meningite", "p-impetigo", "p-itu", "p-pneumonia"]
   },
   {
    "id": "ESP-03-03",

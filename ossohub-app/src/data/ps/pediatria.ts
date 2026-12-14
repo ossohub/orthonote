@@ -316,7 +316,7 @@ export const PEDIATRIA: Condicao[] = [
         { m: "Cefadroxila 250 mg/5 mL", p: "30 mg/kg/dia VO ÷ 2 por 7 dias.", k: { d: 30, por: "dia", n: 2, max: 1000, c: 50, f: "mL" } },
       ]},
     ],
-    fontes: ["GPP"],
+    fontes: ["GPP", "MPP"],
   },
   {
     id: "p-escabiose", titulo: "Escabiose / pediculose", area: "pediatria", sistema: "Pele",
@@ -413,6 +413,7 @@ export const PEDIATRIA: Condicao[] = [
         { m: "Ceftriaxona 1 g", p: "100 mg/kg/dia EV ÷ 1–2 (máx. 4 g/dia) por 7–14 dias.", k: { d: 100, por: "dia", n: 2, max: 2000 } },
         { m: "Dexametasona 4 mg/mL", p: "0,15 mg/kg EV 6/6 h por 2–4 dias.", k: { d: 0.15, max: 10, c: 4, f: "mL" } },
         { m: "Vancomicina 500 mg", p: "60 mg/kg/dia EV ÷ 4 (pneumococo resistente).", k: { d: 60, por: "dia", n: 4, max: 1000 } },
+        { m: "Cefotaxima 500 mg/1 g", p: "Meningite: 0–7 dias 100–150 mg/kg/dia EV ÷ 2–3; 8–28 dias 150–200 mg/kg/dia ÷ 3–4; > 1 mês 225–300 mg/kg/dia ÷ 3–4 (máx. 12 g/dia).", o: "Preferir à ceftriaxona no RN < 15 dias, prematuro ou ictérico; no < 1 mês, associar ampicilina." },
       ]},
       { t: "Quimioprofilaxia (meningococo)", itens: [
         { m: "Rifampicina 20 mg/mL", p: "< 1 mês: 5 mg/kg; ≥ 1 mês: 10 mg/kg VO 12/12 h por 2 dias (máx. 600 mg/dose).", k: { d: 10, max: 600, c: 20, f: "mL" } },
