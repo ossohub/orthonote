@@ -1098,7 +1098,7 @@
    "fonte": "KAPOOR",
    "alvo": "esporte",
    "arquivo": "ESP-03.txt",
-   "status": "pendente"
+   "status": "feito", "data": "2026-12-14", "resumo": "Corrigido: com suspeita de síndrome compartimental o membro fica na altura do coração (não elevar). Notas: 10 diverge e 4 acrescenta (embolia gordurosa sem heparina, Volkmann como síndrome compartimental, pseudartrose, SDRC, infiltração, fratura exposta, nervo radial, clavícula, úmero, supracondiliana). Tópico novo de fraturas do membro superior (clavícula, escápula, úmero e cotovelo da criança).", "ids": ["r-fratura", "r-nervo", "r-equipe-campo", "l-fraturas-ms"]
   },
   {
    "id": "ESP-04-04",
