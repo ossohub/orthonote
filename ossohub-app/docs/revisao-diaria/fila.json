@@ -1079,7 +1079,7 @@
    "paginas": "41–60",
    "fonte": "PSZ",
    "alvo": "ps",
-   "status": "pendente"
+   "status": "feito", "data": "2026-12-14", "resumo": "Tricomoníase: na mulher, metronidazol por 7 dias passou a ser o esquema preferido (dose única para o homem). Entraram clindamicina (vaginose), clotrimazol e itraconazol (candidíase), cefepima e meropeném (pielonefrite com sepse), olanzapina (psicose), mirtazapina e contraindicações do propranolol (acatisia), ondansetrona (cólica renal), fósforo e teto de magnésio. 3 condições novas (delirium, síndrome serotoninérgica, síndrome neuroléptica maligna) e 22 notas PSZ (13 diverge, 9 acrescenta).", "ids": ["pielo", "candidiase", "vaginose", "uretrite", "colica-renal", "lombalgia", "acatisia", "psicose", "agitacao", "ansiedade", "hipercalemia", "hipocalemia", "hiponatremia", "calcio-mg", "delirium", "sd-serotoninergica", "snm"]
   },
   {
    "id": "PED-01-03",

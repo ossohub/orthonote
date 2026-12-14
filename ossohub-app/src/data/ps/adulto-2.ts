@@ -398,6 +398,8 @@ export const ADULTO_2: Condicao[] = [
       { t: "Internação", itens: [
         { m: "Ceftriaxona 1 g", p: "1–2 g EV 1x/dia por 10–14 dias (trocar para VO conforme cultura)." },
         { m: "Piperacilina + tazobactam 4,5 g", p: "4,5 g EV 6/6 h.", o: "Sepse grave/risco de multirresistência." },
+        { m: "Cefepima 1 g", p: "2 g EV 8/8 h (ou 12/12 h), por 10–14 dias.", o: "Opção na sepse ou risco de Pseudomonas. Ajustar pela função renal." },
+        { m: "Meropeném 1 g", p: "1 g EV 8/8 h, por 10–14 dias.", o: "Reservar para ESBL conhecida, uso recente de ATB amplo ou choque séptico." },
       ]},
     ],
     fontes: ["PSZ"],
@@ -418,6 +420,7 @@ export const ADULTO_2: Condicao[] = [
         { m: "Escopolamina 20 mg/mL", p: "20 mg EV (associar se cólica)." },
         { m: "Tramadol 100 mg/2 mL", p: "50–100 mg em 100 mL SF EV se refratária." },
         { m: "Morfina 10 mg/mL", p: "2–4 mg EV se dor persistente." },
+        { m: "Ondansetrona 4 mg/2 mL", p: "4 mg EV diluída em 100 mL SF em 15–20 min, se vômitos." },
       ]},
       { t: "Alta — receita", itens: [
         { m: "Tansulosina 0,4 mg", p: "1 cp VO à noite por até 4 semanas (cálculo distal 5–10 mm)." },
@@ -437,6 +440,8 @@ export const ADULTO_2: Condicao[] = [
       { t: "Alta — receita", itens: [
         { m: "Fluconazol 150 mg", p: "1 cp VO dose única." },
         { m: "Miconazol creme vaginal 2%", p: "1 aplicador à noite por 7 dias." },
+        { m: "Clotrimazol creme vaginal 1% (10 mg/g)", p: "1 aplicador (5 g) à noite, o mais fundo possível, por 6–7 dias." },
+        { m: "Itraconazol 100 mg", p: "2 cp VO 12/12 h por 1 dia (400 mg no total).", o: "Opção oral ao fluconazol; não usar na gestante." },
       ]},
     ],
     fontes: ["PSZ"],
@@ -454,9 +459,11 @@ export const ADULTO_2: Condicao[] = [
       { t: "Vaginose", itens: [
         { m: "Metronidazol 250 mg", p: "2 cp (500 mg) VO 12/12 h por 7 dias." },
         { m: "Metronidazol gel vaginal 100 mg/g", p: "1 aplicador à noite por 5 dias.", o: "Alternativa / gestante." },
+        { m: "Clindamicina 300 mg", p: "1 cp VO 12/12 h por 7 dias.", o: "Opção se intolerância ao metronidazol." },
       ]},
       { t: "Tricomoníase", itens: [
-        { m: "Metronidazol 400 mg", p: "2 g VO dose única (5 cp) ou 500 mg 12/12 h por 7 dias — paciente e parceiro." },
+        { m: "Metronidazol 250 mg", p: "Mulher: 2 cp (500 mg) VO 12/12 h por 7 dias (esquema preferido, cura mais).", o: "Dose única de 2 g só se a adesão de 7 dias for improvável." },
+        { m: "Metronidazol 400 mg", p: "Homem/parceiro: 5 cp (2 g) VO dose única." },
       ]},
     ],
     fontes: ["PSZ"],

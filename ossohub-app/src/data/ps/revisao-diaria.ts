@@ -492,6 +492,57 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "PRV", tipo: "diverge", texto: "Bacteriana: o guia usa tobramicina ou ofloxacino 1 gota 6/6 h por 7 dias; o site usa tobramicina de 4/4 h. As duas frequências estão na bula. Ofloxacino entrou como opção." },
     { fonte: "PRV", tipo: "concorda", texto: "Viral: lubrificante (carmelose) guardado na geladeira, compressa gelada 15 min 4x/dia e lavar os olhos com SF gelado." },
   ],
+  // PS-04-03 (PSZ 1ª ed.) — genitourinário, lombalgia, psiquiatria e eletrólitos
+  pielo: [
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia usa levofloxacino 500 mg e cefepima 1 g 12/12 h por 10–14 dias. Hoje a pielonefrite pede levofloxacino 750 mg 1x/dia (5–7 dias) e, na sepse, cefepima 2 g. Quinolona bem indicada resolve em 7 dias; betalactâmico oral precisa de 10–14." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Pielonefrite com sepse: o guia lista piperacilina + tazobactam, cefepima ou meropeném. Cefepima e meropeném entraram na prescrição de internação do site; meropeném fica para ESBL ou choque. Prescrever também hidratação, antitérmico e antiemético." },
+  ],
+  candidiase: [
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia faz miconazol 2% por 14 dias e itraconazol 200 mg em dose única. O protocolo do Ministério da Saúde usa miconazol por 7 dias e itraconazol 200 mg 12/12 h por 1 dia (400 mg no total). O site segue o Ministério." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Clotrimazol creme vaginal 1% (5 g à noite por 6–7 dias) é outra opção tópica e entrou na prescrição do site." },
+  ],
+  vaginose: [
+    { fonte: "PSZ", tipo: "diverge", texto: "Tricomoníase: o guia põe 2 g em dose única e 7 dias lado a lado. Na mulher, 500 mg 12/12 h por 7 dias cura mais (CDC 2021); a dose única fica para o homem ou quando a adesão é duvidosa. O site passou a separar os dois." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Vaginose: clindamicina 300 mg VO 12/12 h por 7 dias é opção ao metronidazol e entrou no site. Na recorrência, o guia estende o metronidazol para 10–14 dias; outra saída é o gel vaginal 2x/semana por 4–6 meses." },
+  ],
+  uretrite: [
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Uretrite sem gonococo (Gram sem diplococos ou NAAT negativo para gonococo): tratar só clamídia/micoplasma, com azitromicina 1 g dose única ou doxiciclina 100 mg 12/12 h por 7 dias, sem ceftriaxona. Doxiciclina é a preferida na clamídia." },
+  ],
+  "colica-renal": [
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia limita a tansulosina a 10 dias e diz que ela funciona melhor em cálculos até 4–5 mm. O benefício maior é nos cálculos distais de 5–10 mm (os menores costumam sair sozinhos); dar até 4 semanas. Nifedipino, também citado, ajuda menos que a tansulosina." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Cálculo > 10 mm raramente sai sozinho: encaminhar ao urologista. Orientar retorno se febre, vômitos que impedem a via oral ou dor que não cede. Ondansetrona EV se vômitos entrou na prescrição." },
+  ],
+  lombalgia: [
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia usa ciclobenzaprina 10 mg 12/12 h. A dose de 5 mg alivia igual e dá menos sono; o site mantém 5 mg à noite. O guia também lista Torsilax® (diclofenaco + carisoprodol + paracetamol + cafeína) até 8/8 h por 7 dias: são 4 drogas, com risco de somar AINE ou paracetamol de outras receitas." },
+  ],
+  acatisia: [
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia deixa o propranolol para quando o benzodiazepínico falha. Na acatisia, o propranolol em dose baixa (10–20 mg 2–3x/dia, máx. 60 mg/dia) costuma ser a 1ª escolha; evitar em asma e DPOC. Mirtazapina 15 mg à noite é outra opção e entrou no site." },
+  ],
+  psicose: [
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia põe o haloperidol sob \"antipsicóticos atípicos\": ele é típico (1ª geração). Também cita risperidona até 16 mg/dia; na prática, acima de 6–8 mg/dia só aumenta efeito colateral." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Olanzapina 10 mg VO (até 20 mg/dia) é opção se intolerância ao haloperidol ou efeito extrapiramidal; entrou na prescrição do site." },
+  ],
+  agitacao: [
+    { fonte: "PSZ", tipo: "acrescenta", texto: "O guia associa haloperidol 1–4 mg IM com midazolam 7,5 mg IM no paciente que não aceita abordagem verbal; a prometazina pode ser repetida a cada 30 min até 3 vezes. Associação válida, mas exige oxímetro e observação." },
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia usa clorpromazina 25 mg VO a cada 30 min no paciente que aceita via oral. Ela derruba a pressão e baixa o limiar de convulsão; o site prefere risperidona ou haloperidol VO, com ou sem benzodiazepínico." },
+  ],
+  ansiedade: [
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia começa com clonazepam 2 mg VO. No PS basta 0,5–1 mg, como no site; doses altas sedam demais, sobretudo em idoso. Lorazepam 0,5–2 mg é opção no idoso e no hepatopata." },
+  ],
+  hipercalemia: [
+    { fonte: "PSZ", tipo: "acrescenta", texto: "O guia faz a solução polarizante com 10 UI de insulina regular em 100 mL de glicose 50% ou 500 mL de glicose 10%, em 1 h, e repete até de 4/4 h. Furosemida 0,5–1 mg/kg EV. Diálise se refratária ou com indicação dialítica." },
+  ],
+  hipocalemia: [
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia dilui 2 ampolas de KCl 10% (cerca de 27 mEq) em 500 mL e corre em 2–3 h na veia periférica: dá ~54 mEq/L e até 13 mEq/h. O site mantém o limite periférico de 40 mEq/L e 10 mEq/h, que irrita menos a veia e é mais seguro sem monitor." },
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia chama de leve todo K > 3,0 e trata VO; o site usa VO até 2,5 se não houver sintomas nem ECG alterado. Os dois concordam em ir para EV com sintomas, arritmia ou K muito baixo." },
+  ],
+  hiponatremia: [
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia aceita subir o sódio 8–12 mEq/L em 24 h na salina 3% contínua. O site usa no máximo 8–10 (8 em alto risco de desmielinização: etilismo, desnutrição, hipocalemia, cirrose). Na conta da água corporal, o guia usa 0,6 (homem), 0,5 (mulher e homem idoso) e 0,45 (mulher idosa)." },
+  ],
+  "calcio-mg": [
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia escreve pamidronato 60–90 mg EV a cada 4 horas. O correto é infundir em 2–4 h, dose única (pode repetir só após 7 dias), como no site." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Torsades de pointes: sulfato de magnésio 2 g (20 mL a 10%) em 100 mL de SG 5% EV em 2–5 min, repetível. Tetania/convulsão: mesmo ataque e manutenção de 4 g em 500 mL em 12–24 h. Teto de ~6 g/dia (3 g se ClCr < 30) e corrigir fósforo alto antes do cálcio entraram no manejo." },
+  ],
 };
 
 export const NOVOS_PS: Condicao[] = [
@@ -694,5 +745,75 @@ export const NOVOS_PS: Condicao[] = [
       { fonte: "PRV", tipo: "diverge", texto: "O guia trata todo hordéolo com pomada de antibiótico + corticoide (Tobradex® ou Maxiflox D®) 3x/dia por 5 dias, além de compressa e massagem. O site prefere só compressa e massagem e, se preciso, antibiótico sem corticoide: corticoide no olho sem lâmpada de fenda pode piorar herpes e subir a pressão ocular." },
     ],
     fontes: ["PRV"],
+  },
+  // PS-04-03 (PSZ 1ª ed.)
+  {
+    id: "delirium", titulo: "Delirium (estado confusional agudo)", area: "adulto", sistema: "Psiquiatria",
+    tags: ["delirium", "confusão mental", "idoso", "haloperidol", "quetiapina", "agitação"],
+    resumo: "Confusão aguda e flutuante com desatenção: achar e tratar a causa; medidas sem remédio primeiro; antipsicótico em dose baixa só se agitação com risco.",
+    manejo: [
+      "Reconhecer: início agudo, curso flutuante, desatenção e pensamento desorganizado ou nível de consciência alterado (CAM). Forma hipoativa é comum e passa despercebida.",
+      "Procurar a causa: infecção (urina, pulmão), dor, retenção urinária, fecaloma, hipóxia, distúrbio de glicose ou eletrólitos, remédios (anticolinérgicos, benzodiazepínicos, opioides), abstinência, AVC.",
+      "Medidas sem remédio: acompanhante, óculos e aparelho auditivo, relógio e luz natural de dia, sono à noite, mobilizar cedo, hidratar, evitar contenção e sonda sem necessidade.",
+      "Antipsicótico só se agitação que coloca o paciente ou a equipe em risco: menor dose, menor tempo. ECG antes: evitar haloperidol se QTc > 500 ms.",
+      "Evitar benzodiazepínico (piora o delirium), exceto na abstinência de álcool ou de benzodiazepínico.",
+      "Parkinson ou demência por corpos de Lewy: evitar haloperidol e risperidona; preferir quetiapina em dose baixa.",
+    ],
+    alarme: ["Rebaixamento do nível de consciência, sinal focal, febre com rigidez de nuca ou sinais de sepse → investigar e tratar como emergência."],
+    rx: [
+      { t: "Se agitação com risco", itens: [
+        { m: "Haloperidol 5 mg/mL (ou cp 1 mg / 5 mg)", p: "0,5–1 mg VO, IM ou EV; repetir a cada 30–60 min se preciso.", o: "Idoso: raramente precisa de mais de 3–5 mg no dia. Monitorizar QTc e sinais extrapiramidais." },
+        { m: "Quetiapina 25 mg", p: "12,5–25 mg VO à noite; aumentar 25–50 mg se preciso.", o: "Preferir no Parkinson/Lewy. Dá sono e hipotensão postural." },
+        { m: "Risperidona 1 mg", p: "0,25–0,5 mg VO à noite (ou 12/12 h se sintomas de dia)." },
+        { m: "Olanzapina 5 mg", p: "2,5–5 mg VO à noite.", o: "Opção se intolerância às demais." },
+      ]},
+    ],
+    fontes: ["PSZ"],
+  },
+  {
+    id: "sd-serotoninergica", titulo: "Síndrome serotoninérgica", area: "adulto", sistema: "Psiquiatria",
+    tags: ["serotonina", "isrs", "tramadol", "clônus", "hipertermia", "ciproeptadina"],
+    resumo: "Uso de serotoninérgicos + clônus, agitação, hiper-reflexia, tremor e hipertermia: suspender as drogas, benzodiazepínico e suporte; ciproeptadina nos moderados.",
+    manejo: [
+      "Pensar após início, aumento ou associação de ISRS/IRSN, tricíclicos, IMAO, tramadol, ondansetrona, linezolida, triptanos, lítio, MDMA.",
+      "Critérios de Hunter: clônus espontâneo; ou clônus induzível/ocular + agitação ou sudorese; ou tremor + hiper-reflexia; ou hipertonia + T > 38 °C + clônus.",
+      "Suspender todos os serotoninérgicos: é a base do tratamento. Leves costumam melhorar em 24 h.",
+      "Agitação: benzodiazepínico. Evitar contenção mecânica (piora a rigidez, a temperatura e a rabdomiólise).",
+      "Moderada/grave: hidratar (RL 20–30 mL/kg), alvo de diurese 50–100 mL/h; monitor, CPK, função renal.",
+      "Antitérmico não funciona (a febre é muscular). Hipertermia > 41 °C: sedação, IOT e bloqueador neuromuscular não despolarizante; evitar succinilcolina.",
+      "Diferenciar de síndrome neuroléptica maligna (instalação lenta, rigidez em cano de chumbo, bradirreflexia).",
+    ],
+    alarme: ["T > 41 °C, rigidez intensa, rebaixamento ou instabilidade hemodinâmica → UTI."],
+    rx: [
+      { t: "No PS", itens: [
+        { m: "Diazepam 10 mg/2 mL", p: "5–10 mg EV lento (ou 0,1–0,2 mg/kg); repetir conforme agitação e rigidez." },
+        { m: "Ciproeptadina 4 mg (cp)", p: "12 mg VO ou por SNG de ataque; depois 2 mg a cada 2 h enquanto houver sintomas; manutenção 8 mg 6/6 h.", o: "Máx. 32 mg/dia. Só existe VO: triturar na sonda. Dá sono." },
+        { m: "Ringer lactato", p: "20–30 mL/kg EV nas formas moderadas/graves; manter diurese 50–100 mL/h." },
+      ]},
+    ],
+    fontes: ["PSZ"],
+  },
+  {
+    id: "snm", titulo: "Síndrome neuroléptica maligna", area: "adulto", sistema: "Psiquiatria",
+    tags: ["neuroléptico", "antipsicótico", "rigidez", "hipertermia", "cpk", "dantroleno", "bromocriptina"],
+    resumo: "Antipsicótico (ou retirada de antiparkinsoniano) + febre, rigidez em cano de chumbo, confusão e disautonomia com CPK alta: suspender a droga, resfriar, hidratar; bromocriptina e dantroleno nos graves.",
+    manejo: [
+      "Instala-se em dias, geralmente nas 2 primeiras semanas de antipsicótico ou após aumento de dose; também na retirada brusca de levodopa.",
+      "Suspender o antipsicótico (e qualquer antidopaminérgico: metoclopramida, prometazina). Se foi retirada de levodopa, reintroduzir.",
+      "Suporte: resfriamento físico, SF/RL para proteger o rim (CPK e mioglobinúria), corrigir eletrólitos, profilaxia de TVP.",
+      "Agitação: benzodiazepínico (lorazepam ou diazepam). Não usar antipsicótico para sedar.",
+      "Grave (T muito alta, rigidez intensa, instabilidade): UTI, bromocriptina ou amantadina; dantroleno se hipertermia ou rigidez extrema.",
+      "Após a melhora, esperar pelo menos 2 semanas antes de voltar com antipsicótico; preferir atípico em dose baixa.",
+    ],
+    alarme: ["Hipertermia, rigidez com rabdomiólise, insuficiência renal, PA lábil ou rebaixamento → UTI."],
+    rx: [
+      { t: "Casos moderados a graves", itens: [
+        { m: "Bromocriptina 2,5 mg", p: "2,5 mg VO/SNG 8/8 h; subir até 5–10 mg 8/8 h conforme a resposta.", o: "Máx. 40 mg/dia. Manter cerca de 10 dias e reduzir aos poucos. Pode piorar psicose e baixar a PA." },
+        { m: "Amantadina 100 mg", p: "100 mg VO/SNG 12/12 h (até 8/8 h).", o: "Alternativa à bromocriptina; máx. 400 mg/dia." },
+        { m: "Dantroleno 20 mg (frasco)", p: "1–2,5 mg/kg EV; repetir 1 mg/kg a cada 6 h se preciso.", o: "Máx. 10 mg/kg/dia. Se hipertermia ou rigidez extrema. Contraindicado na doença hepática. Depois passar para VO." },
+        { m: "Diazepam 10 mg/2 mL", p: "5–10 mg EV lento se agitação." },
+      ]},
+    ],
+    fontes: ["PSZ"],
   },
 ];

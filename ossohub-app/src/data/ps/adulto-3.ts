@@ -168,6 +168,7 @@ export const ADULTO_3: Condicao[] = [
       { t: "Início do tratamento", itens: [
         { m: "Risperidona 1 mg", p: "1 mg VO 12/12 h, aumentar até 2–4 mg/dia." },
         { m: "Haloperidol 5 mg", p: "2,5–5 mg VO 12/12 h." },
+        { m: "Olanzapina 10 mg", p: "5–10 mg VO 1x/dia à noite; ajustar até 20 mg/dia.", o: "Menos efeito extrapiramidal; mais ganho de peso e sono." },
         { m: "Biperideno 2 mg", p: "1 cp VO até 12/12 h se sintomas extrapiramidais." },
       ]},
     ],
@@ -203,7 +204,8 @@ export const ADULTO_3: Condicao[] = [
         { m: "Biperideno 5 mg/mL (Akineton®)", p: "2,5–5 mg IM/EV lento; pode repetir em 30 min." },
         { m: "Prometazina 50 mg/2 mL", p: "25–50 mg IM." },
         { m: "Diazepam 10 mg/2 mL", p: "5–10 mg EV lento (acatisia)." },
-        { m: "Propranolol 40 mg", p: "10–20 mg VO 8/8 h (acatisia persistente)." },
+        { m: "Propranolol 40 mg", p: "10–20 mg VO 8/8 h (acatisia persistente); máx. 60 mg/dia.", o: "Evitar em asma, DPOC, bradicardia e hipotensão." },
+        { m: "Mirtazapina 15 mg", p: "1 cp VO à noite (acatisia).", o: "Opção se o betabloqueador for contraindicado; dá sono." },
       ]},
     ],
     fontes: ["PSZ"],
@@ -333,7 +335,9 @@ export const ADULTO_3: Condicao[] = [
     manejo: [
       "Corrigir cálcio pela albumina: Ca + 0,8 × (4 − albumina).",
       "Hipocalcemia: sempre checar Mg.",
+      "Hipocalcemia com fósforo alto: corrigir o fósforo antes, se possível (cálcio EV pode precipitar com o fosfato).",
       "Hipercalcemia grave (> 14 ou sintomas): SF vigoroso, calcitonina e bisfosfonato; furosemida só após volemia.",
+      "Magnésio: na reposição lenta, não passar de ~6 g de sulfato/dia (3 g se ClCr < 30) e dosar Mg, K, Ca e P nos dias seguintes.",
       "Hipermagnesemia sintomática: gluconato de cálcio, suspender Mg, diurético/diálise.",
     ],
     rx: [
