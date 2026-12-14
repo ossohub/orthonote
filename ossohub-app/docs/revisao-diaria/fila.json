@@ -1125,7 +1125,7 @@
    "fonte": "METAB",
    "alvo": "esporte",
    "arquivo": "ESP-05.txt",
-   "status": "pendente"
+   "status": "feito", "data": "2026-12-14", "resumo": "Capítulo de bioenergética (termodinâmica e mitocôndria). 3 notas METAB (acrescenta) em Metabolismo energético: ATP dura segundos e fosfocreatina cobre o atraso de ~1–2 min do VO₂; treino melhora a qualidade das mitocôndrias (cristas, rede) inclusive no idoso; mitocôndria não é a principal fonte de radicais livres no exercício.", "ids": ["n-metabolismo"]
   },
   {
    "id": "ESP-06-03",
