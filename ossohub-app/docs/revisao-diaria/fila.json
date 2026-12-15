@@ -1204,7 +1204,13 @@
    "fonte": "MOVBODY",
    "alvo": "esporte",
    "arquivo": "ESP-11.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-15",
+   "resumo": "Capítulos curtos sobre os músculos do palato e da garganta. Nenhum erro encontrado no site. 3 notas MOVBODY: 1 acrescenta (faringe à frente da coluna cervical e sinais de alerta após trauma ou cirurgia) e 2 diverge (movimento do palato e proteção da via aérea ao engolir; ronco não é só hábito — investigar apneia do sono).",
+   "ids": [
+     "a-cervical",
+     "n-recuperacao"
+   ]
   },
   {
    "id": "ESP-12-03",
