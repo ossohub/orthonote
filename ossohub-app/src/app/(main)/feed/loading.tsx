@@ -1,35 +1,21 @@
 import { PostCardSkeleton } from "@/components/PostCardSkeleton";
+import { PageShell } from "@/components/layout";
 
 export default function FeedLoading() {
   return (
-    <div className="ossohub-container py-6">
-      <div className="grid grid-cols-1 lg:grid-cols-4 gap-6">
-        {/* Sidebar skeleton */}
-        <div className="hidden lg:block">
-          <div className="ossohub-card p-5 animate-pulse">
-            <div className="flex items-center gap-3 mb-4">
-              <div className="h-12 w-12 rounded-full bg-slate-200" />
-              <div className="space-y-2 flex-1">
-                <div className="h-4 w-28 bg-slate-200 rounded" />
-                <div className="h-3 w-20 bg-slate-100 rounded" />
-              </div>
-            </div>
-            <div className="h-2.5 w-full bg-slate-200 rounded-full" />
-            <div className="h-9 w-full bg-slate-100 rounded-xl mt-4" />
-          </div>
-        </div>
-
-        {/* Posts skeleton */}
-        <div className="lg:col-span-2 space-y-4">
-          <div className="ossohub-card p-3 h-12 animate-pulse bg-white" />
+    <PageShell width="larga">
+      <div className="grid min-w-0 grid-cols-1 items-start gap-4 xl:grid-cols-[minmax(0,1fr)_minmax(16rem,20rem)] xl:gap-6">
+        <div className="min-w-0 space-y-4">
+          <div className="ossohub-card h-28 animate-pulse" />
+          <div className="ossohub-card h-24 animate-pulse" />
+          <div className="ossohub-card h-40 animate-pulse xl:hidden" />
           {Array.from({ length: 4 }).map((_, i) => <PostCardSkeleton key={i} />)}
         </div>
-
-        {/* Sidebar direita skeleton */}
-        <div className="hidden lg:block">
-          <div className="ossohub-card p-5 h-48 animate-pulse" />
+        <div className="hidden min-w-0 space-y-4 xl:block">
+          <div className="ossohub-card h-40 animate-pulse" />
+          <div className="ossohub-card h-48 animate-pulse" />
         </div>
       </div>
-    </div>
+    </PageShell>
   );
 }
