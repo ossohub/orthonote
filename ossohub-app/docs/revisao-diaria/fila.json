@@ -1173,7 +1173,10 @@
    "fonte": "WOMEN",
    "alvo": "esporte",
    "arquivo": "ESP-09.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-15",
+   "resumo": "Capítulo sobre participação de meninas e adolescentes no esporte. Nenhum erro encontrado no site. 3 notas WOMEN em 'A mulher e a menina no esporte': 2 acrescenta (queda da participação por idade; o que ajuda a menina a continuar) e 1 diverge (7–9 anos como idade ideal de entrada não é prazo nem motivo para especializar cedo).",
+   "ids": ["f-mulher"]
   },
   {
    "id": "ESP-10-03",
