@@ -1145,7 +1145,10 @@
    "fonte": "PTR",
    "alvo": "esporte",
    "arquivo": "ESP-07.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-15",
+   "resumo": "Capítulo sobre imagem cerebral, equilíbrio e marcha após AVC. Corrigida a orientação de mobilização precoce (sessões curtas nas primeiras 24 h, estudo AVERT) e criada a seção 'AVC: equilíbrio e marcha'. 3 notas PTR: 1 diverge (DTI ainda não é exame de rotina para prognóstico) e 2 acrescenta (TWIST para prever a marcha; vias cerebrais do equilíbrio).",
+   "ids": ["f-neuro"]
   },
   {
    "id": "ESP-08-03",
