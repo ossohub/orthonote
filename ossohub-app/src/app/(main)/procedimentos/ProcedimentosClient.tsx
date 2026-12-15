@@ -2,8 +2,8 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { Search, X, ArrowUpRight, ChevronRight, Image as ImageIcon, ListOrdered } from "lucide-react";
-import { cn } from "@/lib/utils";
+import { Search, X, ChevronRight, Image as ImageIcon, ListOrdered } from "lucide-react";
+import { HubCardGrid } from "@/components/layout/HubCardGrid";
 import { PROCEDIMENTOS, POR_SECAO, SECOES_CIR, secaoInfo, type Procedimento, type SecaoCir } from "@/data/cirurgia";
 
 const semAcento = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
@@ -74,25 +74,17 @@ export function ProcedimentosClient({ secao }: { secao?: SecaoCir }) {
       </div>
 
       {mostrarGrade ? (
-        <ul className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
-          {SECOES_CIR.map((s) => (
-            <li key={s.id}>
-              <Link href={`/procedimentos/${s.id}`} className="group oh-hub-card h-full">
-                <div className="flex items-center justify-between">
-                  <span className="oh-marker bg-[#38D5E0]/10 text-[#7FE7EE]">{s.curto}</span>
-                  <span className="oh-mono text-[11px] text-[#8C9AB0]">{POR_SECAO[s.id].length} técnicas</span>
-                </div>
-                <div>
-                  <h2 className="flex items-center gap-1.5 text-base font-semibold text-white">
-                    {s.titulo}
-                    <ArrowUpRight className="h-4 w-4 text-[#8C9AB0] transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-                  </h2>
-                  <p className="mt-1 text-sm leading-relaxed text-[#A3B1C6]">{s.desc}</p>
-                </div>
-              </Link>
-            </li>
-          ))}
-        </ul>
+        <HubCardGrid
+          tone="cyan"
+          items={SECOES_CIR.map((s) => ({
+            key: s.id,
+            href: `/procedimentos/${s.id}`,
+            label: s.titulo,
+            description: s.desc,
+            marker: s.curto,
+            meta: `${POR_SECAO[s.id].length} técnicas`,
+          }))}
+        />
       ) : (
         <>
           <p className="mb-3 text-[12.5px] text-[#8C9AB0]">
