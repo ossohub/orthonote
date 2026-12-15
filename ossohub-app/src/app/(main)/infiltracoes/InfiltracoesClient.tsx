@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { Search, X, ArrowUpRight, ChevronRight, ListOrdered } from "lucide-react";
+import { Search, X, ChevronRight, ListOrdered } from "lucide-react";
+import { HubCardGrid } from "@/components/layout/HubCardGrid";
 import {
   INFILTRACOES, INJ_POR_SECAO, SECOES_INJ, GUIA_INJ, secaoInjInfo, type Infiltracao, type SecaoInj,
 } from "@/data/infiltracoes";
@@ -77,25 +78,17 @@ export function InfiltracoesClient({ secao }: { secao?: SecaoInj }) {
       </div>
 
       {mostrarGrade ? (
-        <ul className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
-          {SECOES_INJ.map((s) => (
-            <li key={s.id}>
-              <Link href={`/infiltracoes/${s.id}`} className="group oh-hub-card h-full">
-                <div className="flex items-center justify-between">
-                  <span className="oh-marker bg-[#38D5E0]/10 text-[#7FE7EE]">{s.curto}</span>
-                  <span className="oh-mono text-[11px] text-[#8C9AB0]">{INJ_POR_SECAO[s.id].length} {INJ_POR_SECAO[s.id].length === 1 ? "tópico" : "tópicos"}</span>
-                </div>
-                <div>
-                  <h2 className="flex items-center gap-1.5 text-base font-semibold text-white">
-                    {s.titulo}
-                    <ArrowUpRight className="h-4 w-4 text-[#8C9AB0] transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-                  </h2>
-                  <p className="mt-1 text-sm leading-relaxed text-[#A3B1C6]">{s.desc}</p>
-                </div>
-              </Link>
-            </li>
-          ))}
-        </ul>
+        <HubCardGrid
+          tone="cyan"
+          items={SECOES_INJ.map((s) => ({
+            key: s.id,
+            href: `/infiltracoes/${s.id}`,
+            label: s.titulo,
+            description: s.desc,
+            marker: s.curto,
+            meta: `${INJ_POR_SECAO[s.id].length} ${INJ_POR_SECAO[s.id].length === 1 ? "tópico" : "tópicos"}`,
+          }))}
+        />
       ) : (
         <>
           <p className="mb-3 text-[12.5px] text-[#8C9AB0]">

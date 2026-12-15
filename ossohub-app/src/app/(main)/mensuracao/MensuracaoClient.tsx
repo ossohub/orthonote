@@ -5,9 +5,10 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useRef, use
 import { createPortal } from "react-dom";
 import { useSearchParams } from "next/navigation";
 import {
-  Search, ChevronDown, Copy, Check, Baby, Ruler, Bone, Wrench, ArrowUpRight, Lightbulb, Link2, X,
+  Search, ChevronDown, Copy, Check, Baby, Ruler, Bone, Wrench, Lightbulb, Link2, X,
   ChevronLeft, ChevronRight, Image as ImageIcon, Pencil, Plus, Trash2, Loader2,
 } from "lucide-react";
+import { HubCardGrid } from "@/components/layout/HubCardGrid";
 import { cn } from "@/lib/utils";
 import {
   MEDIDAS, MEDIDAS_POR_REGIAO, REGIOES_RX, TIPOS_RX, tituloRegiao,
@@ -469,25 +470,17 @@ export function MensuracaoClient({ regiao }: { regiao?: RegiaoRx }) {
       </div>
 
       {mostrarGrade ? (
-        <ul className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
-          {REGIOES_RX.map((r) => (
-            <li key={r.id}>
-              <Link href={`/mensuracao/${r.id}`} className="group oh-hub-card h-full">
-                <div className="flex items-center justify-between">
-                  <span className="oh-marker bg-[#38D5E0]/10 text-[#7FE7EE]">{r.curto}</span>
-                  <span className="oh-mono text-[11px] text-[#8C9AB0]">{MEDIDAS_POR_REGIAO[r.id].length} itens</span>
-                </div>
-                <div>
-                  <h2 className="flex items-center gap-1.5 text-base font-semibold text-white">
-                    {r.titulo}
-                    <ArrowUpRight className="h-4 w-4 text-[#8C9AB0] transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-                  </h2>
-                  <p className="mt-1 text-sm leading-relaxed text-[#A3B1C6]">{r.desc}</p>
-                </div>
-              </Link>
-            </li>
-          ))}
-        </ul>
+        <HubCardGrid
+          tone="cyan"
+          items={REGIOES_RX.map((r) => ({
+            key: r.id,
+            href: `/mensuracao/${r.id}`,
+            label: r.titulo,
+            description: r.desc,
+            marker: r.curto,
+            meta: `${MEDIDAS_POR_REGIAO[r.id].length} itens`,
+          }))}
+        />
       ) : (
         <>
           <div className="mb-3 flex items-center justify-between gap-3">
