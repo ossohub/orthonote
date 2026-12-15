@@ -60,13 +60,13 @@ export function PostCard({ post, currentUserId }: PostCardProps) {
   }
 
   return (
-    <article className="ossohub-card p-5">
+    <article className="ossohub-card min-w-0 p-5">
       {/* Header */}
-      <div className="flex items-start gap-3 mb-4">
+      <div className="mb-4 flex min-w-0 flex-wrap items-start gap-3">
         <Link href={`/profile/${post.user_id}`}>
           <Avatar className="h-10 w-10 shrink-0 ring-1 ring-white/10">
             <AvatarImage src={author?.photo_url ?? undefined} alt={author?.full_name} />
-            <AvatarFallback className="bg-ossohub-navy-card text-slate-400 text-xs font-semibold">
+            <AvatarFallback className="bg-[var(--film-2)] text-xs font-semibold text-[var(--ink-2)]">
               {getInitials(author?.full_name ?? "?")}
             </AvatarFallback>
           </Avatar>
@@ -81,12 +81,12 @@ export function PostCard({ post, currentUserId }: PostCardProps) {
               <UserLevelBadge xp={author.total_xp} size="sm" showName={false} />
             )}
           </div>
-          <div className="flex items-center gap-2 mt-0.5">
-            <span className="text-xs text-slate-500">
+          <div className="mt-0.5 flex items-center gap-2">
+            <span className="text-xs text-[var(--ink-2)]">
               {author?.city_state ?? "Brasil"}
             </span>
-            <span className="text-slate-700">·</span>
-            <span className="text-xs text-slate-500">
+            <span className="text-[var(--ink-3)]">·</span>
+            <span className="text-xs text-[var(--ink-2)]">
               {formatRelativeDate(post.created_at)}
             </span>
           </div>
@@ -101,11 +101,11 @@ export function PostCard({ post, currentUserId }: PostCardProps) {
 
       {/* Título + preview */}
       <Link href={`/post/${post.id}`} className="block group">
-        <h2 className="font-semibold text-white group-hover:text-emerald-400 transition-colors mb-2 line-clamp-2"
+        <h2 className="mb-2 line-clamp-2 break-words font-semibold text-white transition-colors group-hover:text-emerald-400"
           style={{ fontFamily: "var(--font-display), var(--font-inter), sans-serif" }}>
           {post.title}
         </h2>
-        <p className="text-sm text-slate-400 line-clamp-3 leading-relaxed">
+        <p className="line-clamp-3 break-words text-sm leading-relaxed text-[var(--ink-2)]">
           {post.content}
         </p>
       </Link>
@@ -115,7 +115,7 @@ export function PostCard({ post, currentUserId }: PostCardProps) {
         <Link href={`/post/${post.id}`} className="mt-3 block">
           <video
             src={post.video_url}
-            className="w-full max-h-72 rounded-xl"
+            className="max-h-72 w-full max-w-full rounded-xl"
             style={{ background: "#0D192C" }}
             muted
             preload="metadata"
@@ -126,7 +126,7 @@ export function PostCard({ post, currentUserId }: PostCardProps) {
       {/* Imagens */}
       {post.image_urls.length > 0 && (
         <Link href={`/post/${post.id}`} className="mt-3 block">
-          <div className={`grid gap-2 rounded-xl overflow-hidden ${post.image_urls.length === 1 ? "grid-cols-1" : "grid-cols-2"}`}>
+          <div className={`grid min-w-0 gap-2 overflow-hidden rounded-xl ${post.image_urls.length === 1 ? "grid-cols-1" : "grid-cols-1 min-[480px]:grid-cols-2"}`}>
             {post.image_urls.slice(0, 4).map((url, i) => (
               <div key={i} className="relative aspect-video" style={{ background: "#0D192C" }}>
                 <PostImage src={url} className="w-full h-full object-cover" />
@@ -153,12 +153,12 @@ export function PostCard({ post, currentUserId }: PostCardProps) {
       {post.tags.length > 0 && (
         <div className="flex flex-wrap gap-1.5 mt-3">
           {post.tags.slice(0, 5).map((tag) => (
-            <Badge key={tag} variant="outline" className="text-xs font-normal text-slate-500 border-white/10 bg-white/5">
+            <Badge key={tag} variant="outline" className="border-white/10 bg-white/5 text-xs font-normal text-[var(--ink-2)]">
               #{tag}
             </Badge>
           ))}
           {post.tags.length > 5 && (
-            <Badge variant="outline" className="text-xs font-normal text-slate-600 border-white/8 bg-white/4">
+            <Badge variant="outline" className="border-white/10 bg-white/[0.04] text-xs font-normal text-[var(--ink-2)]">
               +{post.tags.length - 5}
             </Badge>
           )}
@@ -166,16 +166,16 @@ export function PostCard({ post, currentUserId }: PostCardProps) {
       )}
 
       {/* Footer: ações */}
-      <div className="flex items-center gap-1 mt-4 pt-3"
-        style={{ borderTop: "1px solid rgba(255,255,255,0.06)" }}>
+      <div className="mt-4 flex flex-wrap items-center gap-1 border-t border-white/[0.06] pt-3">
         {/* Like */}
         <button
+          type="button"
           onClick={handleLike}
           disabled={!currentUserId}
           className={`flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm transition-colors ${
             liked
-              ? "text-red-400 bg-red-900/30"
-              : "text-slate-500 hover:bg-white/6 hover:text-slate-300"
+              ? "bg-red-900/30 text-red-400"
+              : "text-[var(--ink-2)] hover:bg-white/[0.06] hover:text-white"
           }`}
         >
           <Hammer
@@ -188,7 +188,7 @@ export function PostCard({ post, currentUserId }: PostCardProps) {
         {/* Comentar */}
         <Link
           href={`/post/${post.id}#comments`}
-          className="flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm text-slate-500 hover:bg-white/6 hover:text-slate-300 transition-colors"
+          className="flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm text-[var(--ink-2)] transition-colors hover:bg-white/[0.06] hover:text-white"
         >
           <MessageSquare className="h-4 w-4" />
           <span>{post.comments_count}</span>
@@ -196,8 +196,9 @@ export function PostCard({ post, currentUserId }: PostCardProps) {
 
         {/* Compartilhar */}
         <button
+          type="button"
           onClick={handleShare}
-          className="flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm text-slate-500 hover:bg-white/6 hover:text-slate-300 transition-colors"
+          className="flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm text-[var(--ink-2)] transition-colors hover:bg-white/[0.06] hover:text-white"
         >
           <Share2 className="h-4 w-4" />
         </button>
