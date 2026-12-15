@@ -1186,7 +1186,15 @@
    "fonte": "PTRAIN",
    "alvo": "esporte",
    "arquivo": "ESP-10.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-15",
+   "resumo": "Capítulo sobre certificação e públicos do personal trainer; pouco conteúdo clínico e nenhum erro encontrado no site. 4 notas PTRAIN: 1 diverge (criança no calor: a ideia de termorregulação imatura foi revista pela AAP em 2011) e 3 acrescenta (hipoglicemia e convulsão na academia; calor e enjoo na gestante; idoso que arrasta os pés).",
+   "ids": [
+    "l-ambiente",
+    "r-equipe-campo",
+    "f-mulher",
+    "f-idosos"
+   ]
   },
   {
    "id": "ESP-11-03",
