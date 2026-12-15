@@ -3,16 +3,47 @@ name: OssoHUB quality checks
 on:
   push:
     branches:
+      - main
       - feature/audit-baseline
       - develop/ossohub-modernization
   pull_request:
     branches:
+      - main
       - develop/ossohub-modernization
 
 jobs:
   quality:
     runs-on: ubuntu-latest
     timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: ossohub-app
+    env:
+      # O prerender instancia o cliente do Supabase. As chaves reais ficam na Vercel.
+      NEXT_PUBLIC_SUPABASE_URL: https://placeholder.supabase.co
+      NEXT_PUBLIC_SUPABASE_ANON_KEY: placeholder-anon-key
+      NEXT_PUBLIC_APP_URL: http://localhost:3000
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: ossohub-app/package-lock.json
+      - name: Install dependencies
+        run: npm ci
+      - name: Lint
+        run: npm run lint
+      - name: Type check
+        run: npm run typecheck
+      - name: Production build
+        run: npm run build
+
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
     defaults:
       run:
         working-directory: ossohub-app
@@ -23,12 +54,9 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 24
+          cache: npm
+          cache-dependency-path: ossohub-app/package-lock.json
       - name: Install dependencies
-        run: npm install --no-audit --no-fund
-      - name: Lint baseline (non-blocking during migration)
-        run: npm run lint
-        continue-on-error: true
-      - name: Type check
-        run: npm run typecheck
-      - name: Production build
-        run: npm run build
+        run: npm ci
+      - name: Audit de dependências (alto ou crítico)
+        run: npm run audit

@@ -291,7 +291,7 @@ export function PainelEdicao({ fig, p, f, fechar, aoExcluir }: {
       <div className="max-h-[92vh] w-full max-w-lg overflow-y-auto rounded-t-2xl border border-[var(--line)] bg-[var(--film-1,#0B1526)] p-4 sm:rounded-2xl" style={{ paddingBottom: "max(1rem, env(safe-area-inset-bottom))" }}>
         <div className="mb-3 flex items-center gap-3">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={fig.thumbUrl ?? undefined} alt="" className="h-16 w-auto max-w-[110px] rounded border border-[var(--line)] bg-white object-contain" />
+          <img src={fig.thumbUrl ?? undefined} alt="" className="h-16 w-auto max-w-[110px] rounded border border-[var(--line)] bg-white object-contain" loading="lazy" decoding="async" />
           <div className="min-w-0 flex-1">
             <p className="text-[15px] font-semibold text-white">Editar imagem</p>
             <p className="oh-mono text-[11px] text-[#8C9AB0]">{doLivro ? "Figura do livro (Stern 2001)" : "Imagem enviada"}{fig.hidden ? " · oculta" : ""}</p>

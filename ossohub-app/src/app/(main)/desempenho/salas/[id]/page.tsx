@@ -28,7 +28,7 @@ function ChatImage({ path }: { path: string }) {
   }, [path]);
   if (!url) return <div className="h-40 w-56 rounded-lg bg-slate-100 animate-pulse" />;
   // eslint-disable-next-line @next/next/no-img-element
-  return <img src={url} alt="Imagem enviada na sala" className="max-h-72 rounded-lg border border-slate-200" />;
+  return <img src={url} alt="Imagem enviada na sala" className="max-h-72 rounded-lg border border-slate-200" loading="lazy" decoding="async" />;
 }
 
 export default function SalaChatPage() {
