@@ -1158,7 +1158,12 @@
    "fonte": "SUPPAZ",
    "alvo": "esporte",
    "arquivo": "ESP-08.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-15",
+   "resumo": "Trecho final da introdução, quase todo composto pelo índice de referências. 1 nota SUPPAZ (acrescenta) em Suplementos: produto mal fabricado pode ter dose menor que a do rótulo ou impurezas, e evidência para saúde não equivale a ganho de desempenho.",
+   "ids": [
+    "n-suplementos"
+   ]
   },
   {
    "id": "ESP-09-03",
