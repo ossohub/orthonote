@@ -1135,7 +1135,7 @@
    "fonte": "EXSCI",
    "alvo": "esporte",
    "arquivo": "ESP-06.txt",
-   "status": "pendente"
+   "status": "feito", "data": "2026-12-14", "resumo": "Tópico novo \"Exercício como remédio\" (METs, dose semanal, tempo sentado, diabetes, coração, câncer, health span). Notas EXSCI: 3 diverge e 2 acrescenta no tópico novo (meta de MET-min, queda real da pressão, remissão do diabetes, segurança no diabético, metástase óssea) e 2 diverge em idosos (treino até a falha, exercício e osso).", "ids": ["f-exercicio-remedio", "f-idosos"]
   },
   {
    "id": "ESP-07-03",
