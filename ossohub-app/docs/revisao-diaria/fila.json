@@ -1249,7 +1249,17 @@
    "fonte": "RUSIN",
    "alvo": "esporte",
    "arquivo": "ESP-14.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-16",
+   "resumo": "Divisão de calorias, montagem da semana, fases do programa, aquecimento e recuperação. Nenhum erro encontrado no site. 7 notas RUSIN: 2 acrescenta (como encaixar 3, 4 ou 5 treinos na semana; exemplo de aquecimento sem aparelhos) e 5 diverge (proteína e carboidrato por porcentagem das calorias; 12 semanas sem descarga; 3 treinos não equivalem a 5 se o volume cair; rolo e volta à calma ajudam pouco na recuperação).",
+   "ids": [
+    "n-proteina",
+    "n-cho",
+    "f-periodizacao",
+    "f-forca",
+    "f-flexibilidade",
+    "n-recuperacao"
+   ]
   },
   {
    "id": "ESP-15-03",
