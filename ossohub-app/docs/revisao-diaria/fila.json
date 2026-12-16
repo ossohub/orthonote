@@ -1269,7 +1269,13 @@
    "fonte": "ACL5",
    "alvo": "esporte",
    "arquivo": "ESP-15.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-16",
+   "resumo": "Última parte do programa de LCA (equilíbrio, corrida, agilidade e retorno). Corrigida uma nota errada do site: o programa também exige no mínimo 9 meses para voltar ao esporte. Critérios de retorno passaram a incluir isquiotibiais e os 3 testes de salto. 8 notas ACL5: 5 acrescenta (corrida, força, prancha, escada de agilidade, sinais de risco) e 3 diverge (início do impacto, início do giro, órtese).",
+   "ids": [
+    "r-lca",
+    "l-lca"
+   ]
   },
   {
    "id": "ESP-16-03",

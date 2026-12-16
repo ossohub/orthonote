@@ -23,7 +23,7 @@ export const LESOES: Topico[] = [
       { t: "Exame", itens: ["Lachman (mais sensível), gaveta anterior, pivot shift (mais específico, difícil no agudo).", "Avaliar lesões associadas: menisco, LCM, canto posterolateral, contusão óssea."] },
       { t: "Imagem", itens: ["RX para excluir fratura de Segond (avulsão lateral da tíbia, patognomônica).", "RM confirma e mostra edema ósseo em côndilo femoral lateral e platô tibial posterolateral."] },
       { t: "Conduta", itens: ["Pré-habilitação: tirar derrame, recuperar extensão completa e ativação do quadríceps antes da cirurgia.", "Reconstrução indicada em atletas de pivô, instabilidade recorrente ou lesões associadas reparáveis.", "Tratamento conservador possível em pouco ativos sem falseio."] },
-      { t: "Retorno ao esporte", itens: ["Não antes de 9 meses após reconstrução (cada mês antes disso aumenta o risco de nova lesão).", "Bateria: força de quadríceps ≥ 90% (LSI), testes de salto ≥ 90%, prontidão psicológica (ACL-RSI)."] },
+      { t: "Retorno ao esporte", itens: ["Não antes de 9 meses após reconstrução (cada mês antes disso aumenta o risco de nova lesão).", "Bateria: força de quadríceps e de isquiotibiais ≥ 90% (LSI), testes de salto ≥ 90%, prontidão psicológica (ACL-RSI)."] },
     ],
     ver: ["r-lca"],
     fontes: ["REHAB", "SPBIO", "HODLER"],

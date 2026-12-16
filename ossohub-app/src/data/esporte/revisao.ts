@@ -9,7 +9,7 @@ export const NOTAS: Record<string, Nota[]> = {
   // ── Reabilitação / lesões ──
   "r-lca": [
     { fonte: "ACL5", tipo: "concorda", texto: "Também organiza a reabilitação em 5 estágios progredidos por critério (não por data), com extensão completa como 1ª prioridade e retorno ao esporte só com índice de simetria do membro > 90%." },
-    { fonte: "ACL5", tipo: "diverge", texto: "Não fixa um prazo mínimo de 9 meses: o retorno é liberado pelos critérios, e recomenda simetria preferencialmente de 100% (não só ≥ 90%)." },
+    { fonte: "ACL5", tipo: "concorda", texto: "Além dos critérios, o programa fixa o mesmo prazo mínimo do site: volta ao esporte não antes de 9 meses. Operar há menos de 9 meses aparece como fator de risco de nova lesão. Na simetria é um pouco mais exigente: acima de 90%, de preferência 100%." },
     { fonte: "ACL5", tipo: "acrescenta", texto: "Critérios práticos de passagem: estágio 2 → sem queda da perna estendida, extensão completa e 90° de flexão; estágio 3 → marcha sem claudicação, 120° de flexão e equilíbrio unipodal; estágio 4 → amplitude simétrica e agachamento unipodal até meia profundidade com bom alinhamento; estágio 5 → retorno gradual à corrida, retreino do esporte e simetria em força de quadríceps, isquiotibiais e nos testes de salto simples, triplo e cruzado." },
     { fonte: "SPINJ", tipo: "diverge", texto: "Os tempos de retorno descritos na literatura variam de 6 a 12 meses conforme a série e o esporte — reforça usar critérios objetivos além do tempo." },
   ],
