@@ -16,7 +16,7 @@ export const FISIOTERAPIA: Topico[] = [
     tags: ["hipertrofia", "força máxima", "resistência muscular", "%1rm", "séries", "repetições", "descanso"],
     resumo: "Intensidade, repetições, séries e intervalo mudam conforme o objetivo — força, hipertrofia, potência ou resistência.",
     secoes: [
-      { t: "Ordem e técnica", itens: ["Exercícios multiarticulares e de potência no início da sessão, monoarticulares depois.", "Técnica antes de carga; amplitude completa sempre que possível.", "Iniciantes: 2–3 sessões/semana corpo inteiro; avançados: divisões e maior volume."] },
+      { t: "Ordem e técnica", itens: ["Exercícios multiarticulares e de potência no início da sessão, monoarticulares depois.", "Alternar empurrar e puxar (ou músculos opostos) poupa tempo e mantém a qualidade das séries.", "Técnica antes de carga; amplitude completa sempre que possível.", "Iniciantes: 2–3 sessões/semana corpo inteiro; avançados: divisões e maior volume."] },
       { t: "Progressão", itens: ["Regra prática: aumentar 2–10% quando conseguir 1–2 repetições além do alvo em 2 sessões seguidas.", "Use a calculadora de 1RM para converter cargas."] },
     ],
     tabela: {
@@ -29,7 +29,7 @@ export const FISIOTERAPIA: Topico[] = [
         ["Resistência muscular", "≤ 67% 1RM", "≥ 12", "2–3", "≤ 30 s"],
       ],
     },
-    fontes: ["HAFF", "PRESTES", "MORAN"],
+    fontes: ["HAFF", "PRESTES", "MORAN", "CUT"],
   },
   {
     id: "f-periodizacao", titulo: "Periodização", area: "fisioterapia", grupo: "Força e potência",
@@ -46,9 +46,9 @@ export const FISIOTERAPIA: Topico[] = [
     tags: ["pliometria", "salto", "ciclo alongamento-encurtamento", "potência"],
     resumo: "Usa o ciclo alongamento-encurtamento; contar contatos com o solo e progredir de baixa para alta intensidade.",
     secoes: [
-      { t: "Pré-requisitos e dose", itens: ["Base de força (ex.: agachar ~1,5x o peso corporal para pliometria intensa) e aterrissagem controlada.", "Volume por contatos: iniciante 80–100, intermediário 100–120, avançado 120–140 por sessão.", "1–3 sessões/semana com 48–72 h de intervalo; descanso de 5–10 s entre repetições e 2–3 min entre séries.", "Progressão: bipodal → unipodal; vertical → horizontal → lateral; baixa → alta altura de queda.", "Altura de queda tem teto: subir só enquanto o salto seguinte melhora e o contato segue curto — acima do limiar o desempenho cai (em geral não passar de ~60 cm).", "Fazer descansado (no início da sessão): a pliometria tem alta exigência neural; qualidade e contato curto valem mais que altura ou distância."] },
+      { t: "Pré-requisitos e dose", itens: ["Base de força (ex.: agachar ~1,5x o peso corporal para pliometria intensa) e aterrissagem controlada.", "Volume por contatos: iniciante 80–100, intermediário 100–120, avançado 120–140 por sessão.", "1–3 sessões/semana com 48–72 h de intervalo; descanso de 5–10 s entre repetições e 2–3 min entre séries.", "Progressão: bipodal → unipodal; vertical → horizontal → lateral; baixa → alta altura de queda.", "Altura de queda tem teto: subir só enquanto o salto seguinte melhora e o contato segue curto — acima do limiar o desempenho cai (em geral não passar de ~60 cm).", "Fazer descansado (no início da sessão): a pliometria tem alta exigência neural; qualidade e contato curto valem mais que altura ou distância.", "Somar os saltos de todas as sessões da semana, inclusive os do HIIT e dos circuitos: é ali que o volume costuma passar do limite sem ninguém notar."] },
     ],
-    fontes: ["HAFF", "SPBIO", "SRIP"],
+    fontes: ["HAFF", "SPBIO", "SRIP", "CUT"],
   },
   {
     id: "f-tendao", titulo: "Treino para tendinopatias", area: "fisioterapia", grupo: "Tecidos",

@@ -1298,7 +1298,10 @@
    "fonte": "CUT",
    "alvo": "esporte",
    "arquivo": "ESP-17.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-16",
+   "resumo": "Guia Cut (parte 3: iniciante, lesões, folga, montagem do treino e calendário). Nenhum erro encontrado no site. Dois itens novos no corpo (alternar empurrar/puxar; somar os saltos de todas as sessões) e 11 notas CUT: 5 acrescenta (montagem da sessão, semana, adesão, duração do déficit, dia de folga) e 6 diverge (excesso de sessões fortes, volume de saltos, alternativa sem impacto, HIIT x contínuo, mobilidade antes da carga, pausa por dor).",
+   "ids": ["f-forca", "f-periodizacao", "f-pliometria", "f-aerobio", "f-principios", "b-agachamento", "r-principios", "n-composicao"]
   },
   {
    "id": "ESP-18-03",
