@@ -198,8 +198,9 @@ export const NOVOS: Topico[] = [
     resumo: "Core e posição hidrodinâmica, força de ombro/escápula, pliometria para saídas e viradas, polimento antes da competição.",
     secoes: [
       { t: "Pontos práticos", itens: ["Core forte sustenta a posição hidrodinâmica (streamline) e as ondulações submersas.", "Core: progredir estabilidade → força → potência; avaliar com isometrias até a falha (pranchas frontal e laterais, extensão lombar) comparando lados.","Pliometria e potência de membros inferiores melhoram saídas e viradas: a saída do bloco é sobretudo explosiva (sem contramovimento); a virada é pliométrica.", "Mobilidade para o streamline: extensão torácica com braços acima, rotação superior da escápula (trapézio inferior) e retroversão pélvica que deixa a lombar plana.", "Nadadores hipermóveis precisam de mais estabilidade/controle; nadadores rígidos, de mais mobilidade.", "Ombro do nadador: equilibrar rotadores externos e estabilizadores escapulares; controlar volume.", "Polimento de ~2 semanas antes da competição principal."] },
+      { t: "Foco por estilo de nado", itens: ["Crawl e costas: rotação do tronco, mobilidade de ombro para a recuperação do braço, quadril que estende bem (glúteo e isquiotibiais) e tornozelo em flexão plantar.", "Peito: mobilidade de quadril e de pé, adutores e estabilizadores do joelho fortes, mais força de bíceps e peitoral; controle abdominal para poupar a lombar a cada respiração.", "Borboleta: extensão torácica, força e estabilidade de ombro e tronco. Em criança, o nado 'travado' costuma ser falta de força ou mobilidade, não só de técnica.", "Medley: somar os cuidados do nado peito aos dos demais estilos."] },
     ],
-    ver: ["f-periodizacao"],
+    ver: ["f-periodizacao", "f-forca", "f-pliometria"],
     fontes: ["SWIM"],
   },
   {

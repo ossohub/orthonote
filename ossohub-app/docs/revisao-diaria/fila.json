@@ -1285,7 +1285,10 @@
    "fonte": "SWIM",
    "alvo": "esporte",
    "arquivo": "ESP-16.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-16",
+   "resumo": "Força por idade, velocista x fundista, exercícios que imitam o nado e cuidados por estilo. Nenhum erro encontrado no site; o tópico de natação ganhou a seção 'Foco por estilo de nado'. 13 notas SWIM: 9 acrescenta (idade, esforço percebido, dose por prova, circuito, especificidade, elástico, alongamento em W, fase final, mito do crescimento) e 4 diverge (elástico x musculação, lesão em nadadoras, 1RM em jovens, potencialização com dados corrigidos pelo estudo original).",
+   "ids": ["f-natacao", "f-forca", "f-pliometria"]
   },
   {
    "id": "ESP-17-03",
