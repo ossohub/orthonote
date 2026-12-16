@@ -1220,7 +1220,13 @@
    "fonte": "CORE50",
    "alvo": "esporte",
    "arquivo": "ESP-12.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-15",
+   "resumo": "Abertura dos programas de core para 50+ (estrutura, dose e progressão). Nenhum erro encontrado no site. 4 notas CORE50: 1 acrescenta (como montar o treino e volume por nível) e 3 diverge (banho morno não substitui o aquecimento ativo; exercício em pé sobre o rolo não compensa no idoso; sustentações curtas em vez de longas na dor lombar).",
+   "ids": [
+     "f-idosos",
+     "r-lombar"
+   ]
   },
   {
    "id": "ESP-13-03",
