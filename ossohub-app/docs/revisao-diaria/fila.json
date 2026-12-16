@@ -1236,7 +1236,10 @@
    "fonte": "ANTRO",
    "alvo": "esporte",
    "arquivo": "ESP-13.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-16",
+   "resumo": "Dois estudos: nozes em idosos por 2 anos e composição corporal após cirurgia bariátrica (sleeve). Nenhum erro encontrado no site; o preparo da bioimpedância ficou mais completo (bexiga vazia, sem treino intenso na véspera, limites na obesidade e no edema). 4 notas ANTRO: 3 acrescenta (nozes não engordaram; peso estável não garante músculo no idoso; perda de músculo nos 3 primeiros meses da bariátrica) e 1 diverge (percentual de músculo que sobe não é ganho de músculo).",
+   "ids": ["n-composicao", "n-gordura", "f-idosos"]
   },
   {
    "id": "ESP-14-03",
