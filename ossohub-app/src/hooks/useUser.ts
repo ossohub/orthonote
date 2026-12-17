@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { createClient } from "@/lib/supabase/client";
+import { limparMarcadoresSessao } from "@/lib/sessao";
 import { clearClinicalOfflineCache } from "@/lib/pwaClient";
 import type { User } from "@supabase/supabase-js";
 import type { Profile } from "@/lib/types";
@@ -47,6 +48,7 @@ export function useUser() {
   async function signOut() {
     await clearClinicalOfflineCache();
     await supabase.auth.signOut();
+    limparMarcadoresSessao();
     window.location.href = "/";
   }
 

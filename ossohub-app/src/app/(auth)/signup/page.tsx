@@ -11,6 +11,7 @@ import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
 import { GoogleAuthButton } from "@/components/GoogleAuthButton";
 import { createClient } from "@/lib/supabase/client";
+import { marcarInicioSessao } from "@/lib/sessao";
 
 const SPECIALTIES = [
   "Ombro e Cotovelo", "Joelho", "Coluna", "Quadril",
@@ -67,6 +68,7 @@ export default function SignupPage() {
     const crmState = crmParts.length > 1 && /^[A-Za-z]{2}$/.test(crmParts[1].trim())
       ? crmParts[1].trim().toUpperCase()
       : "";
+    marcarInicioSessao(false);
     // 1. Criar usuário no Supabase Auth
     const { data: authData, error: authError } = await supabase.auth.signUp({
       email: data.email,
