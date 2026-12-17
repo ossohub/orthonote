@@ -643,7 +643,7 @@ export const ADULTO_1: Condicao[] = [
     manejo: [
       "Sentado, cabeça inclinada para frente, compressão da asa nasal por 10–15 min sem soltar.",
       "Algodão com vasoconstritor/anestésico; cauterização de ponto visível (área de Kiesselbach).",
-      "Persistente: tamponamento anterior; posterior se sangramento por trás (internação).",
+      "Persistente: tamponamento anterior; posterior se sangramento por trás (sonda de Foley até a orofaringe, insuflar 5–10 mL, tracionar de leve e completar com tampão anterior) — internar e monitorar.",
       "Controlar PA, rever anticoagulantes e coagulopatias.",
     ],
     rx: [

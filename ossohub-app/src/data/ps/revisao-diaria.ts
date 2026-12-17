@@ -118,6 +118,8 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "MPP", tipo: "acrescenta", texto: "Dimenidrinato: teto de 5 mg/kg/dia; 2–5 anos até 75 mg/dia; 6–12 anos até 150 mg/dia; adolescente 50–100 mg a cada 4–6 h (máx. 400 mg/dia). IM: 1,25 mg/kg (2–12 anos). Não usar em glaucoma de ângulo fechado ou retenção urinária; soma sono com outros sedativos." },
     { fonte: "MPP", tipo: "acrescenta", texto: "Bromoprida: dose igual à do site (0,5–1 mg/kg/dia ÷ 3, antes das refeições). Dar metade da dose se ClCr < 40 mL/min. Não usar com levodopa ou neurolépticos, nem se houver sangramento, obstrução ou perfuração digestiva, feocromocitoma ou epilepsia." },
     { fonte: "MPP", tipo: "acrescenta", texto: "Outros antieméticos: meclizina só a partir de 12 anos (cinetose e vertigem); granisetrona e droperidol são de uso hospitalar (quimioterapia e pós-operatório), e o droperidol é proibido com QT longo. Antes do remédio: porções pequenas, alimentos frios e ambiente sem cheiros fortes." },
+    // PS-01-04 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "Ondansetrona VO por faixa no guia: 2 mg de 6 meses a 2 anos, 4 mg de 2 a 10 anos (até 30 kg) e 8 mg acima de 30 kg (0,2–0,4 mg/kg nos menores). O site calcula 0,15 mg/kg com teto de 4 mg, mais conservador. Na gastroenterite, uma dose costuma bastar." },
   ],
   "p-oma": [
     { fonte: "GPP", tipo: "diverge", texto: "O guia usa amoxicilina 50 mg/kg/dia (até 90). O site parte de 80–90 mg/kg/dia (dose alta, pela resistência do pneumococo). Em região de baixa resistência e sem fatores de risco, 50 mg/kg/dia é aceito." },
@@ -298,6 +300,9 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "GPP", tipo: "diverge", texto: "Outra parte do guia amplia o antibiótico empírico (diarreia > 7 dias, > 8 evacuações/dia ou febre > 38,5 °C) e cita sulfametoxazol-trimetoprima e tetraciclina. A resistência a esses dois é alta, e as diretrizes reservam antibiótico para disenteria com toxemia ou cólera grave, como o site." },
     { fonte: "GPP", tipo: "diverge", texto: "O guia lista loperamida a partir de 2 anos. A OMS e as sociedades de pediatria não indicam antidiarreico ou inibidor do peristaltismo na diarreia aguda da criança (risco de íleo e de esconder a perda de líquido); a bula proíbe abaixo de 2 anos." },
     { fonte: "GPP", tipo: "acrescenta", texto: "Diarreia > 14 dias: internar se < 6 meses ou se houver desidratação; nos demais, investigar no ambulatório. Antiparasitário só em amebíase (trofozoítos com hemácias nas fezes ou falha do tratamento da Shigella) ou giardíase confirmada. Probiótico (ex.: Saccharomyces boulardii por 5 dias) é adjuvante opcional." },
+    // PS-01-04 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Racecadotrila 1,5 mg/kg/dose 3x/dia, a partir de 3 meses, pode encurtar a diarreia. É opcional e nunca substitui o soro oral e o zinco." },
+    { fonte: "PSZ", tipo: "diverge", texto: "Azitromicina na disenteria: o guia faz 10 mg/kg no 1º dia e 5 mg/kg por mais 4 dias; o site mantém 10 mg/kg/dia por 3–5 dias. Ceftriaxona 50–100 mg/kg/dia: usar EV em < 3 meses e imunossuprimidos. Acima de 10 anos o guia imprime 500 a 100 mg/kg: é erro de digitação." },
   ],
   "p-bronquiolite": [
     // PED-03-01 — HGWA (tabela de diluição do Hosp. Waldemar Alcântara)
@@ -451,22 +456,37 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "PRV", tipo: "diverge", texto: "O guia diz que probiótico não tem eficácia comprovada em adultos, e as diretrizes atuais (ACG, AGA) não o recomendam de rotina. O site manteve o Saccharomyces só como opcional." },
     { fonte: "PRV", tipo: "diverge", texto: "O guia dá ciprofloxacino 3 dias diante de qualquer sinal de disenteria (sangue/muco, febre ou distensão). O site reserva o antibiótico para disenteria com febre ou toxemia, pois a maioria melhora sozinha." },
     { fonte: "PRV", tipo: "acrescenta", texto: "Suspeita ou confirmação de giárdia ou ameba: metronidazol 500 mg 8/8 h (5 dias na giardíase, 10 na amebíase). Na giardíase, dose única de tinidazol ou secnidazol 2 g também serve. Entrou na receita do site." },
+    // PS-01-04 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Racecadotrila: 100 mg de 8/8 ou 12/12 h, no máximo 400 mg/dia. Diferente da loperamida, não trava o intestino. O site limita a 7 dias." },
   ],
   hda: [
     { fonte: "PSZ", tipo: "diverge", texto: "Terlipressina: o guia faz 2 mg de ataque e depois 1 mg 4/4 h. O Baveno VII mantém 2 mg 4/4 h nas primeiras 48 h (1 mg se < 50 kg) e só depois reduz para 1 mg, como o site." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "Octreotide com ampola de 0,5 mg/mL: 1 ampola (500 mcg) em 250 mL de SF dá 2 mcg/mL; bolus de 50 mcg = 25 mL e manutenção de 50 mcg/h = 25 mL/h. Conferir a ampola (há de 0,1 mg/mL)." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "Profilaxia de PBE: outras opções do guia por 7 dias são ciprofloxacino 400 mg EV 12/12 h ou norfloxacino 400 mg VO 12/12 h; na cirrose avançada, a ceftriaxona é preferida. Lactulose 20–40 mL 12/12 h ajuda a prevenir encefalopatia no cirrótico que sangra. IBP pode parar após a EDA se não houver úlcera." },
+    // PS-01-04 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "Na não varicosa, o guia faz só omeprazol 40 mg 12/12 h. O site começa com 80 mg em bolus e mantém 40 mg 12/12 h ou 8 mg/h, como nas diretrizes para úlcera de alto risco." },
+    { fonte: "PSZ", tipo: "diverge", texto: "Na varicosa, o guia aceita endoscopia em 12–24 h; o Baveno VII pede em até 12 h, assim que o paciente estiver estável, como no site." },
   ],
   "encef-hep": [
     { fonte: "PSZ", tipo: "acrescenta", texto: "O guia usa metronidazol 400 mg 8/8 h ou rifaximina 550 mg 12/12 h por 14 dias. Metronidazol só por pouco tempo (uso longo causa neuropatia). Casos refratários: L-ornitina L-aspartato 5 g VO 1–2x/dia. Cabeceira elevada, curva térmica e sinais vitais 6/6 h." },
+    // PS-01-04 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Suspender o diurético durante a encefalopatia. Para prevenir no cirrótico com ascite, o guia usa lactulose 20 mL 8/8 h, com meta de 2–4 evacuações por dia. Passar disso desidrata e piora o quadro." },
   ],
   pancreatite: [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia hidrata com SF 3 mL/kg/h por 8–12 h, mantém jejum por 48 h e estratifica por Ranson. O estudo WATERFALL (2022) mostrou que hidratação agressiva causa mais sobrecarga sem benefício: o site usa Ringer moderado (1,5 mL/kg/h) e dieta oral assim que tolerar. Ranson só fecha em 48 h; BISAP e falência orgânica ajudam antes." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "Antibiótico só se infecção comprovada ou provável: o guia usa meropenem 1 g 8/8 h. Entrou na prescrição do site." },
+    // PS-01-04 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "Com hipotensão, o guia corre 20–30 mL/kg de Ringer em 30 min. O site faz 10 mL/kg na hipovolemia e reavalia; volume maior fica para o choque, em etapas e com monitorização." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Morfina: 1 ampola de 10 mg + 10 mL de água destilada ≈ 1 mg/mL; o guia dá 4–5 mg 6/6 h. No idoso e no nefropata, começar com 2 mg. Se não conseguir comer, a via enteral (sonda) vem antes da nutrição parenteral, que o guia cita." },
   ],
   biliar: [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia usa ciprofloxacino EV sozinho na colangite. A quinolona não cobre anaeróbios: o Tokyo Guidelines 2018 a associa a metronidazol. Duração: o guia faz 7–10 dias; o TG18 faz 4–7 dias depois de drenar a via biliar. Piperacilina + tazobactam é 4,5 g 6/6 h (o guia escreve 8/8 h)." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "Colangite grave (choque, confusão — pêntade de Reynolds): cefepima 2 g 8/8 h + metronidazol 500 mg 8/8 h, ou piperacilina + tazobactam, com drenagem biliar urgente. Balanço hídrico e sinais vitais seriados." },
+    // PS-01-04 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Colelitíase sem complicação: o guia dá alta com dipirona 1 g 6/6 h, escopolamina 10 mg 6/6 h, AINE por até 3 dias e antiemético. Entrou como receita de alta no site, com ibuprofeno de 8/8 h (o guia faz 6/6 h)." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Colecistite: outra opção do guia é amoxicilina + clavulanato 1.000/200 mg EV em 100 mL de SF, de 8/8 h. Conferir a resistência local da E. coli." },
+    { fonte: "PSZ", tipo: "diverge", texto: "Colecistite: o guia usa ceftriaxona 1 g/dia + metronidazol por 7–10 dias; o site usa 2 g/dia. No Tokyo Guidelines 2018, nos casos leves e moderados o antibiótico para até 24 h depois da colecistectomia; nos graves, 4–7 dias após controlar o foco." },
+    { fonte: "PSZ", tipo: "diverge", texto: "Soro do jejum: o guia monta SG 5% 500 mL com NaCl 10% e KCl 10% (10 mL, ≈ 13 mEq) de 6/6 h. É hipotônico, dá cerca de 54 mEq de K por dia e o volume de NaCl está escrito de forma contraditória. Preferir Ringer ou SF com glicose; potássio só com exame e diurese conferidos." },
   ],
   dispepsia: [
     { fonte: "PSZ", tipo: "diverge", texto: "Na DRGE, o guia soma domperidona ou bromoprida 10 mg 8/8 h ao IBP. As diretrizes não recomendam procinético de rotina: não melhora o refluxo e traz risco de arritmia (domperidona) e de efeito extrapiramidal (bromoprida)." },
@@ -475,6 +495,9 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "PRV", tipo: "acrescenta", texto: "Dor em cólica no PS: o guia associa escopolamina + dipirona EV (1 ampola diluída) à bromoprida ou metoclopramida." },
     { fonte: "PRV", tipo: "diverge", texto: "Na alta, o guia junta ao omeprazol (1 mês) um procinético antes das refeições (domperidona 10 mg ou metoclopramida com dimeticona) se plenitude. Pode ajudar na plenitude pós-prandial, mas por poucos dias: domperidona alarga o QT e a metoclopramida causa efeito extrapiramidal." },
     { fonte: "PRV", tipo: "acrescenta", texto: "Pirose: hidróxido de alumínio 10–15 mL em meio copo de água 1 h após as refeições ou hidróxido de magnésio 10–15 mL até 3x/dia. O alumínio prende o intestino e o magnésio solta; evitar os dois na doença renal avançada." },
+    // PS-01-04 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "H. pylori: o guia usa amoxicilina 1 g + claritromicina 500 mg + IBP 12/12 h por 14 dias, sem bismuto. No registro brasileiro esse esquema curou só 78%, pela resistência à claritromicina. O V Consenso Brasileiro (2026) pede bismuto junto ou vonoprazana no lugar do IBP; a ACG (2024) prefere o quádruplo com bismuto. O site traz esses esquemas." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Doença ulcerosa: o guia mantém IBP 40 mg (omeprazol, pantoprazol ou esomeprazol) em jejum por 8–12 semanas, mais tempo que na dispepsia simples. Entrou no manejo do site." },
   ],
   cistite: [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia usa ciprofloxacino por 5 dias e levofloxacino 750 mg por 5 dias, doses e tempos de pielonefrite. Na cistite, poupar quinolonas; se precisar, 3 dias (ciprofloxacino 250–500 mg 12/12 h ou levofloxacino 250 mg 1x/dia). Nitrofurantoína: o guia faz 7 dias; 5 dias bastam." },
@@ -493,11 +516,18 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
   epistaxe: [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia manda suspender anticoagulante e antiplaquetário. As diretrizes (AAO-HNS 2020) não suspendem de rotina: primeiro compressão, vasoconstritor e tampão; parar ou reverter só no sangramento grave ou que não cede, pesando o risco de trombose." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "Compressão por 15 min seguidos, sentado e com a cabeça para frente; gelo no dorso do nariz é medida auxiliar." },
+    // PS-01-04 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "Ácido tranexâmico: o guia cita 500 mg VO 8/8 h ou 15–20 mg/kg EV 6/6–8/8 h e admite que o uso é discutível. No estudo NoPAC (2021), a forma tópica não reduziu a necessidade de tampão. Tratar como auxiliar, sem atrasar o tamponamento, e não usar com trombose recente." },
+    { fonte: "PSZ", tipo: "diverge", texto: "Tampão por mais de 72 h: o guia dá amoxicilina + clavulanato 875/125 mg 12/12 h enquanto ele ficar. A AAO-HNS (2020) não recomenda antibiótico de rotina: reservar para imunossuprimido, risco de endocardite ou tampão prolongado. O melhor é tirar em até 5 dias." },
   ],
   // PS-02-03 (PRV) — gastro, AVC, cefaleia, convulsão e olhos
   nausea: [
     { fonte: "PRV", tipo: "acrescenta", texto: "Metoclopramida em 50 mL de SF correndo em 15 min dá menos acatisia que o bolus rápido. Bromoprida diluída em 18 mL de AD em 3–5 min; ondansetrona 4 mg EV em 2–5 min (8 mg em 50 mL de SF em 15 min)." },
     { fonte: "PRV", tipo: "acrescenta", texto: "Outra opção: dimenidrinato. EV com a ampola DL (30 mg/10 mL) + 10 mL de SF em 2 min; VO 1–2 cp de 50 mg 6/6 h. Dá sono: cuidado em idoso e ao dirigir." },
+    // PS-01-04 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "Domperidona 10 mg 8/8 h aparece como 1ª opção VO no guia. É útil por não dar sono, mas alarga o QT: no máximo 30 mg/dia e cerca de 1 semana (EMA). Não usar em cardiopata, hepatopata, com QT longo ou junto de azol, claritromicina ou amiodarona." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Vômito por quimioterapia: o guia prefere ondansetrona e soma dexametasona 10 mg EV na admissão. Entrou na prescrição do site." },
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia dilui o dimenidrinato EV em água destilada; a bula manda 10 mL de SF 0,9% em pelo menos 2 min. O site segue a bula." },
   ],
   avc: [
     { fonte: "PRV", tipo: "acrescenta", texto: "PA > 185/110 antes de trombolisar: metoprolol 5 mg EV (repetir a cada 10 min, máx. 20 mg), nitroprussiato em BIC (50 mg em 250 mL de SG 5%, 5–10 mL/h, máx. 45 mL/h) ou hidralazina 5 mg EV a cada 15 min até 3 vezes. Esmolol em bolus + BIC é outra opção. Entrou na prescrição do site." },
@@ -559,6 +589,30 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
   "calcio-mg": [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia escreve pamidronato 60–90 mg EV a cada 4 horas. O correto é infundir em 2–4 h, dose única (pode repetir só após 7 dias), como no site." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "Torsades de pointes: sulfato de magnésio 2 g (20 mL a 10%) em 100 mL de SG 5% EV em 2–5 min, repetível. Tetania/convulsão: mesmo ataque e manutenção de 4 g em 500 mL em 12–24 h. Teto de ~6 g/dia (3 g se ClCr < 30) e corrigir fósforo alto antes do cálcio entraram no manejo." },
+  ],
+  "hdb": [
+    // PS-01-04 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia dá omeprazol 40 mg EV 12/12 h a todos. O IBP não trata sangramento baixo: o site só usa enquanto houver dúvida de origem alta e suspende quando ela for descartada." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Na chegada: dieta suspensa até definir endoscopia ou cirurgia, e ondansetrona 4 mg em 100 mL de SF em 20 min, de 8/8 h, se náuseas (ajuda a tolerar o preparo do cólon)." },
+  ],
+  "diverticulite": [
+    // PS-01-04 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "concorda", texto: "O guia também diz que a diverticulite não complicada pode ser tratada sem antibiótico. Ele cita recuperação mais rápida com o remédio, mas os estudos randomizados não confirmaram esse ganho em paciente de baixo risco." },
+    { fonte: "PSZ", tipo: "diverge", texto: "Duração: o guia faz 7 dias (ciprofloxacino + metronidazol 400 mg) ou 10 dias (amoxicilina + clavulanato). A ACG (2026) usa 4–7 dias. O site foi atualizado de 7–10 para 4–7 dias." },
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia libera ibuprofeno 400 mg 6/6 h por até 3 dias. O AINE está ligado a perfuração e recorrência; a ACG (2026) pede para evitar o uso regular. O site fica com paracetamol ou dipirona." },
+  ],
+  "hemorroida": [
+    // PS-01-04 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "Diosmina + hesperidina 450/50 mg na crise: o guia dá 4 cp/dia por 4 dias e depois 2 cp/dia por 3 dias. A bula usa 6 cp/dia por 4 dias e depois 4 cp/dia por 3 dias, como o site." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Dor intensa: o guia soma à dipirona 1 g 6/6 h um AINE por até 3 dias (ibuprofeno 400 mg 6/6 h). Evitar se houver sangramento importante, anticoagulante, úlcera ou doença renal." },
+    { fonte: "PSZ", tipo: "diverge", texto: "Óleo mineral 10 mL 8/8 h é opção do guia para amolecer as fezes. Evitar em idoso, acamado ou com disfagia (risco de aspirar e ter pneumonia lipoídica). O site prefere fibra e macrogol." },
+  ],
+  "ascite-pbe": [
+    // PS-01-04 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "PBE: o guia escreve ceftriaxona 2 g EV de 8/8 h (6 g/dia). Passa do teto usual de 4 g/dia; o intervalo de 8/8 h é o da cefotaxima. O correto é ceftriaxona 2 g 1x/dia por 5–7 dias, como no site." },
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia não cita albumina na PBE. Ela previne lesão renal e entrou no site: 1,5 g/kg no 1º dia e 1 g/kg no 3º dia, sobretudo se creatinina ou bilirrubina altas." },
+    { fonte: "PSZ", tipo: "diverge", texto: "Diurético: o guia começa com espironolactona 50 mg + furosemida 40–80 mg. As diretrizes (AASLD 2021, BSG 2020) começam com espironolactona 100 mg e, se associar, furosemida 40 mg. Furosemida em excesso baixa o potássio e favorece encefalopatia." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Profilaxia de PBE: norfloxacino 400 mg ou sulfametoxazol + trimetoprima 800/160 mg, 1 cp pela manhã. Suspender os diuréticos se aparecer encefalopatia." },
   ],
 };
 
@@ -829,6 +883,44 @@ export const NOVOS_PS: Condicao[] = [
         { m: "Amantadina 100 mg", p: "100 mg VO/SNG 12/12 h (até 8/8 h).", o: "Alternativa à bromocriptina; máx. 400 mg/dia." },
         { m: "Dantroleno 20 mg (frasco)", p: "1–2,5 mg/kg EV; repetir 1 mg/kg a cada 6 h se preciso.", o: "Máx. 10 mg/kg/dia. Se hipertermia ou rigidez extrema. Contraindicado na doença hepática. Depois passar para VO." },
         { m: "Diazepam 10 mg/2 mL", p: "5–10 mg EV lento se agitação." },
+      ]},
+    ],
+    fontes: ["PSZ"],
+  },
+  {
+    id: "ascite-pbe", titulo: "Ascite e peritonite bacteriana espontânea (PBE)", area: "adulto", sistema: "Gastrointestinal",
+    tags: ["cirrose", "ascite", "pbe", "paracentese", "espironolactona", "albumina", "gasa"],
+    resumo: "Puncionar toda ascite nova e todo cirrótico com ascite que interna. PMN > 250/mm³ = PBE: ceftriaxona + albumina, sem esperar a cultura.",
+    manejo: [
+      "Paracentese diagnóstica na ascite nova, na internação do cirrótico com ascite e sempre que houver febre, dor abdominal, encefalopatia, piora renal, sangramento digestivo ou choque. INR alto ou plaqueta baixa não impedem a punção.",
+      "Pedir celularidade com diferencial, cultura (semear em frasco de hemocultura na beira do leito), albumina e proteína. GASA (albumina do sangue − da ascite) ≥ 1,1 g/dL indica hipertensão portal.",
+      "Vários germes na cultura, glicose baixa ou ar livre: pensar em peritonite secundária → TC e cirurgia.",
+      "Ascite: limitar sódio a 2 g/dia (≈ 5 g de sal). Restringir água só se Na < 125.",
+      "Diurético: perder no máximo 0,5 kg/dia (1 kg/dia se houver edema de pernas). Conferir Na, K e creatinina.",
+      "Suspender diurético se Na < 125, piora da creatinina, encefalopatia ou potássio muito alterado.",
+      "Evitar AINE, IECA/BRA e aminoglicosídeo. Betabloqueador: suspender se houver hipotensão.",
+      "PBE sem melhora em 48 h: repetir a paracentese; se os PMN não caíram, ampliar o antibiótico e procurar foco secundário.",
+      "Após PBE: profilaxia até o transplante ou a ascite sumir. Encaminhar ao hepatologista.",
+    ],
+    alarme: ["PBE, creatinina subindo, Na < 125, encefalopatia, hipotensão, sangramento digestivo ou ascite tensa com falta de ar → internar."],
+    rx: [
+      { t: "Ascite — receita", itens: [
+        { m: "Espironolactona 100 mg", p: "1 cp VO pela manhã; subir 100 mg a cada 3–4 dias ou mais, se preciso (máx. 400 mg/dia).", o: "Não usar com K alto ou creatinina subindo. Pode causar ginecomastia." },
+        { m: "Furosemida 40 mg", p: "1 cp VO pela manhã, junto com a espironolactona (máx. 160 mg/dia).", o: "Associar se edema, K alto ou resposta fraca. Manter a proporção 100 mg : 40 mg." },
+      ]},
+      { t: "PBE — internação", itens: [
+        { m: "Ceftriaxona 1 g", p: "2 g EV 1x/dia por 5–7 dias." },
+        { m: "Cefotaxima 1 g", p: "2 g EV 8/8–12/12 h por 5–7 dias.", o: "Alternativa." },
+        { m: "Piperacilina + tazobactam 4,5 g", p: "4,5 g EV 6/6 h.", o: "PBE adquirida no hospital, germe resistente prévio ou paciente grave; meropenem conforme a CCIH. Ajustar ao rim." },
+        { m: "Albumina humana 20% (frasco 50 mL = 10 g)", p: "1,5 g/kg EV nas primeiras 6 h e 1 g/kg no 3º dia.", o: "Mais benefício se creatinina, ureia ou bilirrubina altas. Vigiar congestão." },
+      ]},
+      { t: "Paracentese de alívio", itens: [
+        { m: "Albumina humana 20% (frasco 50 mL = 10 g)", p: "8 g por litro retirado, quando sair mais de 5 L.", o: "Ex.: 6 L = 48 g ≈ 5 frascos." },
+      ]},
+      { t: "Profilaxia após PBE", itens: [
+        { m: "Norfloxacino 400 mg", p: "1 cp VO 1x/dia, contínuo." },
+        { m: "Sulfametoxazol + trimetoprima 800/160 mg", p: "1 cp VO 1x/dia.", o: "Alternativa. Vigiar potássio, sobretudo com espironolactona." },
+        { m: "Ciprofloxacino 500 mg", p: "1 cp VO 1x/dia.", o: "Alternativa." },
       ]},
     ],
     fontes: ["PSZ"],

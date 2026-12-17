@@ -10,7 +10,7 @@ export const ADULTO_2: Condicao[] = [
     manejo: [
       "Avaliar desidratação e eletrólitos; beta-HCG em mulheres em idade fértil.",
       "Ondansetrona é a opção com menos efeitos extrapiramidais; prolonga QT.",
-      "Metoclopramida/bromoprida: risco de acatisia e distonia, sobretudo em jovens.",
+      "Metoclopramida/bromoprida: risco de acatisia e distonia, sobretudo em jovens. Metoclopramida: máx. 30 mg/dia, por até 5 dias.",
     ],
     rx: [
       { t: "No PS", itens: [
@@ -18,6 +18,8 @@ export const ADULTO_2: Condicao[] = [
         { m: "Ondansetrona 4 mg/2 mL", p: "4–8 mg EV lento." },
         { m: "Bromoprida 10 mg/2 mL", p: "10 mg EV lento ou IM." },
         { m: "Metoclopramida 10 mg/2 mL", p: "10 mg EV lento, diluída." },
+        { m: "Dimenidrinato + piridoxina (Dramin B6 DL®) 30 mg/10 mL", p: "1 ampola + 10 mL de SF 0,9% EV em no mínimo 2 min; repetir a cada 4–6 h se preciso.", o: "Dá sono. Contém frutose: não usar na intolerância hereditária à frutose." },
+        { m: "Dexametasona 4 mg/mL (ampola 2,5 mL)", p: "10 mg EV, dose única, junto com a ondansetrona.", o: "Só em vômitos por quimioterapia." },
       ]},
       { t: "Alta — receita", itens: [
         { m: "Ondansetrona 8 mg (ODT)", p: "1 cp sublingual 8/8 h se náuseas, por até 3 dias." },
@@ -80,7 +82,8 @@ export const ADULTO_2: Condicao[] = [
     manejo: [
       "Excluir causa cardíaca em dor epigástrica (ECG se fator de risco).",
       "Sinais de alarme: perda de peso, disfagia, anemia, sangramento, vômitos persistentes, massa.",
-      "Pesquisar e tratar H. pylori; suspender AINE.",
+      "Pesquisar H. pylori e tratar sempre que confirmado; suspender AINE. Controle de cura para todos (teste respiratório ou antígeno fecal): pelo menos 4 semanas após o antibiótico e 2 semanas sem IBP.",
+      "Úlcera péptica: IBP por 8 semanas (até 12 se grande ou complicada); úlcera gástrica pede nova endoscopia para confirmar a cicatrização e excluir câncer.",
       "DRGE: cabeceira elevada, não comer 2–3 h antes de deitar, evitar refeições volumosas e o que piora (café, chocolate, refrigerante, condimentos), perder peso e parar de fumar.",
     ],
     rx: [
@@ -93,6 +96,11 @@ export const ADULTO_2: Condicao[] = [
         { m: "Omeprazol 20 mg", p: "1 cp VO em jejum, 30 min antes do café, por 4–8 semanas (40 mg se DRGE erosiva)." },
         { m: "Pantoprazol 40 mg", p: "1 cp VO em jejum por 4–8 semanas.", o: "Alternativa." },
         { m: "Hidróxido de alumínio + magnésio", p: "10 mL VO 1 h após as refeições se pirose." },
+      ]},
+      { t: "H. pylori confirmado — escolher UM esquema", itens: [
+        { m: "Esquema 1 (quádruplo com bismuto): subcitrato de bismuto 240 mg + tetraciclina 500 mg + metronidazol 400–500 mg + omeprazol 40 mg", p: "Bismuto 12/12 h + tetraciclina 6/6 h + metronidazol 6/6 h + omeprazol 12/12 h (antes de comer), por 10–14 dias.", o: "Serve para alérgico à penicilina. Bismuto só em farmácia de manipulação no Brasil. Não trocar tetraciclina por doxiciclina; não usar na gestação. Sem álcool." },
+        { m: "Esquema 2: amoxicilina 1 g + claritromicina 500 mg + subcitrato de bismuto 240 mg + omeprazol 40 mg", p: "Os quatro de 12/12 h, por 14 dias.", o: "Claritromicina alarga o QT e interage com sinvastatina, colchicina e anticoagulantes. Não usar se já tomou claritromicina antes." },
+        { m: "Esquema 3 (sem bismuto): amoxicilina 1 g + claritromicina 500 mg + vonoprazana 20 mg", p: "Os três de 12/12 h, por 14 dias.", o: "A vonoprazana substitui o IBP: não usar os dois juntos." },
       ]},
     ],
     fontes: ["PSZ", "PRV"],
@@ -123,11 +131,12 @@ export const ADULTO_2: Condicao[] = [
   {
     id: "hdb", titulo: "Hemorragia digestiva baixa", area: "adulto", sistema: "Gastrointestinal",
     tags: ["hdb", "hematoquezia", "enterorragia"],
-    resumo: "Estabilizar, excluir HDA (enterorragia volumosa com instabilidade), colonoscopia após preparo.",
+    resumo: "Estabilizar, excluir HDA (enterorragia volumosa com instabilidade), colonoscopia após bom preparo.",
     manejo: [
       "Ressuscitação volêmica e transfusão como na HDA.",
       "Enterorragia com instabilidade: até 15% são HDA — considerar EDA.",
-      "Angio-TC se sangramento ativo e instável; colonoscopia em até 24 h após preparo.",
+      "Baixo risco (escore de Oakland ≤ 8) e sem outro motivo para internar: alta com investigação ambulatorial.",
+      "Angio-TC se sangramento ativo e intenso ou instabilidade; nos demais internados, colonoscopia após bom preparo, sem urgência: fazer em menos de 24 h não reduz ressangramento (ACG 2023).",
       "Suspender antiagregantes/anticoagulantes conforme risco.",
     ],
     rx: [
@@ -146,6 +155,7 @@ export const ADULTO_2: Condicao[] = [
     manejo: [
       "Buscar precipitante: infecção (PBE), HDA, constipação, distúrbio eletrolítico, sedativos, desidratação.",
       "Lactulose VO/SNG ou enema se incapaz de deglutir.",
+      "Suspender diuréticos e sedativos até melhorar.",
       "Proteger via aérea se grau III–IV.",
     ],
     rx: [
@@ -193,6 +203,13 @@ export const ADULTO_2: Condicao[] = [
       { t: "Cólica biliar (PS)", itens: [
         { m: "Escopolamina + dipirona (Buscopan Composto®)", p: "1 ampola em 100 mL SF EV." },
         { m: "Cetoprofeno 100 mg", p: "100 mg em 100 mL SF EV." },
+        { m: "Ondansetrona 4 mg/2 mL", p: "4–8 mg EV se náuseas." },
+      ]},
+      { t: "Cólica biliar resolvida — alta", itens: [
+        { m: "Dipirona 1 g", p: "1 cp VO 6/6 h se dor." },
+        { m: "Escopolamina 10 mg", p: "1 cp VO 6/6 h se cólica." },
+        { m: "Ibuprofeno 400–600 mg", p: "1 cp VO 8/8 h se dor forte, por até 3 dias.", o: "Evitar em doença renal, úlcera, uso de anticoagulante ou gestação." },
+        { m: "Encaminhar à cirurgia geral", p: "Colecistectomia eletiva. Voltar ao PS se dor > 6 h, febre, icterícia ou vômitos que não param." },
       ]},
       { t: "Colecistite / colangite", itens: [
         { m: "Ceftriaxona 1 g", p: "2 g EV 1x/dia." },
@@ -208,14 +225,18 @@ export const ADULTO_2: Condicao[] = [
     resumo: "TC confirma; não complicada em imunocompetente pode ser ambulatorial, ATB seletivo.",
     manejo: [
       "Dor em FIE + febre; TC de abdome com contraste (estadiamento de Hinchey).",
-      "ATB indicado se comorbidade, imunossupressão, sinais sistêmicos ou PCR alta.",
+      "Sem ATB se tudo isto: imunocompetente, estável, sem sinais sistêmicos, come e bebe, não é frágil e tem retorno garantido (ACG 2026).",
+      "ATB indicado se imunossupressão, fragilidade, comorbidade importante, sinais sistêmicos, PCR muito alta, TC com sinais de maior risco, intolerância oral ou piora.",
+      "Analgesia com paracetamol ou dipirona; evitar AINE de uso regular (mais risco de complicação e de recorrência).",
+      "Depois da crise não complicada, colonoscopia só se sinal de alarme ou rastreio de câncer atrasado; na complicada, em 6–8 semanas.",
       "Abscesso > 3–4 cm: drenagem percutânea; perfuração: cirurgia.",
     ],
     rx: [
-      { t: "Ambulatorial", itens: [
-        { m: "Amoxicilina + clavulanato 875/125 mg", p: "1 cp VO 12/12 h por 7–10 dias." },
-        { m: "Ciprofloxacino 500 mg + metronidazol 500 mg", p: "Cipro 1 cp 12/12 h + metronidazol 1 cp 8/8 h por 7–10 dias.", o: "Alérgicos." },
+      { t: "Ambulatorial (antibiótico só se indicado)", itens: [
+        { m: "Amoxicilina + clavulanato 875/125 mg", p: "1 cp VO 12/12 h por 4–7 dias.", o: "1ª escolha quando há indicação de ATB." },
+        { m: "Ciprofloxacino 500 mg + metronidazol 500 mg", p: "Cipro 1 cp 12/12 h + metronidazol 1 cp 8/8 h por 4–7 dias.", o: "Alérgicos." },
         { m: "Paracetamol 750 mg", p: "1 cp VO 6/6 h se dor." },
+        { m: "Dipirona 1 g", p: "1 cp VO 6/6 h se dor.", o: "Alternativa." },
       ]},
       { t: "Internação", itens: [
         { m: "Ceftriaxona 2 g + metronidazol 500 mg", p: "Ceftriaxona 2 g EV 1x/dia + metronidazol 500 mg EV 8/8 h." },
@@ -252,13 +273,16 @@ export const ADULTO_2: Condicao[] = [
     resumo: "Fibras, água, banho de assento, analgesia; trombose < 72 h pode ser excisada.",
     manejo: [
       "Trombose hemorroidária externa com < 72 h e dor intensa: excisão do trombo sob anestesia local.",
-      "Evitar esforço evacuatório; tratar constipação.",
+      "Evitar esforço evacuatório; tratar constipação. Beber cerca de 2 L de água por dia e comer mais fibra.",
     ],
+    alarme: ["Sangramento com anemia, perda de peso, mudança do hábito intestinal, idade ≥ 45 anos sem rastreio ou história familiar de câncer colorretal → colonoscopia. Febre ou dor com retenção urinária → pensar em infecção perineal."],
     rx: [
       { t: "Alta — receita", itens: [
         { m: "Psyllium 5 g", p: "1 envelope em 200 mL de água 1–2x/dia." },
         { m: "Banho de assento morno", p: "10–15 min, 3x/dia e após evacuar." },
-        { m: "Pomada de lidocaína + hidrocortisona (ex.: Proctyl®/Ultraproct®)", p: "Aplicar 2–3x/dia por até 7 dias." },
+        { m: "Policresuleno + cinchocaína pomada 50 + 10 mg/g (Proctyl®)", p: "Aplicar 2–3x/dia até melhorar; depois 1x/dia à noite. Reavaliar se passar de 7 dias.", o: "Não tem corticoide. O supositório contém soja: não usar em alérgico a soja ou amendoim." },
+        { m: "Pomada de anestésico + corticoide (ex.: lidocaína + hidrocortisona — Xyloproct®)", p: "Aplicar 2–3x/dia por até 7 dias.", o: "Alternativa, não associar à anterior. Corticoide por mais tempo afina a pele." },
+        { m: "Macrogol (PEG) 17 g", p: "1 envelope em 200 mL de água 1x/dia se fezes duras (faixa de 10–30 g/dia)." },
         { m: "Diosmina + hesperidina 450/50 mg", p: "Crise: 3 cp 2x/dia por 4 dias, depois 2 cp 2x/dia por 3 dias." },
         { m: "Paracetamol 750 mg", p: "1 cp VO 6/6 h se dor." },
       ]},

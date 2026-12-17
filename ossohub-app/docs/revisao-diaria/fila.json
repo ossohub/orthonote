@@ -1518,7 +1518,25 @@
    "paginas": "61–80",
    "fonte": "PSZ",
    "alvo": "ps",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-17",
+   "resumo": "Aparelho digestivo. Corrigidos: pomadas da hemorroida (Proctyl® não é lidocaína + hidrocortisona), duração do antibiótico na diverticulite (4–7 dias e só se indicado) e colonoscopia sem urgência na HDB. Entraram esquemas de H. pylori (V Consenso Brasileiro 2026), receita de alta da cólica biliar, dimenidrinato EV e dexametasona na náusea. Condição nova: ascite e PBE, com alerta para a dose errada de ceftriaxona do guia. 32 notas PSZ.",
+   "ids": [
+    "nausea",
+    "diarreia",
+    "dispepsia",
+    "hda",
+    "hdb",
+    "encef-hep",
+    "pancreatite",
+    "biliar",
+    "diverticulite",
+    "hemorroida",
+    "epistaxe",
+    "p-vomitos",
+    "p-desidratacao",
+    "ascite-pbe"
+   ]
   },
   {
    "id": "PS-02-04",
