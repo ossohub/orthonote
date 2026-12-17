@@ -189,7 +189,7 @@ export const ADULTO_1: Condicao[] = [
     ],
     rx: [
       { t: "No PS", itens: [
-        { m: "Nitroprussiato 50 mg/2 mL (Nipride®)", p: "50 mg em 248 mL de SG 5% (200 mcg/mL) em BIC protegido da luz: iniciar 0,25–0,5 mcg/kg/min; máx. 10 mcg/kg/min." },
+        { m: "Nitroprussiato 50 mg/2 mL (Nipride®)", p: "50 mg em 248 mL de SG 5% (200 mcg/mL) em BIC protegido da luz: iniciar 0,25–0,5 mcg/kg/min; máx. 10 mcg/kg/min, por até 10 min (risco de cianeto)." },
         { m: "Nitroglicerina 50 mg/10 mL", p: "50 mg em 240 mL SG 5% em BIC: 5–20 mcg/min, aumentar até 200–400 mcg/min." },
       ]},
     ],

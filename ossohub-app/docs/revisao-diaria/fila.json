@@ -1571,7 +1571,28 @@
    "paginas": "61–80",
    "fonte": "PSZ",
    "alvo": "ps",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-17",
+   "resumo": "Infecções, alergia, intoxicações e suporte avançado. Corrigidos: hidratação da dengue grupo C (10 mL/kg também na 2ª hora; manutenção só com SF), dose inicial de atropina no organofosforado (1–3 mg), cortes de plaquetas antes de procedimentos (AABB/ICTMG 2025), limite do nitroprussiato e critérios para parar a NAC. Entraram sedação pós-intubação, hipermagnesemia, hemácias especiais e supressão do herpes genital. 2 condições novas (herpes simples; antimicrobianos com ajuste renal), com alertas para erros de dose do guia.",
+   "ids": [
+    "dengue",
+    "sifilis",
+    "conjuntivite",
+    "alergia",
+    "anafilaxia",
+    "paracetamol-intox",
+    "organofosforado",
+    "cocaina",
+    "hemocomponentes",
+    "vasoativas",
+    "iot",
+    "calcio-mg",
+    "herpes-genital",
+    "has-emerg",
+    "analgesia",
+    "herpes-simples",
+    "antimicrobianos"
+   ]
   },
   {
    "id": "PED-01-04",

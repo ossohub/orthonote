@@ -101,6 +101,9 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
   "paracetamol-intox": [
     // PED-01-01 (MPP)
     { fonte: "MPP", tipo: "diverge", texto: "O manual pediátrico cita lavagem gástrica ou indução de vômito na intoxicação por paracetamol. As diretrizes atuais não usam vômito induzido e só raramente lavagem: o site usa carvão ativado (1 g/kg) até 1–2 h e NAC conforme o nível sérico. A NAC VO do manual (140 mg/kg → 70 mg/kg 4/4 h, 17 doses) é igual à do site e funciona melhor se começar até 8 h." },
+    // PS-04-04 (PSZ 1ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia indica NAC a partir de 7,5 g. O consenso EUA/Canadá (2023) usa nível sérico no nomograma e trata sem esperar o exame se > 200 mg/kg ou > 10 g com resultado só depois de 8 h. O site mantém ≥ 150 mg/kg como sinal de risco, mais cauteloso." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "VO e EV funcionam igual. Preferir EV se vômitos, rebaixamento ou sinal de lesão hepática. Começar em até 8 h. Teto de peso (100 kg) e critérios para parar a NAC entraram no site: o erro comum é desligar com 21 h sem reavaliar." },
   ],
   "p-vomitos": [
     { fonte: "GPP", tipo: "diverge", texto: "Para vômitos fora do contexto de quimioterapia, o guia usa ondansetrona EV 0,1 mg/kg; o site usa 0,15 mg/kg (máx. 4 mg). As duas faixas são aceitas." },
@@ -285,6 +288,9 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     // PS-02-04 (PRV)
     { fonte: "PRV", tipo: "acrescenta", texto: "Outros AINE do guia, por até 5 dias: tenoxicam 20 mg 1x/dia (VO ou EV lento) e cetorolaco 10 mg sublingual até 8/8 h. Os 5 dias do cetorolaco contam junto com o que foi feito EV/IM." },
     { fonte: "PRV", tipo: "diverge", texto: "O guia libera paracetamol + codeína 500/30 mg e paracetamol + tramadol 325/37,5 mg de 4/4 h; o site usa 6/6 h. De 4/4 h, somar o paracetamol de outras receitas (máx. 4 g/dia; 2–3 g em hepatopata ou etilista)." },
+    // PS-04-04 (PSZ 1ª ed.)
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Opções VO de alta: naproxeno 500 mg 12/12 h ou cetoprofeno 150 mg de liberação prolongada 12/12 h por até 5 dias. No cetoprofeno, 300 mg/dia é o teto de bula e serve só para o início; depois, 150 mg 1x/dia. Um AINE por vez." },
+    { fonte: "PSZ", tipo: "diverge", texto: "Morfina: o guia faz 4–5 mg EV de uma vez. O site titula 2–4 mg a cada 5–10 min, mais seguro em idoso ou em quem nunca usou opioide. Atenção: o guia escreve paracetamol \"750g\"; o certo é 750 mg." },
   ],
   // PED-02-01 (MPP) — reanimação pediátrica
   "p-iot": [
@@ -369,6 +375,10 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "PRV", tipo: "acrescenta", texto: "Anti-histamínico não sedante é a 1ª escolha: loratadina 10 mg, desloratadina 5 mg, fexofenadina 120 mg ou bilastina 20 mg, todos 1x/dia. Sedantes (prometazina 25 mg, dexclorfeniramina 2 mg, hidroxizina 25 mg) de 8/8 h, se o sono ou o prurido pedirem." },
     { fonte: "PRV", tipo: "acrescenta", texto: "Quadro moderado no PS: prometazina 50 mg IM profundo (máx. 100 mg/dia) + hidrocortisona 200 mg EV em 15 min, ou metilprednisolona 125 mg EV em 30 min." },
     { fonte: "PRV", tipo: "diverge", texto: "Na alta do quadro moderado, o guia usa prednisona 20 mg 1x/dia por 5 dias (com loratadina 5 dias); o site usa 40 mg/dia por 5 dias. As duas doses são usadas; quadros mais extensos tendem a pedir a dose maior." },
+    // PS-04-04 (PSZ 1ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia manda preferir a via EV no quadro disseminado e também evitar prometazina EV (risco de gangrena se extravasar). Fica a regra do site: prometazina só IM profunda; EV, usar o corticoide. Se o quadro disseminado vier com falta de ar, queda de pressão ou vômitos, é anafilaxia: adrenalina." },
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia chama a desloratadina de anti-histamínico que menos dá sono. Fexofenadina e bilastina sedam igual ou menos. Dose dobrada (ex.: loratadina 10 mg 2x/dia) é aceita se a dose comum falhar; avisar do sono." },
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia descreve a hidrocortisona como \"50 mg/2 mL\". No Brasil o frasco é de 100 ou 500 mg em pó: conferir o rótulo. Dose do site: 200 mg EV. Dexametasona IM/EV entrou como opção." },
   ],
   celulite: [
     { fonte: "PRV", tipo: "diverge", texto: "O guia usa cefalexina 500 mg 6/6 h; o site usa 1 g 6/6 h. A dose de 500 mg é a de bula e basta na maioria dos casos; 1 g serve para obesos ou quadros mais extensos." },
@@ -558,6 +568,10 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
   conjuntivite: [
     { fonte: "PRV", tipo: "diverge", texto: "Bacteriana: o guia usa tobramicina ou ofloxacino 1 gota 6/6 h por 7 dias; o site usa tobramicina de 4/4 h. As duas frequências estão na bula. Ofloxacino entrou como opção." },
     { fonte: "PRV", tipo: "concorda", texto: "Viral: lubrificante (carmelose) guardado na geladeira, compressa gelada 15 min 4x/dia e lavar os olhos com SF gelado." },
+    // PS-04-04 (PSZ 1ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "Moxifloxacino 0,5%: o guia usa de 4/4 h por 7–14 dias; a bula é 1 gota 3x/dia por 7 dias, como no site. Gatifloxacino 0,3% é outra opção: de 2/2 h acordado (até 8x/dia) nos 2 primeiros dias e até 4x/dia do 3º ao 7º." },
+    { fonte: "PSZ", tipo: "diverge", texto: "Na pseudomembrana, o guia acrescenta dexametasona colírio 6/6 h por 5 dias. O site não libera corticoide sem oftalmologista: piora ceratite herpética e úlcera de córnea. Encaminhar no mesmo dia." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Viral: hialuronato de sódio 0,1%, 1 gota de 4/4 h, é alternativa à carmelose. Compressa gelada 10 min de 6/6 h." },
   ],
   // PS-04-03 (PSZ 1ª ed.) — genitourinário, lombalgia, psiquiatria e eletrólitos
   pielo: [
@@ -626,6 +640,9 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
   "calcio-mg": [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia escreve pamidronato 60–90 mg EV a cada 4 horas. O correto é infundir em 2–4 h, dose única (pode repetir só após 7 dias), como no site." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "Torsades de pointes: sulfato de magnésio 2 g (20 mL a 10%) em 100 mL de SG 5% EV em 2–5 min, repetível. Tetania/convulsão: mesmo ataque e manutenção de 4 g em 500 mL em 12–24 h. Teto de ~6 g/dia (3 g se ClCr < 30) e corrigir fósforo alto antes do cálcio entraram no manejo." },
+    // PS-04-04 (PSZ 1ª ed.)
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Hipermagnesemia ganhou prescrição própria: gluconato de cálcio 10%, furosemida 0,5–1 mg/kg e diálise se refratária." },
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia corre o gluconato de cálcio em 3–5 min. O site usa 5–10 min com monitor: rápido demais causa bradicardia e queda de pressão. Em PCR ou parada iminente, pode ser mais rápido." },
   ],
   "hdb": [
     // PS-01-04 (PSZ 2ª ed.)
@@ -650,6 +667,52 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "PSZ", tipo: "diverge", texto: "O guia não cita albumina na PBE. Ela previne lesão renal e entrou no site: 1,5 g/kg no 1º dia e 1 g/kg no 3º dia, sobretudo se creatinina ou bilirrubina altas." },
     { fonte: "PSZ", tipo: "diverge", texto: "Diurético: o guia começa com espironolactona 50 mg + furosemida 40–80 mg. As diretrizes (AASLD 2021, BSG 2020) começam com espironolactona 100 mg e, se associar, furosemida 40 mg. Furosemida em excesso baixa o potássio e favorece encefalopatia." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "Profilaxia de PBE: norfloxacino 400 mg ou sulfametoxazol + trimetoprima 800/160 mg, 1 cp pela manhã. Suspender os diuréticos se aparecer encefalopatia." },
+  ],
+  // PS-04-04 (PSZ 1ª ed.) — infecções, alergia, intoxicações e suporte avançado
+  "dengue": [
+    { fonte: "PSZ", tipo: "diverge", texto: "Cuidado: o guia manda a 2ª fase da manutenção com 2/3 de \"SG 50%\". É erro de escrita (seria SG 5%); glicose a 50% nesse volume é perigosa. O manual do Ministério da Saúde (6ª ed., 2024) usa só soro fisiológico: 25 mL/kg em 6 h e depois 25 mL/kg em 8 h." },
+    { fonte: "PSZ", tipo: "concorda", texto: "Grupo C: 10 mL/kg por hora nas 2 primeiras horas (máx. 20 mL/kg em 2 h), até 3 vezes. O site citava só a 1ª hora e foi corrigido. Grupo D: 20 mL/kg em até 20 min, até 3 vezes." },
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia dá omeprazol 40 mg EV a todo internado. O manual do Ministério não traz isso como rotina: reservar para quem tem doença péptica ou sangramento digestivo." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Internado: glicemia capilar de 4/4 h, diurese e balanço hídrico. Paracetamol até 4 g/dia é o teto geral; o site fica em 3 g/dia porque a dengue já agride o fígado." },
+  ],
+  "sifilis": [
+    { fonte: "PSZ", tipo: "concorda", texto: "Mesmo esquema do site: benzatina 2,4 milhões UI dose única na recente e 3 doses semanais (7,2 milhões) na tardia. Doxiciclina 15 ou 30 dias só para quem não pode usar penicilina, nunca na gestante." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "O guia não fala de dose atrasada. Ministério da Saúde: reiniciar se passar de 14 dias entre as doses; na gestante, se passar de 9 dias (nota técnica de 2023). Isso e a reação de Jarisch-Herxheimer entraram no manejo." },
+  ],
+  "herpes-genital": [
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia oferece supressão com mais de 5 episódios por ano, por 4–6 meses. O Ministério da Saúde usa 6 ou mais por ano, por até 6 meses (pode ir a 2 anos). A dose é a mesma: aciclovir 400 mg 12/12 h. Entrou na prescrição." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Aciclovir 200 mg 5x/dia equivale a 400 mg 8/8 h; a segunda é mais fácil de seguir. Caso grave: 5–10 mg/kg EV 8/8 h." },
+  ],
+  "anafilaxia": [
+    { fonte: "PSZ", tipo: "concorda", texto: "Adrenalina IM no vasto lateral, 0,5 mg (meia ampola) acima de 50 kg. Doses práticas por peso: 25–50 kg, 0,3 mg; 10–25 kg, 0,15 mg; < 10 kg, 0,01 mg/kg (0,01 mL/kg da ampola de 1 mg/mL)." },
+  ],
+  "organofosforado": [
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia começa com 1–2 ampolas de atropina (0,5–1 mg) e não diz como subir. É pouco no caso grave: as referências de toxicologia usam 1–3 mg e dobram a cada 3–5 min. O alvo é pulmão seco, não a pupila. O site foi ajustado." },
+    { fonte: "PSZ", tipo: "concorda", texto: "Não existe dose máxima de atropina: repetir até controlar os sintomas muscarínicos. Pode consumir muitas ampolas; avisar a farmácia cedo." },
+  ],
+  "cocaina": [
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia dilui 1 ampola de diazepam em 8 mL de água destilada. O diazepam precipita em pouca água: a bula manda fazer puro e lento, ou diluir em pelo menos 250 mL de SF ou SG 5%. Quem pode ser diluído na seringa é o midazolam." },
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia diz que midazolam e diazepam IM têm absorção errática. Vale para o diazepam. O midazolam IM é bem absorvido e é a escolha sem acesso venoso, como no site." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Midazolam EV em doses de 3 mg, com pelo menos 5 min entre elas. Conferir a ampola: há de 1 mg/mL e de 5 mg/mL. Entrou na prescrição." },
+  ],
+  "iot": [
+    { fonte: "PSZ", tipo: "diverge", texto: "Erros de conta no guia para 70 kg: rocurônio 1,5 mg/kg dá 10,5 mL, não 7 mL (7 mL = 1 mg/kg); cetamina 1,5 mg/kg dá 2,1 mL, não 3 mL. Usar o cálculo pelo peso do site ou a calculadora de IOT." },
+    { fonte: "PSZ", tipo: "diverge", texto: "Midazolam em BIC: o guia inicia 5–8 mL/h da solução de 2 mg/mL, ou seja, 10–16 mg/h (0,14–0,23 mg/kg/h em 70 kg). É sedação profunda. O site começa em 0,02–0,1 mg/kg/h (0,7–3,5 mL/h); doses altas só no estado de mal epiléptico." },
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia trata cetamina e etomidato como igualmente estáveis. No estudo RSI (NEJM 2025, 2.365 adultos graves), a mortalidade foi igual (28% e 29%), mas a cetamina teve mais colapso circulatório na intubação (22% contra 17%)." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Fentanil não faz parte da sequência rápida do guia: demora 2–4 min para agir, baixa a pressão no choque e, em bolus rápido, pode causar tórax rígido (reverte com bloqueador). No site ele é opcional; evitar no paciente chocado." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "A cetamina vendida no Brasil como Ketamin® é escetamina, cerca de 2x mais potente que a mistura comum. A bula aceita 1–4,5 mg/kg (média 2 mg/kg) em 60 s; no choque, ficar no limite baixo." },
+  ],
+  "vasoativas": [
+    { fonte: "PSZ", tipo: "diverge", texto: "Vasopressina: o guia escreve 0,01–0,04 \"mcg/kg/min\". O certo é 0,01–0,04 UI/min, sem peso. A diluição dele (60 UI + 57 mL) dá 1 UI/mL: 0,03 UI/min = 1,8 mL/h. A do site dá 0,2 UI/mL: 9 mL/h. Não misturar as duas." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Noradrenalina mais concentrada: 20 mg (5 amp) + 180 mL = 100 mcg/mL; 32 mg (8 amp) + 218 mL de SG 5% = 128 mcg/mL. Digitar a concentração na calculadora. O guia aceita até 2 mcg/kg/min; acima de 0,25, já pensar em vasopressina." },
+    { fonte: "PSZ", tipo: "diverge", texto: "Nitroprussiato: o guia dilui em SF; a bula prefere SG 5%, como o site. A bula brasileira limita o adulto a 8 mcg/kg/min, e o teto de 10 não deve passar de 10 min (cianeto). O alerta entrou no site." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Atalho da dobutamina em cerca de 70 kg: na solução de 4 mg/mL, mL/h ≈ mcg/kg/min; na de 2 mg/mL, mL/h ≈ o dobro. Dopamina: o guia escreve ampola de \"50 mcg\"; o certo é 50 mg." },
+  ],
+  "hemocomponentes": [
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia pede plaquetas > 50.000 para cateter central, punção lombar, paracentese e toracocentese. A diretriz AABB/ICTMG (2025) baixou: 10.000 no cateter em local compressível, 20.000 na punção lombar ou procedimento de baixo risco e 50.000 na cirurgia maior. O site foi atualizado." },
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia usa plasma antes de procedimento com RNI > 1,5. O guia do Ministério da Saúde não recomenda plasma para corrigir exame sem sangramento. Varfarina com sangramento grave: preferir complexo protrombínico + vitamina K, se houver." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Indicações de hemácias irradiadas, lavadas e leucorreduzidas entraram no site. No guia, a reação ligada ao filtro aparece como \"febril hemolítica\"; o certo é febril não hemolítica." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Hemácias: acesso só para elas, sem remédio junto. Crioprecipitado: 1–1,5 U/10 kg; o Ministério da Saúde indica com fibrinogênio < 100 mg/dL, e o corte de 150–200 do site vale para sangramento grave ou obstétrico." },
   ],
 };
 
@@ -1062,5 +1125,92 @@ export const NOVOS_PS: Condicao[] = [
       { fonte: "PRV", tipo: "acrescenta", texto: "Se o corticoide nasal sozinho não bastar, a diretriz ARIA 2024–2025 sugere a associação de corticoide + anti-histamínico, os dois no mesmo spray (ex.: azelastina + fluticasona)." },
     ],
     fontes: ["PRV"],
+  },
+  // PS-04-04 (PSZ 1ª ed.)
+  {
+    id: "herpes-simples", titulo: "Herpes simples labial, oral e formas graves", area: "adulto", sistema: "Infecções",
+    tags: ["herpes", "herpes labial", "aciclovir", "valaciclovir", "gengivoestomatite", "encefalite herpética"],
+    resumo: "Antiviral VO cedo, de preferência no formigamento. EV só para doença grave, imunossuprimido ou encefalite.",
+    manejo: [
+      "Crise labial leve no paciente saudável some sozinha; tratar se for dolorosa, extensa ou frequente.",
+      "O remédio rende mais nas primeiras 24–48 h. Na 1ª infecção, tratar mesmo depois, se ainda surgem lesões.",
+      "Não furar as bolhas; lavar as mãos; não beijar nem dividir copo e batom até secar. Evitar contato com recém-nascido.",
+      "Crises muito frequentes: supressão diária, com reavaliação em 4–6 meses.",
+      "Aciclovir e valaciclovir são eliminados pelo rim: reduzir a dose na doença renal.",
+      "Lesão genital: ver Herpes genital.",
+    ],
+    alarme: [
+      "Febre com confusão, convulsão ou mudança de comportamento → encefalite: começar aciclovir EV sem esperar o exame do líquor.",
+      "Olho vermelho, dor ou lesão perto do olho → oftalmologista; não usar colírio com corticoide.",
+      "Recém-nascido, imunossuprimido ou eczema com lesões espalhadas → internar.",
+    ],
+    rx: [
+      { t: "Crise labial — receita", itens: [
+        { m: "Valaciclovir 500 mg", p: "2 g (4 cp) VO 12/12 h por 1 dia (2 doses), no começo dos sintomas.", o: "Reduzir se ClCr < 50." },
+        { m: "Aciclovir 200 mg", p: "1 cp VO 5x/dia (pular a dose da madrugada) por 5 dias.", o: "Alternativa: 400 mg 8/8 h por 5 dias." },
+        { m: "Dipirona 1 g", p: "1 cp VO 6/6 h se dor." },
+      ]},
+      { t: "1ª infecção (boca e gengiva) — receita", itens: [
+        { m: "Aciclovir 400 mg", p: "1 cp VO 8/8 h por 7–10 dias.", o: "Ou 200 mg 5x/dia." },
+      ]},
+      { t: "Supressão", itens: [
+        { m: "Aciclovir 400 mg", p: "1 cp VO 12/12 h por 4–6 meses; depois reavaliar." },
+      ]},
+      { t: "Grave (internação)", itens: [
+        { m: "Aciclovir 250 mg (frasco)", p: "Pele e mucosa: 5–10 mg/kg EV 8/8 h até melhorar; depois passar para VO.", o: "Correr em 1 h, com boa hidratação (pode cristalizar no rim).", k: { d: [5, 10] } },
+        { m: "Aciclovir 250 mg (frasco) — encefalite", p: "10 mg/kg EV 8/8 h por 14–21 dias.", o: "ClCr 30–49: 12/12 h; 10–29: 1x/dia.", k: { d: 10 } },
+      ]},
+    ],
+    notas: [
+      { fonte: "PSZ", tipo: "diverge", texto: "O guia usa 20 mg/kg EV 8/8 h para herpes neonatal e para encefalite. Essa dose é a do recém-nascido. No adulto com encefalite são 10 mg/kg 8/8 h: 20 mg/kg aumenta o risco de lesão renal e de confusão pelo remédio." },
+      { fonte: "PSZ", tipo: "diverge", texto: "O guia usa aciclovir por 5–10 dias em qualquer crise. Na recorrência, 5 dias bastam; 7–10 dias ficam para a 1ª infecção. Valaciclovir em 1 dia não está no guia e facilita a adesão." },
+      { fonte: "PSZ", tipo: "acrescenta", texto: "Supressão: o guia oferece acima de 5 crises por ano, com aciclovir 400 mg 12/12 h por 4–6 meses." },
+    ],
+    fontes: ["PSZ"],
+  },
+  {
+    id: "antimicrobianos", titulo: "Antimicrobianos — doses usuais no adulto e ajuste renal", area: "adulto", sistema: "Infecções",
+    tags: ["antibiótico", "atb", "dose", "clearance", "ajuste renal", "amoxicilina", "ceftriaxona", "ciprofloxacino", "levofloxacino", "meropenem", "tazocin"],
+    resumo: "Consulta rápida de dose. A escolha e a duração dependem do foco: ver a condição específica.",
+    manejo: [
+      "Antes de prescrever: alergia, função renal, gestação e antibiótico usado nos últimos 3 meses.",
+      "Na sepse, a 1ª dose é sempre cheia; o ajuste renal vale para as seguintes. Usar a calculadora de clearance.",
+      "Sem ajuste renal de rotina: ceftriaxona, azitromicina, doxiciclina e metronidazol.",
+      "Doses para ClCr baixo valem para quem não faz diálise; na diálise, falar com a farmácia ou a nefrologia.",
+      "Quinolona: risco de ruptura de tendão (mais em > 60 anos, com corticoide ou transplante), QT longo e hipoglicemia. Deixar para quando não houver opção mais segura.",
+      "Gestante: evitar quinolona e doxiciclina.",
+      "Reavaliar em 48–72 h: culturas, passar para VO, encurtar ou suspender.",
+    ],
+    alarme: ["Anafilaxia prévia a penicilina: não usar amoxicilina, piperacilina nem benzatina sem avaliação."],
+    rx: [
+      { t: "Via oral", itens: [
+        { m: "Amoxicilina + clavulanato 875/125 mg", p: "1 cp 12/12 h (ou 500/125 mg 8/8 h), com comida.", o: "ClCr < 30: não usar o de 875; 500/125 mg 12/12 h." },
+        { m: "Cefuroxima 500 mg", p: "1 cp 12/12 h, com comida.", o: "ClCr < 30: 1x/dia." },
+        { m: "Azitromicina 500 mg", p: "1 cp 1x/dia por 3–5 dias.", o: "Prolonga o QT." },
+        { m: "Claritromicina 500 mg", p: "1 cp 12/12 h.", o: "ClCr < 30: 1x/dia. Muitas interações (sinvastatina, colchicina)." },
+        { m: "Ciprofloxacino 500 mg", p: "1 cp 12/12 h.", o: "ClCr < 30: 1x/dia. Longe de leite, cálcio e ferro." },
+        { m: "Levofloxacino 750 mg", p: "1 cp 1x/dia.", o: "ClCr 20–49: 750 mg em dias alternados." },
+        { m: "Sulfametoxazol + trimetoprima 800/160 mg", p: "1 cp 12/12 h.", o: "ClCr 15–30: metade da dose; < 15: evitar. Sobe o potássio, mais com IECA/BRA ou espironolactona." },
+        { m: "Doxiciclina 100 mg", p: "1 cp 12/12 h, com água e sem deitar por 30 min." },
+        { m: "Metronidazol 400 mg", p: "1 cp 8/8 h.", o: "Sem álcool durante o uso e por 3 dias." },
+        { m: "Fosfomicina 3 g (envelope)", p: "Dose única ao deitar, com a bexiga vazia.", o: "Só para cistite." },
+      ]},
+      { t: "Endovenosa", itens: [
+        { m: "Ceftriaxona 1 g", p: "1–2 g 1x/dia.", o: "Meningite: 2 g 12/12 h." },
+        { m: "Cefepima 1 g", p: "1–2 g 12/12 h; grave ou Pseudomonas: 2 g 8/8 h.", o: "Ajustar se ClCr < 60: em excesso causa confusão e convulsão." },
+        { m: "Piperacilina + tazobactam 4,5 g", p: "4,5 g 8/8 h; sepse ou Pseudomonas: 6/6 h.", o: "ClCr < 20: 4,5 g 12/12 h." },
+        { m: "Meropeném 1 g", p: "1 g 8/8 h.", o: "ClCr 26–50: 1 g 12/12 h; 10–25: 500 mg 12/12 h. Reservar para resistente (ESBL)." },
+        { m: "Ciprofloxacino 400 mg/200 mL", p: "400 mg 12/12 h, em 1 h; Pseudomonas: 8/8 h.", o: "ClCr < 30: 1x/dia." },
+        { m: "Levofloxacino 500 mg/100 mL", p: "750 mg 1x/dia (500 mg em infecção leve), em 60–90 min.", o: "Mesmo ajuste da via oral." },
+      ]},
+      { t: "Intramuscular", itens: [
+        { m: "Penicilina G benzatina 1.200.000 UI", p: "Faringoamigdalite: 1,2 milhão UI dose única. Sífilis: ver a condição.", o: "IM profunda. Nunca EV (parada cardíaca)." },
+      ]},
+    ],
+    notas: [
+      { fonte: "PSZ", tipo: "acrescenta", texto: "A lista de base é a do guia, que só traz dose e intervalo. Ajuste renal, alertas e doses para infecção grave foram somados com tabela hospitalar atual (Vanderbilt, 2025)." },
+      { fonte: "PSZ", tipo: "diverge", texto: "O guia usa levofloxacino EV 500 mg 1x/dia e cefepima 1 g 12/12 h. Em pneumonia, pielonefrite ou sepse essas doses são baixas: usar levofloxacino 750 mg e cefepima 2 g." },
+    ],
+    fontes: ["PSZ"],
   },
 ];

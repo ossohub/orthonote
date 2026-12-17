@@ -513,11 +513,22 @@ export const ADULTO_2: Condicao[] = [
     id: "herpes-genital", titulo: "Herpes genital", area: "adulto", sistema: "Genitourinário",
     tags: ["ist", "aciclovir", "úlcera genital"],
     resumo: "Primeiro episódio 7–10 dias; recorrência 5 dias, iniciar nos pródromos.",
-    manejo: ["Higiene local, analgesia.", "Rastrear outras ISTs."],
+    manejo: [
+      "Higiene local, analgesia.",
+      "Rastrear outras ISTs.",
+      "Seis ou mais crises por ano: oferecer supressão diária.",
+      "Gestante: tratar o 1º episódio em qualquer trimestre; se foi na gestação ou se recidiva muito, supressão a partir de 36 semanas. Lesão ativa no parto: cesárea.",
+    ],
     rx: [
       { t: "Alta — receita", itens: [
         { m: "Aciclovir 400 mg", p: "1º episódio: 1 cp VO 8/8 h por 7–10 dias. Recorrência: 1 cp 8/8 h por 5 dias." },
         { m: "Valaciclovir 500 mg", p: "1º episódio: 1 g 12/12 h por 7–10 dias. Recorrência: 500 mg 12/12 h por 3 dias." },
+      ]},
+      { t: "Supressão", itens: [
+        { m: "Aciclovir 400 mg", p: "1 cp VO 12/12 h por até 6 meses; depois reavaliar (pode ir a 2 anos).", o: "Gestante a partir de 36 semanas: 400 mg 8/8 h. Controlar função renal." },
+      ]},
+      { t: "Grave ou imunossuprimido (internação)", itens: [
+        { m: "Aciclovir 250 mg", p: "5–10 mg/kg EV 8/8 h por 5–7 dias, em 1 h, com hidratação.", o: "Ajustar ao rim.", k: { d: [5, 10] } },
       ]},
     ],
     fontes: ["PSZ"],

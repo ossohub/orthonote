@@ -339,7 +339,7 @@ export const ADULTO_3: Condicao[] = [
       "Hipocalcemia com fósforo alto: corrigir o fósforo antes, se possível (cálcio EV pode precipitar com o fosfato).",
       "Hipercalcemia grave (> 14 ou sintomas): SF vigoroso, calcitonina e bisfosfonato; furosemida só após volemia.",
       "Magnésio: na reposição lenta, não passar de ~6 g de sulfato/dia (3 g se ClCr < 30) e dosar Mg, K, Ca e P nos dias seguintes.",
-      "Hipermagnesemia sintomática: gluconato de cálcio, suspender Mg, diurético/diálise.",
+      "Hipermagnesemia (quase sempre doença renal ou sulfato de Mg): suspender toda fonte de Mg, inclusive antiácido e laxante. Perto de 12 mg/dL somem os reflexos; depois vêm hipotensão e parada respiratória; > 15, risco de PCR.",
     ],
     rx: [
       { t: "Hipocalcemia", itens: [
@@ -353,6 +353,11 @@ export const ADULTO_3: Condicao[] = [
       ]},
       { t: "Hipomagnesemia", itens: [
         { m: "Sulfato de magnésio 10% (1 g/10 mL)", p: "1–2 g EV em 1 h (grave/arritmia: 2 g em 10–15 min)." },
+      ]},
+      { t: "Hipermagnesemia", itens: [
+        { m: "Gluconato de cálcio 10% (10 mL)", p: "Se sintomas ou ECG alterado: 10–20 mL em 50–100 mL de SF EV em 5–10 min, com monitor; repetir se os sintomas voltarem.", o: "Antagoniza o Mg, não o elimina." },
+        { m: "Furosemida 20 mg/2 mL", p: "0,5–1 mg/kg EV, até 4/4 h, com SF se não houver hipervolemia.", o: "Só ajuda se o rim funciona.", k: { d: [0.5, 1], c: 10, f: "mL" } },
+        { m: "Hemodiálise", p: "Caso grave, refratário ou com insuficiência renal: chamar a nefrologia cedo." },
       ]},
     ],
     fontes: ["PSZ"],
