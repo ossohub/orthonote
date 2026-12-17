@@ -110,13 +110,16 @@ export const NOVOS_SRIP: Topico[] = [
   },
   {
     id: "r-psicologia", titulo: "Aspectos psicológicos da lesão e da reabilitação", area: "reabilitacao", grupo: "Geral",
-    tags: ["psicologia", "medo de nova lesão", "cinesiofobia", "metas", "imagética", "retorno ao esporte"],
-    resumo: "A lesão gera estresse e medo; metas, autoconversa positiva, imagética e apoio social melhoram adesão e retorno.",
+    tags: ["psicologia", "medo de nova lesão", "cinesiofobia", "metas", "imagética", "adesão", "estresse", "saúde mental", "retorno ao esporte"],
+    resumo: "A lesão gera estresse e medo; metas, autoconversa positiva, imagética e apoio social melhoram a adesão e reduzem o medo. Saber quando encaminhar.",
     secoes: [
-      { t: "Reações comuns", itens: ["Negação, raiva, frustração, tristeza e, por fim, aceitação — o atleta pode oscilar entre elas.", "Medo de nova lesão (cinesiofobia) é causa frequente de não voltar ao nível anterior, mesmo com o corpo pronto."] },
-      { t: "Estratégias", itens: ["Metas: de curto, médio e longo prazo, específicas e mensuráveis, combinadas com o atleta.", "Autoconversa (self-talk) positiva e estratégias de enfrentamento.", "Imagética: ensaiar mentalmente o gesto esportivo durante a fase sem treino.", "Manter o atleta ligado à equipe (apoio social).", "Avaliar prontidão psicológica antes do retorno (ex.: ACL-RSI, TSK) e encaminhar à psicologia do esporte quando necessário."] },
+      { t: "Reações comuns", itens: ["Choque ou negação, raiva, barganha ('faço tudo certo se puder voltar'), tristeza e aceitação. Não é uma sequência fixa: o atleta pode pular, repetir ou não ter nenhuma delas.", "Raiva dirigida à equipe: manter a calma, deixar falar e reconhecer o sentimento, sem rebater.", "Medo de nova lesão (cinesiofobia) é causa frequente de não voltar ao nível anterior, mesmo com o corpo pronto."] },
+      { t: "Quem precisa de mais atenção", itens: ["Fase de estresse alto: luto, separação, problemas no clube, ou vários pequenos aborrecimentos somados.", "Lesão grave anterior, ansiedade, baixa autoestima, pouco apoio da família ou da equipe.", "Quem foge do problema (evita falar, usa álcool ou outras drogas)."] },
+      { t: "Estratégias", itens: ["Metas: de curto, médio e longo prazo, específicas, mensuráveis, realistas e com data, combinadas com o atleta. Focar no que ele controla (ex.: fazer os exercícios 3 vezes ao dia), não em comparação com outros.", "Autoconversa (self-talk) positiva ou de instrução ('joelho alinhado') e estratégias de enfrentamento.", "Imagética: ensaiar mentalmente o gesto esportivo durante a fase sem treino. Se a cena da lesão volta à cabeça, trocar por imagens de movimento bem feito.", "Relaxamento: respiração lenta ou contrair e soltar um grupo muscular de cada vez.", "Manter o atleta ligado à equipe (apoio social).", "Explicar a lesão e mostrar uma linha do tempo até o retorno, com imagens ou modelo anatômico."] },
+      { t: "Adesão ao tratamento", itens: ["Decidir o plano junto com o atleta: quem participa da escolha segue melhor.", "Faz de menos: perguntar o que atrapalha (dor, transporte, horário, falta de resultado visível) e ajustar o plano.", "Faz demais: comum em quem tem pressa, é perfeccionista ou sofre pressão do clube. Definir também o limite máximo de exercícios.", "Diário simples dos exercícios em casa ajuda a acompanhar."] },
+      { t: "Retorno e encaminhamento", itens: ["Avaliar prontidão psicológica antes do retorno (ex.: ACL-RSI, TSK).", "Encaminhar à psicologia do esporte quando o medo ou a desmotivação travam a reabilitação.", "Encaminhar ao psiquiatra ou psicólogo clínico: tristeza ou ansiedade que persistem ou atrapalham a rotina, sinais de transtorno alimentar, abuso de álcool ou drogas.", "Desesperança ou fala sobre morte: perguntar diretamente sobre ideia de suicídio, não deixar a pessoa sozinha se houver risco e encaminhar com urgência."] },
     ],
-    ver: ["r-principios"],
+    ver: ["r-principios", "r-lca", "f-triagem", "l-overtraining"],
     fontes: ["SRIP"],
   },
   {
