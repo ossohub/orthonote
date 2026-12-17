@@ -435,7 +435,7 @@ export const ADULTO_1: Condicao[] = [
     rx: [
       { t: "Alta — receita", itens: [
         { m: "Prednisona 20 mg", p: "1 mg/kg/dia VO (máx. 60 mg) por 7 dias (ou 60 mg/dia 5 dias e reduzir em 5 dias)." },
-        { m: "Valaciclovir 500 mg", p: "1 g VO 8/8 h por 7 dias (casos graves).", o: "Alternativa: aciclovir 400 mg 5x/dia por 7 dias." },
+        { m: "Valaciclovir 500 mg", p: "1 g VO 8/8 h por 7 dias (casos graves).", o: "Alternativa no Bell: aciclovir 400 mg 5x/dia por 10 dias (pular a dose da madrugada). Ajustar os dois ao rim." },
         { m: "Lágrima artificial (carmelose 0,5%)", p: "1 gota no olho afetado de 2/2 h acordado; pomada + oclusão à noite." },
       ]},
     ],
@@ -527,6 +527,9 @@ export const ADULTO_1: Condicao[] = [
       { t: "Internação", itens: [
         { m: "Ceftriaxona 1 g", p: "1–2 g EV 1x/dia." },
         { m: "Azitromicina 500 mg", p: "500 mg EV/VO 1x/dia." },
+        { m: "Claritromicina 500 mg EV", p: "500 mg em 250 mL de SF 0,9%, EV em 60 min, 12/12 h.", o: "Alternativa à azitromicina. Alarga o QT e interage com muitos remédios (ex.: sinvastatina, colchicina)." },
+        { m: "Ampicilina + sulbactam 3 g", p: "3 g EV 6/6 h.", o: "Alternativa à ceftriaxona, também junto com macrolídeo. Ajustar ao rim." },
+        { m: "Levofloxacino 750 mg", p: "750 mg EV/VO 1x/dia, sozinho.", o: "Se não puder usar betalactâmico. Ajustar ao rim; cuidado com QT longo e aneurisma de aorta." },
       ]},
       { t: "Sintomáticos", itens: [
         { m: "Dipirona 1 g", p: "1 cp VO 6/6 h se febre ou dor." },

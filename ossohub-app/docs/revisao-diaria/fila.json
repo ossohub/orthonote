@@ -1545,7 +1545,24 @@
    "paginas": "61–80",
    "fonte": "PRV",
    "alvo": "ps",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-17",
+   "resumo": "Dor lombar, otorrino, pulmão e psiquiatria. Corrigidos: duração do aciclovir no Bell (10 dias, não 7) e teto do haloperidol IM. Entraram tiocolchicosídeo na lombalgia, opções de internação na pneumonia e gotas de clonazepam na ansiedade. 3 condições novas (otite externa, cerume impactado, rinite alérgica) e 31 notas PRV, com doses conferidas em bulas e diretrizes.",
+   "ids": [
+    "lombalgia",
+    "analgesia",
+    "faringo",
+    "sinusite",
+    "bell",
+    "asma",
+    "pac",
+    "agitacao",
+    "abstinencia",
+    "ansiedade",
+    "otite-externa",
+    "cerume",
+    "rinite-alergica"
+   ]
   },
   {
    "id": "PS-04-04",

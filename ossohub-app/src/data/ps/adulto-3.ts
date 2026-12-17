@@ -57,6 +57,7 @@ export const ADULTO_3: Condicao[] = [
         { m: "Cetoprofeno 100 mg", p: "100 mg em 100 mL SF EV em 20 min (ou 100 mg IM)." },
         { m: "Dipirona 1 g/2 mL", p: "1 g EV diluída." },
         { m: "Orfenadrina 60 mg/2 mL (Dorflex® inj.)", p: "60 mg IM/EV lento.", o: "Relaxante; evitar em glaucoma/HPB." },
+        { m: "Tiocolchicosídeo 4 mg/2 mL (Coltrax® inj.)", p: "4 mg IM; se repetir, 12/12 h (máx. 8 mg/dia, até 5 dias).", o: "Alternativa à orfenadrina. Proibido na gestação, na amamentação, em < 16 anos e em mulher fértil sem contracepção eficaz; cuidado em epilepsia." },
         { m: "Dexametasona 4 mg/mL", p: "10 mg IM/EV dose única (radiculopatia)." },
         { m: "Tramadol 100 mg/2 mL", p: "50–100 mg em 100 mL SF EV se dor forte." },
       ]},
@@ -149,7 +150,7 @@ export const ADULTO_3: Condicao[] = [
         { m: "Haloperidol 5 mg", p: "1 cp VO + lorazepam 2 mg VO." },
       ]},
       { t: "Intramuscular", itens: [
-        { m: "Haloperidol 5 mg/mL + prometazina 50 mg/2 mL", p: "Haloperidol 5 mg IM + prometazina 50 mg IM; repetir em 30–60 min se necessário." },
+        { m: "Haloperidol 5 mg/mL + prometazina 50 mg/2 mL", p: "Haloperidol 5 mg IM + prometazina 50 mg IM; repetir só o haloperidol em 30–60 min se necessário (máx. usual 15–20 mg/dia)." },
         { m: "Midazolam 15 mg/3 mL", p: "7,5–15 mg IM; repetir em 30 min.", o: "Preferir na intoxicação por estimulante/abstinência." },
         { m: "Olanzapina 10 mg (IM)", p: "10 mg IM.", o: "Não associar com benzodiazepínico parenteral." },
       ]},
@@ -185,8 +186,8 @@ export const ADULTO_3: Condicao[] = [
     ],
     rx: [
       { t: "No PS", itens: [
-        { m: "Clonazepam 0,5 mg", p: "0,5–1 mg sublingual/VO dose única." },
-        { m: "Diazepam 10 mg", p: "5–10 mg VO dose única." },
+        { m: "Clonazepam 0,5 mg ou gotas 2,5 mg/mL", p: "0,25–0,5 mg VO dose única (até 1 mg se crise intensa).", o: "Gotas: 1 gota = 0,1 mg; 5 gotas = 0,5 mg." },
+        { m: "Diazepam 5 ou 10 mg", p: "5–10 mg VO dose única.", o: "Começar com 5 mg. Evitar em idoso e hepatopata." },
       ]},
     ],
     fontes: ["PSZ"],

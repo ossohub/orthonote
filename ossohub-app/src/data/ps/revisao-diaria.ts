@@ -282,6 +282,9 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "PRV", tipo: "acrescenta", texto: "Dor moderada no PS: o guia monta dipirona 1 g EV + dexametasona 10 mg EV + diclofenaco 75 mg IM. O corticoide é só dose única no PS, nunca na receita de casa. Dipirona EV pode ser diluída até 20 mL de AD." },
     { fonte: "PRV", tipo: "diverge", texto: "Na receita de alta, o guia usa tramadol 50 mg de 6/6 h só se dor intensa que não cedeu ao esquema inicial; o site usa 8/8 h por até 3 dias. Os dois ficam abaixo de 400 mg/dia; usar pelo menor tempo possível." },
     { fonte: "PRV", tipo: "acrescenta", texto: "Alta para dor leve a moderada: dipirona 500 mg 1–2 cp 6/6 h se dor, e, se preciso, diclofenaco 50 mg 8/8 h por no máximo 5 dias." },
+    // PS-02-04 (PRV)
+    { fonte: "PRV", tipo: "acrescenta", texto: "Outros AINE do guia, por até 5 dias: tenoxicam 20 mg 1x/dia (VO ou EV lento) e cetorolaco 10 mg sublingual até 8/8 h. Os 5 dias do cetorolaco contam junto com o que foi feito EV/IM." },
+    { fonte: "PRV", tipo: "diverge", texto: "O guia libera paracetamol + codeína 500/30 mg e paracetamol + tramadol 325/37,5 mg de 4/4 h; o site usa 6/6 h. De 4/4 h, somar o paracetamol de outras receitas (máx. 4 g/dia; 2–3 g em hepatopata ou etilista)." },
   ],
   // PED-02-01 (MPP) — reanimação pediátrica
   "p-iot": [
@@ -336,8 +339,11 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "PRV", tipo: "acrescenta", texto: "Orientar repouso em quarto escuro e silencioso e compressa gelada na têmpora por 20 min. Na alta, ondansetrona 4 mg 8/8 h se náusea." },
   ],
   bell: [
-    { fonte: "PSZ", tipo: "diverge", texto: "O guia dá aciclovir 400 mg de 4/4 h (pulando a dose da madrugada) por 10 dias a todos, com prednisona 1 mg/kg/dia por 7–10 dias. O antiviral sozinho não funciona e somado ao corticoide traz pouco ganho; o site o reserva para casos graves ou Ramsay Hunt, por 7 dias." },
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia dá aciclovir 400 mg de 4/4 h (pulando a dose da madrugada) por 10 dias a todos, com prednisona 1 mg/kg/dia por 7–10 dias. O antiviral sozinho não funciona e somado ao corticoide traz pouco ganho; o site o reserva para casos graves ou Ramsay Hunt." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "Proteção do olho: colírio lubrificante de 1/1 a 2/2 h, pomada oftálmica (ex.: Epitegel®) à noite e tampão para dormir se o olho não fecha. Encaminhar para fisioterapia facial." },
+    // PS-02-04 (PRV)
+    { fonte: "PRV", tipo: "diverge", texto: "O guia faz prednisona 60 mg/dia por 5 dias e cai direto para 10 mg/dia por mais 5 dias, ou 60 mg/dia por 7 dias. O site segue os estudos: 60 mg por 5 dias e descida gradual (cerca de 10 mg a menos por dia). Os dois somam até 10 dias." },
+    { fonte: "PRV", tipo: "concorda", texto: "Antiviral só no quadro grave e sempre junto com o corticoide: valaciclovir 1 g 8/8 h por 7 dias ou aciclovir 400 mg 5x/dia por 10 dias (ex.: 6, 10, 14, 18 e 22 h). O site trazia 7 dias para o aciclovir e foi corrigido para 10. Revisão da AAFP (2023) propõe oferecer a associação a todos, para reduzir sincinesia." },
   ],
   meningite: [
     { fonte: "PSZ", tipo: "diverge", texto: "Quimioprofilaxia: o guia coloca rifampicina 600 mg 1x/dia por 4 dias (criança 20 mg/kg) sob o meningococo. Esse é o esquema do Haemophilus. Para meningococo, o Ministério da Saúde usa 600 mg de 12/12 h por 2 dias (criança 10 mg/kg; < 1 mês 5 mg/kg), como o site. O esquema do Haemophilus entrou na prescrição." },
@@ -353,6 +359,10 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     // PS-01-03 (PSZ 2ª ed.) — asma/DPOC, pneumonia, TB, pneumotórax, otorrino
     { fonte: "PSZ", tipo: "acrescenta", texto: "Com salbutamol em dose alta e repetida, monitorizar e dosar potássio: o beta-2 baixa o K⁺. Na crise grave, o guia lembra que essas doses podem ser ultrapassadas sob monitorização." },
     { fonte: "PSZ", tipo: "diverge", texto: "O guia escreve ipratrópio spray 2–3 jatos como 400–600 mcg. O spray vendido no Brasil tem 20 mcg/jato: 2–3 jatos dão só 40–60 mcg. Na crise, usar 4–8 jatos com espaçador ou a nebulização de 500 mcg." },
+    // PS-02-04 (PRV)
+    { fonte: "PRV", tipo: "diverge", texto: "Na alta, o guia deixa salbutamol 8 jatos a cada 20 min se piorar e só manda manter o remédio de controle. Quem precisa dessa dose deve voltar ao PS. E ninguém deve sair só com salbutamol: a GINA pede corticoide inalatório para todos, de preferência budesonida + formoterol, como no site." },
+    { fonte: "PRV", tipo: "acrescenta", texto: "Forma prática do guia para o spray: começar com 4 jatos e somar 2 a cada etapa de 20 min se não melhorar (4, 6, 8), até 10; depois, 4–10 jatos de 1/1 h. Hidrocortisona 200 mg em 50 mL de SF, EV em 15 min, se não aceitar VO." },
+    { fonte: "PRV", tipo: "diverge", texto: "O guia só dá oxigênio com SpO₂ < 92%. O site usa alvo de 93–95% no adulto (GINA), sem buscar 100%." },
   ],
   // PS-02-02 (PRV) — alergia, celulite, CAD, hipoglicemia, cólica e constipação
   alergia: [
@@ -431,10 +441,16 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "PSZ", tipo: "acrescenta", texto: "Critério europeu (EPOS) para pensar em bactéria: 3 de 5 — secreção com cor alterada, dor local forte (muitas vezes de um lado), febre > 38 °C, PCR/VHS alta e piora depois de melhora. A budesonida do guia (32 mcg, 2 jatos por narina 12/12 h) dá a mesma dose diária do site." },
     // PS-01-03 (PSZ 2ª ed.) — asma/DPOC, pneumonia, TB, pneumotórax, otorrino
     { fonte: "PSZ", tipo: "acrescenta", texto: "Outras opções orais do guia: cefuroxima 500 mg 12/12 h por 7 dias (alergia não grave à penicilina) e clindamicina 300 mg 8/8 h. A clindamicina sozinha não cobre Haemophilus nem Moraxella: na falha, preferir doxiciclina ou levofloxacino." },
+    // PS-02-04 (PRV)
+    { fonte: "PRV", tipo: "diverge", texto: "O guia aceita amoxicilina 500 mg 8/8 h sozinha, por 7 dias. Serve para quadro leve, sem antibiótico recente nem comorbidade; nos demais, amoxicilina + clavulanato, como no site." },
+    { fonte: "PRV", tipo: "diverge", texto: "O guia lista levofloxacino 500 mg 1x/dia por 7 dias ao lado das penicilinas. O site usa 750 mg por 5 dias e só na falha ou na alergia: quinolona tem risco de lesão de tendão, neuropatia e aneurisma de aorta." },
   ],
   faringo: [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia trata com amoxicilina + clavulanato 875/125 mg 12/12 h por 10 dias. O estreptococo do grupo A continua sensível à penicilina: amoxicilina sozinha basta (site); o clavulanato só soma diarreia e custo." },
     { fonte: "PSZ", tipo: "diverge", texto: "Corticoide: o guia usa prednisolona 60 mg por 3 dias; o site usa dexametasona 10 mg em dose única. Os dois aliviam a dor; uma dose costuma bastar." },
+    // PS-02-04 (PRV)
+    { fonte: "PRV", tipo: "concorda", texto: "Penicilina benzatina 1.200.000 UI IM em dose única (600.000 UI até 27 kg) ou amoxicilina 500 mg 8/8 h por 10 dias, como no site." },
+    { fonte: "PRV", tipo: "acrescenta", texto: "Preparo da benzatina em pó: o guia usa 4 mL de AD por frasco de 1.200.000 UI. Conferir a bula do produto, pois há apresentação já pronta. Só IM profundo, nunca EV." },
   ],
   dpoc: [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia mantém prednisolona 40 mg por 7 dias. A GOLD usa 5 dias (o estudo REDUCE mostrou que 5 dias equivalem a 14), como o site." },
@@ -447,6 +463,10 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
   ],
   pac: [
     { fonte: "PSZ", tipo: "diverge", texto: "Com comorbidade, o guia associa amoxicilina + clavulanato a azitromicina 500 mg por 7 dias. No combinado, o macrolídeo precisa só de 3–5 dias (1,5 g no total). Sem comorbidade, amoxicilina 1 g 8/8 h basta; o clavulanato fica para quem tem comorbidade ou usou antibiótico há pouco." },
+    // PS-02-04 (PRV)
+    { fonte: "PRV", tipo: "diverge", texto: "O guia faz ceftriaxona 1 g EV 12/12 h e claritromicina EV por 7 dias. O site usa 1–2 g 1x/dia (mesma dose diária, uma aplicação só). Se o paciente estiver estável e sem febre, 5 dias costumam bastar." },
+    { fonte: "PRV", tipo: "diverge", texto: "Sem comorbidade, o guia também aceita amoxicilina + clavulanato ou levofloxacino 750 mg por 5 dias. O site começa com amoxicilina 1 g 8/8 h e guarda a quinolona para alergia, comorbidade ou falha." },
+    { fonte: "PRV", tipo: "acrescenta", texto: "Na internação, outras opções do guia junto com o macrolídeo: cefotaxima 2 g EV 8/8 h ou ampicilina + sulbactam 3 g EV 6/6 h. Sozinho: levofloxacino 750 mg 1x/dia. Entraram na prescrição do site, menos a cefotaxima." },
   ],
   diarreia: [
     { fonte: "PSZ", tipo: "diverge", texto: "Na diarreia infecciosa, o guia soma ciprofloxacino 5 dias + metronidazol 7 dias para todos. O site só usa antibiótico na disenteria com febre ou toxemia (ciprofloxacino 3 dias ou azitromicina). Metronidazol só se suspeita de giárdia, ameba ou C. difficile." },
@@ -561,6 +581,12 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
   ],
   lombalgia: [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia usa ciclobenzaprina 10 mg 12/12 h. A dose de 5 mg alivia igual e dá menos sono; o site mantém 5 mg à noite. O guia também lista Torsilax® (diclofenaco + carisoprodol + paracetamol + cafeína) até 8/8 h por 7 dias: são 4 drogas, com risco de somar AINE ou paracetamol de outras receitas." },
+    // PS-02-04 (PRV)
+    { fonte: "PRV", tipo: "diverge", texto: "O guia usa ciclobenzaprina 5 mg 8/8 h por até 5 dias. É a dose de bula, mas dá sono de dia; o site prefere 1 cp à noite e sobe para 8/8 h só se for bem tolerada e a pessoa não dirigir nem operar máquina." },
+    { fonte: "PRV", tipo: "diverge", texto: "Na dor refratária, o guia usa tramadol ou codeína. O estudo OPAL (Lancet 2023) testou oxicodona por até 6 semanas na dor lombar e cervical aguda: igual ao placebo e com mais constipação. Opioide só como resgate no PS ou por pouquíssimos dias." },
+    { fonte: "PRV", tipo: "acrescenta", texto: "Esquema do guia no PS: dipirona 1 g EV + diclofenaco 75 mg IM + tiocolchicosídeo 4 mg IM. Serve quando não há acesso ou bomba para o cetoprofeno EV. Usar um AINE só: não somar diclofenaco e cetoprofeno. O tiocolchicosídeo entrou na prescrição do site." },
+    { fonte: "PRV", tipo: "acrescenta", texto: "Combinados com carisoprodol (Tandene®, Trimusk®, Torsilax®, Mioflex A®): o guia usa 1 cp 12/12 h por até 7 dias. Cada comprimido já leva diclofenaco 50 mg e paracetamol 300 mg: não receitar junto com outro AINE." },
+    { fonte: "PRV", tipo: "concorda", texto: "Repouso absoluto é contraindicado. Calor local por 20 min, 4x/dia, e correção de postura e ergonomia." },
   ],
   acatisia: [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia deixa o propranolol para quando o benzodiazepínico falha. Na acatisia, o propranolol em dose baixa (10–20 mg 2–3x/dia, máx. 60 mg/dia) costuma ser a 1ª escolha; evitar em asma e DPOC. Mirtazapina 15 mg à noite é outra opção e entrou no site." },
@@ -572,9 +598,20 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
   agitacao: [
     { fonte: "PSZ", tipo: "acrescenta", texto: "O guia associa haloperidol 1–4 mg IM com midazolam 7,5 mg IM no paciente que não aceita abordagem verbal; a prometazina pode ser repetida a cada 30 min até 3 vezes. Associação válida, mas exige oxímetro e observação." },
     { fonte: "PSZ", tipo: "diverge", texto: "O guia usa clorpromazina 25 mg VO a cada 30 min no paciente que aceita via oral. Ela derruba a pressão e baixa o limiar de convulsão; o site prefere risperidona ou haloperidol VO, com ou sem benzodiazepínico." },
+    // PS-02-04 (PRV)
+    { fonte: "PRV", tipo: "diverge", texto: "O guia repete haloperidol 5 mg IM a cada 30 min até 15–30 mg/dia. O site para em 15–20 mg/dia: acima disso aumentam distonia e QT longo, sem sedar mais. Se 2 doses falharem, trocar a estratégia (midazolam) e rever causa orgânica." },
+    { fonte: "PRV", tipo: "concorda", texto: "Haloperidol 5 mg + prometazina 50 mg IM é o esquema de escolha; a prometazina entra em dose única. Fazer ECG assim que der e vigiar pressão e sedação." },
+  ],
+  abstinencia: [
+    // PS-02-04 (PRV)
+    { fonte: "PRV", tipo: "diverge", texto: "O guia limita o diazepam a 40 mg/dia VO e 20 mg/dia EV, e o lorazepam a 10 mg/dia. Na abstinência grave ou no delirium tremens isso pode ser pouco: a ASAM não fixa teto e guia a dose pelos sintomas. O site segue a CIWA-Ar, com monitor, oxímetro e material de via aérea à mão. Precisou de muito? UTI." },
+    { fonte: "PRV", tipo: "acrescenta", texto: "O esquema do guia não cita tiamina. Ela é obrigatória: dar antes da glicose a todo paciente em abstinência, como no site." },
+    { fonte: "PRV", tipo: "concorda", texto: "Abstinência moderada: diazepam 10 mg VO ou lorazepam 2 mg VO de 1/1 h até melhorar. Grave: diazepam 10–20 mg EV, repetindo a cada 10 min. EV lento (máx. 5 mg/min)." },
   ],
   ansiedade: [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia começa com clonazepam 2 mg VO. No PS basta 0,5–1 mg, como no site; doses altas sedam demais, sobretudo em idoso. Lorazepam 0,5–2 mg é opção no idoso e no hepatopata." },
+    // PS-02-04 (PRV)
+    { fonte: "PRV", tipo: "acrescenta", texto: "Doses do guia, menores e suficientes na maioria: clonazepam 0,25–0,5 mg (3 a 5 gotas), alprazolam 0,25–0,5 mg ou diazepam 5 mg, VO, dose única. O alprazolam age rápido, mas tem mais rebote e dependência: não mandar para casa." },
   ],
   hipercalemia: [
     { fonte: "PSZ", tipo: "acrescenta", texto: "O guia faz a solução polarizante com 10 UI de insulina regular em 100 mL de glicose 50% ou 500 mL de glicose 10%, em 1 h, e repete até de 4/4 h. Furosemida 0,5–1 mg/kg EV. Diálise se refratária ou com indicação dialítica." },
@@ -924,5 +961,106 @@ export const NOVOS_PS: Condicao[] = [
       ]},
     ],
     fontes: ["PSZ"],
+  },
+  // PS-02-04 (PRV)
+  {
+    id: "otite-externa", titulo: "Otite externa aguda", area: "adulto", sistema: "Otorrino",
+    tags: ["otite", "ouvido", "otalgia", "otite do nadador", "gotas otológicas", "ciprofloxacino", "otite externa necrotizante"],
+    resumo: "Dor ao puxar a orelha ou apertar o trago, com canal inchado: gota otológica com antibiótico por 7 dias e analgésico. Antibiótico oral só em casos selecionados.",
+    manejo: [
+      "Otoscopia: ver se o tímpano está íntegro antes de escolher a gota. Tímpano que não dá para ver conta como possível perfuração.",
+      "Tímpano perfurado, tubo de ventilação ou dúvida: só gota não ototóxica (quinolona sem neomicina). Neomicina e polimixina podem lesar o ouvido interno.",
+      "Limpar o canal com aspiração ou algodão seco. Não irrigar com água.",
+      "Canal muito fechado: colocar pavio (mecha) embebido na gota por 24–72 h, para o remédio entrar.",
+      "Pingar deitado de lado e ficar assim 3–5 min. Manter o ouvido seco: proteger no banho, sem piscina, cotonete ou fone até curar.",
+      "Antibiótico oral só se a infecção passou do canal (celulite da orelha ou da face), imunossupressão, diabetes mal controlado ou se a gota não entra.",
+      "Reavaliar se não melhorar em 48–72 h: checar uso da gota, pavio, fungo (coceira, hifas) e alergia à neomicina.",
+    ],
+    alarme: [
+      "Idoso, diabético ou imunossuprimido com dor intensa que não cede, tecido de granulação no canal ou paralisia facial → otite externa necrotizante: internar, imagem, antibiótico EV contra Pseudomonas e otorrino.",
+      "Dor e inchaço atrás da orelha, com orelha deslocada → pensar em mastoidite.",
+    ],
+    rx: [
+      { t: "Alta — tímpano íntegro", itens: [
+        { m: "Ciprofloxacino 2 mg/mL + hidrocortisona 10 mg/mL (Otociriax®)", p: "3 gotas no ouvido afetado 12/12 h por 7 dias.", o: "Agitar antes. Contraindicado com tímpano perfurado, infecção por vírus ou fungo e em < 1 ano." },
+        { m: "Fluocinolona + neomicina + polimixina B + lidocaína (Elotin®)", p: "3 gotas no ouvido afetado 8/8 h por 7 dias.", o: "2ª opção: a neomicina causa alergia com frequência. Contraindicado com tímpano perfurado, herpes, varicela ou fungo." },
+      ]},
+      { t: "Alta — tímpano perfurado, tubo ou dúvida", itens: [
+        { m: "Ciprofloxacino 3 mg/mL — solução otológica", p: "3 gotas no ouvido afetado 12/12 h por 7 dias.", o: "Sem neomicina nem corticoide. Conferir a bula do produto e encaminhar ao otorrino." },
+      ]},
+      { t: "Dor", itens: [
+        { m: "Ibuprofeno 600 mg", p: "1 cp VO 8/8 h após refeição por 3 dias." },
+        { m: "Dipirona 1 g", p: "1 cp VO 6/6 h se dor." },
+      ]},
+      { t: "Se passou do canal ou alto risco", itens: [
+        { m: "Ciprofloxacino 500 mg", p: "1 cp VO 12/12 h por 7–10 dias, junto com a gota.", o: "Só adulto. Ajustar ao rim. Suspeita de forma necrotizante não é para tratar em casa." },
+      ]},
+    ],
+    notas: [
+      { fonte: "PRV", tipo: "diverge", texto: "O guia põe a gota com neomicina (Elotin®) como receita padrão. O site prefere a quinolona: funciona igual, causa menos alergia e, sem corticoide, há opção para tímpano perfurado." },
+      { fonte: "PRV", tipo: "acrescenta", texto: "No banho, o guia manda tapar o ouvido com algodão embebido em óleo. Serve para a água não entrar; tirar logo depois." },
+    ],
+    fontes: ["PRV"],
+  },
+  {
+    id: "cerume", titulo: "Cerume impactado (rolha de cera)", area: "adulto", sistema: "Otorrino",
+    tags: ["cera", "cerúmen", "ouvido tampado", "lavagem otológica", "hipoacusia"],
+    resumo: "Tratar só se incomoda, abafa a audição ou impede o exame: gota para amolecer por alguns dias e, depois, remoção.",
+    manejo: [
+      "Cera sem sintoma e que não atrapalha o exame não precisa sair.",
+      "Antes de gota ou lavagem, perguntar por: tímpano perfurado, tubo de ventilação, cirurgia de ouvido, dor ou secreção. Se houver, não pingar nem lavar: remoção sob visão pelo otorrino.",
+      "Lavagem: soro em temperatura do corpo (frio ou quente dá vertigem), jato para cima e para trás, sem força. Parar se houver dor ou tontura.",
+      "Diabético, imunossuprimido e quem usa anticoagulante têm mais risco com a remoção: preferir retirada sob visão e observar otite externa.",
+      "Fazer otoscopia depois. Se a audição não voltou com o canal limpo, investigar outra causa.",
+      "Nada de cotonete, grampo ou vela de ouvido.",
+    ],
+    alarme: ["Perda súbita de audição, sobretudo de um lado só e com canal livre → avaliação do otorrino em urgência (surdez súbita)."],
+    rx: [
+      { t: "Alta — escolher uma gota", itens: [
+        { m: "Hidroxiquinolina 0,4 mg/mL + trolamina 140 mg/mL (Cerumin®)", p: "5 gotas no ouvido afetado 8/8 h por 5–7 dias; ficar deitado de lado 5 min." },
+        { m: "Peróxido de carbamida 100 mg/mL (Aceratum®)", p: "5 gotas no ouvido afetado 12/12 h por até 4 dias seguidos.", o: "Contraindicado com tímpano perfurado, tubo, dor, infecção, pós-operatório de ouvido e na amamentação. < 12 anos só com orientação médica." },
+        { m: "Peróxido de ureia 100 mg/mL (Oticerim®)", p: "5 gotas no ouvido afetado 8/8 h por 3–4 dias.", o: "É a mesma substância do Aceratum®: usar os mesmos cuidados." },
+      ]},
+      { t: "Retorno", itens: [
+        { m: "Reavaliação e lavagem otológica", p: "Após terminar as gotas (4–7 dias), se o ouvido ainda estiver tampado." },
+      ]},
+    ],
+    notas: [
+      { fonte: "PRV", tipo: "diverge", texto: "O guia não cita contraindicações das gotas. O site acrescenta: não usar com tímpano perfurado, tubo, dor ou infecção, como manda a bula do Aceratum®." },
+      { fonte: "PRV", tipo: "diverge", texto: "O guia marca lavagem para todos após 5–7 dias de gota. Se a cera saiu e a audição voltou, não precisa lavar." },
+    ],
+    fontes: ["PRV"],
+  },
+  {
+    id: "rinite-alergica", titulo: "Rinite alérgica", area: "adulto", sistema: "Otorrino",
+    tags: ["rinite", "alergia", "espirro", "coriza", "bilastina", "mometasona", "corticoide nasal"],
+    resumo: "Espirro, coceira, coriza clara e nariz tampado, sem febre. Leve e de vez em quando: anti-histamínico. Persistente ou que atrapalha o dia: corticoide nasal.",
+    manejo: [
+      "Intermitente: menos de 4 dias por semana ou menos de 4 semanas seguidas. Persistente: 4 ou mais dias por semana e por 4 ou mais semanas.",
+      "Corticoide nasal é o que mais funciona, sobretudo para nariz tampado. Leva dias para o efeito pleno: usar todo dia, não só na crise.",
+      "Técnica: cabeça um pouco para baixo, jato apontado para fora (lado da orelha), longe do septo. Lavar o nariz antes.",
+      "Lavagem com SF 0,9% 3x/dia; reduzir contato com poeira, mofo, pelo e fumaça.",
+      "Descongestionante nasal por no máximo 3–5 dias (rinite de rebote).",
+      "Evitar anti-histamínico antigo (dexclorfeniramina, prometazina): dá sono e atrapalha dirigir.",
+      "Perguntar por chiado e falta de ar: asma costuma vir junto.",
+    ],
+    alarme: ["Sintoma de um lado só, sangue, secreção com mau cheiro, dor facial forte ou perda de olfato persistente → não é rinite simples: otorrino."],
+    rx: [
+      { t: "Intermitente leve — receita", itens: [
+        { m: "Bilastina 20 mg", p: "1 cp VO 1x/dia, 1 h antes ou 2 h depois de comer ou tomar suco de fruta, enquanto houver sintoma.", o: "A partir de 12 anos. Não dá sono na maioria." },
+        { m: "Loratadina 10 mg", p: "1 cp VO 1x/dia.", o: "Alternativa, com ou sem comida." },
+        { m: "Soro fisiológico 0,9% nasal", p: "Lavar cada narina com 10–20 mL 3x/dia." },
+      ]},
+      { t: "Persistente ou moderada a grave — receita", itens: [
+        { m: "Mometasona 50 mcg/jato spray nasal", p: "2 jatos em cada narina 1x/dia por 30 dias; ao controlar, 1 jato em cada narina.", o: "Pode sangrar o nariz: rever a técnica." },
+        { m: "Bilastina 20 mg", p: "1 cp VO 1x/dia, longe das refeições, se coceira ou espirro persistirem." },
+        { m: "Soro fisiológico 0,9% nasal", p: "Lavar cada narina com 20 mL 3x/dia, antes do spray." },
+      ]},
+    ],
+    notas: [
+      { fonte: "PRV", tipo: "concorda", texto: "Intermitente: bilastina 20 mg + lavagem nasal. Persistente: somar mometasona 1–2 jatos por narina 1x/dia por 30 dias." },
+      { fonte: "PRV", tipo: "acrescenta", texto: "Se o corticoide nasal sozinho não bastar, a diretriz ARIA 2024–2025 sugere a associação de corticoide + anti-histamínico, os dois no mesmo spray (ex.: azelastina + fluticasona)." },
+    ],
+    fontes: ["PRV"],
   },
 ];
