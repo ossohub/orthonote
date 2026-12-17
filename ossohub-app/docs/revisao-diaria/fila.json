@@ -736,7 +736,20 @@
    "paginas": "21–40",
    "fonte": "PRV",
    "alvo": "ps",
-   "status": "feito", "data": "2026-12-07", "resumo": "IAM com supra: tabela de tenecteplase por peso, alteplase em dose fixa > 65 kg e teto de 100 mg nas 1ªs doses de enoxaparina; CAD: regra de ajuste da insulina e fórmula do Na corrigido. Notas PRV em IAM, SCA sem supra, alergia, celulite, CAD, hiperglicemia, hipoglicemia, cólica e constipação.", "ids": ["iam-supra", "sca-ssst", "alergia", "celulite", "cad", "hiperglicemia", "hipoglicemia", "colica-abd", "constipacao"]
+   "status": "feito",
+   "data": "2026-12-07",
+   "resumo": "IAM com supra: tabela de tenecteplase por peso, alteplase em dose fixa > 65 kg e teto de 100 mg nas 1ªs doses de enoxaparina; CAD: regra de ajuste da insulina e fórmula do Na corrigido. Notas PRV em IAM, SCA sem supra, alergia, celulite, CAD, hiperglicemia, hipoglicemia, cólica e constipação.",
+   "ids": [
+    "iam-supra",
+    "sca-ssst",
+    "alergia",
+    "celulite",
+    "cad",
+    "hiperglicemia",
+    "hipoglicemia",
+    "colica-abd",
+    "constipacao"
+   ]
   },
   {
    "id": "PS-03-02",
@@ -745,7 +758,23 @@
    "paginas": "19–35",
    "fonte": "GPP",
    "alvo": "ps",
-   "status": "feito", "data": "2026-12-07", "resumo": "Acrescentados gastróclise no Plano B, SRO durante o Plano C e ceftriaxona IM na quimioprofilaxia da meningite. 4 condições novas (doenças exantemáticas, resfriado/IVAS, queimaduras, sala de parto e reanimação neonatal); 30 notas GPP (21 diverge, 8 acrescenta, 1 concorda) em desidratação, CAD, febre, faringite, impetigo, meningite, pneumonia e sinusite.", "ids": ["p-desidratacao", "p-meningite", "p-cad", "p-febre", "p-faringo", "p-impetigo", "p-pneumonia", "p-sinusite", "p-exantemas", "p-resfriado", "p-queimadura", "p-rn-sala-parto"]
+   "status": "feito",
+   "data": "2026-12-07",
+   "resumo": "Acrescentados gastróclise no Plano B, SRO durante o Plano C e ceftriaxona IM na quimioprofilaxia da meningite. 4 condições novas (doenças exantemáticas, resfriado/IVAS, queimaduras, sala de parto e reanimação neonatal); 30 notas GPP (21 diverge, 8 acrescenta, 1 concorda) em desidratação, CAD, febre, faringite, impetigo, meningite, pneumonia e sinusite.",
+   "ids": [
+    "p-desidratacao",
+    "p-meningite",
+    "p-cad",
+    "p-febre",
+    "p-faringo",
+    "p-impetigo",
+    "p-pneumonia",
+    "p-sinusite",
+    "p-exantemas",
+    "p-resfriado",
+    "p-queimadura",
+    "p-rn-sala-parto"
+   ]
   },
   {
    "id": "PS-04-02",
@@ -754,7 +783,28 @@
    "paginas": "21–40",
    "fonte": "PSZ",
    "alvo": "ps",
-   "status": "feito", "data": "2026-12-09", "resumo": "Nova condição: anemia ferropriva (ferro VO e EV). Acrescentados alta da DPOC (LABA + LAMA), meropenem na pancreatite infectada, sulfametoxazol-trimetoprima na cistite e medidas não farmacológicas da DRGE; azitromicina corrigida para 1,5 g no total (OMA, DPOC, pneumonia). 34 notas da 1ª edição: corticoide e duração na sinusite/DPOC, amoxicilina-clavulanato na faringite, hidratação agressiva na pancreatite, quinolona isolada na colangite, quinolonas na cistite, terlipressina, transição da CAD.", "ids": ["oma-adulto", "sinusite", "faringo", "asma", "dpoc", "pac", "tep-tvp", "diarreia", "hda", "encef-hep", "pancreatite", "biliar", "dispepsia", "cad", "hiperglicemia", "cistite", "anemia-ferropriva"]
+   "status": "feito",
+   "data": "2026-12-09",
+   "resumo": "Nova condição: anemia ferropriva (ferro VO e EV). Acrescentados alta da DPOC (LABA + LAMA), meropenem na pancreatite infectada, sulfametoxazol-trimetoprima na cistite e medidas não farmacológicas da DRGE; azitromicina corrigida para 1,5 g no total (OMA, DPOC, pneumonia). 34 notas da 1ª edição: corticoide e duração na sinusite/DPOC, amoxicilina-clavulanato na faringite, hidratação agressiva na pancreatite, quinolona isolada na colangite, quinolonas na cistite, terlipressina, transição da CAD.",
+   "ids": [
+    "oma-adulto",
+    "sinusite",
+    "faringo",
+    "asma",
+    "dpoc",
+    "pac",
+    "tep-tvp",
+    "diarreia",
+    "hda",
+    "encef-hep",
+    "pancreatite",
+    "biliar",
+    "dispepsia",
+    "cad",
+    "hiperglicemia",
+    "cistite",
+    "anemia-ferropriva"
+   ]
   },
   {
    "id": "PED-01-02",
@@ -953,7 +1003,12 @@
    "status": "feito",
    "data": "2026-12-12",
    "resumo": "Nada errado no site; 5 notas novas da Rusin (3 diverge, 2 acrescenta): atalho de cálculo da manutenção calórica, ritmo de perda de gordura, superávit e expectativa realista de ganho de massa, BFR no treino com pressão controlada e preferência pelo afundo reverso/split squat.",
-   "ids": ["n-energia", "n-composicao", "f-modalidades", "f-peso-corporal"]
+   "ids": [
+    "n-energia",
+    "n-composicao",
+    "f-modalidades",
+    "f-peso-corporal"
+   ]
   },
   {
    "id": "ESP-15-02",
@@ -966,7 +1021,9 @@
    "status": "feito",
    "data": "2026-12-12",
    "resumo": "Reabilitação do LCA: nota de divergência sobre a profundidade do agachamento na 2ª fase (1/4, até 40°) e notas com doses dos exercícios da 2ª fase, progressão do equilíbrio, bicicleta, metas e regra de carga da 3ª fase. Acrescentada a extensão terminal com elástico no corpo da fase 2.",
-   "ids": ["r-lca"]
+   "ids": [
+    "r-lca"
+   ]
   },
   {
    "id": "ESP-16-02",
@@ -1061,7 +1118,20 @@
    "paginas": "41–60",
    "fonte": "PSZ",
    "alvo": "ps",
-   "status": "feito", "data": "2026-12-13", "resumo": "Acrescentados na DPOC a cefepima para risco de Pseudomonas e o ajuste renal da piperacilina + tazobactam. Nova condição: tuberculose pulmonar (esquema RHZE/RH por peso). 16 notas PSZ (8 diverge, 6 acrescenta, 2 concorda): corticoide em dose de asma na DPOC, dose errada do ipratrópio spray no guia, midazolam e escetamina na drenagem, suspensão de anticoagulante na epistaxe, quinolona em criança e opções EV na pneumonia pediátrica.", "ids": ["asma", "dpoc", "pneumotorax", "oma-adulto", "sinusite", "epistaxe", "p-pneumonia", "p-oma", "tuberculose"]
+   "status": "feito",
+   "data": "2026-12-13",
+   "resumo": "Acrescentados na DPOC a cefepima para risco de Pseudomonas e o ajuste renal da piperacilina + tazobactam. Nova condição: tuberculose pulmonar (esquema RHZE/RH por peso). 16 notas PSZ (8 diverge, 6 acrescenta, 2 concorda): corticoide em dose de asma na DPOC, dose errada do ipratrópio spray no guia, midazolam e escetamina na drenagem, suspensão de anticoagulante na epistaxe, quinolona em criança e opções EV na pneumonia pediátrica.",
+   "ids": [
+    "asma",
+    "dpoc",
+    "pneumotorax",
+    "oma-adulto",
+    "sinusite",
+    "epistaxe",
+    "p-pneumonia",
+    "p-oma",
+    "tuberculose"
+   ]
   },
   {
    "id": "PS-02-03",
@@ -1070,7 +1140,20 @@
    "paginas": "41–60",
    "fonte": "PRV",
    "alvo": "ps",
-   "status": "feito", "data": "2026-12-13", "resumo": "Corrigida a ampola EV de Dramin B6 DL na vertigem (30 mg/10 mL, não 50 mg). Entraram loperamida e metronidazol (giárdia/ameba) na diarreia, anti-hipertensivos pré-trombólise e enoxaparina no AVC, vias sem acesso venoso na convulsão, sumatriptano VO na enxaqueca e ofloxacino na conjuntivite; 23 notas e condição nova de hordéolo.", "ids": ["diarreia", "dispepsia", "nausea", "vertigem", "avc", "enxaqueca", "convulsao", "conjuntivite", "hordeolo"]
+   "status": "feito",
+   "data": "2026-12-13",
+   "resumo": "Corrigida a ampola EV de Dramin B6 DL na vertigem (30 mg/10 mL, não 50 mg). Entraram loperamida e metronidazol (giárdia/ameba) na diarreia, anti-hipertensivos pré-trombólise e enoxaparina no AVC, vias sem acesso venoso na convulsão, sumatriptano VO na enxaqueca e ofloxacino na conjuntivite; 23 notas e condição nova de hordéolo.",
+   "ids": [
+    "diarreia",
+    "dispepsia",
+    "nausea",
+    "vertigem",
+    "avc",
+    "enxaqueca",
+    "convulsao",
+    "conjuntivite",
+    "hordeolo"
+   ]
   },
   {
    "id": "PS-04-03",
@@ -1079,7 +1162,28 @@
    "paginas": "41–60",
    "fonte": "PSZ",
    "alvo": "ps",
-   "status": "feito", "data": "2026-12-14", "resumo": "Tricomoníase: na mulher, metronidazol por 7 dias passou a ser o esquema preferido (dose única para o homem). Entraram clindamicina (vaginose), clotrimazol e itraconazol (candidíase), cefepima e meropeném (pielonefrite com sepse), olanzapina (psicose), mirtazapina e contraindicações do propranolol (acatisia), ondansetrona (cólica renal), fósforo e teto de magnésio. 3 condições novas (delirium, síndrome serotoninérgica, síndrome neuroléptica maligna) e 22 notas PSZ (13 diverge, 9 acrescenta).", "ids": ["pielo", "candidiase", "vaginose", "uretrite", "colica-renal", "lombalgia", "acatisia", "psicose", "agitacao", "ansiedade", "hipercalemia", "hipocalemia", "hiponatremia", "calcio-mg", "delirium", "sd-serotoninergica", "snm"]
+   "status": "feito",
+   "data": "2026-12-14",
+   "resumo": "Tricomoníase: na mulher, metronidazol por 7 dias passou a ser o esquema preferido (dose única para o homem). Entraram clindamicina (vaginose), clotrimazol e itraconazol (candidíase), cefepima e meropeném (pielonefrite com sepse), olanzapina (psicose), mirtazapina e contraindicações do propranolol (acatisia), ondansetrona (cólica renal), fósforo e teto de magnésio. 3 condições novas (delirium, síndrome serotoninérgica, síndrome neuroléptica maligna) e 22 notas PSZ (13 diverge, 9 acrescenta).",
+   "ids": [
+    "pielo",
+    "candidiase",
+    "vaginose",
+    "uretrite",
+    "colica-renal",
+    "lombalgia",
+    "acatisia",
+    "psicose",
+    "agitacao",
+    "ansiedade",
+    "hipercalemia",
+    "hipocalemia",
+    "hiponatremia",
+    "calcio-mg",
+    "delirium",
+    "sd-serotoninergica",
+    "snm"
+   ]
   },
   {
    "id": "PED-01-03",
@@ -1088,7 +1192,15 @@
    "paginas": "37–54",
    "fonte": "MPP",
    "alvo": "ps",
-   "status": "feito", "data": "2026-12-14", "resumo": "Antibióticos do manual (cefalosporinas a macrolídeos): cefotaxima com doses de meningite entrou na prescrição da meningite pediátrica. 12 notas MPP (4 diverge, 8 acrescenta): cefotaxima neonatal baixa, cefuroxima fora da meningite, ceftriaxona no RN, vancomicina, meropenem/cefepima, cefazolina e clindamicina na pele, aminoglicosídeos, quinolona de reserva, erro na concentração da azitromicina e linezolida.", "ids": ["p-meningite", "p-impetigo", "p-itu", "p-pneumonia"]
+   "status": "feito",
+   "data": "2026-12-14",
+   "resumo": "Antibióticos do manual (cefalosporinas a macrolídeos): cefotaxima com doses de meningite entrou na prescrição da meningite pediátrica. 12 notas MPP (4 diverge, 8 acrescenta): cefotaxima neonatal baixa, cefuroxima fora da meningite, ceftriaxona no RN, vancomicina, meropenem/cefepima, cefazolina e clindamicina na pele, aminoglicosídeos, quinolona de reserva, erro na concentração da azitromicina e linezolida.",
+   "ids": [
+    "p-meningite",
+    "p-impetigo",
+    "p-itu",
+    "p-pneumonia"
+   ]
   },
   {
    "id": "ESP-03-03",
@@ -1098,7 +1210,15 @@
    "fonte": "KAPOOR",
    "alvo": "esporte",
    "arquivo": "ESP-03.txt",
-   "status": "feito", "data": "2026-12-14", "resumo": "Corrigido: com suspeita de síndrome compartimental o membro fica na altura do coração (não elevar). Notas: 10 diverge e 4 acrescenta (embolia gordurosa sem heparina, Volkmann como síndrome compartimental, pseudartrose, SDRC, infiltração, fratura exposta, nervo radial, clavícula, úmero, supracondiliana). Tópico novo de fraturas do membro superior (clavícula, escápula, úmero e cotovelo da criança).", "ids": ["r-fratura", "r-nervo", "r-equipe-campo", "l-fraturas-ms"]
+   "status": "feito",
+   "data": "2026-12-14",
+   "resumo": "Corrigido: com suspeita de síndrome compartimental o membro fica na altura do coração (não elevar). Notas: 10 diverge e 4 acrescenta (embolia gordurosa sem heparina, Volkmann como síndrome compartimental, pseudartrose, SDRC, infiltração, fratura exposta, nervo radial, clavícula, úmero, supracondiliana). Tópico novo de fraturas do membro superior (clavícula, escápula, úmero e cotovelo da criança).",
+   "ids": [
+    "r-fratura",
+    "r-nervo",
+    "r-equipe-campo",
+    "l-fraturas-ms"
+   ]
   },
   {
    "id": "ESP-04-04",
@@ -1125,7 +1245,12 @@
    "fonte": "METAB",
    "alvo": "esporte",
    "arquivo": "ESP-05.txt",
-   "status": "feito", "data": "2026-12-14", "resumo": "Capítulo de bioenergética (termodinâmica e mitocôndria). 3 notas METAB (acrescenta) em Metabolismo energético: ATP dura segundos e fosfocreatina cobre o atraso de ~1–2 min do VO₂; treino melhora a qualidade das mitocôndrias (cristas, rede) inclusive no idoso; mitocôndria não é a principal fonte de radicais livres no exercício.", "ids": ["n-metabolismo"]
+   "status": "feito",
+   "data": "2026-12-14",
+   "resumo": "Capítulo de bioenergética (termodinâmica e mitocôndria). 3 notas METAB (acrescenta) em Metabolismo energético: ATP dura segundos e fosfocreatina cobre o atraso de ~1–2 min do VO₂; treino melhora a qualidade das mitocôndrias (cristas, rede) inclusive no idoso; mitocôndria não é a principal fonte de radicais livres no exercício.",
+   "ids": [
+    "n-metabolismo"
+   ]
   },
   {
    "id": "ESP-06-03",
@@ -1135,7 +1260,13 @@
    "fonte": "EXSCI",
    "alvo": "esporte",
    "arquivo": "ESP-06.txt",
-   "status": "feito", "data": "2026-12-14", "resumo": "Tópico novo \"Exercício como remédio\" (METs, dose semanal, tempo sentado, diabetes, coração, câncer, health span). Notas EXSCI: 3 diverge e 2 acrescenta no tópico novo (meta de MET-min, queda real da pressão, remissão do diabetes, segurança no diabético, metástase óssea) e 2 diverge em idosos (treino até a falha, exercício e osso).", "ids": ["f-exercicio-remedio", "f-idosos"]
+   "status": "feito",
+   "data": "2026-12-14",
+   "resumo": "Tópico novo \"Exercício como remédio\" (METs, dose semanal, tempo sentado, diabetes, coração, câncer, health span). Notas EXSCI: 3 diverge e 2 acrescenta no tópico novo (meta de MET-min, queda real da pressão, remissão do diabetes, segurança no diabético, metástase óssea) e 2 diverge em idosos (treino até a falha, exercício e osso).",
+   "ids": [
+    "f-exercicio-remedio",
+    "f-idosos"
+   ]
   },
   {
    "id": "ESP-07-03",
@@ -1148,7 +1279,9 @@
    "status": "feito",
    "data": "2026-12-15",
    "resumo": "Capítulo sobre imagem cerebral, equilíbrio e marcha após AVC. Corrigida a orientação de mobilização precoce (sessões curtas nas primeiras 24 h, estudo AVERT) e criada a seção 'AVC: equilíbrio e marcha'. 3 notas PTR: 1 diverge (DTI ainda não é exame de rotina para prognóstico) e 2 acrescenta (TWIST para prever a marcha; vias cerebrais do equilíbrio).",
-   "ids": ["f-neuro"]
+   "ids": [
+    "f-neuro"
+   ]
   },
   {
    "id": "ESP-08-03",
@@ -1176,7 +1309,9 @@
    "status": "feito",
    "data": "2026-12-15",
    "resumo": "Capítulo sobre participação de meninas e adolescentes no esporte. Nenhum erro encontrado no site. 3 notas WOMEN em 'A mulher e a menina no esporte': 2 acrescenta (queda da participação por idade; o que ajuda a menina a continuar) e 1 diverge (7–9 anos como idade ideal de entrada não é prazo nem motivo para especializar cedo).",
-   "ids": ["f-mulher"]
+   "ids": [
+    "f-mulher"
+   ]
   },
   {
    "id": "ESP-10-03",
@@ -1208,8 +1343,8 @@
    "data": "2026-12-15",
    "resumo": "Capítulos curtos sobre os músculos do palato e da garganta. Nenhum erro encontrado no site. 3 notas MOVBODY: 1 acrescenta (faringe à frente da coluna cervical e sinais de alerta após trauma ou cirurgia) e 2 diverge (movimento do palato e proteção da via aérea ao engolir; ronco não é só hábito — investigar apneia do sono).",
    "ids": [
-     "a-cervical",
-     "n-recuperacao"
+    "a-cervical",
+    "n-recuperacao"
    ]
   },
   {
@@ -1224,8 +1359,8 @@
    "data": "2026-12-15",
    "resumo": "Abertura dos programas de core para 50+ (estrutura, dose e progressão). Nenhum erro encontrado no site. 4 notas CORE50: 1 acrescenta (como montar o treino e volume por nível) e 3 diverge (banho morno não substitui o aquecimento ativo; exercício em pé sobre o rolo não compensa no idoso; sustentações curtas em vez de longas na dor lombar).",
    "ids": [
-     "f-idosos",
-     "r-lombar"
+    "f-idosos",
+    "r-lombar"
    ]
   },
   {
@@ -1239,7 +1374,11 @@
    "status": "feito",
    "data": "2026-12-16",
    "resumo": "Dois estudos: nozes em idosos por 2 anos e composição corporal após cirurgia bariátrica (sleeve). Nenhum erro encontrado no site; o preparo da bioimpedância ficou mais completo (bexiga vazia, sem treino intenso na véspera, limites na obesidade e no edema). 4 notas ANTRO: 3 acrescenta (nozes não engordaram; peso estável não garante músculo no idoso; perda de músculo nos 3 primeiros meses da bariátrica) e 1 diverge (percentual de músculo que sobe não é ganho de músculo).",
-   "ids": ["n-composicao", "n-gordura", "f-idosos"]
+   "ids": [
+    "n-composicao",
+    "n-gordura",
+    "f-idosos"
+   ]
   },
   {
    "id": "ESP-14-03",
@@ -1288,7 +1427,11 @@
    "status": "feito",
    "data": "2026-12-16",
    "resumo": "Força por idade, velocista x fundista, exercícios que imitam o nado e cuidados por estilo. Nenhum erro encontrado no site; o tópico de natação ganhou a seção 'Foco por estilo de nado'. 13 notas SWIM: 9 acrescenta (idade, esforço percebido, dose por prova, circuito, especificidade, elástico, alongamento em W, fase final, mito do crescimento) e 4 diverge (elástico x musculação, lesão em nadadoras, 1RM em jovens, potencialização com dados corrigidos pelo estudo original).",
-   "ids": ["f-natacao", "f-forca", "f-pliometria"]
+   "ids": [
+    "f-natacao",
+    "f-forca",
+    "f-pliometria"
+   ]
   },
   {
    "id": "ESP-17-03",
@@ -1301,7 +1444,16 @@
    "status": "feito",
    "data": "2026-12-16",
    "resumo": "Guia Cut (parte 3: iniciante, lesões, folga, montagem do treino e calendário). Nenhum erro encontrado no site. Dois itens novos no corpo (alternar empurrar/puxar; somar os saltos de todas as sessões) e 11 notas CUT: 5 acrescenta (montagem da sessão, semana, adesão, duração do déficit, dia de folga) e 6 diverge (excesso de sessões fortes, volume de saltos, alternativa sem impacto, HIIT x contínuo, mobilidade antes da carga, pausa por dor).",
-   "ids": ["f-forca", "f-periodizacao", "f-pliometria", "f-aerobio", "f-principios", "b-agachamento", "r-principios", "n-composicao"]
+   "ids": [
+    "f-forca",
+    "f-periodizacao",
+    "f-pliometria",
+    "f-aerobio",
+    "f-principios",
+    "b-agachamento",
+    "r-principios",
+    "n-composicao"
+   ]
   },
   {
    "id": "ESP-18-03",
@@ -1311,7 +1463,12 @@
    "fonte": "BANDS",
    "alvo": "esporte",
    "arquivo": "ESP-18.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-16",
+   "resumo": "Aquecimento com faixa elástica. O tópico de idosos não falava de aquecimento: item incluído na prescrição (5–10 min e volta à calma). 6 notas BANDS: 2 acrescenta (sequência com faixa leve, altura da fixação) e 4 diverge (dose do aquecimento nos braços, prevenção de lesão, falta de pernas e equilíbrio, exercícios no chão).",
+   "ids": [
+    "f-idosos"
+   ]
   },
   {
    "id": "ESP-01-15",
