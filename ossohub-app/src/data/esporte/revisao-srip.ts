@@ -127,10 +127,10 @@ export const NOVOS_SRIP: Topico[] = [
     tags: ["golfista", "epicondilite medial", "ligamento colateral ulnar", "arremessador", "nervo ulnar", "tinel"],
     resumo: "Três causas que se confundem no lado medial — tendões flexores-pronadores, ligamento colateral ulnar e nervo ulnar.",
     secoes: [
-      { t: "Diferenciar", itens: ["Epicondilalgia medial (cotovelo de golfista): dor à flexão do punho e pronação resistidas.", "Lesão/frouxidão do ligamento colateral ulnar (arremessadores): dor no estresse em valgo a 20–30° de flexão; teste de 'milking' e estresse em valgo em movimento.", "Neurite ulnar: Tinel no túnel cubital, parestesia no 4º e 5º dedos, piora com flexão prolongada do cotovelo."] },
+      { t: "Diferenciar", itens: ["Epicondilalgia medial (cotovelo de golfista): dor à flexão do punho e pronação resistidas.", "Lesão/frouxidão do ligamento colateral ulnar (arremessadores): dor no estresse em valgo a 20–30° de flexão; teste de 'milking' e estresse em valgo em movimento.", "Neurite ulnar: Tinel no túnel cubital, parestesia no 4º e 5º dedos, piora com flexão prolongada do cotovelo.", "Criança ou adolescente que arremessa: dor medial é lesão da cartilagem de crescimento (apofisite ou avulsão do epicôndilo medial) até prova em contrário — parar de arremessar e fazer RX comparativo."] },
       { t: "Conduta", itens: ["Repouso relativo do gesto, correção técnica e da cadeia cinética (pernas e tronco no arremesso).", "Fortalecimento progressivo de flexores-pronadores, escápula e manguito.", "Ruptura do ligamento colateral ulnar em arremessador de alto nível: considerar reconstrução (cirurgia de Tommy John)."] },
     ],
-    ver: ["b-arremesso", "l-epicondilite"],
+    ver: ["b-arremesso", "l-epicondilite", "l-cotovelo-posterior"],
     fontes: ["SRIP", "PSM", "HODLER"],
   },
   {

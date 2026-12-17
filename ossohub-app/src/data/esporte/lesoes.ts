@@ -141,10 +141,10 @@ export const LESOES: Topico[] = [
     tags: ["luxação", "bankart", "hill-sachs", "apreensão"],
     resumo: "Luxação anterior em abdução e rotação externa; jovens atletas têm alto risco de recidiva.",
     secoes: [
-      { t: "Avaliação", itens: ["Testar nervo axilar (sensibilidade da face lateral do ombro) antes e depois da redução.", "RX em 2 incidências antes e após redução; RM/artro-RM para Bankart e Hill-Sachs.", "Testes de apreensão e recolocação."] },
+      { t: "Avaliação", itens: ["Testar nervo axilar (sensibilidade da face lateral do ombro) antes e depois da redução.", "RX em 2 incidências antes e após redução (incluir axilar ou perfil escapular: a luxação posterior passa despercebida no AP); RM/artro-RM para Bankart e Hill-Sachs.", "Acima de 40 anos, fraqueza para elevar ou rodar o braço para fora após a redução: investigar ruptura do manguito (USG/RM), além da lesão do nervo axilar.", "Testes de apreensão e recolocação."] },
       { t: "Conduta", itens: ["Redução (ex.: Cunningham, Milch, tração-contratração) e tipoia por curto período.", "< 25 anos em esporte de contato/arremesso: discutir estabilização cirúrgica após 1º episódio (recidiva > 50%).", "Reabilitação: estabilizadores escapulares e manguito, propriocepção, progressão para posições de risco."] },
     ],
-    ver: ["r-ombro-instab"],
+    ver: ["r-ombro-instab", "l-acromioclavicular"],
     fontes: ["REHAB", "HODLER"],
   },
   {
@@ -155,7 +155,7 @@ export const LESOES: Topico[] = [
       { t: "Exame", itens: ["Arco doloroso 60–120°, Jobe (supraespinal), rotação externa resistida (infraespinal), lift-off/belly press (subescapular).", "Fraqueza importante após trauma = ruptura até prova em contrário (USG/RM)."] },
       { t: "Conduta", itens: ["Exercício: rotadores externos, estabilizadores escapulares, carga progressiva acima da cabeça.", "Infiltração subacromial pode aliviar a curto prazo para permitir o exercício.", "Cirurgia: ruptura aguda traumática no ativo, falha de 3–6 meses de reabilitação."] },
     ],
-    ver: ["r-ombro-dor"],
+    ver: ["r-ombro-dor", "l-acromioclavicular", "l-biceps-triceps"],
     fontes: ["REHAB", "HODLER", "LIPPERT"],
   },
   {
@@ -163,10 +163,10 @@ export const LESOES: Topico[] = [
     tags: ["epicondilite", "tennis elbow", "extensor radial curto do carpo"],
     resumo: "Dor no epicôndilo lateral à preensão e extensão do punho; autolimitada em 1–2 anos, exercício acelera.",
     secoes: [
-      { t: "Exame", itens: ["Dor à extensão resistida do punho e do 3º dedo (Maudsley), Cozen e Mill.", "Diferenciar de compressão do nervo interósseo posterior (dor mais distal)."] },
+      { t: "Exame", itens: ["Dor à extensão resistida do punho e do 3º dedo (Maudsley), Cozen e Mill.", "Diferenciar de compressão do nervo interósseo posterior (dor mais distal).", "Cotovelo que trava, estala ou perde extensão não é só tendão: pensar na articulação radioumeral (ver 'Cotovelo: dor posterior, bursite e o jovem arremessador')."] },
       { t: "Conduta", itens: ["Educação, modificação de atividades e órtese de contraforça.", "Exercício isométrico → excêntrico/concêntrico de extensores (ex.: Tyler twist).", "Corticoide: alívio rápido, mas mais recidiva em 1 ano — evitar."] },
     ],
-    ver: ["r-epicondilo"],
+    ver: ["r-epicondilo", "l-cotovelo-posterior"],
     fontes: ["REHAB"],
   },
   {

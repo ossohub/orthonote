@@ -364,6 +364,9 @@ export const NOTAS_DIARIA: Record<string, Nota[]> = {
   ],
   "l-ombro-instab": [
     { fonte: "SRIP", tipo: "acrescenta", texto: "Lesão do nervo axilar ocorre em cerca de 9–18% das luxações anteriores (tração do nervo em volta da cabeça umeral) e é mais provável acima dos 50 anos ou com o ombro luxado por mais de 12 h. A dor da luxação pode mascarar o déficit: além da sensibilidade lateral do ombro, testar força do deltoide (abdução) e do redondo menor (rotação externa). Golpe direto na face anterolateral (placagem no rúgbi) também lesa o axilar." },
+    { fonte: "READ", tipo: "diverge", texto: "O livro ensina quem luxa sempre a recolocar o próprio ombro, até com a manobra de Kocher. Não orientar isso: sem exame e RX pode haver fratura ou lesão de nervo, e a rotação forçada pode quebrar o úmero. No hospital o Kocher funciona, mas o método FARES dói menos (metanálise de 14 ensaios; a única fratura relatada foi com Kocher — Gonai 2023, doi.org/10.1016/j.annemergmed.2022.10.020)." },
+    { fonte: "READ", tipo: "diverge", texto: "Pede imobilização por cerca de 1 mês. Abaixo dos 30 anos, tipoia por 3 semanas ou mais não reduziu a recidiva em relação a 1 semana ou menos (37% × 41%, sem diferença — Paterson 2010, doi.org/10.2106/JBJS.J.00631). Usar a tipoia pelo conforto e começar cedo a reabilitação." },
+    { fonte: "READ", tipo: "acrescenta", texto: "Subluxação: o ombro 'pula' e o braço fica 'morto' por instantes após o arremesso, sem luxação evidente. Testar apreensão e frouxidão geral. Em quem tem frouxidão nos dois ombros, a cirurgia dá resultado pior: insistir na reabilitação. O jovem tende a luxar de novo; depois dos 40 o problema mais comum é a rigidez." },
   ],
   "r-tunel-carpo": [
     { fonte: "SRIP", tipo: "acrescenta", texto: "No atleta, o mediano costuma ser comprimido mais no cotovelo (síndrome do pronador) do que no punho; o túnel do carpo aparece em esportes de preensão (arco e flecha, raquete, arremesso) e em atletas amadores por causa do trabalho. Examinar sempre a cervical (lesão em 'duplo esmagamento'). Sinais: Tinel e Phalen, fraqueza do abdutor curto do polegar e atrofia tenar nos casos avançados." },
@@ -371,10 +374,15 @@ export const NOTAS_DIARIA: Record<string, Nota[]> = {
   ],
   "l-epicondilite": [
     { fonte: "SRIP", tipo: "acrescenta", texto: "A síndrome do túnel radial (compressão do nervo interósseo posterior na arcada de Frohse, borda do supinador) pode imitar ou coexistir com a epicondilalgia: dor mal localizada, mais distal (sobre a massa extensora), dor à supinação resistida e Tinel no trajeto do nervo. Comum em raquete e natação (prono-supinação repetida)." },
+    { fonte: "READ", tipo: "diverge", texto: "O livro lista infiltração de corticoide e de sangue autólogo. Corticoide: mais recidiva em 1 ano que o placebo (54% × 12%) e menos gente recuperada (83% × 96%) — Coombes 2013, doi.org/10.1001/jama.2013.129. Sangue autólogo e PRP: provavelmente sem benefício importante sobre o placebo na revisão Cochrane de 2021 (doi.org/10.1002/14651858.CD010951.pub2)." },
+    { fonte: "READ", tipo: "acrescenta", texto: "Ajustes no dia a dia: não pegar peso com a palma para baixo, usar caneta mais grossa e chave de fenda elétrica ou de cabo longo, e dividir a reforma da casa em vários dias. No backhand, não deixar o punho cair nem puxar o golpe com o cotovelo." },
+    { fonte: "READ", tipo: "acrescenta", texto: "Dor que acorda à noite, piora ao esticar o cotovelo e alivia ao dobrar sugere compressão do nervo radial, e não só do tendão. Examinar também o pescoço e o ombro antes de tratar." },
   ],
   "l-cotovelo-medial": [
     { fonte: "SRIP", tipo: "acrescenta", texto: "Túnel cubital (2ª neuropatia compressiva mais comum do membro superior): a flexão do cotovelo estreita o túnel e traciona o nervo ulnar. Sinais: parestesia no 5º dedo e metade ulnar do 4º, piora noturna, fraqueza de abdução dos dedos, do adutor do polegar e da preensão; estalido medial sugere subluxação do nervo. Teste: flexão máxima do cotovelo com pressão sobre o nervo por 1 min. Diferenciar de desfiladeiro torácico, radiculopatia C8 e compressão no canal de Guyon." },
     { fonte: "SRIP", tipo: "acrescenta", texto: "Órtese noturna (cotovelo menos fletido) só se houver sintomas à noite — típico de quem dorme de bruços com o braço dobrado sob o travesseiro." },
+    { fonte: "READ", tipo: "acrescenta", texto: "Teste simples: apertar as polpas dos dedos contra a mesa reproduz a dor do cotovelo de golfista. Evitar tarefas de pinça com a palma para cima (arrancar mato, polir). Gelo só por cerca de 5 min e com pano: o nervo ulnar passa logo ao lado e pode ser lesado pelo frio." },
+    { fonte: "READ", tipo: "diverge", texto: "Na neurite ulnar o livro inclui infiltração de corticoide. Em ensaio com placebo, guiado por ultrassom, o resultado foi igual (30% × 28% de melhora em 3 meses — vanVeen 2015, doi.org/10.1002/mus.24551). Priorizar: não apoiar o cotovelo na mesa ou na janela do carro, evitar cotovelo muito dobrado à noite e pedir ENMG se houver fraqueza ou falta de melhora." },
   ],
   "l-fascite": [
     { fonte: "SRIP", tipo: "acrescenta", texto: "Diferenciar da síndrome do túnel do tarso: na fasciopatia a dor é localizada e não há alteração de sensibilidade; no túnel do tarso há formigamento/queimação no calcanhar medial, arco ou planta e Tinel positivo atrás do maléolo medial." },
@@ -413,6 +421,7 @@ export const NOTAS_DIARIA: Record<string, Nota[]> = {
   ],
   "r-capsulite": [
     { fonte: "SRIP", tipo: "acrescenta", texto: "Capsulite é o exemplo clássico de padrão capsular (Cyriax): a cápsula inflamada retrai e limita o movimento sempre na mesma ordem — no ombro, rotação externa mais limitada, depois abdução e por último rotação interna, com sensação final firme. Perda que não segue essa ordem (padrão não capsular) aponta outra causa (bursite, bloqueio mecânico, lesão do manguito)." },
+    { fonte: "READ", tipo: "diverge", texto: "O livro divide a doença em três fases iguais e indica manipulação sob anestesia na fase rígida. Na prática as fases variam e se sobrepõem. No estudo UK FROST (503 pacientes), manipulação, liberação artroscópica e fisioterapia com infiltração não tiveram diferença clinicamente importante em 12 meses; a artroscopia teve mais complicações (doi.org/10.1016/S0140-6736(20)31965-6). Começar por fisioterapia e infiltração." },
   ],
   "l-overtraining": [
     { fonte: "READ", tipo: "diverge", texto: "O livro sugere 3 semanas de repouso total quando o excesso de treino causa fadiga. Hoje se prefere repouso relativo: cortar bem volume e intensidade, manter atividade leve e voltar aos poucos, monitorando sintomas; repouso total fica para casos graves ou com doença associada." },
@@ -559,6 +568,16 @@ export const NOTAS_DIARIA: Record<string, Nota[]> = {
     { fonte: "EXSCI", tipo: "diverge", texto: "O livro diz que perder peso e se mexer é a única intervenção capaz de 'reiniciar' o controle da glicose no diabetes tipo 2. Hoje se sabe que a remissão também acontece com cirurgia bariátrica e com perda de peso grande por remédios (ex.: análogos de GLP-1). Mesmo assim, exercício e dieta continuam sendo a base de todo tratamento." },
     { fonte: "EXSCI", tipo: "acrescenta", texto: "O livro não fala de segurança no diabético. Quem usa insulina ou sulfonilureia: medir a glicemia antes; abaixo de ~90 mg/dL, comer 15–30 g de carboidrato antes de começar; levar carboidrato rápido; lembrar da hipoglicemia horas depois (inclusive à noite). Acima de ~250 mg/dL com cetona: não fazer exercício intenso. Ajuste de dose fica com o médico assistente. Examinar os pés em quem tem neuropatia." },
     { fonte: "EXSCI", tipo: "acrescenta", texto: "Ponto do ortopedista no paciente com câncer: metástase óssea (mama, próstata, pulmão, rim, tireoide, mieloma) pode fraturar com carga. Dor óssea nova ou noturna → imagem antes de liberar força ou impacto. Também ajustar o plano em plaquetas baixas, anemia, neutropenia e neuropatia da quimioterapia (treinar equilíbrio, cuidar de quedas)." },
+  ],
+  "l-manguito": [
+    { fonte: "READ", tipo: "diverge", texto: "O livro descreve o arco doloroso entre 80° e 110° e atribui ao impacto a dor nos últimos 20° da elevação. O site usa 60–120° para o manguito; dor só no fim do arco (perto de 180°) ou ao cruzar o braço na frente do peito aponta mais para a articulação acromioclavicular." },
+    { fonte: "READ", tipo: "acrescenta", texto: "Dor muito forte, de início súbito e sem trauma, pode ser depósito de cálcio no tendão (tendinite calcária): o RX mostra. Pintar teto e polir mesas também são gatilhos. Antes de fechar o diagnóstico, examinar o pescoço." },
+  ],
+  "r-epicondilo": [
+    { fonte: "READ", tipo: "diverge", texto: "Para os isométricos o livro usa 7 contrações de 7 s no limiar da dor (punho, dedos esticados e dedos para baixo) e só depois a flexão e extensão do punho apoiado com 1 kg. O site usa contrações mais longas (5 × 45 s). Não há prova de que uma dose seja melhor: escolher a que a pessoa tolera e progredir a carga." },
+  ],
+  "l-nervos-atleta": [
+    { fonte: "READ", tipo: "diverge", texto: "O livro considera rara a síndrome do pronador (nervo mediano no antebraço), ao contrário do SRIP, que a diz mais comum em atletas que o túnel do carpo. Na população geral o túnel do carpo é muito mais frequente: examinar o punho primeiro. Pistas do pronador: dor no antebraço ao virar a palma para baixo contra resistência ou ao resistir à flexão do dedo médio." },
   ],
 };
 
@@ -868,5 +887,88 @@ export const NOVOS_DIARIA: Topico[] = [
     ],
     ver: ["r-fratura", "r-nervo", "l-nervos-atleta", "l-ombro-instab", "a-ombro", "a-cotovelo", "r-equipe-campo"],
     fontes: ["KAPOOR"],
+  },
+  {
+    id: "l-torax", titulo: "Dor no peito e na parede torácica do atleta", area: "lesoes", grupo: "Tórax",
+    tags: ["dor no peito", "dor torácica", "costela", "fratura de costela", "fratura por estresse de costela", "remador", "costocondrite", "tietze", "esternoclavicular", "peitoral maior", "mama", "mamilo", "commotio cordis", "febre"],
+    resumo: "Primeiro afastar coração e pulmão; só depois pensar em costela, cartilagem, articulação esternoclavicular ou peitoral. Dor que reproduz ao apertar não exclui infarto.",
+    secoes: [
+      { t: "Sinais de alerta (emergência — SAMU 192)", itens: ["Dor ou aperto no centro ou à esquerda do peito, em repouso ou ao esforço (até subir escada), principalmente se vai para braço, pescoço, mandíbula ou costas, com falta de ar, suor frio, náusea ou desmaio → ECG em até 10 min.", "Falta de ar que aumenta, dor em pontada ao respirar, tosse com sangue ou queda da saturação: pneumotórax, embolia pulmonar, contusão pulmonar ou pneumonia.", "Golpe no peito (bola, soco) seguido de colapso: commotio cordis — compressões torácicas e DEA na hora.", "Clavícula 'afundada' ao lado do esterno após trauma, com falta de ar, rouquidão, dificuldade para engolir ou braço inchado: luxação esternoclavicular posterior.", "Desmaio durante o esforço: parar o esporte até avaliação cardiológica."] },
+      { t: "Febre", itens: ["Com febre não se treina. Voltar só sem febre e sem sintomas gerais, de forma gradual.", "Dor no peito, palpitação ou cansaço fora do normal durante ou após uma virose: pensar em miocardite — ECG e troponina antes de voltar a treinar."] },
+      { t: "Costela: fratura por trauma", itens: ["Dor em um ponto que piora ao comprimir o tórax, respirar fundo e tossir.", "O diagnóstico é clínico; o RX de tórax serve para procurar pneumotórax e derrame, e pode não mostrar a fratura.", "Analgesia suficiente para respirar fundo e tossir; não enfaixar o tórax. Exercícios de respiração várias vezes ao dia.", "Costuma consolidar em cerca de 6 semanas. Contato só depois, sem dor à compressão.", "Hospital: várias costelas, idoso, falta de ar, ou costelas baixas com dor abdominal (lesão de baço, fígado ou rim)."] },
+      { t: "Costela: fratura por estresse", itens: ["Remo, canoagem, golfe, natação e arremesso. No remador, a dor fica mais na lateral, entre a 5ª e a 9ª costela; começa vaga e piora com o gesto, a tosse e ao virar na cama.", "RM é o melhor exame, sem radiação; o RX costuma ser normal no início.", "Tirar na hora as atividades que carregam o tórax (remo, ergômetro, musculação de membros superiores). Manter bicicleta e pernas se não doer.", "Retorno em geral em 3–8 semanas, às vezes mais, guiado pela dor: primeiro ergômetro, depois água.", "Corrigir a causa: salto de carga, técnica e saúde óssea (energia, vitamina D, ciclo menstrual — ver 'RED-S')."] },
+      { t: "Cartilagem costal (costocondrite e Tietze)", itens: ["Dor à palpação a poucos centímetros do esterno, que piora ao torcer o tronco, curvar-se ou respirar fundo. Com inchaço visível em uma junção, geralmente a 2ª ou 3ª: síndrome de Tietze.", "É benigna, mas pode durar semanas a meses e voltar. Acima de 35 anos ou com risco cardíaco, fazer ECG antes de assumir que é a cartilagem.", "Analgesia, reduzir flexões e supino, mobilidade torácica e retorno gradual."] },
+      { t: "Articulação esternoclavicular", itens: ["Dor na ponta interna da clavícula, com qualquer movimento do ombro.", "Entorse ou desvio para a frente: em geral tipoia para conforto e retorno gradual.", "Desvio para trás: emergência; TC e redução em centro cirúrgico, com cirurgião torácico ou vascular disponível.", "Sem trauma: pensar em artrite inflamatória; com calor e febre, em infecção."] },
+      { t: "Peitoral maior", itens: ["Típico do supino: estalo, roxo no braço e na axila, perda da prega da axila e fraqueza para juntar os braços.", "Estiramento: carga progressiva, começando por isométrico (apertar uma mão contra a outra) e flexões com as mãos na largura dos ombros; abrir as mãos depois. 'Voador' sem dor é bom critério para voltar.", "Suspeita de ruptura do tendão: RM e ortopedista já na primeira semana — o reparo precoce dá melhor resultado. Detalhes em Regiões → Ombro e cotovelo."] },
+      { t: "Mama e mamilo", itens: ["Mamilo do corredor: atrito da roupa. Vaselina ou curativo liso antes da corrida e camiseta seca. Ferida de um lado só que não cicatriza em poucas semanas: avaliar (pode ser doença de Paget da mama).", "Dor na mama ao correr: top com boa sustentação, do tamanho certo.", "Pancada na mama não causa câncer, mas pode deixar nódulo endurecido (necrose de gordura). Todo nódulo que persiste precisa de exame e imagem, mesmo com história de trauma."] },
+    ],
+    notas: [
+      { fonte: "READ", tipo: "diverge", texto: "No esforço costal, o livro orienta evitar respirar fundo. Nas lesões de costela isso favorece secreção retida e pneumonia: melhor analgesia adequada e respiração profunda programada." },
+      { fonte: "READ", tipo: "diverge", texto: "Na fratura por estresse de costela o livro prefere a cintilografia à RM e aceita manter o treino se a dor for tolerável. Hoje a RM é a referência, sem radiação, e o atleta para de remar já na suspeita (Shipsides e Arnold, Aspetar 2026, journal.aspetar.com)." },
+      { fonte: "READ", tipo: "diverge", texto: "O livro diz que, fora a desidratação, nenhuma lesão esportiva dá febre. Há exceções importantes: no calor, temperatura alta com confusão é intermação (emergência — ver 'Calor, frio, altitude e viagens'); articulação quente com febre é infecção até prova em contrário." },
+      { fonte: "READ", tipo: "acrescenta", texto: "O livro lembra que a dor no peito pode vir do pescoço ou da coluna torácica: se apertar e soltar as costelas não dói, examinar a coluna." },
+    ],
+    ver: ["l-red-flags", "r-equipe-campo", "l-queixas-menores", "l-ambiente", "f-triagem", "n-reds", "l-acromioclavicular"],
+    fontes: ["READ"],
+  },
+  {
+    id: "l-acromioclavicular", titulo: "Lesão acromioclavicular (separação do ombro)", area: "lesoes", grupo: "Ombro",
+    tags: ["acromioclavicular", "articulação AC", "separação do ombro", "rockwood", "degrau no ombro", "queda sobre o ombro", "osteólise da clavícula"],
+    resumo: "Queda sobre a ponta do ombro com dor no topo e, às vezes, um degrau visível. A maioria é tratada sem cirurgia; o grau e a demanda definem os casos para o cirurgião.",
+    secoes: [
+      { t: "Como reconhecer", itens: ["Queda sobre a ponta do ombro (ciclismo, rúgbi, hipismo, judô) ou sobrecarga repetida acima da cabeça.", "Dor ao apertar a articulação e ao cruzar o braço na frente do peito; pode haver degrau.", "Diferente da luxação do ombro: aqui o contorno do deltoide está mantido.", "Examinar clavícula, costelas, pescoço, sensibilidade e pulso."] },
+      { t: "Imagem", itens: ["RX dos dois ombros (incidência de Zanca) e axilar — a axilar mostra o desvio da clavícula para trás (grau IV).", "RM só se houver dúvida ou suspeita de lesão associada."] },
+      { t: "Conduta", itens: ["Graus I e II: tipoia para conforto por poucos dias, analgesia e movimento cedo, conforme a dor.", "Grau III: começar sem cirurgia e reavaliar em 3–6 semanas; cirurgia para quem segue com dor, fraqueza ou escápula descontrolada.", "Graus IV, V e VI: encaminhar ao cirurgião de ombro.", "Reabilitação: amplitude, controle da escápula e manguito; deixar supino, mergulho (dips) e trabalho acima da cabeça para o fim."] },
+      { t: "Retorno ao esporte", itens: ["Critérios: sem dor à palpação e ao cruzar o braço, amplitude completa e força próxima do outro lado.", "Tempo aproximado: grau I, 1–2 semanas; grau II, 2–6 semanas; grau III, 6–12 semanas. Contato e queda ficam por último."] },
+      { t: "Dor crônica", itens: ["Levantador de peso com dor no topo do ombro no supino: pensar em osteólise da ponta da clavícula. Reduzir carga e amplitude do supino.", "Se persistir, infiltração guiada pode ajudar; ressecção da ponta da clavícula só após falha do tratamento."] },
+    ],
+    tabela: { cab: ["Grau (Rockwood)", "O que rompeu", "Conduta habitual"], linhas: [["I", "Entorse leve, sem desvio", "Sem cirurgia"], ["II", "Ligamentos acromioclaviculares; desvio parcial", "Sem cirurgia"], ["III", "Acromioclaviculares e coracoclaviculares; degrau visível", "Sem cirurgia no início; reavaliar em 3–6 semanas"], ["IV", "Clavícula desviada para trás", "Cirurgião"], ["V", "Desvio acentuado para cima", "Cirurgião"], ["VI", "Clavícula desviada para baixo (rara)", "Cirurgião"]] },
+    notas: [
+      { fonte: "READ", tipo: "diverge", texto: "O livro pede RX segurando peso. Essa técnica foi abandonada como rotina: em 83 pares de exames só revelou lesão grave escondida em 4% (Bossart 1988, doi.org/10.1016/s0196-0644(88)80497-9). Preferir Zanca comparativo e axilar." },
+      { fonte: "READ", tipo: "diverge", texto: "Diz que a separação completa pode incomodar menos no futuro do que a parcial. Não usar como regra: no grau III os sintomas nos primeiros meses tendem a ser maiores. Mas o recado vale: graus I e II também deixam dor residual em parte dos pacientes, e é bom avisar." },
+      { fonte: "READ", tipo: "diverge", texto: "Inclui infiltração de corticoide no tratamento da lesão. Na entorse recente não é rotina; tem lugar na dor crônica por artrose ou osteólise." },
+      { fonte: "READ", tipo: "acrescenta", texto: "Dormir de lado com o braço cruzado sob o peito pode provocar ou manter a dor nessa articulação: orientar dormir de costas ou com um travesseiro apoiando o braço." },
+    ],
+    ver: ["l-ombro-instab", "l-manguito", "l-fraturas-ms", "r-ombro-dor", "l-torax"],
+    fontes: ["READ"],
+  },
+  {
+    id: "l-biceps-triceps", titulo: "Bíceps e tríceps: tendinopatia e ruptura", area: "lesoes", grupo: "Cotovelo e punho",
+    tags: ["bíceps", "cabeça longa", "popeye", "bíceps distal", "hook test", "teste do gancho", "tríceps", "avulsão do olécrano", "ruptura de tendão"],
+    resumo: "Ruptura do bíceps no ombro costuma ir bem sem cirurgia; no cotovelo, é caso para o cirurgião em dias. Saber em qual ponta rompeu muda tudo.",
+    secoes: [
+      { t: "Cabeça longa do bíceps (no ombro)", itens: ["Dor na frente do ombro ao levantar peso ou girar a palma para cima. Raramente está sozinha: examinar manguito e lábio.", "Conduta: reduzir rosca, puxadas e chave de fenda; isométricos e depois carga progressiva; manguito e escápula.", "Ruptura (sinal de Popeye): estalo, roxo e 'bola' perto do cotovelo. Perde pouca força; a maioria fica bem sem cirurgia.", "Investigar o manguito, sobretudo após os 40 anos. Considerar cirurgia em jovem, atleta ou trabalhador de força, ou por estética."] },
+      { t: "Bíceps distal (no cotovelo)", itens: ["Homem de meia-idade, peso que 'desce' com o cotovelo dobrado: estalo na dobra do cotovelo, roxo no antebraço e 'bola' que sobe.", "Teste do gancho: com o cotovelo a 90° e a palma para cima, o dedo do examinador engancha o tendão pela lateral. Se não há nada para enganchar, é ruptura completa.", "Confirmar com USG ou RM, sem atrasar a consulta: o ideal é operar nas primeiras 2–4 semanas.", "Sem cirurgia é aceitável em quem precisa de pouca força; avisar que perde força, sobretudo para girar a palma para cima."] },
+      { t: "Tríceps e olécrano", itens: ["Dor atrás do cotovelo ao esticar contra resistência: mergulho (dips), tríceps testa, arremesso, saque.", "Fraqueza para esticar o braço contra a gravidade, roxo ou falha palpável: ruptura ou avulsão. RX de perfil pode mostrar uma lasca do olécrano; pedir USG ou RM.", "Ruptura completa, ou de mais da metade do tendão em pessoa ativa: cirurgia. Conseguir esticar um pouco não exclui ruptura.", "Dor no osso do olécrano em arremessador ou ginasta: pensar em fratura por estresse (RM)."] },
+      { t: "Retorno ao treino", itens: ["Tendinopatia: dor até 3/10, sem piora no dia seguinte, e carga subindo semana a semana.", "Após reparo, seguir o protocolo do cirurgião; em geral 4–6 meses para carga pesada.", "Perguntar sobre anabolizantes, corticoide e antibióticos do tipo quinolona: aumentam o risco de ruptura."] },
+    ],
+    notas: [
+      { fonte: "READ", tipo: "diverge", texto: "O livro diz que a cirurgia do bíceps no cotovelo tem mau resultado. Os dados atuais mostram o contrário: com cirurgia a força de girar a palma para cima fica em 89% do outro lado, contra 63% sem; e a de dobrar, 95% contra 83% (Cuzzolin 2021, doi.org/10.1177/23259671211037311). O preço são complicações, quase sempre formigamento passageiro." },
+      { fonte: "READ", tipo: "diverge", texto: "Sugere massagem profunda e infiltração de corticoide para bíceps e tríceps. Não injetar dentro do tendão nem na inserção do tríceps ou do bíceps distal (risco de ruptura). No ombro, a infiltração da bainha do bíceps deve ser guiada por ultrassom." },
+      { fonte: "READ", tipo: "concorda", texto: "Na ruptura do bíceps no ombro, a cirurgia raramente é necessária; após cerca de 1 semana de tipoia já se começa a esticar o cotovelo com suavidade." },
+      { fonte: "READ", tipo: "acrescenta", texto: "Dor ao girar a palma para cima em quem faz rosca no banco Scott pode vir do músculo supinador; melhora devagar, com treino abaixo da dor." },
+    ],
+    ver: ["l-manguito", "r-ombro-dor", "l-lesao-muscular", "f-tendao", "a-cotovelo", "l-cotovelo-posterior"],
+    fontes: ["READ"],
+  },
+  {
+    id: "l-cotovelo-posterior", titulo: "Cotovelo: dor posterior, bursite e o jovem arremessador", area: "lesoes", grupo: "Cotovelo e punho",
+    tags: ["bursite do olécrano", "cotovelo de estudante", "bursite séptica", "impacto posterior", "olécrano", "little league elbow", "apofisite", "epicôndilo medial", "osteocondrite dissecante", "capítulo", "panner", "criança", "arremessador"],
+    resumo: "Três quadros que não são epicondilite: bolsa inchada na ponta do cotovelo, dor ao esticar de repente e cotovelo da criança que arremessa — este último exige parar e radiografar.",
+    secoes: [
+      { t: "Sinais de alerta", itens: ["Após trauma: mão fria, pálida ou sem pulso, ou formigamento que não passa → emergência.", "Ponta do cotovelo vermelha, quente, com febre ou ferida → suspeita de bursite infectada.", "Cotovelo quente e muito doloroso em qualquer movimento → artrite séptica.", "Criança com dor e perda de movimento do cotovelo → RX sempre."] },
+      { t: "Bursite do olécrano", itens: ["Inchaço mole na ponta do cotovelo por apoio repetido, queda, gota ou infecção. O movimento da articulação costuma estar quase livre.", "Sem sinais de infecção: cotoveleira, não apoiar, compressão; some em semanas a meses. Não precisa drenar de rotina.", "Dúvida de infecção: puncionar com técnica estéril e pedir Gram, cultura, células e cristais. Gota e infecção podem estar juntas.", "Infectada: antibiótico com cobertura para estafilococo e reavaliação em 48 h; internar se febre alta, imunossupressão ou piora. Cirurgia só se falhar."] },
+      { t: "Impacto posterior", itens: ["Esticar o cotovelo com força e repetição (arremesso, karatê, boxe, tênis): dor atrás, no fim da extensão; dobrado não dói.", "No arremessador, procurar frouxidão do ligamento medial junto. RX para osteófito ou corpo livre.", "Conduta: evitar o 'estalo' final da extensão, fortalecer flexores e voltar ao arremesso aos poucos; costuma recair se a volta for rápida."] },
+      { t: "Dor lateral com travamento (radioumeral)", itens: ["Parece cotovelo de tenista, mas dói também ao dobrar e esticar por completo, ao girar o antebraço e até em repouso.", "Adolescente arremessador ou ginasta: osteocondrite dissecante do capítulo até prova em contrário → RX e RM, parar a carga.", "Criança abaixo de ~10 anos: doença de Panner, em geral resolve com repouso.", "Adulto: artrose, corpo livre ou prega sinovial."] },
+      { t: "Cotovelo da criança que arremessa", itens: ["Dor do lado de dentro: a cartilagem de crescimento do epicôndilo medial é o ponto fraco. Dor gradual = apofisite; estalo súbito = avulsão.", "RX dos dois cotovelos; procurar também fragmento preso dentro da articulação.", "Apofisite: parar de arremessar até ficar sem dor (em geral 4–6 semanas) e voltar com programa gradual de arremessos.", "Avulsão: tala e acompanhamento. Cirurgia se o fragmento estiver dentro da articulação ou a fratura for exposta; nas muito desviadas e no atleta de arremesso, discutir com o cirurgião.", "Prevenir: limitar arremessos por idade, respeitar dias de descanso, não jogar o ano todo e nunca arremessar com dor."] },
+    ],
+    notas: [
+      { fonte: "READ", tipo: "diverge", texto: "O livro oferece infiltração de corticoide na bursite do olécrano. Em revisão de 29 estudos, a infiltração na bursite não infectada trouxe mais complicações, como atrofia da pele, sem melhorar o resultado; operar também complicou mais (Sayegh 2014, doi.org/10.1007/s00402-014-2088-3). Evitar." },
+      { fonte: "READ", tipo: "diverge", texto: "Trata a dor radioumeral com anti-inflamatório e infiltração. No adolescente isso pode mascarar osteocondrite dissecante: primeiro a imagem. Não infiltrar cotovelo em crescimento." },
+      { fonte: "READ", tipo: "acrescenta", texto: "No arrancamento do epicôndilo da criança, o livro calcula cerca de 8 semanas para o fragmento colar. Usar como referência mínima: liberar só sem dor, com movimento completo e RX de controle." },
+      { fonte: "READ", tipo: "concorda", texto: "Se a bursite não infectada não incomoda, aceitar o inchaço e apenas proteger do apoio é uma boa conduta." },
+    ],
+    ver: ["l-cotovelo-medial", "l-epicondilite", "b-arremesso", "l-fraturas-ms", "l-biceps-triceps", "l-red-flags"],
+    fontes: ["READ"],
   },
 ];

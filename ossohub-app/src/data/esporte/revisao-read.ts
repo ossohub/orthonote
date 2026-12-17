@@ -43,7 +43,7 @@ export const NOTAS_READ: Record<string, Nota[]> = {
     { fonte: "READ", tipo: "acrescenta", texto: "A aba alta do calcanhar de alguns tênis (o 'protetor de Aquiles') pode comprimir o tendão e causar dor e espessamento — inclusive em quem usa tênis esportivo no dia a dia. Elevação do calcanhar e retorno só após completar as etapas de reabilitação." },
   ],
   "r-fratura": [
-    { fonte: "READ", tipo: "acrescenta", texto: "Clavícula: consolidação estimada em 6–8 semanas; manter mobilidade da mão e do ombro e condicionamento (bicicleta, corrida) enquanto consolida. Marcos funcionais simples (ex.: número de flexões de braço sem dor) ajudam a liberar atividades com risco de queda." },
+    { fonte: "READ", tipo: "acrescenta", texto: "Clavícula: consolidação estimada em 6–8 semanas; manter mobilidade da mão e do ombro e condicionamento (bicicleta, corrida) enquanto consolida. O livro libera a equitação com 6 flexões de braço e a moto com 10: servem como teste de força, mas não bastam. Antes de atividade com risco de queda, confirmar consolidação no exame e no RX." },
   ],
   "f-proprio": [
     { fonte: "READ", tipo: "concorda", texto: "Prancha de equilíbrio (wobble board) como recurso para reabilitar tornozelo e prevenir recidiva." },

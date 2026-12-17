@@ -1493,7 +1493,23 @@
    "paginas": "71–92",
    "fonte": "READ",
    "alvo": "esporte",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-17",
+   "resumo": "Tórax, ombro e cotovelo por região. Corrigidos no corpo: RX axilar para luxação posterior, ruptura do manguito após luxação depois dos 40, cotovelo da criança que arremessa, duração da capsulite e critério de retorno após fratura de clavícula. 4 tópicos novos (dor no peito e parede torácica; lesão acromioclavicular; bíceps e tríceps; cotovelo posterior, bursite e jovem arremessador) e 29 notas READ, com condutas antigas do livro conferidas em estudos atuais.",
+   "ids": [
+    "l-torax",
+    "l-acromioclavicular",
+    "l-biceps-triceps",
+    "l-cotovelo-posterior",
+    "l-ombro-instab",
+    "l-manguito",
+    "r-capsulite",
+    "l-epicondilite",
+    "r-epicondilo",
+    "l-cotovelo-medial",
+    "l-nervos-atleta",
+    "r-fratura"
+   ]
   },
   {
    "id": "PS-01-04",

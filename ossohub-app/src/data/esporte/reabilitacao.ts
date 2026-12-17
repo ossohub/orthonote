@@ -141,7 +141,7 @@ export const REABILITACAO: Topico[] = [
     id: "r-capsulite", titulo: "Capsulite adesiva (ombro congelado)", area: "reabilitacao", grupo: "Ombro",
     tags: ["ombro congelado", "capsulite", "rotação externa"],
     resumo: "Evolução em fases (dolorosa → rígida → descongelamento); intensidade do alongamento conforme irritabilidade.",
-    secoes: [{ t: "Pontos-chave", itens: ["Perda de rotação externa passiva é o marcador.", "Fase dolorosa: infiltração intra-articular com corticoide acelera a melhora da dor.", "Alongamento agressivo na fase irritável piora — respeitar a dor."] }],
+    secoes: [{ t: "Pontos-chave", itens: ["Perda de rotação externa passiva é o marcador.", "Fase dolorosa: infiltração intra-articular com corticoide acelera a melhora da dor.", "Alongamento agressivo na fase irritável piora — respeitar a dor.", "Avisar desde o início: a recuperação leva de 1 a 3 anos, parte das pessoas fica com alguma rigidez e quem tem diabetes costuma demorar mais."] }],
     fases: [
       { nome: "Alta irritabilidade", objetivos: ["Controlar dor"], exercicios: ["Pendulares, ativo-assistido suave em amplitude indolor", "Calor antes, analgesia"], criterios: ["Dor noturna menor"] },
       { nome: "Rigidez", objetivos: ["Ganhar amplitude"], exercicios: ["Alongamentos sustentados (rotação externa, elevação, adução horizontal)", "Mobilização articular"], criterios: ["Ganho progressivo de amplitude"] },
