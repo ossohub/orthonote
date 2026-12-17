@@ -1,6 +1,8 @@
 import { NextResponse } from "next/server";
 import { createClient } from "@/lib/supabase/server";
 import { createAdminClient } from "@/lib/supabase/admin";
+import { cookies } from "next/headers";
+import { COOKIE_ATIVIDADE, COOKIE_INICIO, COOKIE_LEMBRAR, MAX_AGE_LEMBRAR_S } from "@/lib/sessao";
 
 // ============================================================
 // GET /auth/callback
@@ -45,6 +47,14 @@ export async function GET(request: Request) {
     const { error } = await supabase.auth.exchangeCodeForSession(code);
 
     if (!error) {
+      // Marca o início da sessão (a escolha "manter conectado" veio do botão, antes do redirecionamento)
+      const store = await cookies();
+      const lembrar = store.get(COOKIE_LEMBRAR)?.value === "1";
+      const agora = String(Date.now());
+      const opc = { path: "/", sameSite: "lax" as const, secure: origin.startsWith("https"), ...(lembrar ? { maxAge: MAX_AGE_LEMBRAR_S } : {}) };
+      store.set(COOKIE_LEMBRAR, lembrar ? "1" : "0", opc);
+      store.set(COOKIE_INICIO, agora, opc);
+      store.set(COOKIE_ATIVIDADE, agora, opc);
       const {
         data: { user },
       } = await supabase.auth.getUser();

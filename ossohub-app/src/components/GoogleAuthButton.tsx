@@ -4,6 +4,7 @@ import { useState } from "react";
 import { Loader2 } from "lucide-react";
 import { toast } from "sonner";
 import { createClient } from "@/lib/supabase/client";
+import { marcarInicioSessao } from "@/lib/sessao";
 
 function GoogleIcon() {
   return (
@@ -16,11 +17,12 @@ function GoogleIcon() {
   );
 }
 
-export function GoogleAuthButton({ redirectTo = "/feed" }: { redirectTo?: string }) {
+export function GoogleAuthButton({ redirectTo = "/feed", lembrar = false }: { redirectTo?: string; lembrar?: boolean }) {
   const [loading, setLoading] = useState(false);
 
   async function handleClick() {
     setLoading(true);
+    marcarInicioSessao(lembrar);
     const supabase = createClient();
     const origin = window.location.origin;
 

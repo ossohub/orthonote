@@ -11,6 +11,7 @@ import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
 import { GoogleAuthButton } from "@/components/GoogleAuthButton";
 import { createClient } from "@/lib/supabase/client";
+import { marcarInicioSessao } from "@/lib/sessao";
 
 const schema = z.object({
   email: z.string().email("Email inválido"),
@@ -47,6 +48,8 @@ function LoginForm() {
   const searchParams = useSearchParams();
   const redirect = getSafeRedirectPath(searchParams.get("redirect"));
   const [showPass, setShowPass] = useState(false);
+  const [lembrar, setLembrar] = useState(false);
+  const expirou = searchParams.get("expirou") === "1";
   const supabase = createClient();
 
   const {
@@ -56,6 +59,7 @@ function LoginForm() {
   } = useForm<FormData>({ resolver: zodResolver(schema) });
 
   async function onSubmit(data: FormData) {
+    marcarInicioSessao(lembrar);
     const { data: authData, error } = await supabase.auth.signInWithPassword({
       email: data.email,
       password: data.password,
@@ -130,7 +134,12 @@ function LoginForm() {
 
         {/* Form card */}
         <div className="ossohub-card p-8">
-          <GoogleAuthButton redirectTo={redirect} />
+          {expirou && (
+            <p className="mb-4 rounded-lg bg-amber-50 px-3 py-2 text-sm text-amber-800">
+              Sua sessão expirou por segurança. Entre novamente.
+            </p>
+          )}
+          <GoogleAuthButton redirectTo={redirect} lembrar={lembrar} />
 
           <div className="my-5 flex items-center gap-3">
             <div className="h-px flex-1 bg-slate-200" />
@@ -184,6 +193,15 @@ function LoginForm() {
                 <p className="mt-1 text-xs text-red-500">{errors.password.message}</p>
               )}
             </div>
+
+            <label className="flex items-start gap-2.5 text-sm text-ossohub-navy">
+              <input type="checkbox" checked={lembrar} onChange={(e) => setLembrar(e.target.checked)}
+                className="mt-0.5 h-4 w-4 rounded border-slate-300 accent-ossohub-green" />
+              <span>
+                Manter conectado neste aparelho
+                <span className="block text-xs text-ossohub-slate">Não marque em computador compartilhado. Sem marcar, sai ao fechar o navegador ou após 2 h sem uso.</span>
+              </span>
+            </label>
 
             <Button type="submit" className="w-full" disabled={isSubmitting}>
               {isSubmitting ? <Loader2 className="h-4 w-4 animate-spin" /> : "Entrar"}
