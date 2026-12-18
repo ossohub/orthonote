@@ -226,6 +226,8 @@ export const NOTAS_DIARIA: Record<string, Nota[]> = {
   ],
   "b-contracao": [
     { fonte: "SRIP", tipo: "acrescenta", texto: "Base da contração: o impulso nervoso percorre o sarcolema e os túbulos T, o retículo sarcoplasmático libera cálcio, o cálcio se liga à troponina e libera o sítio de ligação na actina; as pontes de miosina puxam a actina (filamentos deslizantes), com gasto de ATP. Banda A não muda; banda I encurta." },
+    { fonte: "EXSCI", tipo: "diverge", texto: "O livro diz que feixes de miofibrilas formam o músculo. A ordem correta é: músculo → fascículos → fibras musculares (cada fibra é uma célula) → miofibrilas dentro da fibra → sarcômeros em série. Acrescenta a titina: proteína grande, tipo mola, que prende a miosina à linha Z e dá ao músculo a tensão passiva quando é alongado." },
+    { fonte: "EXSCI", tipo: "acrescenta", texto: "A força é graduada pelo sistema nervoso de duas formas: quantas unidades motoras entram (recrutamento) e com que frequência elas disparam. As unidades pequenas, de fibras lentas, entram primeiro; as grandes, de fibras rápidas, só com esforço alto (ver 'Tipos de fibra muscular e unidade motora')." },
   ],
   "f-triagem-msk": [
     { fonte: "SRIP", tipo: "diverge", texto: "O livro apresenta pontos de corte isolados (ângulo Q, queda do navicular, relação isquiotibiais/quadríceps < 0,75, déficit de isquiotibiais > 15%) como marcadores de risco. Estudos prospectivos mais recentes mostram que nenhum teste isolado prevê bem a lesão de um atleta específico; o ângulo Q, por exemplo, tem baixa reprodutibilidade e não prevê lesão. Usar os achados para direcionar o treino, nunca como 'sentença' de risco." },
@@ -1031,5 +1033,24 @@ export const NOVOS_DIARIA: Topico[] = [
     ],
     ver: ["n-cho", "n-suplementos", "n-hidratacao", "l-ambiente", "n-energia", "n-recuperacao"],
     fontes: ["INTEG"],
+  },
+  {
+    id: "b-fibras", titulo: "Tipos de fibra muscular e unidade motora", area: "biomecanica", grupo: "Fundamentos",
+    tags: ["fibra muscular", "tipo I", "tipo IIa", "tipo IIx", "contração lenta", "contração rápida", "unidade motora", "recrutamento", "princípio do tamanho", "mitocôndria", "mioglobina", "sóleo", "vasto lateral", "volta à calma", "recuperação ativa", "lactato"],
+    resumo: "Fibras lentas (tipo I) resistem à fadiga; rápidas (IIa e IIx) geram mais força e cansam rápido. Unidades pequenas entram primeiro. A genética pesa, mas o treino muda o perfil dentro das fibras rápidas.",
+    secoes: [
+      { t: "Unidade motora", itens: ["Um neurônio motor e todas as fibras que ele inerva. Todas as fibras de uma unidade são do mesmo tipo.", "Unidades pequenas (poucas fibras, ~100–500) dão controle fino; unidades grandes (milhares de fibras) dão muita força de uma vez.", "Princípio do tamanho: com esforço crescente, entram primeiro as unidades pequenas (lentas) e depois as grandes (rápidas). Força alta, velocidade ou fadiga são o que recruta as fibras rápidas."] },
+      { t: "Tipos de fibra", itens: ["Tipo I (lenta, 'vermelha'): muitas mitocôndrias, capilares e mioglobina; metabolismo aeróbio; pouca força, muita resistência à fadiga.", "Tipo IIa (rápida intermediária): usa as vias aeróbia e anaeróbia; força e resistência medianas.", "Tipo IIx (rápida glicolítica): a mais rápida e forte, pouca mitocôndria, cansa em segundos.", "Fibras rápidas são maiores e crescem mais com o treino de força."] },
+      { t: "Distribuição e genética", itens: ["Músculos posturais têm mais fibras lentas (ex.: sóleo).", "Vasto lateral: ~50% de tipo I no sedentário; no maratonista de elite pode passar de 80–90%; no velocista predominam as rápidas.", "A proporção I/II é em grande parte herdada e ajuda a explicar a aptidão para força ou para resistência — mas não é o único fator (técnica, treino, motivação)."] },
+      { t: "Implicações práticas", itens: ["O treino muda o perfil sobretudo dentro das rápidas: resistência e força deslocam IIx → IIa (mais oxidativa); destreino faz o caminho inverso. A troca entre I e II é pequena.", "Para treinar as fibras rápidas é preciso carga alta ou intenção de velocidade — carga leve sem esforço não as recruta.", "Envelhecimento: perda maior e atrofia das fibras rápidas (sarcopenia) → no idoso incluir força e potência (ver 'Idosos').", "Recuperação ativa leve (trote ou caminhada) após esforço intenso tira o lactato do sangue mais rápido que ficar parado."] },
+    ],
+    notas: [
+      { fonte: "EXSCI", tipo: "diverge", texto: "O livro chama a fibra rápida clássica de 'rápida A' e a intermediária de 'rápida X ou B'. Em humanos o padrão é o contrário: IIa é a intermediária (oxidativa e glicolítica) e IIx é a mais rápida e glicolítica. 'IIb' é a fibra rápida de roedores; em textos antigos aparece no lugar da IIx humana." },
+      { fonte: "EXSCI", tipo: "diverge", texto: "O livro explica a fadiga das fibras rápidas pelo 'ácido lático'. Hoje a fadiga é vista como multifatorial: queda da fosfocreatina, acúmulo de fosfato e de íons H+, falha na liberação de cálcio. O lactato em si é combustível e não causa a dor do dia seguinte (ver 'Metabolismo energético')." },
+      { fonte: "EXSCI", tipo: "diverge", texto: "O livro diz que só a fibra lenta tem uma enzima 'única' que reaproveita o lactato. A enzima (lactato desidrogenase) está em todas as fibras; a forma das fibras oxidativas favorece converter lactato em piruvato. Coração, fígado e as próprias fibras lentas retiram o lactato — por isso a volta à calma ativa funciona." },
+      { fonte: "EXSCI", tipo: "acrescenta", texto: "Volta à calma ativa: após esforço muito intenso (ex.: 3–5 min de corrida forte), trotar ou caminhar leve (~30–40% do VO₂máx; um pouco mais em atletas treinados) por 10–20 min limpa o lactato mais rápido que ficar parado. O ganho de desempenho na sessão seguinte é pequeno e inconsistente — é útil, mas não essencial." },
+    ],
+    ver: ["b-contracao", "n-metabolismo", "f-forca", "f-aerobio", "f-pliometria", "f-idosos"],
+    fontes: ["EXSCI"],
   },
 ];

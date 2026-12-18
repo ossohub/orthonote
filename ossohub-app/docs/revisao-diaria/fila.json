@@ -1661,7 +1661,10 @@
    "fonte": "EXSCI",
    "alvo": "esporte",
    "arquivo": "ESP-06.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-18",
+   "resumo": "Tópico novo \"Tipos de fibra muscular e unidade motora\" (tipos I, IIa, IIx, recrutamento, genética, treino, envelhecimento, volta à calma ativa) com 3 notas diverge (nomenclatura das fibras rápidas, fadiga não é \"ácido lático\", enzima do lactato) e 1 acrescenta. Em Tipos de contração: 1 diverge (hierarquia músculo-fibra-miofibrila, titina) e 1 acrescenta (recrutamento).",
+   "ids": ["b-fibras", "b-contracao"]
   },
   {
    "id": "ESP-07-04",
