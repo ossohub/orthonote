@@ -1674,7 +1674,12 @@
    "fonte": "PTR",
    "alvo": "esporte",
    "arquivo": "ESP-07.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-18",
+   "resumo": "Capítulo sobre realidade virtual, aumentada e mista na reabilitação da mão após AVC; nenhum erro no site. Nova seção 'AVC: membro superior e mão' em 'Exercício nas doenças neurológicas' e 3 notas PTR: 1 diverge (força da evidência da realidade virtual) e 2 acrescenta (escalas de avaliação da mão; enjoo do simulador e dupla tarefa).",
+   "ids": [
+    "f-neuro"
+   ]
   },
   {
    "id": "ESP-08-04",
