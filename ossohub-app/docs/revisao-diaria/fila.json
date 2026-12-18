@@ -1635,7 +1635,10 @@
    "fonte": "INTEG",
    "alvo": "esporte",
    "arquivo": "ESP-04.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-18",
+   "resumo": "Saúde intestinal do atleta (parte 1): tópico novo com sinais de alarme, causas em repouso (AINE, antibiótico, viagem), isquemia intestinal no esforço, endotoxemia e prevenção na prova. 7 notas INTEG (3 diverge, 4 acrescenta): doença celíaca não é alergia, modelo 5R sem evidência, escala de Bristol superinterpretada; esvaziamento gástrico, probióticos e diarreia do viajante.",
+   "ids": ["n-intestino", "n-cho", "n-suplementos", "l-ambiente"]
   },
   {
    "id": "ESP-05-04",
