@@ -148,6 +148,7 @@ export const NOVOS: Topico[] = [
     secoes: [
       { t: "Principais", itens: ["Fratura do escafoide: dor na tabaqueira após queda com a mão estendida; imobilizar mesmo com RX normal e repetir imagem/RM.", "Polegar do esquiador/goleiro (ligamento colateral ulnar da MCF): instabilidade ao estresse em valgo — lesão completa pode precisar de cirurgia (lesão de Stener).", "Dedo em martelo: perda da extensão da falange distal — tala em extensão contínua por 6–8 semanas.", "Jersey finger (avulsão do flexor profundo, geralmente 4º dedo): incapaz de fletir a falange distal — reparo cirúrgico precoce."] },
     ],
+    ver: ["l-fraturas-antebraco-mao"],
     fontes: ["PSM", "HODLER"],
   },
   {

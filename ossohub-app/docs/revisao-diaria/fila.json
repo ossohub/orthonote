@@ -1622,7 +1622,10 @@
    "fonte": "KAPOOR",
    "alvo": "esporte",
    "arquivo": "ESP-03.txt",
-   "status": "pendente"
+   "status": "feito",
+    "data": "2026-12-18",
+    "resumo": "Fraturas do membro superior ganhou cotovelo do adulto (cabeça do rádio, olécrano, úmero distal, capítulo) e da criança (epicôndilo medial, colo do rádio). Tópico novo de fraturas do antebraço, punho e mão (Monteggia/Galeazzi, rádio distal, escafoide, metacarpos). 8 notas diverge, 2 acrescenta e 1 concorda; tempo de gesso do rádio distal ajustado para 5–6 semanas.",
+    "ids": ["l-fraturas-ms", "l-fraturas-antebraco-mao", "l-punho-mao", "r-fratura"]
   },
   {
    "id": "ESP-04-05",
