@@ -151,6 +151,8 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "MPP", tipo: "diverge", texto: "Cefalexina: o manual usa 25–50 mg/kg/dia ÷ 4 (máx. 4 g/dia), faixa de infecções leves de pele e garganta. Na ITU o site usa 50–100 mg/kg/dia ÷ 4, faixa aceita para infecção urinária; o teto de 4 g/dia (1 g por dose) é o mesmo." },
     { fonte: "MPP", tipo: "acrescenta", texto: "Gentamicina: o manual faz 5–7,5 mg/kg 1x/dia (ou 6–7,5 mg/kg/dia ÷ 8/8 h), igual ao site. Alternativa: amicacina 15–22,5 mg/kg/dia (até 1,5 g/dia), em geral 1x/dia. Os dois lesam rim e ouvido: hidratar, evitar furosemida, vancomicina e outro aminoglicosídeo juntos e checar creatinina se o uso passar de 3–5 dias." },
     { fonte: "MPP", tipo: "acrescenta", texto: "Quinolona na criança fica de reserva. O manual aceita ciprofloxacino quando não há alternativa, como na ITU ou sepse por gram-negativo resistente e na Pseudomonas (20 mg/kg/dia VO ÷ 2, máx. 1,5 g/dia). Pode causar artralgia, que melhora ao suspender. Não tomar junto com antiácido, cálcio ou ferro (corta a absorção)." },
+    // PED-01-04 (MPP) — sulfas, tetraciclinas, nitroimidazóis, corticoides e anti-histamínicos
+    { fonte: "MPP", tipo: "acrescenta", texto: "Sulfametoxazol-trimetoprima: o manual o põe como alternativa na ITU não complicada e na profilaxia de ITU, e só acima de 2 meses (a sulfa desloca a bilirrubina e pode causar kernicterus no RN). Se o especialista indicar profilaxia, a dose usual é cerca de 2 mg/kg de trimetoprima 1x/dia à noite (0,25 mL/kg da suspensão 200+40 mg/5 mL). Evitar na deficiência de G6PD." },
   ],
   "p-meningite": [
     { fonte: "GPP", tipo: "diverge", texto: "O guia escreve ceftriaxona 50–100 mg/kg por dose de 12/12 h (até 200 mg/kg/dia). O site mantém 100 mg/kg/dia (÷ 1–2; máx. 4 g/dia), que é a dose de meningite das diretrizes." },
@@ -168,6 +170,8 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "MPP", tipo: "diverge", texto: "O manual diz que a cefuroxima é a única cefalosporina de 2ª geração que entra bem no SNC e cita dose de meningite. Ela não é mais usada para meningite: esteriliza o líquor mais devagar e deixa mais surdez que ceftriaxona ou cefotaxima." },
     { fonte: "MPP", tipo: "acrescenta", texto: "Vancomicina: a dose do manual para lactentes e crianças (40–60 mg/kg/dia ÷ 4, até 4 g/dia) bate com a do site. Correr em 60 min ou mais: infusão rápida causa a síndrome do homem vermelho (vermelhidão e prurido, não é alergia; reduzir a velocidade e dar anti-histamínico). Somar com aminoglicosídeo ou furosemida aumenta a lesão renal e auditiva." },
     { fonte: "MPP", tipo: "acrescenta", texto: "Alternativas de uso hospitalar citadas no manual: meropenem 120 mg/kg/dia ÷ 3 (40 mg/kg 8/8 h, até 6 g/dia) serve para meningite; imipenem tende a dar convulsão e ertapenem não serve para meningite. Cefepima 50 mg/kg por dose de 8/8 h é alternativa empírica; o manual escreve teto de 2 g/dia, mas o teto usual é 2 g por dose." },
+    // PED-01-04 (MPP) — sulfas, tetraciclinas, nitroimidazóis, corticoides e anti-histamínicos
+    { fonte: "MPP", tipo: "concorda", texto: "Dexametasona 0,6 mg/kg/dia em 4 doses (0,15 mg/kg de 6/6 h) na meningite, igual ao site." },
   ],
   "p-pneumonia": [
     { fonte: "GPP", tipo: "acrescenta", texto: "Alternativa à azitromicina na suspeita de atípica: claritromicina 15 mg/kg/dia ÷ 12/12 h (7,5 mg/kg/dose; máx. 500 mg/dose), a partir de 6 meses." },
@@ -197,6 +201,8 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "MPP", tipo: "diverge", texto: "Ipratrópio: o guia calcula pelo peso (2 gotas a cada 3 kg, máx. 20 gotas = 0,25 mg). O site usa faixa de idade, chegando a 40 gotas (0,5 mg) acima de 6 anos, como as diretrizes de asma. As duas formas são seguras; acima de 6 anos o teto do site é o usual." },
     // PED-03-01 — HGWA (tabela de diluição do Hosp. Waldemar Alcântara)
     { fonte: "HGWA", tipo: "diverge", texto: "A tabela mantém prednisolona 1–2 mg/kg/dia por 5–7 dias na asma; o site usa 3–5 dias (GINA). Ela também nebuliza o fenoterol com 5 mL de SF e traz beclometasona nebulizada (Clenil A®) 1 mL + 5 mL de SF de 12/12 h como manutenção; o spray com espaçador continua sendo a escolha." },
+    // PED-01-04 (MPP) — sulfas, tetraciclinas, nitroimidazóis, corticoides e anti-histamínicos
+    { fonte: "MPP", tipo: "diverge", texto: "O manual escreve hidrocortisona 25–50 mg/kg por dose na asma grave. É erro de 10 vezes: a faixa usual é 2–5 mg/kg por dose EV de 6/6 h (máx. 100 mg por dose), ou metilprednisolona 1–2 mg/kg, como no site." },
   ],
   "p-convulsao": [
     { fonte: "GPP", tipo: "diverge", texto: "O guia permite até 3 doses de diazepam com 15–30 min entre elas. O site segue as diretrizes de estado de mal: no máximo 2 doses de benzodiazepínico, com 5 min de intervalo, e depois a 2ª linha. Mais doses aumentam a depressão respiratória e atrasam o controle." },
@@ -221,6 +227,9 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "GPP", tipo: "acrescenta", texto: "Fexofenadina 6 mg/mL (≥ 6 meses), quase sem sedação: 6 meses–2 anos 2,5 mL 12/12 h; 2–11 anos 5 mL 12/12 h; > 11 anos 120 mg 1x/dia." },
     { fonte: "MDR", tipo: "concorda", texto: "Loratadina 5 mL/dia abaixo de 30 kg e 10 mL acima; dexclorfeniramina 0,2 mg/kg/dia de 8/8 h (≥ 2 anos); fexofenadina e desloratadina por faixa de idade; prometazina só IM e só a partir de 2 anos." },
     { fonte: "MDR", tipo: "diverge", texto: "O guia lista dexclorfeniramina com betametasona (Celestamine®) como anti-histamínico. Cada dose leva corticoide: evitar de rotina na urticária leve." },
+    // PED-01-04 (MPP) — sulfas, tetraciclinas, nitroimidazóis, corticoides e anti-histamínicos
+    { fonte: "MPP", tipo: "acrescenta", texto: "Cetirizina 1 mg/mL (≥ 2 anos), pouco sedativa: 2–6 anos 2,5 mL de 12/12 h; 6–12 anos 5 mL de 12/12 h; > 12 anos 10 mg 1x/dia. Levocetirizina gotas 5 mg/mL (20 gotas = 5 mg): 2–6 anos 5 gotas de 12/12 h; ≥ 6 anos 20 gotas (ou 1 cp de 5 mg) 1x/dia. Ritonavir aumenta o efeito da cetirizina." },
+    { fonte: "MPP", tipo: "concorda", texto: "Hidroxizina: o manual usa 0,7 mg/kg 3x/dia (cerca de 2 mg/kg/dia), o topo da faixa do site. Dá sono e boca seca; soma sedação com outros depressores do SNC. Dexclorfeniramina e desloratadina por idade, como no site." },
   ],
   "p-impetigo": [
     { fonte: "GPP", tipo: "acrescenta", texto: "Alternativa tópica à mupirocina: ácido fusídico 2% creme 2–3x/dia por 5–7 dias." },
@@ -243,6 +252,9 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     // PED-03-01 — HGWA (tabela de diluição do Hosp. Waldemar Alcântara)
     { fonte: "HGWA", tipo: "diverge", texto: "O hospital não usa albendazol abaixo de 2 anos e faz 400 mg/dia por 3 dias. O site segue a OMS: 200 mg de 1 a 2 anos. Metronidazol: a tabela usa 40 mg/kg/dia ÷ 8/8 h por 5–7 dias para ameba e giárdia; na giárdia, 15 mg/kg/dia já basta (site)." },
     { fonte: "HGWA", tipo: "acrescenta", texto: "Mebendazol (100 mg/5 mL ou cp 100 mg): 100 mg VO de 12/12 h por 3 dias, com novo ciclo após 7 dias. Opção ao albendazol para ascaris, ancilostomo e oxiúros (não trata giárdia)." },
+    // PED-01-04 (MPP) — sulfas, tetraciclinas, nitroimidazóis, corticoides e anti-histamínicos
+    { fonte: "MPP", tipo: "acrescenta", texto: "Tinidazol (≥ 3 anos): giardíase 50 mg/kg VO em dose única (máx. 2 g); amebíase intestinal 50 mg/kg/dia 1x/dia por 3 dias; abscesso hepático por 3–5 dias. Para o manual, é a 1ª escolha na disenteria amebiana e tolera melhor que o metronidazol. Os dois dão gosto metálico e reação com álcool." },
+    { fonte: "MPP", tipo: "diverge", texto: "O manual ainda lista tiabendazol VO (50 mg/kg/dia ÷ 2, máx. 3 g/dia). Ele caiu em desuso pela toxicidade (enjoo, tontura) e saiu do mercado em vários países: estrongiloidíase se trata com ivermectina ou albendazol, e larva migrans com albendazol ou ivermectina. A pomada de tiabendazol ainda serve para larva migrans localizada." },
   ],
   "p-estomatite": [
     { fonte: "GPP", tipo: "acrescenta", texto: "Aftas: tópicos são só para alívio (ex.: pomada bucal com anestésico, 3x/dia por poucos dias). Benzidamina em bochecho só acima de 6 anos (precisa saber cuspir). O guia não indica triancinolona em orabase na criança." },
@@ -422,6 +434,8 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
   "p-exantemas": [
     { fonte: "GPP", tipo: "diverge", texto: "O guia indica aciclovir na varicela de forma geral, nas primeiras 24–48 h. Na criança saudável < 12 anos, o benefício é pequeno: as diretrizes reservam o aciclovir VO para > 12 anos, doença crônica de pele ou pulmão, uso de corticoide ou salicilato e caso secundário na mesma casa; imunossuprimido recebe EV." },
     { fonte: "GPP", tipo: "acrescenta", texto: "Mononucleose: o rash após amoxicilina/ampicilina é muito comum e não significa alergia à penicilina. Corticoide só se obstrução de via aérea. Escarlatina trata como a faringite estreptocócica (ver essa condição)." },
+    // PED-01-04 (MPP) — sulfas, tetraciclinas, nitroimidazóis, corticoides e anti-histamínicos
+    { fonte: "MPP", tipo: "diverge", texto: "O manual diz que tetraciclina não se usa em criança (mancha dente e osso). Isso vale para tetraciclina comum e uso longo. A doxiciclina em curso curto (até 21 dias) não mancha os dentes e pode ser usada em qualquer idade quando é a droga certa. Na suspeita de febre maculosa (febre e exantema após contato com carrapato), começar doxiciclina logo, sem esperar exame: < 45 kg, 2,2 mg/kg VO/EV 12/12 h (máx. 100 mg por dose)." },
   ],
   "p-resfriado": [
     { fonte: "GPP", tipo: "diverge", texto: "O guia monta receita de resfriado com antitussígeno (dropropizina), mucolítico (ambroxol, acebrofilina, bromelina), anti-histamínico de 1ª geração e descongestionante (fenilefrina). Em criança, esses remédios não encurtam o quadro e têm risco de sedação, agitação e arritmia: não usar < 2 anos e evitar < 6 anos. O site fica com lavagem nasal, antitérmico e mel (> 1 ano)." },
@@ -430,6 +444,8 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
   "p-queimadura": [
     { fonte: "GPP", tipo: "diverge", texto: "O guia usa Parkland (4 mL × kg × % SCQ de Ringer lactato) também na criança. O ATLS 10ª ed. usa 3 mL × kg × % SCQ na criança e soma soro de manutenção com glicose em quem tem < 30 kg. Em ambos, metade nas primeiras 8 h contadas da queimadura e o volume é ajustado pela diurese (1 mL/kg/h na criança)." },
     { fonte: "GPP", tipo: "diverge", texto: "A regra de começar com 2.000 mL de Ringer rápido é de adulto. Na criança, antes de calcular, o ATLS começa com 125 mL/h (≤ 5 anos) ou 250 mL/h (6–13 anos). A cefalexina 500 mg 6/6 h e a cefalotina 1 g do guia também são doses de adulto; antibiótico só se houver infecção." },
+    // PED-01-04 (MPP) — sulfas, tetraciclinas, nitroimidazóis, corticoides e anti-histamínicos
+    { fonte: "MPP", tipo: "diverge", texto: "O manual chama a sulfadiazina de prata de padrão-ouro tópico na queimadura. Ela segue útil e barata, mas hoje não é mais vista assim: na queimadura superficial pode atrasar a cicatrização. Curativos não aderentes (com prata, hidrocoloide ou gaze com petrolato), trocados com menos frequência, são alternativa. Não usar abaixo de 2 meses." },
   ],
   "p-rn-sala-parto": [
     { fonte: "GPP", tipo: "diverge", texto: "O guia diz que a BCG é subcutânea. A BCG é intradérmica, na inserção inferior do deltoide direito, em RN com ≥ 2.000 g." },

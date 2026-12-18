@@ -1601,7 +1601,18 @@
    "paginas": "55–72",
    "fonte": "MPP",
    "alvo": "ps",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-17",
+   "resumo": "Sulfas, tetraciclinas, nitroimidazóis, corticoides e anti-histamínicos do manual: 9 notas MPP (4 diverge, 3 acrescenta, 2 concorda). Erro de 10 vezes na hidrocortisona da asma, doxiciclina liberada na suspeita de febre maculosa, tiabendazol em desuso, sulfadiazina de prata não é mais padrão-ouro; SMX-TMP só > 2 meses, cetirizina/levocetirizina e tinidazol.",
+   "ids": [
+    "p-itu",
+    "p-exantemas",
+    "p-asma",
+    "p-meningite",
+    "p-alergia",
+    "p-parasitose",
+    "p-queimadura"
+   ]
   },
   {
    "id": "ESP-03-04",
