@@ -1648,7 +1648,10 @@
    "fonte": "METAB",
    "alvo": "esporte",
    "arquivo": "ESP-05.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-18",
+   "resumo": "Metabolismo anaeróbio: 4 notas em Metabolismo energético (vias sempre juntas, capacidade da fosfocreatina e da glicólise, recuperação, efeito do treino), 1 em Treino aeróbio e intervalado (sprints repetidos: tiros curtos e pausas de 60–90 s) e 2 em Suplementos (carga de creatina; manutenção 2 g x 3–5 g/dia). Sem erros no site.",
+   "ids": ["n-metabolismo", "f-aerobio", "n-suplementos"]
   },
   {
    "id": "ESP-06-05",
