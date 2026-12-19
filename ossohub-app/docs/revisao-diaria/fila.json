@@ -1707,7 +1707,12 @@
    "fonte": "WOMEN",
    "alvo": "esporte",
    "arquivo": "ESP-09.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-19",
+   "resumo": "Capítulo de gestão esportiva sobre mães com filhos dependentes. Nenhum erro encontrado no site. 1 nota WOMEN (acrescenta) em 'A mulher e a menina no esporte': barreiras e o que ajuda mães a manter o exercício (rede de apoio, horário junto do filho, grupo, imagem corporal pós-parto, culpa no retorno da atleta).",
+   "ids": [
+    "f-mulher"
+   ]
   },
   {
    "id": "ESP-10-04",
