@@ -1689,7 +1689,15 @@
    "fonte": "SUPPAZ",
    "alvo": "esporte",
    "arquivo": "ESP-08.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-18",
+   "resumo": "Proteínas: dose por refeição detalhada (jovem ~20–25 g; idoso ~35–40 g). 6 notas SUPPAZ: 2 diverge (beta-alanina: faixa de duração, saturação e manutenção; BCAA isolado sem ganho extra) e 4 acrescenta (whey × caseína e limites da síntese aguda; antioxidante em dose alta atrapalha a adaptação; suplementos sem evidência — D-aspartato, boro, androstenediona, arginina, GABA, pólen; arnica em Queixas menores).",
+   "ids": [
+    "n-proteina",
+    "n-gordura",
+    "n-suplementos",
+    "l-queixas-menores"
+   ]
   },
   {
    "id": "ESP-09-04",

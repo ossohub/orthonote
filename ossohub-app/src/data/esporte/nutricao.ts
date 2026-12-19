@@ -36,7 +36,7 @@ export const NUTRICAO: Topico[] = [
     tags: ["proteína", "leucina", "whey", "caseína", "hipertrofia"],
     resumo: "1,4–2,0 g/kg/dia (até 2,3–3,1 g/kg em déficit calórico), em doses de 0,3–0,4 g/kg a cada 3–4 h.",
     secoes: [
-      { t: "Prática", itens: ["Dose por refeição ≈ 20–40 g de proteína de alta qualidade (~2–3 g de leucina).", "Pós-treino: dentro de algumas horas — a janela é larga; o total diário importa mais.", "Proteína antes de dormir (30–40 g de caseína) favorece síntese noturna.", "Fontes vegetais: combinar (arroz + feijão, soja) ou aumentar a dose em ~10–20%.", "Em restrição calórica, proteína alta preserva massa magra."] },
+      { t: "Prática", itens: ["Dose por refeição ≈ 20–40 g de proteína de alta qualidade (~2–3 g de leucina): adulto jovem ~20–25 g já atinge o máximo de síntese após o treino; idoso precisa de ~35–40 g.", "Pós-treino: dentro de algumas horas — a janela é larga; o total diário importa mais.", "Proteína antes de dormir (30–40 g de caseína) favorece síntese noturna.", "Fontes vegetais: combinar (arroz + feijão, soja) ou aumentar a dose em ~10–20%.", "Em restrição calórica, proteína alta preserva massa magra."] },
     ],
     fontes: ["NUTRI", "INTEG", "CUT"],
   },
