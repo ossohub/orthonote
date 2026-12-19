@@ -92,7 +92,7 @@ export const NUTRICAO: Topico[] = [
     tags: ["percentual de gordura", "dobras cutâneas", "déficit calórico", "cutting", "bioimpedância"],
     resumo: "Perder 0,5–1% do peso por semana com proteína alta e treino de força preserva massa magra.",
     secoes: [
-      { t: "Avaliação", itens: ["Dobras cutâneas (Jackson-Pollock) e circunferências: baratas, boas para acompanhar a mesma pessoa.", "Bioimpedância: sensível à hidratação; padronizar mesmo aparelho e horário, jejum noturno, bexiga vazia e sem treino intenso na véspera. Erra mais na obesidade importante e no edema.", "DEXA: referência prática para massa óssea, gorda e magra."] },
+      { t: "Avaliação", itens: ["Dobras cutâneas (Jackson-Pollock) e circunferências: baratas, boas para acompanhar a mesma pessoa.", "Circunferência da cintura: ponto médio entre a última costela e a crista ilíaca, em pé, fim da expiração; simples e bom marcador de gordura central (relação cintura/altura ≥ 0,5 = alerta).", "Bioimpedância: sensível à hidratação; padronizar mesmo aparelho e horário, jejum noturno, bexiga vazia e sem treino intenso na véspera. Erra mais na obesidade importante e no edema. Não é intercambiável com o DEXA, e o valor de 'gordura visceral' do aparelho é estimado por fórmula, pouco confiável.", "DEXA: referência prática para massa óssea, gorda e magra."] },
       { t: "Déficit", itens: ["Déficit de 300–500 kcal/dia; proteína 2,0–2,4 g/kg; manter treino de força.", "Evitar cortes de peso agressivos por desidratação antes de competição (risco de lesão renal e queda de desempenho)."] },
     ],
     fontes: ["ANTRO", "CUT", "NUTRI"],

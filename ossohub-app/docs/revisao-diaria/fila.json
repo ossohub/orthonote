@@ -1765,7 +1765,12 @@
    "fonte": "ANTRO",
    "alvo": "esporte",
    "arquivo": "ESP-13.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-19",
+   "resumo": "Fim do estudo da bariátrica e estudo bioimpedância x DEXA x cintura. Nada errado no site; nota de bioimpedância x DEXA aprofundada (erro individual grande, métodos não intercambiáveis), técnica da cintura acrescentada no tópico e 3 notas ANTRO novas: 1 diverge (gordura visceral da bioimpedância não é confiável) e 2 acrescenta (erro maior no atleta magro; cintura x relação cintura/altura).",
+   "ids": [
+    "n-composicao"
+   ]
   },
   {
    "id": "ESP-14-04",
