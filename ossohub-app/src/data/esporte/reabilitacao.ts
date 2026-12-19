@@ -168,7 +168,7 @@ export const REABILITACAO: Topico[] = [
     secoes: [{ t: "Princípios", itens: ["Repouso no leito piora; imagem só com bandeiras vermelhas.", "Avaliar preferência direcional (extensão repetida centraliza a dor? → McKenzie).", "Exercício geral (caminhada, força, Pilates) tem eficácia semelhante entre modalidades — escolher o que o paciente fará."] }],
     fases: [
       { nome: "Fase 1 — Aguda", tempo: "0–2 semanas", objetivos: ["Movimento sem medo"], exercicios: ["Caminhadas curtas frequentes", "Extensões repetidas ou flexão (preferência direcional)", "Respiração diafragmática, mobilidade de quadril"], criterios: ["Dor em queda, função melhorando"] },
-      { nome: "Fase 2 — Controle e força", tempo: "2–6 semanas", objetivos: ["Resistência do tronco"], exercicios: ["Big 3 de McGill: curl-up modificado, prancha lateral, bird-dog", "Ponte, hip hinge com bastão"], criterios: ["Sustentar posições sem dor"] },
+      { nome: "Fase 2 — Controle e força", tempo: "2–6 semanas", objetivos: ["Resistência do tronco"], exercicios: ["Big 3 de McGill: curl-up modificado, prancha lateral, bird-dog", "Ponte, hip hinge com bastão", "Dead bug progressivo (deslizar o calcanhar → estender a perna → braço e perna opostos), sem deixar a lombar arquear"], criterios: ["Sustentar posições sem dor"] },
       { nome: "Fase 3 — Carga e esporte", tempo: "6 semanas+", objetivos: ["Tolerância a carga"], exercicios: ["Levantamento terra/agachamento progressivos", "Rotação e potência (medicine ball)"], criterios: ["Atividades do esporte sem dor"] },
     ],
     fontes: ["REHAB", "SPINE"],

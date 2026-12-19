@@ -1750,7 +1750,12 @@
    "fonte": "CORE50",
    "alvo": "esporte",
    "arquivo": "ESP-12.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-19",
+   "resumo": "Série de exercícios de core deitado de costas (progressão do dead bug). Nada errado no site. Em Lombalgia mecânica: dead bug progressivo incluído na fase 2, 1 nota acrescenta (ordem da progressão, critério para avançar e respiração) e 1 nota diverge (apertar a lombar no chão e encolher a barriga não equivalem a coluna neutra nem ao bracing).",
+   "ids": [
+    "r-lombar"
+   ]
   },
   {
    "id": "ESP-13-04",
