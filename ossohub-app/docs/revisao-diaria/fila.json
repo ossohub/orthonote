@@ -1735,7 +1735,12 @@
    "fonte": "MOVBODY",
    "alvo": "esporte",
    "arquivo": "ESP-11.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-19",
+   "resumo": "Capítulo sobre os músculos intrínsecos da laringe (foco em voz). Nenhum erro no site. 2 notas MOVBODY \"acrescenta\" em Coluna cervical: anatomia funcional da laringe (cartilagens, músculos que abrem, fecham e esticam as pregas vocais, nervo laríngeo recorrente) e sinais de alerta do trauma de laringe no esporte.",
+   "ids": [
+    "a-cervical"
+   ]
   },
   {
    "id": "ESP-12-04",
