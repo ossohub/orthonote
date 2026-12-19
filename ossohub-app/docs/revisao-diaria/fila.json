@@ -1722,7 +1722,10 @@
    "fonte": "PTRAIN",
    "alvo": "esporte",
    "arquivo": "ESP-10.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-19",
+   "resumo": "Sem alterações necessárias (capítulo sobre estágio, aprendizado prático e profissionalismo do personal trainer, sem conteúdo clínico).",
+   "ids": []
   },
   {
    "id": "ESP-11-04",
