@@ -1811,7 +1811,10 @@
    "fonte": "CUT",
    "alvo": "esporte",
    "arquivo": "ESP-17.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-20",
+   "resumo": "Guia Cut (parte 4: tabelas de treino das semanas 2 a 5). Nenhum erro no site. 3 notas CUT: 2 diverge (saltos unipodais e 200–250 contatos por sessão sem progressão; troca semanal de quase todos os exercícios) e 1 acrescenta (remada alta e mergulho no ombro com dor do manguito, com substituições).",
+   "ids": ["f-pliometria", "f-forca", "l-manguito"]
   },
   {
    "id": "ESP-18-04",
