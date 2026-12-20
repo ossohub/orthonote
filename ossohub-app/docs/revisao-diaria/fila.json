@@ -1798,7 +1798,10 @@
    "fonte": "SWIM",
    "alvo": "esporte",
    "arquivo": "ESP-16.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-20",
+   "resumo": "Natação: musculação no polimento (manter 2 sessões curtas de potência em vez de parar), periodização e nadador rígido x hipermóvel; ombro do nadador e lombar na natação; notas sobre tendinopatia, ácido lático/rolo, lábio glenoidal e manobra de Valsalva.",
+   "ids": ["f-natacao", "l-manguito", "l-lombar-atleta", "f-forca"]
   },
   {
    "id": "ESP-17-04",
