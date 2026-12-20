@@ -1838,7 +1838,10 @@
    "paginas": "319–330",
    "fonte": "SRIP",
    "alvo": "esporte",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-20",
+   "resumo": "Capítulo sobre raciocínio clínico (pouco conteúdo clínico). Acrescentada em Avaliação musculoesquelética uma seção de raciocínio clínico (padrão x hipóteses, 6 categorias de hipótese, fontes locais e à distância). Em isquiotibiais, nova seção de exame para afastar outras fontes de dor posterior de coxa e 1 nota (acrescenta).",
+   "ids": ["f-avaliacao-msk", "l-isquios"]
   },
   {
    "id": "ESP-02-05",

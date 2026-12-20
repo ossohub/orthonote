@@ -87,6 +87,7 @@ export const LESOES: Topico[] = [
     resumo: "Lesão típica do sprint (fase final de balanço); a recidiva é o grande problema — reabilitação com excêntricos.",
     secoes: [
       { t: "Mecanismo e quadro", itens: ["Sprint (bíceps femoral cabeça longa) ou alongamento extremo (semimembranoso — recuperação mais longa).", "Dor súbita posterior de coxa, equimose em dias.", "Avulsão proximal (equimose extensa, gap palpável, fraqueza importante) → RM e avaliação cirúrgica precoce."] },
+      { t: "Exame: confirmar o músculo e afastar outras fontes", itens: ["Isquiotibial lesado: dor à contração resistida, ao alongamento e à palpação.", "Antes de fechar o diagnóstico, afastar: quadril, coluna lombar e sacroilíaca (amplitude completa e sem dor), nervo ciático (slump e elevação da perna estendida sem mecanossensibilidade), adutores, piriforme e rotadores profundos (sem dor à contração e ao alongamento)."] },
       { t: "Classificação", itens: ["Britânica (BAMIC): grau 0–4 e localização (a miofascial, b musculotendínea, c intratendínea — pior prognóstico)."] },
       { t: "Retorno ao esporte", itens: ["Sem dor em sprint máximo, força excêntrica e flexibilidade simétricas, confiança do atleta.", "Programa Nordic Hamstring reduz novas lesões em cerca de 50%."] },
     ],
