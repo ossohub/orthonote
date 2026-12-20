@@ -1780,7 +1780,15 @@
    "fonte": "RUSIN",
    "alvo": "esporte",
    "arquivo": "ESP-14.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-19",
+   "resumo": "Rotina de mobilidade (rolo, automassagem, alongamentos de quadril) e primeiros treinos da fase 1. Nada errado no site; 6 notas RUSIN: 2 diverge (rolo na síndrome do trato iliotibial; não travar a escápula para baixo no desenvolvimento), 3 acrescenta (segurança do rolo nos adutores; alongamentos de quadril e impacto femoroacetabular; posição de apreensão em quem tem instabilidade do ombro) e 1 concorda (elevação no plano da escápula).",
+   "ids": [
+    "l-iliotibial",
+    "f-flexibilidade",
+    "l-ombro-instab",
+    "r-ombro-dor"
+   ]
   },
   {
    "id": "ESP-16-04",
