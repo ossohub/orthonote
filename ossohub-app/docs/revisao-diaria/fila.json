@@ -1850,7 +1850,17 @@
    "paginas": "93–112",
    "fonte": "READ",
    "alvo": "esporte",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-20",
+   "resumo": "Punho e mão: nova seção com entorse que não melhora (escafoide, escafossemilunar, fibrocartilagem triangular), De Quervain, impacto dorsal, hâmulo do hamato/Guyon, dedo em gatilho, cisto e luxação de dedo. Lombar: diferencial da dor em extensão e sinais de alerta no corpo; notas sobre tração/inversão/repouso, incidências oblíquas, diurético no túnel do carpo e quinina na câimbra. Tópico novo: dor dorsal, crepitação escapular, golpe no flanco, cóccix e dor glútea.",
+   "ids": [
+    "l-punho-mao",
+    "l-lombar-atleta",
+    "r-lombar",
+    "r-tunel-carpo",
+    "l-queixas-menores",
+    "l-dorsal-coccix"
+   ]
   },
   {
    "id": "PS-01-05",

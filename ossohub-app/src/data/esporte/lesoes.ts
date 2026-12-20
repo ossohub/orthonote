@@ -183,13 +183,15 @@ export const LESOES: Topico[] = [
   },
   {
     id: "l-lombar-atleta", titulo: "Lombalgia no atleta e espondilólise", area: "lesoes", grupo: "Coluna",
-    tags: ["espondilólise", "lombalgia", "extensão", "ginástica"],
+    tags: ["espondilólise", "lombalgia", "extensão", "ginástica", "baastrup", "cauda equina", "bandeiras vermelhas", "críquete"],
     resumo: "Adolescente com dor lombar à extensão (ginástica, saltos, arremesso): pensar em espondilólise.",
     secoes: [
       { t: "Avaliação", itens: ["Dor à extensão unipodal (teste da cegonha).", "RM (sem radiação) é a escolha inicial no jovem; TC se dúvida sobre consolidação."] },
       { t: "Conduta", itens: ["Afastamento das atividades em extensão por 6–12 semanas, estabilização do core e retorno progressivo.", "Lombalgia inespecífica: manter atividade, exercício e educação em dor."] },
+      { t: "Dor à extensão no jovem: diferencial", itens: ["Espondilólise (fratura por estresse da pars): dor de um lado, piora com extensão + rotação e no apoio em uma perna; comum em ginástica, saltos e no arremessador rápido do críquete.", "Impacto entre processos espinhosos (Baastrup): dor bem no meio, entre as saliências da coluna, só no fim da extensão; RX/RM mostram o contato.", "Facetária/postural: dor com extensão prolongada em pé, alivia ao sentar ou se curvar.", "Adolescente com dor dorsal ou toracolombar e corcunda que não se corrige: RX de perfil para Scheuermann."] },
+      { t: "Sinais de alerta (avaliar logo)", itens: ["Perda de controle da urina ou das fezes, dormência na região da sela ou fraqueza progressiva nas pernas → síndrome da cauda equina: urgência.", "Dor constante que não muda com posição ou movimento, dor noturna intensa, febre, perda de peso ou mal-estar geral, história de câncer.", "Dor no flanco após golpe com sangue na urina, ou com febre, calafrio e ardência para urinar (rim).", "Ciática com fraqueza muscular: exame neurológico seriado; excluir diabetes e outras causas além do disco."] },
     ],
-    ver: ["r-lombar"],
-    fontes: ["SPINE", "REHAB", "HODLER"],
+    ver: ["r-lombar", "l-testes-lombar", "l-dorsal-coccix"],
+    fontes: ["SPINE", "REHAB", "HODLER", "READ"],
   },
 ];
