@@ -1824,7 +1824,12 @@
    "fonte": "BANDS",
    "alvo": "esporte",
    "arquivo": "ESP-18.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-20",
+   "resumo": "Exercícios com faixa elástica para idosos. No tópico de idosos, a prescrição passou a orientar a montagem da sessão por padrões de movimento e o cuidado com flexão e torção de tronco na osteoporose. 5 notas BANDS: 2 acrescenta (como montar a sessão; quadril com mini band e apoio) e 3 diverge (remada curvada no chão, abdominais com flexão/torção, gordura localizada).",
+   "ids": [
+    "f-idosos"
+   ]
   },
   {
    "id": "ESP-01-16",
