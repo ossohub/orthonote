@@ -203,6 +203,8 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "HGWA", tipo: "diverge", texto: "A tabela mantém prednisolona 1–2 mg/kg/dia por 5–7 dias na asma; o site usa 3–5 dias (GINA). Ela também nebuliza o fenoterol com 5 mL de SF e traz beclometasona nebulizada (Clenil A®) 1 mL + 5 mL de SF de 12/12 h como manutenção; o spray com espaçador continua sendo a escolha." },
     // PED-01-04 (MPP) — sulfas, tetraciclinas, nitroimidazóis, corticoides e anti-histamínicos
     { fonte: "MPP", tipo: "diverge", texto: "O manual escreve hidrocortisona 25–50 mg/kg por dose na asma grave. É erro de 10 vezes: a faixa usual é 2–5 mg/kg por dose EV de 6/6 h (máx. 100 mg por dose), ou metilprednisolona 1–2 mg/kg, como no site." },
+    // PED-01-05 (MPP) — drogas da emergência pediátrica
+    { fonte: "MPP", tipo: "acrescenta", texto: "Ipratrópio também pode ir por spray com espaçador: 4–8 jatos a cada 20 min na 1ª hora, junto com o salbutamol, na crise moderada ou grave. O manual suspende se não houver efeito em 2 h." },
   ],
   "p-convulsao": [
     { fonte: "GPP", tipo: "diverge", texto: "O guia permite até 3 doses de diazepam com 15–30 min entre elas. O site segue as diretrizes de estado de mal: no máximo 2 doses de benzodiazepínico, com 5 min de intervalo, e depois a 2ª linha. Mais doses aumentam a depressão respiratória e atrasam o controle." },
@@ -216,11 +218,22 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "HGWA", tipo: "acrescenta", texto: "Fenobarbital: o ataque vai de 10 a 20 mg/kg EV; a manutenção é 3–4 mg/kg/dia EV ou IM, 1x/dia ou de 12/12 h, começando 12–24 h depois. Midazolam: diluir 1 mL (5 mg) em 4 mL de AD (fica 1 mg/mL) facilita medir a dose de 0,1–0,3 mg/kg." },
     // PS-01-02 (PSZ 2ª ed.)
     { fonte: "PSZ", tipo: "diverge", texto: "O guia indica midazolam IM 0,25–0,5 mg/kg (máx. 10 mg) na criança. O site usa 0,2 mg/kg (máx. 10 mg), dose das diretrizes pediátricas; doses maiores somam risco de depressão respiratória." },
+    // PED-01-05 (MPP) — drogas da emergência pediátrica
+    { fonte: "MPP", tipo: "diverge", texto: "Fenitoína e fenobarbital: o manual imprime a velocidade máxima como 50 mg/kg e 100 mg/kg. O certo é por minuto: fenitoína 1 mg/kg/min até 50 mg/min; fenobarbital 2 mg/kg/min até 100 mg/min." },
+    { fonte: "MPP", tipo: "acrescenta", texto: "Se a crise persistir após o ataque, o manual permite um reforço 15 min depois: fenitoína 10 mg/kg ou fenobarbital 20 mg/kg. Só com via aérea pronta: o risco de depressão respiratória soma com o do benzodiazepínico. Sem demora, partir para o esquema refratário." },
+    { fonte: "MPP", tipo: "diverge", texto: "Refratário: o manual põe a cetamina a 0,01–0,05 mg/kg por hora. É dose muito baixa, provável troca de unidade (na anestesia, ele mesmo usa 0,01–0,03 mg/kg por minuto). Os estudos variam muito; o site usa 1–5 mg/kg/h após o ataque, em UTI." },
+    { fonte: "MPP", tipo: "diverge", texto: "Refratário: o manual aceita propofol a 5–10 mg/kg/h. Na criança, evitar infusão prolongada pelo risco de síndrome da infusão do propofol (acidose, arritmia, rabdomiólise); muitas diretrizes não o indicam abaixo de 16 anos. O site prefere midazolam ou cetamina." },
+    { fonte: "MPP", tipo: "diverge", texto: "O manual ainda cita lidocaína (1–2 mg/kg + 6 mg/kg/h) no estado de mal. Tem margem estreita, em excesso causa convulsão e, junto com fenitoína, soma risco cardíaco. Não entrou no site." },
+    { fonte: "MPP", tipo: "acrescenta", texto: "Tiopental é opção de UTI no refratário, já intubado e com vasopressor pronto: causa hipotensão importante e pode dar broncoespasmo." },
   ],
   "p-anafilaxia": [
     { fonte: "GPP", tipo: "diverge", texto: "O guia associa a adrenalina IM à anafilaxia com cianose ou estridor. As diretrizes indicam adrenalina IM em toda anafilaxia, logo no início, sem esperar sinais graves: é o que mais reduz a mortalidade." },
     // PED-03-01 — HGWA (tabela de diluição do Hosp. Waldemar Alcântara)
     { fonte: "HGWA", tipo: "diverge", texto: "A tabela permite difenidramina 1–2 mg/kg/dose EV de 6/6 h. O site mantém 1 mg/kg (máx. 50 mg por dose), faixa usual mais segura (sedação e efeito paradoxal)." },
+    // PED-01-05 (MPP) — drogas da emergência pediátrica
+    { fonte: "MPP", tipo: "diverge", texto: "O manual escreve o teto da adrenalina IM como 0,5 mL/kg. O certo é 0,01 mL/kg com teto de 0,5 mL no total (0,3 mL na criança), como no site. Seguir o número impresso daria uma dose 50 vezes maior." },
+    { fonte: "MPP", tipo: "acrescenta", texto: "Não melhorou após 2–3 doses IM e volume: adrenalina em bomba, 0,1 mcg/kg/min e titular (ver Choque na criança), em sala vermelha ou UTI." },
+    { fonte: "MPP", tipo: "acrescenta", texto: "Criança que usa betabloqueador pode responder mal à adrenalina: considerar glucagon 20–30 mcg/kg EV em 5 min (máx. 1 mg), com cuidado por causa do vômito." },
   ],
   "p-alergia": [
     { fonte: "GPP", tipo: "acrescenta", texto: "Dexclorfeniramina 0,4 mg/mL (≥ 2 anos): 0,15–0,2 mg/kg/dia ÷ 3 (máx. 3 mg/dia de 2 a 6 anos; 6 mg/dia de 6 a 12). Dá sono, como prometazina e hidroxizina." },
@@ -286,8 +299,16 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "PRV", tipo: "acrescenta", texto: "A ampola EV de Dramin B6 DL tem 10 mL com 30 mg de dimenidrinato; a IM tem 50 mg em 1 mL. O site trazia 50 mg/10 mL e foi corrigido." },
   ],
   // Guia do Plantonista 2013 (MedResumos) — pediatria
+  "p-tsv": [
+    // PED-01-05 (MPP) — drogas da emergência pediátrica
+    { fonte: "MPP", tipo: "concorda", texto: "Adenosina 0,1 mg/kg (máx. 6 mg) e depois 0,2 mg/kg (máx. 12 mg), em bolus rápido, como no site." },
+    { fonte: "MPP", tipo: "acrescenta", texto: "Cafeína e teofilina cortam o efeito da adenosina; dipiridamol aumenta (reduzir a dose). Cuidado no asmático: pode causar broncoespasmo." },
+    { fonte: "MPP", tipo: "diverge", texto: "O manual cita amiodarona 5 mg/kg em 20–60 min, até 3 doses, mas a tabela a liga à parada. São dois usos: com pulso, corre em 20–60 min; sem pulso (FV/TV), vai em bolus. O uso com pulso entrou no site, com especialista." },
+  ],
   "p-crupe": [
     { fonte: "MDR", tipo: "diverge", texto: "O guia cita dexametasona oral 2 mg/kg/dia. É erro de dose: no crupe, 0,15–0,6 mg/kg em dose única (máx. 10 mg), como no site. Elixir 0,1 mg/mL (0,5 mg/5 mL)." },
+    // PED-01-05 (MPP) — drogas da emergência pediátrica
+    { fonte: "MPP", tipo: "concorda", texto: "Dexametasona 0,15–0,6 mg/kg em dose única e adrenalina nebulizada 0,5 mL/kg (máx. 5 mL) no crupe moderado ou grave, como no site." },
   ],
   "p-escabiose": [
     { fonte: "MDR", tipo: "diverge", texto: "Ivermectina: o guia dá ½ comprimido de 15 a 30 kg e 1 comprimido de 30 a 45 kg. A bula sobe para 1 comprimido a partir de 25 kg e 1½ a partir de 36 kg (cerca de 200 mcg/kg), como no site." },
@@ -308,6 +329,13 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
   "p-iot": [
     { fonte: "MPP", tipo: "acrescenta", texto: "Adrenalina por via endotraqueal (só se não houver acesso EV/IO): 0,1 mg/kg = 0,1 mL/kg da ampola 1 mg/mL, sem diluir na seringa, 10 vezes a dose EV. Depois, 3–5 mL de SF pelo tubo e 5 ventilações. Entrou na prescrição do site." },
     { fonte: "MPP", tipo: "concorda", texto: "Adrenalina EV/IO diluída (1 mL + 9 mL de SF, 0,1 mL/kg), amiodarona 5 mg/kg e atropina 0,02 mg/kg (mín. 0,1 mg; máx. 0,5 mg), como no site." },
+    // PED-01-05 (MPP) — drogas da emergência pediátrica
+    { fonte: "MPP", tipo: "diverge", texto: "O manual descreve a adrenalina 1:10.000 da parada como IM. Na parada ela é EV ou IO (0,1 mL/kg da diluída, a cada 3–5 min). A via IM, com a ampola pura, é só da anafilaxia." },
+    { fonte: "MPP", tipo: "diverge", texto: "Atropina: na pré-medicação da intubação, o manual aceita até 1 mg por dose. O site limita a 0,5 mg na criança; 1 mg fica para o adolescente. Não é rotina: reservar para lactente ou risco de bradicardia, sobretudo com succinilcolina." },
+    { fonte: "MPP", tipo: "acrescenta", texto: "Midazolam sozinho seda mal para intubar e derruba a pressão: na criança em choque ou com broncoespasmo, preferir cetamina. Propofol e tiopental também causam hipotensão; evitar se instável." },
+    { fonte: "MPP", tipo: "acrescenta", texto: "Fentanil: injetar devagar (rigidez torácica em bolus rápido). Depois do tubo, manter 1–2 mcg/kg/h em bomba (neonato 0,5–1), associado a sedação. Não deixar a criança só com o bloqueador: paralisa, mas não seda." },
+    { fonte: "MPP", tipo: "acrescenta", texto: "Rocurônio: a faixa do manual é 0,6–1,2 mg/kg; para sequência rápida, usar 1–1,2 mg/kg. A paralisia dura bem mais que a da succinilcolina." },
+    { fonte: "MPP", tipo: "diverge", texto: "O manual indica lidocaína 1,5 mg/kg EV antes do tubo no trauma de crânio. O benefício não foi comprovado; o que protege o cérebro é evitar hipóxia e hipotensão. Uso opcional, nunca atrasando a intubação." },
   ],
   "p-desidratacao": [
     // PED-03-01 — HGWA (tabela de diluição do Hosp. Waldemar Alcântara)
@@ -1371,5 +1399,124 @@ export const NOVOS_PS: Condicao[] = [
       { fonte: "PRV", tipo: "concorda", texto: "O próprio guia avisa que antitussígenos, expectorantes e mucolíticos têm pouca evidência. Por isso o site os deixa como opcionais e não os põe na receita básica." },
     ],
     fontes: ["PRV"],
+  },
+  // PED-01-05 (MPP) — drogas da emergência pediátrica
+  {
+    id: "p-choque", titulo: "Choque na criança — volume e drogas vasoativas", area: "pediatria", sistema: "Suporte avançado",
+    tags: ["choque séptico", "sepse", "adrenalina", "noradrenalina", "dobutamina", "dopamina", "vasopressina", "vasoativas", "hipotensão", "bic"],
+    resumo: "Reconhecer antes da hipotensão. Volume 10–20 mL/kg com reavaliação, antibiótico na 1ª hora se séptico e adrenalina ou noradrenalina se não responder.",
+    manejo: [
+      "Sinais: taquicardia, enchimento capilar > 2 s (ou muito rápido), extremidades frias, pulso fino, sonolência ou irritação, pouca urina. Hipotensão é sinal tardio.",
+      "Hipotensão (PA sistólica): RN < 60; 1–12 meses < 70; 1–10 anos < 70 + 2 × idade; > 10 anos < 90 mmHg.",
+      "A e B: posicionar, aspirar, O₂ em alto fluxo. C: 2 acessos; sem veia em poucos minutos, intraósseo. Glicemia capilar sempre.",
+      "Volume: 10–20 mL/kg por bolus e reavaliar após cada um. Onde há UTI, até 40–60 mL/kg na 1ª hora.",
+      "Parar o volume se surgir estertor, fígado aumentado ou piora respiratória. Suspeita de choque cardiogênico: 5–10 mL/kg, devagar.",
+      "Sem UTI disponível e sem hipotensão: evitar bolus; correr só manutenção e transferir.",
+      "Choque séptico: culturas se não atrasar e antibiótico em até 1 h.",
+      "Segue em choque após 40–60 mL/kg (ou antes, se houver sobrecarga): iniciar droga vasoativa. Pode começar em veia periférica boa, por pouco tempo, vigiando extravasamento.",
+      "Escolha: frio, com coração fraco → adrenalina; quente, com pulso amplo → noradrenalina; coração fraco com pressão mantida → dobutamina; não responde a doses altas → somar vasopressina.",
+      "Anafilaxia: a 1ª medida é adrenalina IM. Hemorragia: conter o sangramento e transfundir cedo.",
+    ],
+    alarme: [
+      "Hipotensão, rebaixamento, gemência ou bradicardia → parada próxima: sala vermelha e UTI pediátrica.",
+      "Droga vasoativa é em mcg/kg/min. Conferir unidade, ampola e bomba com outro profissional.",
+    ],
+    rx: [
+      { t: "1ª hora", itens: [
+        { m: "Soro fisiológico 0,9% ou Ringer lactato", p: "10–20 mL/kg EV/IO em 5–20 min; reavaliar e repetir se preciso.", k: { d: [10, 20], u: "mL", max: 1000 } },
+        { m: "Ceftriaxona 1 g (choque séptico, > 1 mês)", p: "100 mg/kg EV (máx. 2 g), 1ª dose na 1ª hora.", k: { d: 100, max: 2000 }, o: "Ajustar ao foco provável. < 1 mês: ampicilina + gentamicina ou cefotaxima (ver Meningite e Recém-nascido)." },
+      ]},
+      { t: "Drogas vasoativas em BIC (valor calculado = mL/h)", itens: [
+        { m: "Adrenalina 1 mg/mL", p: "1 mL (1 mg) + 49 mL de SG 5% = 20 mcg/mL. Dose 0,05–0,3 mcg/kg/min (0,15–0,9 mL/kg/h).", k: { d: [0.15, 0.9], u: "mL" }, o: "Conta: mL/h = dose × peso × 3. Começar baixo e titular; doses maiores só em UTI." },
+        { m: "Noradrenalina 4 mg/4 mL", p: "1 mL (1 mg) + 49 mL de SG 5% = 20 mcg/mL. Dose 0,05–0,3 mcg/kg/min (0,15–0,9 mL/kg/h).", k: { d: [0.15, 0.9], u: "mL" }, o: "Conta: mL/h = dose × peso × 3. No adolescente, usar a diluição de adulto." },
+        { m: "Dobutamina 250 mg/20 mL (12,5 mg/mL)", p: "4 mL (50 mg) + 46 mL de SG 5% = 1 mg/mL. Dose 5–15 mcg/kg/min (0,3–0,9 mL/kg/h).", k: { d: [0.3, 0.9], u: "mL" }, o: "Pode baixar a pressão: não usar sozinha se houver hipotensão." },
+        { m: "Vasopressina 20 UI/mL (refratário, em UTI)", p: "1 mL (20 UI) + 99 mL de SF = 0,2 UI/mL. Dose 0,0005–0,002 UI/kg/min (0,15–0,6 mL/kg/h).", k: { d: [0.15, 0.6], u: "mL", max: 12 }, o: "Somar à noradrenalina, não trocar. Risco de isquemia de dedos e intestino." },
+      ]},
+      { t: "Refratário a volume e catecolamina", itens: [
+        { m: "Hidrocortisona 100 mg", p: "2 mg/kg EV em bolus (máx. 100 mg).", k: { d: 2, max: 100 }, o: "Sobretudo se risco de insuficiência adrenal (corticoide crônico, púrpura, hiperplasia adrenal)." },
+      ]},
+    ],
+    notas: [
+      { fonte: "MPP", tipo: "diverge", texto: "O manual imprime dobutamina 5–15 e dopamina neonatal 2,5 em mg/kg/min. O certo é mcg/kg/min: seguir o número impresso daria mil vezes a dose." },
+      { fonte: "MPP", tipo: "diverge", texto: "O manual lista a dobutamina como 250 mg/mL. A ampola brasileira tem 250 mg em 20 mL, ou seja, 12,5 mg/mL. O erro muda a diluição em 20 vezes." },
+      { fonte: "MPP", tipo: "diverge", texto: "O manual atribui à dopamina em dose baixa proteção do rim. Isso não se confirmou nos estudos. A diretriz de sepse da criança prefere adrenalina ou noradrenalina; dopamina (5–15 mcg/kg/min) só se não houver as outras." },
+      { fonte: "MPP", tipo: "diverge", texto: "Vasopressina: o manual sobe até 0,008 UI/kg/min. O site para em 0,002, que o próprio manual chama de dose ideal: acima disso cresce o risco de isquemia sem ganho claro." },
+      { fonte: "MPP", tipo: "diverge", texto: "Noradrenalina: o manual aceita 0,01–2 mcg/kg/min. O site mostra a faixa inicial de 0,05–0,3; precisar de mais é sinal de choque refratário, para somar outra droga em UTI." },
+      { fonte: "MPP", tipo: "acrescenta", texto: "Levosimendana 0,1–0,2 mcg/kg/min é opção de UTI quando o coração segue fraco apesar da catecolamina. Causa hipotensão e arritmia." },
+      { fonte: "MPP", tipo: "acrescenta", texto: "Não correr bicarbonato na mesma via da adrenalina ou das outras catecolaminas: ele as inativa." },
+    ],
+    fontes: ["MPP"],
+  },
+  {
+    id: "p-crise-hipertensiva", titulo: "Crise hipertensiva na criança", area: "pediatria", sistema: "Cardiovascular",
+    tags: ["hipertensão", "pressão alta", "emergência hipertensiva", "nitroprussiato", "nipride", "hidralazina", "esmolol", "clonidina", "glomerulonefrite"],
+    resumo: "Pressão muito alta com lesão de órgão (cérebro, coração, rim, olho) = emergência: baixar aos poucos, com droga EV em UTI. Procurar a causa, quase sempre renal.",
+    manejo: [
+      "Confirmar com manguito do tamanho certo, criança calma, medida repetida. Medir também na perna (coarctação de aorta).",
+      "Suspeitar se PA ≥ 30 mmHg acima do percentil 95 para idade, sexo e altura, ou > 180/120 mmHg no adolescente (≥ 13 anos).",
+      "Emergência: convulsão, cefaleia forte com confusão, alteração visual, insuficiência cardíaca, edema pulmonar ou lesão renal aguda.",
+      "Urgência: pressão muito alta sem lesão de órgão, com pouco ou nenhum sintoma → via oral e observação.",
+      "Meta: cair no máximo 25% da redução planejada nas primeiras 8 h; o resto em 24–48 h, até perto do percentil 95. Queda rápida causa isquemia do cérebro.",
+      "Procurar a causa: glomerulonefrite (edema, urina escura), doença renal, coarctação, drogas, dor, feocromocitoma. Pedir urina, creatinina, eletrólitos e ECG.",
+      "Trauma de crânio ou hipertensão intracraniana: a pressão alta pode estar mantendo o fluxo do cérebro. Não baixar antes de tratar a causa.",
+      "Não usar nifedipino sublingual: queda imprevisível.",
+    ],
+    alarme: ["Convulsão, rebaixamento, perda visual, falta de ar ou pouca urina → emergência: sala vermelha e UTI pediátrica."],
+    rx: [
+      { t: "Emergência (EV, monitorizado)", itens: [
+        { m: "Nitroprussiato 50 mg/2 mL", p: "50 mg + 248 mL de SG 5% (200 mcg/mL), protegido da luz. Iniciar 0,3–0,5 mcg/kg/min (0,09–0,15 mL/kg/h) e subir a cada 3–5 min; usual 3–4.", k: { d: [0.09, 0.15], u: "mL" }, o: "Valor calculado = mL/h inicial. Teto de 10 mcg/kg/min por até 10 min. Risco de cianeto se > 72 h ou doença renal; pode subir a pressão intracraniana." },
+        { m: "Hidralazina 20 mg/mL (ampola 1 mL)", p: "1 ampola + 19 mL de SF = 1 mg/mL. 0,1–0,2 mg/kg EV lento, até 0,4 mg/kg por dose, de 4/4–6/6 h (máx. 20 mg por dose).", k: { d: [0.1, 0.2], max: 20, c: 1, f: "mL" }, o: "Quando não há bomba. Resposta variável; causa taquicardia." },
+        { m: "Esmolol 10 mg/mL (frasco 10 mL)", p: "Ataque 100–500 mcg/kg EV em 1 min; infusão a partir de 50–100 mcg/kg/min, titular até 500.", k: { d: [100, 500], u: "mcg", c: 10000, f: "mL" }, o: "Valor calculado: ataque. Existe ampola de 250 mg/mL, que é só para diluir: conferir. Evitar em asma, bradicardia, insuficiência cardíaca e feocromocitoma." },
+      ]},
+      { t: "Se houver sobrecarga de volume (ex.: glomerulonefrite)", itens: [
+        { m: "Furosemida 10 mg/mL", p: "1 mg/kg EV (máx. 40 mg); restringir água e sal.", k: { d: 1, max: 40, c: 10, f: "mL" } },
+      ]},
+      { t: "Urgência (via oral)", itens: [
+        { m: "Clonidina 0,1 mg (ou solução manipulada)", p: "< 12 anos: 2–5 mcg/kg VO de 6/6–8/8 h (até 10 mcg/kg por dose). ≥ 12 anos: 0,1 mg 12/12 h.", k: { d: [2, 5], u: "mcg", max: 100 }, o: "Dá sono. Não parar de repente (rebote)." },
+        { m: "Anlodipino 5 mg", p: "0,1 mg/kg VO 1x/dia (máx. inicial 5 mg).", k: { d: 0.1, max: 5 }, o: "Efeito lento: serve para manter, não para a queda inicial." },
+      ]},
+    ],
+    notas: [
+      { fonte: "MPP", tipo: "diverge", texto: "Hidralazina: o manual usa 0,2–0,6 mg/kg por dose. Referências mais recentes começam com 0,1–0,2 mg/kg e param em 0,4 mg/kg (máx. 20 mg por dose), para evitar queda brusca. O site segue a dose menor." },
+      { fonte: "MPP", tipo: "diverge", texto: "Esmolol: o manual troca as unidades (ataque por minuto e infusão sem tempo). O certo é ataque em mcg/kg e infusão em mcg/kg/min." },
+      { fonte: "MPP", tipo: "diverge", texto: "O manual aceita baixar a pressão em 25% em 2–8 h. Na criança, a conta é 25% da redução planejada (não da pressão total) nas primeiras 8 h: é mais lento e mais seguro." },
+      { fonte: "MPP", tipo: "diverge", texto: "Enalapril injetável (enalaprilato): o manual mistura dose de bolus com infusão contínua. Ele é feito em bolus de 5–10 mcg/kg de 8/8–24/24 h (máx. 1,25 mg). Fica fora da rotina: queda prolongada e risco de lesão renal, pior se estenose da artéria renal." },
+      { fonte: "MPP", tipo: "acrescenta", texto: "O nitroprussiato também é usado em UTI na insuficiência cardíaca grave com vasos muito contraídos. Fora da UTI, só como ponte e com PA medida a cada poucos minutos." },
+    ],
+    fontes: ["MPP"],
+  },
+  {
+    id: "p-hipoglicemia", titulo: "Hipoglicemia na criança", area: "pediatria", sistema: "Endócrino",
+    tags: ["glicose", "soro glicosado", "glucagon", "glicemia baixa", "diabetes tipo 1", "convulsão"],
+    resumo: "Glicemia < 70 mg/dL com sintomas: açúcar pela boca se acordada; SG 10% 2–3 mL/kg EV se rebaixada; glucagon IM se não houver veia.",
+    manejo: [
+      "Medir a glicemia em toda criança com convulsão, sonolência, palidez, suor frio, choque ou vômitos e jejum prolongado.",
+      "< 70 mg/dL: tratar. < 54 mg/dL: importante. Convulsão ou rebaixamento: grave, qualquer que seja o número.",
+      "Acordada e engolindo: 0,3 g/kg de glicose VO (cerca de 9 g com 30 kg; 15 g com 50 kg). Repetir a glicemia em 10–15 min.",
+      "Rebaixada: nada pela boca. SG 10% EV; sem veia, glucagon IM.",
+      "Depois da correção: lanche com carboidrato se acordada, ou soro com glicose. Repetir a glicemia em 15 min e depois de hora em hora até estabilizar.",
+      "Sem diabetes conhecido: se der, colher sangue antes da glicose (insulina, cortisol, GH, cetonas, lactato), sem atrasar o tratamento. Pensar em jejum, sepse, intoxicação (álcool, remédio de diabetes, propranolol), insuficiência adrenal e doença metabólica.",
+      "Recém-nascido tem cortes próprios: ver Recém-nascido.",
+    ],
+    alarme: [
+      "Convulsão, coma, hipoglicemia que volta, < 1 ano, ou causa desconhecida → internar.",
+      "Ingestão de sulfonilureia ou insulina de ação longa: observar pelo menos 24 h, mesmo que melhore.",
+    ],
+    rx: [
+      { t: "Grave / sem condição de engolir", itens: [
+        { m: "Soro glicosado 10%", p: "2–3 mL/kg EV em bolus lento; repetir se a glicemia seguir baixa em 10–15 min.", k: { d: [2, 3], u: "mL" }, o: "Sem SG 10% pronto: 1 parte de glicose 50% + 4 partes de água destilada. Não dar glicose 50% pura à criança: lesa a veia." },
+        { m: "Glucagon 1 mg (sem acesso venoso)", p: "< 25 kg: 0,5 mg; ≥ 25 kg: 1 mg IM ou SC, dose única.", o: "Pode causar vômito: deitar de lado. Funciona mal no jejum prolongado, na doença do fígado e após álcool." },
+        { m: "Soro glicosado 10% — manutenção", p: "1,2–3 mL/kg/h EV (2–5 mg/kg/min de glicose), ajustando pela glicemia.", k: { d: [1.2, 3], u: "mL" }, o: "Valor calculado = mL/h. Lactente pode precisar de mais. Se passar de algumas horas, acrescentar sódio e potássio." },
+      ]},
+      { t: "Suspeita de insuficiência adrenal", itens: [
+        { m: "Hidrocortisona 100 mg", p: "2 mg/kg EV (máx. 100 mg).", k: { d: 2, max: 100 } },
+      ]},
+    ],
+    notas: [
+      { fonte: "MPP", tipo: "diverge", texto: "O manual deixa a dose do glucagon como variável conforme a glicemia. Ela é fixa pelo peso: 0,5 mg abaixo de 25 kg e 1 mg a partir daí." },
+      { fonte: "MPP", tipo: "concorda", texto: "Glicose a 10% EV é a primeira escolha na emergência, como no site." },
+      { fonte: "MPP", tipo: "acrescenta", texto: "Glucagon interage com varfarina (sangra mais) e indometacina (perde efeito). Quem usa betabloqueador pode ter pulso e pressão mais altos após a dose." },
+    ],
+    fontes: ["MPP"],
   },
 ];

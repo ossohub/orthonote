@@ -227,6 +227,8 @@ export const PEDIATRIA: Condicao[] = [
     manejo: [
       "Decúbito lateral, aspirar, O₂, glicemia capilar (hipoglicemia: SG 10% 2–5 mL/kg).",
       "Sem acesso: midazolam IM/intranasal/bucal ou diazepam retal.",
+      "Segue em crise após 2 doses de benzodiazepínico: ir logo para a 2ª linha (fenitoína, levetiracetam ou fenobarbital).",
+      "Segue após a 2ª linha (refratário): via aérea garantida, infusão contínua em UTI e, se houver, EEG.",
       "Convulsão febril simples (6 m–5 anos, generalizada, < 15 min, 1 em 24 h): antitérmico e orientação; investigar se complexa ou sinais meníngeos.",
     ],
     rx: [
@@ -237,6 +239,11 @@ export const PEDIATRIA: Condicao[] = [
       { t: "2ª linha", itens: [
         { m: "Fenitoína 50 mg/mL", p: "20 mg/kg EV em SF 0,9% (1 mg/kg/min, máx. 50 mg/min; máx. 1 g).", k: { d: 20, max: 1000, c: 50, f: "mL" } },
         { m: "Fenobarbital 100 mg/mL", p: "15–20 mg/kg EV em 20 min (máx. 1 g) — 1ª escolha no neonato.", k: { d: [15, 20], max: 1000, c: 100, f: "mL" } },
+        { m: "Levetiracetam 100 mg/mL (frasco 5 mL)", p: "60 mg/kg EV em 10–15 min (máx. 4,5 g), diluído em SF ou SG 5% até no máximo 15 mg/mL.", k: { d: 60, max: 4500, c: 100, f: "mL" }, o: "Alternativa à fenitoína, com menos risco de arritmia e hipotensão. Uso fora da bula brasileira (que não inclui estado de mal nem < 6 anos)." },
+      ]},
+      { t: "Refratário (intubado, em UTI)", itens: [
+        { m: "Midazolam 5 mg/mL", p: "Ataque 0,2 mg/kg EV; manutenção 0,05–0,4 mg/kg/h em BIC, subindo até a crise parar.", k: { d: 0.2, max: 10, c: 5, f: "mL" }, o: "Valor calculado: ataque." },
+        { m: "Cetamina 50 mg/mL", p: "Ataque 1–2 mg/kg EV; manutenção 1–5 mg/kg/h em BIC, com especialista.", k: { d: [1, 2], c: 50, f: "mL" }, o: "Valor calculado: ataque. Opção quando a hipotensão limita os outros." },
       ]},
       { t: "Hipoglicemia", itens: [
         { m: "Soro glicosado 10%", p: "2–5 mL/kg EV em bolus.", k: { d: [2, 5], u: "mL" } },
@@ -431,11 +438,14 @@ export const PEDIATRIA: Condicao[] = [
     resumo: "Estável: manobra vagal (gelo na face no lactente) e adenosina 0,1 mg/kg; instável: cardioversão 0,5–1 J/kg.",
     manejo: [
       "FC > 220 (lactente) ou > 180 (criança) com QRS estreito e sem variação.",
-      "Adenosina em bolus rápido com flush, via acesso mais próximo do coração.",
+      "Adenosina em bolus rápido, no acesso mais próximo do coração, seguida na hora de 5–10 mL de SF.",
+      "Monitorar com ECG contínuo e desfibrilador ao lado. Cardioversão: se 0,5–1 J/kg falhar, 2 J/kg.",
+      "Não reverteu com adenosina: chamar o cardiologista pediátrico antes de outro antiarrítmico. Verapamil é proibido no lactente.",
     ],
     rx: [
       { t: "PS", itens: [
-        { m: "Adenosina 3 mg/mL", p: "1ª dose 0,1 mg/kg (máx. 6 mg); 2ª dose 0,2 mg/kg (máx. 12 mg), em bolus + flush SF.", k: { d: 0.1, max: 6, c: 3, f: "mL" } },
+        { m: "Adenosina 3 mg/mL", p: "1ª dose 0,1 mg/kg (máx. 6 mg); 2ª dose 0,2 mg/kg (máx. 12 mg), em bolus + flush SF.", k: { d: 0.1, max: 6, c: 3, f: "mL" }, o: "Valor calculado: 1ª dose." },
+        { m: "Amiodarona 50 mg/mL (refratária, com especialista)", p: "5 mg/kg EV em 20–60 min, diluída em SG 5% (máx. 300 mg).", k: { d: 5, max: 300, c: 50, f: "mL" }, o: "Com pulso, nunca em bolus: causa hipotensão e bradicardia. Não associar a outro remédio que prolongue o QT." },
       ]},
     ],
     fontes: ["PSZ"],
@@ -454,6 +464,7 @@ export const PEDIATRIA: Condicao[] = [
         { m: "Adrenalina 1 mg/mL diluída 1:10 (0,1 mg/mL)", p: "0,01 mg/kg = 0,1 mL/kg da solução diluída, EV/IO a cada 3–5 min (máx. 1 mg).", k: { d: 0.01, max: 1, c: 0.1, f: "mL" } },
         { m: "Adrenalina 1 mg/mL (pura) — via endotraqueal", p: "0,1 mg/kg = 0,1 mL/kg pelo tubo, só se não houver acesso EV/IO (máx. 2,5 mg); depois 3–5 mL de SF e ventilar.", k: { d: 0.1, max: 2.5, c: 1, f: "mL" } },
         { m: "Amiodarona 50 mg/mL", p: "5 mg/kg EV/IO em bolus (FV/TV sem pulso), até 3 doses (máx. 300 mg).", k: { d: 5, max: 300, c: 50, f: "mL" } },
+        { m: "Lidocaína 2% sem vasoconstritor (20 mg/mL)", p: "1 mg/kg EV/IO em bolus (FV/TV sem pulso; máx. 100 mg); manutenção 20–50 mcg/kg/min.", k: { d: 1, max: 100, c: 20, f: "mL" }, o: "Alternativa à amiodarona; usar uma ou outra." },
         { m: "Atropina 0,5 mg/mL", p: "0,02 mg/kg (mín. 0,1 mg; máx. 0,5 mg) — bradicardia vagal.", k: { d: 0.02, max: 0.5, c: 0.5, f: "mL" } },
       ]},
       { t: "Sequência rápida", itens: [
@@ -461,7 +472,7 @@ export const PEDIATRIA: Condicao[] = [
         { m: "Midazolam 5 mg/mL", p: "0,1–0,3 mg/kg EV.", k: { d: [0.1, 0.3], max: 10, c: 5, f: "mL" } },
         { m: "Fentanil 50 mcg/mL", p: "1–2 mcg/kg EV.", k: { d: [1, 2], u: "mcg", c: 50, f: "mL" } },
         { m: "Rocurônio 10 mg/mL", p: "1 mg/kg EV.", k: { d: 1, c: 10, f: "mL" } },
-        { m: "Succinilcolina 10 mg/mL (reconstituída)", p: "Lactente 2 mg/kg; criança 1–1,5 mg/kg EV.", k: { d: [1, 2], c: 10, f: "mL" } },
+        { m: "Succinilcolina 10 mg/mL (reconstituída)", p: "Lactente 2 mg/kg; criança 1–1,5 mg/kg EV.", k: { d: [1, 2], c: 10, f: "mL" }, o: "Não usar se hipercalemia, doença neuromuscular, queimadura ou esmagamento com mais de 24–72 h, ou história de hipertermia maligna: preferir rocurônio." },
       ]},
     ],
     fontes: ["PSZ", "GPP", "MPP"],

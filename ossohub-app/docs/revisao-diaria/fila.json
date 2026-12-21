@@ -1901,7 +1901,10 @@
    "paginas": "73–90",
    "fonte": "MPP",
    "alvo": "ps",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-21",
+   "resumo": "Três condições novas: choque na criança com drogas vasoativas, crise hipertensiva e hipoglicemia. Convulsão com levetiracetam e esquema refratário; TSV com amiodarona lenta; parada com lidocaína; contraindicações da succinilcolina. Notas MPP alertam para erros de unidade do manual (adrenalina, dobutamina, dopamina, esmolol, fenitoína, cetamina).",
+   "ids": ["p-choque", "p-crise-hipertensiva", "p-hipoglicemia", "p-convulsao", "p-tsv", "p-iot", "p-anafilaxia", "p-asma", "p-crupe"]
   },
   {
    "id": "ESP-03-05",
