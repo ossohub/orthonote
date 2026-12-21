@@ -455,6 +455,8 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
   "p-resfriado": [
     { fonte: "GPP", tipo: "diverge", texto: "O guia monta receita de resfriado com antitussígeno (dropropizina), mucolítico (ambroxol, acebrofilina, bromelina), anti-histamínico de 1ª geração e descongestionante (fenilefrina). Em criança, esses remédios não encurtam o quadro e têm risco de sedação, agitação e arritmia: não usar < 2 anos e evitar < 6 anos. O site fica com lavagem nasal, antitérmico e mel (> 1 ano)." },
     { fonte: "GPP", tipo: "concorda", texto: "Mel e xaropes à base de mel são contraindicados abaixo de 1 ano (risco de botulismo)." },
+    // PS-02-05 (PRV)
+    { fonte: "PRV", tipo: "diverge", texto: "O guia de adulto cita xarope com clobutinol (Hytós®). A Anvisa suspendeu venda e uso de todo produto com clobutinol em abril de 2026, por risco de arritmia grave. Perguntar se a família ainda tem o xarope em casa e orientar a não usar." },
   ],
   "p-queimadura": [
     { fonte: "GPP", tipo: "diverge", texto: "O guia usa Parkland (4 mL × kg × % SCQ de Ringer lactato) também na criança. O ATLS 10ª ed. usa 3 mL × kg × % SCQ na criança e soma soro de manutenção com glicose em quem tem < 30 kg. Em ambos, metade nas primeiras 8 h contadas da queimadura e o volume é ajustado pela diurese (1 mL/kg/h na criança)." },
@@ -563,6 +565,10 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
   cistite: [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia usa ciprofloxacino por 5 dias e levofloxacino 750 mg por 5 dias, doses e tempos de pielonefrite. Na cistite, poupar quinolonas; se precisar, 3 dias (ciprofloxacino 250–500 mg 12/12 h ou levofloxacino 250 mg 1x/dia). Nitrofurantoína: o guia faz 7 dias; 5 dias bastam." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "Sulfametoxazol + trimetoprima 800/160 mg 12/12 h por 3 dias, se a resistência local for < 20%, entrou no site. Amoxicilina + clavulanato 500/125 mg 8/8 h é 2ª linha (menos eficaz)." },
+    // PS-02-05 (PRV)
+    { fonte: "PRV", tipo: "concorda", texto: "Nitrofurantoína 100 mg 6/6 h por 5 dias ou fosfomicina 3 g em dose única como primeiras opções, com fenazopiridina por até 2 dias. Igual ao site." },
+    { fonte: "PRV", tipo: "diverge", texto: "O guia põe ciprofloxacino 500 mg 12/12 h por 3 dias ao lado das primeiras opções. O tempo está certo, mas a quinolona deve ficar para quando não houver outra saída: efeitos em tendão e nervo e aumento de resistência." },
+    { fonte: "PRV", tipo: "acrescenta", texto: "Alternativa do guia: amoxicilina + clavulanato 875/125 mg 12/12 h por 7 dias. É 2ª linha, útil quando nitrofurantoína e fosfomicina não servem ou a cultura orienta." },
   ],
   "anemia-ferropriva": [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia dá sulfato ferroso 300 mg (60 mg de ferro) 3x/dia. Estudos de absorção mostram que 1 tomada ao dia ou em dias alternados aproveita o ferro igual ou melhor, com menos náusea e constipação; o site usa 1x/dia." },
@@ -609,8 +615,12 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
   ],
   // PS-04-03 (PSZ 1ª ed.) — genitourinário, lombalgia, psiquiatria e eletrólitos
   pielo: [
-    { fonte: "PSZ", tipo: "diverge", texto: "O guia usa levofloxacino 500 mg e cefepima 1 g 12/12 h por 10–14 dias. Hoje a pielonefrite pede levofloxacino 750 mg 1x/dia (5–7 dias) e, na sepse, cefepima 2 g. Quinolona bem indicada resolve em 7 dias; betalactâmico oral precisa de 10–14." },
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia usa levofloxacino 500 mg e cefepima 1 g 12/12 h por 10–14 dias. Hoje a pielonefrite pede levofloxacino 750 mg 1x/dia (5–7 dias) e, na sepse, cefepima 2 g. Quinolona bem indicada resolve em 5–7 dias. O site também usava 10–14 dias para os betalactâmicos e passou a 7 dias se há boa resposta (IDSA 2025)." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "Pielonefrite com sepse: o guia lista piperacilina + tazobactam, cefepima ou meropeném. Cefepima e meropeném entraram na prescrição de internação do site; meropeném fica para ESBL ou choque. Prescrever também hidratação, antitérmico e antiemético." },
+    // PS-02-05 (PRV)
+    { fonte: "PRV", tipo: "concorda", texto: "Ceftriaxona 1 g/dia por 7 dias ou quinolona por 7 dias. A diretriz americana de 2025 vai na mesma linha: 7 dias para quem melhora, 5–7 com quinolona. O site usava 10–14 dias na internação e foi atualizado." },
+    { fonte: "PRV", tipo: "acrescenta", texto: "Outras opções do guia, que entraram ou valem conforme a cultura: levofloxacino 750 mg VO 1x/dia por 7 dias e ciprofloxacino 400 mg EV 12/12 h. A ceftriaxona também pode ser feita IM, útil sem acesso venoso." },
+    { fonte: "PRV", tipo: "diverge", texto: "Cuidado: o modelo de receita do guia pede ciprofloxacino 500 mg por 7 dias sem escrever o intervalo. O certo é de 12/12 h (14 comprimidos)." },
   ],
   candidiase: [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia faz miconazol 2% por 14 dias e itraconazol 200 mg em dose única. O protocolo do Ministério da Saúde usa miconazol por 7 dias e itraconazol 200 mg 12/12 h por 1 dia (400 mg no total). O site segue o Ministério." },
@@ -626,6 +636,9 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
   "colica-renal": [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia limita a tansulosina a 10 dias e diz que ela funciona melhor em cálculos até 4–5 mm. O benefício maior é nos cálculos distais de 5–10 mm (os menores costumam sair sozinhos); dar até 4 semanas. Nifedipino, também citado, ajuda menos que a tansulosina." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "Cálculo > 10 mm raramente sai sozinho: encaminhar ao urologista. Orientar retorno se febre, vômitos que impedem a via oral ou dor que não cede. Ondansetrona EV se vômitos entrou na prescrição." },
+    // PS-02-05 (PRV)
+    { fonte: "PRV", tipo: "acrescenta", texto: "Além do cetoprofeno, o guia oferece cetorolaco 15–30 mg EV ou diclofenaco 75 mg IM. Os dois entraram na prescrição. Escolher um AINE só, sempre junto com a dipirona." },
+    { fonte: "PRV", tipo: "diverge", texto: "Se a dor não cede, o guia dá morfina 2–5 mg EV; o site titula 2–4 mg e repete a cada 5–10 min. O guia não fala de tansulosina nem dos sinais que pedem o urologista: ver o manejo do site." },
   ],
   lombalgia: [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia usa ciclobenzaprina 10 mg 12/12 h. A dose de 5 mg alivia igual e dá menos sono; o site mantém 5 mg à noite. O guia também lista Torsilax® (diclofenaco + carisoprodol + paracetamol + cafeína) até 8/8 h por 7 dias: são 4 drogas, com risco de somar AINE ou paracetamol de outras receitas." },
@@ -710,6 +723,11 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "PSZ", tipo: "concorda", texto: "Grupo C: 10 mL/kg por hora nas 2 primeiras horas (máx. 20 mL/kg em 2 h), até 3 vezes. O site citava só a 1ª hora e foi corrigido. Grupo D: 20 mL/kg em até 20 min, até 3 vezes." },
     { fonte: "PSZ", tipo: "diverge", texto: "O guia dá omeprazol 40 mg EV a todo internado. O manual do Ministério não traz isso como rotina: reservar para quem tem doença péptica ou sangramento digestivo." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "Internado: glicemia capilar de 4/4 h, diurese e balanço hídrico. Paracetamol até 4 g/dia é o teto geral; o site fica em 3 g/dia porque a dengue já agride o fígado." },
+    // PS-02-05 (PRV)
+    { fonte: "PRV", tipo: "concorda", texto: "Mesmos volumes do site: oral 60 mL/kg/dia no adulto (1/3 de soro oral) e, na criança, 130, 100 ou 80 mL/kg/dia conforme o peso; manutenção do grupo C com 25 mL/kg em 6 h e depois em 8 h; grupo D com 20 mL/kg em 20 min." },
+    { fonte: "PRV", tipo: "diverge", texto: "Grupo C: o guia prescreve os 20 mL/kg de uma vez, para correr em 2 h. O volume é o mesmo, mas o Ministério divide em 10 mL/kg por hora, com reavaliação ao fim da 1ª hora e Ht em até 2 h. Preferir assim, para não perder piora nem excesso de líquido." },
+    { fonte: "PRV", tipo: "diverge", texto: "Albumina a 5%: o guia corre a 3 mL/kg/h (210 mL/h em 70 kg). O fluxograma do Ministério traz a dose e o preparo, mas não fixa a velocidade; os 10 mL/kg/h que aparecem ali são do coloide sintético, usado se faltar albumina. Ajustar pela perfusão, em UTI." },
+    { fonte: "PRV", tipo: "acrescenta", texto: "Exemplo para 70 kg: 4.200 mL/dia por boca (1.400 mL de soro oral + 2.800 mL de outros líquidos); no grupo C, 1.750 mL em 6 h (cerca de 97 gotas/min) e depois 1.750 mL em 8 h (cerca de 73 gotas/min)." },
   ],
   "sifilis": [
     { fonte: "PSZ", tipo: "concorda", texto: "Mesmo esquema do site: benzatina 2,4 milhões UI dose única na recente e 3 doses semanais (7,2 milhões) na tardia. Doxiciclina 15 ou 30 dias só para quem não pode usar penicilina, nunca na gestante." },
@@ -1309,5 +1327,49 @@ export const NOVOS_PS: Condicao[] = [
       ]},
     ],
     fontes: ["PSZ"],
+  },
+  // PS-02-05 (PRV)
+  {
+    id: "resfriado", titulo: "Resfriado comum", area: "adulto", sistema: "Respiratório",
+    tags: ["resfriado", "ivas", "coriza", "tosse", "congestão nasal", "antigripal", "xarope", "descongestionante", "dor de garganta"],
+    resumo: "Virose leve que passa em 7–10 dias. Tratar só o que incomoda, com poucos remédios; antibiótico não ajuda.",
+    manejo: [
+      "Coriza, espirro, garganta irritada, tosse e pouca ou nenhuma febre. Febre alta de início súbito com dor no corpo: pensar em gripe, covid-19 ou dengue.",
+      "Escolher um remédio para cada sintoma que incomoda. Lavagem nasal, líquidos e repouso são a base.",
+      "Secreção amarela ou verde não indica bactéria. A tosse pode durar até 3 semanas.",
+      "Antes de receitar antigripal, ler a fórmula: quase todos têm paracetamol, dipirona ou AAS. Somar com o que o paciente já toma e não duplicar.",
+      "Suspeita de dengue: nada de AAS nem AINE, nem dentro de antigripal.",
+      "Anti-histamínico antigo (clorfeniramina, bronfeniramina) dá sono e confunde o idoso; evitar em glaucoma de ângulo fechado e próstata aumentada. Não dirigir.",
+      "Descongestionante: evitar em hipertensão descontrolada, doença coronária, arritmia e uso de IMAO. O nasal, no máximo 3 dias (congestão de rebote).",
+      "Xarope para tosse (antitussígeno, expectorante ou mucolítico) tem pouca evidência: opcional e por poucos dias.",
+      "Não usar clobutinol: suspenso pela Anvisa em abril de 2026 por risco de arritmia grave.",
+    ],
+    alarme: [
+      "Falta de ar, SpO₂ < 95%, dor no peito, confusão ou prostração → reavaliar na hora.",
+      "Febre por mais de 3 dias, sintomas por mais de 10 dias ou piora depois de melhorar → pensar em pneumonia ou sinusite bacteriana.",
+    ],
+    rx: [
+      { t: "Alta — receita básica", itens: [
+        { m: "Soro fisiológico 0,9% nasal", p: "Lavar cada narina com 10–20 mL, 3–4x/dia." },
+        { m: "Dipirona 500 mg", p: "1–2 cp VO 6/6 h se dor ou febre." },
+        { m: "Paracetamol 750 mg", p: "1 cp VO 6/6 h se dor ou febre.", o: "Alternativa à dipirona. Contar o paracetamol dos antigripais." },
+        { m: "Ibuprofeno 400 mg", p: "1 cp VO 8/8 h após comer, por até 3 dias.", o: "Só se não houver suspeita de dengue, doença renal, úlcera, anticoagulante ou gestação." },
+      ]},
+      { t: "Se o sintoma incomodar (escolher)", itens: [
+        { m: "Oximetazolina 0,05% nasal (adulto)", p: "1–2 jatos em cada narina 12/12 h, por no máximo 3 dias.", o: "Nariz muito tampado. Ver restrições no manejo." },
+        { m: "Benzidamina 3 mg (pastilha)", p: "Dissolver 1 na boca se dor de garganta; máx. 10/dia." },
+        { m: "Flurbiprofeno 8,75 mg (pastilha)", p: "Dissolver 1 na boca a cada 3–6 h; máx. 5/dia, por até 3 dias.", o: "É AINE: mesmas restrições do ibuprofeno; não usar junto." },
+        { m: "Mel", p: "1–2 colheres de chá, puro ou em bebida morna, à noite se tosse.", o: "Cuidado no diabético." },
+        { m: "Levodropropizina 30 mg/5 mL xarope", p: "10 mL VO 8/8 h se tosse seca que atrapalha o sono, por até 7 dias.", o: "Opcional: benefício pequeno. Não usar se tosse com muito catarro, na gestação ou na amamentação." },
+      ]},
+    ],
+    notas: [
+      { fonte: "PRV", tipo: "diverge", texto: "O guia lista o xarope Hytós®, com clobutinol. A Anvisa suspendeu fabricação, venda e uso de todos os produtos com essa substância em abril de 2026, porque ela pode prolongar o QT e causar arritmia grave. Não prescrever." },
+      { fonte: "PRV", tipo: "diverge", texto: "O guia usa comprimidos e xaropes com fenilefrina para nariz tampado. Por via oral, ela não funcionou melhor que placebo: a FDA propôs retirá-la dos antigripais em 2024 por falta de efeito, não por risco. O site prefere lavagem e, se preciso, descongestionante nasal por até 3 dias." },
+      { fonte: "PRV", tipo: "diverge", texto: "Cromoglicato nasal e ipratrópio na nebulização aparecem no guia para a coriza. O cromoglicato é remédio de rinite alérgica. O ipratrópio que reduz a coriza do resfriado é o spray nasal; nebulizado, serve para broncoespasmo." },
+      { fonte: "PRV", tipo: "acrescenta", texto: "Antigripais por dentro: Benegripe® tem dipirona; Cimegripe® e similares têm paracetamol 400 mg por dose; Coristina D® tem AAS 400 mg. Esta última não serve se houver suspeita de dengue, úlcera, anticoagulante ou alergia a AINE." },
+      { fonte: "PRV", tipo: "concorda", texto: "O próprio guia avisa que antitussígenos, expectorantes e mucolíticos têm pouca evidência. Por isso o site os deixa como opcionais e não os põe na receita básica." },
+    ],
+    fontes: ["PRV"],
   },
 ];

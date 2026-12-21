@@ -1889,7 +1889,10 @@
    "paginas": "81–94",
    "fonte": "PRV",
    "alvo": "ps",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-21",
+   "resumo": "Pielonefrite: duração atualizada de 10–14 para 7 dias se boa resposta (IDSA 2025), com levofloxacino 750 mg, critérios de troca para VO e gestante. Cólica nefrética: cetorolaco, diclofenaco IM, preparo da morfina e restrições dos AINE. Dengue: preparo da albumina a 5%, quando reduzir o soro, Ht em queda e alerta de AAS em antigripais. Condição nova: resfriado comum no adulto, com alerta do clobutinol (suspenso pela Anvisa em 2026). Notas PRV.",
+   "ids": ["cistite", "pielo", "colica-renal", "dengue", "resfriado", "p-resfriado"]
   },
   {
    "id": "PED-01-05",

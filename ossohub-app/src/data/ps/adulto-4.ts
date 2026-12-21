@@ -41,15 +41,20 @@ export const ADULTO_4: Condicao[] = [
       "Grupo C (sinais de alarme: dor abdominal intensa, vômitos persistentes, acúmulo de líquido, hipotensão postural, hepatomegalia > 2 cm, sangramento de mucosa, letargia, aumento do Ht): SF 10 mL/kg na 1ª hora e mais 10 mL/kg na 2ª (20 mL/kg em 2 h), reavaliar com Ht; repetir a fase até 3x. Internar por pelo menos 48 h. Sem melhora: conduzir como D.",
       "Grupo D (choque, sangramento grave, disfunção orgânica): 20 mL/kg em 20 min, até 3x; UTI.",
       "Reavaliar Ht, diurese e sinais vitais; febre só com dipirona/paracetamol.",
+      "Hidratação oral: oferecer mais no começo do dia do atendimento e manter durante toda a febre e por 24–48 h depois que ela some.",
+      "Reduzir ou parar o soro EV quando PA, pulso e perfusão normalizam, a diurese volta, a dor abdominal passa ou o Ht cai sem sangramento: manter volume alto depois disso causa congestão.",
+      "Idoso, cardiopata e doente renal: ajustar os volumes caso a caso e reavaliar mais vezes.",
+      "Ht em queda: se o choque persiste, procurar sangramento e coagulopatia de consumo; se não há choque, procurar excesso de líquido (falta de ar, sinais de IC).",
       "Plaqueta baixa sem sangramento não é motivo para transfundir.",
       "Alta da internação: 48 h estável, 24 h sem febre, melhora clínica, Ht normal e estável por 24 h e plaquetas subindo.",
     ],
-    alarme: ["Proibido AAS e AINE; corticoide também não.", "Sinais de alarme surgem na defervescência (3º–7º dia)."],
+    alarme: ["Proibido AAS e AINE; corticoide também não. Conferir antigripais: alguns têm AAS (ex.: Coristina D®).", "Sinais de alarme surgem na defervescência (3º–7º dia)."],
     rx: [
       { t: "Grupo A/B — alta", itens: [
         { m: "Hidratação oral", p: "60 mL/kg/dia: 1/3 com soro de reidratação oral e 2/3 com água, sucos, chás.", k: { d: 60, u: "mL" } },
         { m: "Dipirona 1 g", p: "1 cp VO 6/6 h se febre/dor." },
         { m: "Paracetamol 750 mg", p: "1 cp VO 6/6 h (máx. 3 g/dia)." },
+        { m: "Bromoprida 10 mg", p: "1 cp VO 8/8 h se náusea ou vômito, por até 3 dias.", o: "Vômito que não para é sinal de alarme: voltar ao PS." },
       ]},
       { t: "Grupo C", itens: [
         { m: "Soro fisiológico 0,9%", p: "Expansão: 10 mL/kg na 1ª hora + 10 mL/kg na 2ª hora; repetir até 3x conforme Ht e clínica.", o: "O cálculo mostra o volume de cada hora.", k: { d: 10, u: "mL" } },
@@ -59,7 +64,7 @@ export const ADULTO_4: Condicao[] = [
       ]},
       { t: "Grupo D", itens: [
         { m: "Soro fisiológico 0,9%", p: "20 mL/kg em 20 min, até 3x. Respondeu: seguir como grupo C.", k: { d: 20, u: "mL" } },
-        { m: "Albumina", p: "0,5–1 g/kg EV se o choque persiste e o Ht sobe.", o: "Ht em queda com choque: procurar sangramento; hemácias 10–15 mL/kg.", k: { d: [0.5, 1], u: "g" } },
+        { m: "Albumina 20%", p: "0,5–1 g/kg EV se o choque persiste e o Ht sobe. Preparar a 5%: 25 mL de albumina 20% + 75 mL de SF 0,9% para cada 100 mL (70 kg a 0,5 g/kg: 175 mL + 525 mL de SF).", o: "Ht em queda com choque: procurar sangramento; hemácias 10–15 mL/kg.", k: { d: [0.5, 1], u: "g" } },
       ]},
     ],
     fontes: ["PSZ"],

@@ -425,18 +425,22 @@ export const ADULTO_2: Condicao[] = [
     manejo: [
       "Urocultura antes do ATB; imagem se obstrução, sepse ou sem melhora em 48–72 h.",
       "Internar se sepse, vômitos, gestante, obstrução, imunossupressão.",
+      "Duração (IDSA 2025): 7 dias bastam se o paciente melhora e o germe é sensível (quinolona: 5–7 dias). Contar os dias EV e VO juntos. Prolongar se resposta lenta, abscesso, obstrução não resolvida ou prostatite; na gestante, manter 14 dias.",
+      "Passar para VO quando afebril, estável, aceitando comida e com opção oral sensível na cultura.",
+      "Quinolona: não usar na gestante; risco de lesão de tendão. Evitar se usou nos últimos meses ou se a resistência local é alta.",
     ],
     rx: [
       { t: "Ambulatorial", itens: [
         { m: "Ceftriaxona 1 g", p: "1 g IM/EV dose inicial no PS." },
         { m: "Ciprofloxacino 500 mg", p: "1 cp VO 12/12 h por 7 dias." },
-        { m: "Amoxicilina + clavulanato 875/125 mg", p: "1 cp VO 12/12 h por 10–14 dias.", o: "Alternativa conforme cultura." },
+        { m: "Levofloxacino 750 mg", p: "1 cp VO 1x/dia por 5–7 dias.", o: "Alternativa ao ciprofloxacino (não somar os dois). Ajustar ao rim." },
+        { m: "Amoxicilina + clavulanato 875/125 mg", p: "1 cp VO 12/12 h por 7 dias; 10–14 dias se a melhora for lenta.", o: "Alternativa conforme cultura." },
       ]},
       { t: "Internação", itens: [
-        { m: "Ceftriaxona 1 g", p: "1–2 g EV 1x/dia por 10–14 dias (trocar para VO conforme cultura)." },
+        { m: "Ceftriaxona 1 g", p: "1–2 g em 100 mL SF EV em 30 min, 1x/dia. Total de 7 dias se boa resposta, contando a troca para VO conforme cultura." },
         { m: "Piperacilina + tazobactam 4,5 g", p: "4,5 g EV 6/6 h.", o: "Sepse grave/risco de multirresistência." },
-        { m: "Cefepima 1 g", p: "2 g EV 8/8 h (ou 12/12 h), por 10–14 dias.", o: "Opção na sepse ou risco de Pseudomonas. Ajustar pela função renal." },
-        { m: "Meropeném 1 g", p: "1 g EV 8/8 h, por 10–14 dias.", o: "Reservar para ESBL conhecida, uso recente de ATB amplo ou choque séptico." },
+        { m: "Cefepima 1 g", p: "2 g EV 8/8 h (ou 12/12 h). Total de 7 dias se boa resposta.", o: "Opção na sepse ou risco de Pseudomonas. Ajustar pela função renal." },
+        { m: "Meropeném 1 g", p: "1 g EV 8/8 h. Total de 7 dias se boa resposta.", o: "Reservar para ESBL conhecida, uso recente de ATB amplo ou choque séptico." },
       ]},
     ],
     fontes: ["PSZ"],
@@ -449,14 +453,18 @@ export const ADULTO_2: Condicao[] = [
       "TC sem contraste (ou USG em gestante/jovem com quadro típico).",
       "Urgência urológica: febre/infecção com obstrução, rim único, anúria, dor refratária, LRA.",
       "Hidratação forçada não ajuda; hidratar só se desidratado.",
+      "Começar com dipirona + um AINE só. Opioide fica para a dor que não cede.",
+      "AINE: não usar na gestante, na doença renal ou lesão renal aguda, na úlcera ativa ou em anticoagulado; nesses casos, dipirona ou paracetamol e opioide (na gestante, preferir paracetamol).",
     ],
     rx: [
       { t: "No PS", itens: [
-        { m: "Cetoprofeno 100 mg", p: "100 mg em 100 mL SF EV em 20 min." },
-        { m: "Dipirona 1 g/2 mL", p: "1–2 g EV diluídos." },
+        { m: "Cetoprofeno 100 mg", p: "100 mg em 100 mL SF EV em 20–30 min." },
+        { m: "Cetorolaco 30 mg/mL", p: "15–30 mg EV lento, dose única no PS.", o: "No lugar do cetoprofeno, não junto. ≥ 65 anos, < 50 kg ou rim limítrofe: 15 mg." },
+        { m: "Diclofenaco 75 mg/3 mL", p: "75 mg IM profundo (glúteo), dose única.", o: "Se não houver acesso venoso. No lugar dos outros AINE." },
+        { m: "Dipirona 1 g/2 mL", p: "1–2 g EV lento; diluir cada ampola em 18 mL AD." },
         { m: "Escopolamina 20 mg/mL", p: "20 mg EV (associar se cólica)." },
         { m: "Tramadol 100 mg/2 mL", p: "50–100 mg em 100 mL SF EV se refratária." },
-        { m: "Morfina 10 mg/mL", p: "2–4 mg EV se dor persistente." },
+        { m: "Morfina 10 mg/mL", p: "1 ampola + 9 mL SF (1 mg/mL): 2–4 mg EV se dor persistente; repetir a cada 5–10 min conforme a dor." },
         { m: "Ondansetrona 4 mg/2 mL", p: "4 mg EV diluída em 100 mL SF em 15–20 min, se vômitos." },
       ]},
       { t: "Alta — receita", itens: [
