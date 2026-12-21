@@ -1940,7 +1940,13 @@
    "fonte": "METAB",
    "alvo": "esporte",
    "arquivo": "ESP-05.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-21",
+   "resumo": "Sem erros no site. Duas notas novas (acrescenta): água presa ao glicogênio (~3 g por grama, até ~2 kg na supercompensação) e queda do glicogênio na prova longa mesmo com carboidrato, em Carboidratos; como o músculo guarda e quebra glicogênio e a diferença entre tipos de fibra, em Metabolismo.",
+   "ids": [
+    "n-cho",
+    "n-metabolismo"
+   ]
   },
   {
    "id": "ESP-06-06",
