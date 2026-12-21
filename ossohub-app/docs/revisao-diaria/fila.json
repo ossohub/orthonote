@@ -1914,7 +1914,10 @@
    "fonte": "KAPOOR",
    "alvo": "esporte",
    "arquivo": "ESP-03.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-21",
+   "resumo": "Tópico novo: fraturas da pelve, do quadril e da diáfise do fêmur (idoso, jovem, epifisiólise, tratamento por idade na criança), com alerta para o limite seguro da tração vertical. Fraturas da mão ganhou falanges, mão aberta e injeção de alta pressão. Cóccix e sacro com 2 notas. Ao todo 11 diverge, 4 acrescenta e 1 concorda.",
+   "ids": ["l-fraturas-quadril-femur", "l-fraturas-antebraco-mao", "l-dorsal-coccix"]
   },
   {
    "id": "ESP-04-06",
