@@ -1869,7 +1869,18 @@
    "paginas": "81–100",
    "fonte": "PSZ",
    "alvo": "ps",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-20",
+   "resumo": "Abdome agudo ampliado (obstrutivo sem pró-cinético, isquemia com heparina EV, hemorrágico, sinais de alarme). Cetoacidose do adulto atualizada para o consenso de 2024 (insulina só com K ≥ 3,5; reposição de potássio; bicarbonato só se pH < 7,0; critérios de diagnóstico e resolução) e gravidade da cetoacidose na criança. Carboximaltose férrica na anemia. Condição nova: neutropenia febril, com alerta para a via errada da vancomicina no guia. Notas PSZ.",
+   "ids": [
+    "abd-agudo",
+    "cad",
+    "p-cad",
+    "hiperglicemia",
+    "anemia-ferropriva",
+    "ascite-pbe",
+    "neutropenia-febril"
+   ]
   },
   {
    "id": "PS-02-05",

@@ -399,15 +399,25 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
   cad: [
     { fonte: "PRV", tipo: "acrescenta", texto: "Enquanto espera os exames: SF 0,9% 1.500 mL na 1ª hora, depois 500 mL/h, monitor e glicemia 1/1 h. Pedir gasometria, hemograma, PCR, Na/K/Cl, ureia e creatinina, urina e RX de tórax, e procurar o fator desencadeante." },
     { fonte: "PRV", tipo: "acrescenta", texto: "KCl prático: 10 mL de KCl 19,1% (ou 20 mL de KCl 10%) em cada 1 L de soro. Com K < 3,3, correr esse litro em 1 h antes da insulina; com K 3,3–5,0, junto com a insulina em 2 h; com K > 5,0, soro sem potássio." },
-    { fonte: "PRV", tipo: "diverge", texto: "Faixas de potássio: o guia usa 3,3 e 5,0 mEq/L; o site usa 3,3 e 5,2 (consenso ADA clássico). O consenso internacional de 2024 subiu o corte para segurar a insulina para K < 3,5. Na dúvida, repor potássio antes de começar a insulina." },
+    { fonte: "PRV", tipo: "diverge", texto: "Faixas de potássio: o guia usa 3,3 e 5,0 mEq/L (corte antigo da ADA). O consenso internacional de 2024 segura a insulina com K < 3,5, e o site segue esse corte. Na dúvida, repor potássio antes de começar a insulina." },
     // PS-04-02 (PSZ 1ª ed.)
-    { fonte: "PSZ", tipo: "diverge", texto: "Com K < 3,3, o guia repõe 10–30 mEq por litro de soro. A ADA repõe mais rápido, 20–40 mEq/h com monitor, e só começa a insulina com K > 3,3 (é o que o site usa)." },
+    { fonte: "PSZ", tipo: "diverge", texto: "Com K < 3,3, o guia repõe 10–30 mEq por litro de soro. O consenso de 2024 usa K < 3,5 como corte e conta por hora: 10 mEq/h, sem insulina até passar de 3,5 (é o que o site usa)." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "Saída da BIC: o guia aplica 10 U de insulina regular SC e desliga a bomba 1 h depois. Sem esquema prévio, começar basal-bolus com 0,2–0,5 U/kg/dia: metade NPH (2/3 de manhã, 1/3 à noite) e metade regular dividida nas 3 refeições." },
+    // PS-01-05 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "concorda", texto: "A 2ª edição do guia já traz as faixas novas de potássio: repor abaixo de 5,0 e só acompanhar acima disso. O site foi atualizado para 3,5 e 5,0 (consenso internacional de 2024)." },
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia ainda libera insulina com K > 3,3 no início do capítulo, mas usa 3,5 na parte de reposição. Vale o corte mais seguro: não começar com K < 3,5." },
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia faz bolus de 0,1–0,15 UI/kg antes da bomba. Pelo consenso de 2024, a infusão de 0,1 UI/kg/h basta; o bolus de 0,1 UI/kg fica para quando a bomba vai demorar." },
+    { fonte: "PSZ", tipo: "diverge", texto: "Volume: depois da 1ª hora, o guia faz 100 mL/kg em 48 h e troca para NaCl 0,45% se Na corrigido > 150. O consenso de 2024 corre 500–1.000 mL/h nas primeiras 2–4 h, aceita Ringer e deixa o 0,45% para quando a osmolaridade não cai." },
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia chama HGT de \"hemoglobina glicada\". É a glicemia capilar: é ela que manda reduzir a insulina e entrar com glicose." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Linha só para a insulina, em veia calibrosa. Sódio corrigido, exemplo: Na 132 com glicemia 300 → soma 3,2 = 135,2 mEq/L." },
   ],
   hiperglicemia: [
     { fonte: "PRV", tipo: "diverge", texto: "Para a hiperglicemia sem sintomas (descompensação crônica), o guia não recomenda insulina no PS: ajustar o tratamento de casa, reforçar adesão, orientar sinais de alarme de CAD/EHH e encaminhar para a atenção primária. O site traz escala de insulina SC; reservá-la para o paciente sintomático ou desidratado." },
     // PS-04-02 (PSZ 1ª ed.)
     { fonte: "PSZ", tipo: "acrescenta", texto: "No paciente internado, a meta é glicemia de 140–180 mg/dL; começar insulina quando 2 medidas passam de 180. Insulina EV contínua fica para o paciente grave ou de difícil controle, com glicemia de 1/1 h: abaixo de 100, desligar; abaixo de 70, desligar e dar glicose 50%." },
+    // PS-01-05 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "Insulina em bomba (1 UI/mL) no guia: 2 mL/h se glicemia > 180, 4 mL/h se > 220, subir 2 mL/h se não cair e desligar abaixo de 100. Os degraus têm falhas (um corte sai como \"189\" e nada é dito entre 100 e 160). Preferir o protocolo do hospital, com glicemia de 1/1 h." },
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia só dá glicose 50% (40 mL) abaixo de 60 mg/dL. Hipoglicemia é < 70: já desligar a bomba e tratar." },
   ],
   hipoglicemia: [
     { fonte: "PRV", tipo: "acrescenta", texto: "Exemplos de 15 g de carboidrato: 1 colher de sopa rasa de açúcar ou mel, 150 mL de refrigerante comum ou de suco de laranja, ou 3 balas. Depois de reverter (> 70 mg/dL), oferecer um lanche." },
@@ -427,6 +437,11 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "GPP", tipo: "diverge", texto: "Potássio: o guia repõe 20–30 mEq/L com K de 3,3 a 5,2 e não repõe acima de 5,2 (checar a cada 2 h); com K < 3,3, repõe e adia a insulina. O site segue a ISPAD: 40 mEq/L no soro assim que K < 5,5 com diurese, e adia a insulina se K < 3." },
     { fonte: "GPP", tipo: "diverge", texto: "O guia repõe bicarbonato se pH < 6,9. A ISPAD não indica bicarbonato de rotina (pode piorar o edema cerebral): só em acidose grave com instabilidade cardiovascular ou hipercalemia grave, 1–2 mEq/kg em 60 min." },
     { fonte: "GPP", tipo: "acrescenta", texto: "Saída da CAD: com acidose resolvida e criança comendo, aplicar a insulina SC antes da refeição e desligar a infusão 15–30 min depois (ultrarrápida) ou 1–2 h depois (regular). Dose diária inicial no diagnóstico novo: 0,3–0,5 U/kg/dia; na puberdade pode chegar a 1–1,5 U/kg/dia. Com NPH + regular (SUS): 2/3 da dose de manhã (70% NPH, 30% regular) e 1/3 à noite (50%/50%)." },
+    // PS-01-05 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "acrescenta", texto: "A classificação de gravidade e o déficit por faixa (5%, 7% e 10%) entraram no site. Atenção: usar o peso para calcular o déficit e descontar o que já correu na expansão." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Sistema de duas bolsas: uma com glicose 10% e outra sem glicose, com os mesmos eletrólitos, correndo juntas. Muda-se a glicose só acertando a velocidade de cada uma, sem trocar o soro." },
+    { fonte: "PSZ", tipo: "diverge", texto: "Potássio: o guia repõe antes da insulina se K < 3,5; o site segue a ISPAD (adiar se K < 3). Entre 3,5 e 5,5, os dois usam 40 mEq/L no soro. O corte do guia é mais cauteloso e também pode ser usado." },
+    { fonte: "PSZ", tipo: "diverge", texto: "Fósforo: o guia repõe junto com o potássio, como fosfato de potássio. Não é obrigatório de rotina; pesa mais se fósforo muito baixo ou fraqueza. Vigiar o cálcio, que pode cair." },
   ],
   "p-sinusite": [
     { fonte: "GPP", tipo: "diverge", texto: "O guia soma anti-histamínico e corticoide oral ao tratamento da rinossinusite. Na rinossinusite bacteriana aguda sem alergia, nenhum dos dois tem benefício comprovado. Lavagem nasal ajuda; corticoide nasal (budesonida ou mometasona) é opção, sobretudo se houver rinite alérgica associada." },
@@ -552,6 +567,9 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
   "anemia-ferropriva": [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia dá sulfato ferroso 300 mg (60 mg de ferro) 3x/dia. Estudos de absorção mostram que 1 tomada ao dia ou em dias alternados aproveita o ferro igual ou melhor, com menos náusea e constipação; o site usa 1x/dia." },
     { fonte: "PSZ", tipo: "diverge", texto: "O guia dilui 5–10 mL de Noripurum® EV em 250 mL de SF. A bula limita a diluição a 1 mL para 20 mL (até 100 mL para 100 mg; até 200 mL para 200 mg), por estabilidade; o tempo mínimo de 30 min para 200 mg vale nos dois." },
+    // PS-01-05 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Carboximaltose férrica (Ferinject®) entrou na prescrição. O guia dilui em 100–250 mL e corre em 10–15 min. Pela bula: até 500 mg em no máximo 100 mL (6 min ou mais); de 500 a 1.000 mg em no máximo 250 mL (15 min ou mais)." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Conta do ferro elementar: é 1/5 do peso do sulfato ferroso (300 mg = 60 mg). No guia, gotas têm 1 mg por gota e o xarope tem 5 mg/mL. Criança: 3–6 mg de ferro elementar/kg/dia. Conferir sempre o rótulo." },
   ],
     // PS-01-03 (PSZ 2ª ed.) — asma/DPOC, pneumonia, TB, pneumotórax, otorrino
   pneumotorax: [
@@ -683,6 +701,8 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "PSZ", tipo: "diverge", texto: "O guia não cita albumina na PBE. Ela previne lesão renal e entrou no site: 1,5 g/kg no 1º dia e 1 g/kg no 3º dia, sobretudo se creatinina ou bilirrubina altas." },
     { fonte: "PSZ", tipo: "diverge", texto: "Diurético: o guia começa com espironolactona 50 mg + furosemida 40–80 mg. As diretrizes (AASLD 2021, BSG 2020) começam com espironolactona 100 mg e, se associar, furosemida 40 mg. Furosemida em excesso baixa o potássio e favorece encefalopatia." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "Profilaxia de PBE: norfloxacino 400 mg ou sulfametoxazol + trimetoprima 800/160 mg, 1 cp pela manhã. Suspender os diuréticos se aparecer encefalopatia." },
+    // PS-01-05 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "Cirrótico com ascite e ar livre ou abscesso: o guia trata como cirurgia (jejum, cirurgião, ceftriaxona 1 g/dia + metronidazol 500 mg 8/8 h). A conduta combina com peritonite secundária; a dose do site é ceftriaxona 2 g/dia. Mandar o líquido para celularidade, glicose e cultura e pedir TC." },
   ],
   // PS-04-04 (PSZ 1ª ed.) — infecções, alergia, intoxicações e suporte avançado
   "dengue": [
@@ -729,6 +749,28 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "PSZ", tipo: "diverge", texto: "O guia usa plasma antes de procedimento com RNI > 1,5. O guia do Ministério da Saúde não recomenda plasma para corrigir exame sem sangramento. Varfarina com sangramento grave: preferir complexo protrombínico + vitamina K, se houver." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "Indicações de hemácias irradiadas, lavadas e leucorreduzidas entraram no site. No guia, a reação ligada ao filtro aparece como \"febril hemolítica\"; o certo é febril não hemolítica." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "Hemácias: acesso só para elas, sem remédio junto. Crioprecipitado: 1–1,5 U/10 kg; o Ministério da Saúde indica com fibrinogênio < 100 mg/dL, e o corte de 150–200 do site vale para sangramento grave ou obstétrico." },
+  ],
+  "abd-agudo": [
+    // PS-01-05 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "Obstrução: o guia prescreve dipirona, antiemético e simeticona por via oral, com dieta zero e sonda aberta. Usar a via EV. Metoclopramida e bromoprida são contraindicadas na obstrução mecânica: preferir ondansetrona." },
+    { fonte: "PSZ", tipo: "diverge", texto: "Soro da obstrução: 1 ampola de KCl 19,1% em cada 500 mL de 6/6 h dá cerca de 50 mEq/L e 100 mEq de potássio por dia. É muito sem exame. Repor pelo potássio medido e com diurese; veia periférica até 40 mEq/L e 10 mEq/h." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Aderência sem estrangulamento: a diretriz de Bologna (2013) aceita tratamento clínico por até 72 h. Contraste hidrossolúvel (50–150 mL VO ou pela sonda) ajuda a prever: se chega ao cólon em 24 h, a obstrução tende a resolver sem cirurgia." },
+    { fonte: "PSZ", tipo: "diverge", texto: "Apendicite: o guia faz ceftriaxona 1 g/dia + metronidazol por 7–10 dias. Hoje se usa menos: a WSES (edição 2025) limita o pós-operatório da forma complicada a 2–3 dias. Na não complicada, a dose pré-operatória costuma bastar." },
+    { fonte: "PSZ", tipo: "diverge", texto: "Perfuração: o guia mantém antibiótico por 7–10 dias. No estudo STOP-IT (2015), cerca de 4 dias após controlar o foco deram resultado igual. O omeprazol 40 mg de 12/12 h do guia entrou no site para a úlcera perfurada." },
+    { fonte: "PSZ", tipo: "diverge", texto: "Antiemético e jejum: o guia deixa domperidona ou bromoprida em comprimido para paciente em jejum pré-operatório. Trocar por ondansetrona EV." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Alternativa do guia: amoxicilina + clavulanato 1.000/200 mg EV em 100 mL de SF de 8/8 h. Conferir a resistência local da E. coli." },
+    { fonte: "PSZ", tipo: "diverge", texto: "Isquemia mesentérica: o guia anticoagula com enoxaparina 1 mg/kg SC 12/12 h e não cita antibiótico. A WSES (2022) prefere heparina não fracionada, que dá para desligar antes da cirurgia, e manda iniciar antibiótico amplo logo. A heparina EV entrou no site." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Isquemia mesentérica com choque: vasopressor com cautela, porque piora a perfusão da alça. A WSES (2022) prefere noradrenalina com dobutamina e evita vasopressina." },
+    { fonte: "PSZ", tipo: "concorda", texto: "Hemorrágico: o guia também limita o cristaloide a 1.000 mL e lembra que a hemoglobina não é confiável no início. O limite entrou no site." },
+    { fonte: "PSZ", tipo: "diverge", texto: "Ácido tranexâmico: o guia corre 1 g em 30 min, sem segunda dose. O esquema testado (CRASH-2) é 1 g em 10 min + 1 g em 8 h, em até 3 h do trauma." },
+    { fonte: "PSZ", tipo: "diverge", texto: "Noradrenalina no sangramento: o guia começa a 5 mL/h (solução de 100 mcg/mL ≈ 8 mcg/min). Ela só serve de ponte: sangue e controle do foco vêm primeiro." },
+  ],
+  "neutropenia-febril": [
+    // PS-01-05 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "Vancomicina: o guia escreve 1–2 g VO de 6/6 h para pele ou cateter. A via está errada: por boca ela não é absorvida. Para pele, cateter ou MRSA é EV, 15–20 mg/kg de 12/12 h, com ajuste pelo nível e pelo rim." },
+    { fonte: "PSZ", tipo: "diverge", texto: "C. difficile: o guia usa metronidazol 400 mg VO 8/8 h. Hoje a 1ª escolha é fidaxomicina ou vancomicina VO 125 mg 6/6 h por 10 dias; metronidazol (500 mg 8/8 h) só no caso leve sem outra opção." },
+    { fonte: "PSZ", tipo: "diverge", texto: "Duração: o guia fixa 10–14 dias no baixo risco. As diretrizes guiam pela febre, pelas culturas e pela subida dos neutrófilos; 10–14 dias valem para infecção documentada." },
+    { fonte: "PSZ", tipo: "concorda", texto: "Escolhas iguais às das diretrizes: ciprofloxacino + amoxicilina-clavulanato no baixo risco; cefepima, piperacilina + tazobactam ou meropenem no alto risco." },
   ],
 };
 
@@ -876,13 +918,14 @@ export const NOVOS_PS: Condicao[] = [
       "Déficit total de ferro (Ganzoni): peso (kg) × (Hb alvo − Hb atual) × 2,4 + 500 mg de reserva. Dividir em aplicações.",
       "Resposta esperada: reticulócitos sobem em 7–10 dias e Hb sobe cerca de 1–2 g/dL em 3–4 semanas. Manter o ferro oral por cerca de 3 meses após normalizar a Hb, para repor a reserva.",
     ],
-    alarme: ["Anemia com sangramento ativo, dor torácica, dispneia em repouso ou síncope → tratar como urgência.", "Ferro EV: observar reação durante a infusão; não aplicar em infecção ativa grave."],
+    alarme: ["Anemia com sangramento ativo, dor torácica, dispneia em repouso ou síncope → tratar como urgência.", "Ferro EV: observar reação durante a infusão e por 30 min; não aplicar em infecção ativa grave."],
     rx: [
       { t: "Alta — ferro oral", itens: [
         { m: "Sulfato ferroso 40 mg de ferro elementar (cp)", p: "1–2 cp VO 1x/dia (ou em dias alternados), 1 h antes de refeição, com suco cítrico.", o: "Fezes escuras são esperadas. Conferir o ferro elementar do comprimido (há de 40 e de 60 mg)." },
       ]},
       { t: "Ferro endovenoso", itens: [
         { m: "Sacarato de hidróxido férrico 100 mg/5 mL (Noripurum® EV)", p: "100–200 mg (5–10 mL) por aplicação, até 3x/semana, até completar o déficit calculado. Diluir só em SF 0,9% e infundir devagar (200 mg em pelo menos 30 min).", o: "Pela bula, não diluir mais que 1 mL para 20 mL de SF (100 mg em até 100 mL; 200 mg em até 200 mL)." },
+        { m: "Carboximaltose férrica 50 mg/mL (Ferinject®)", p: "Até 20 mg/kg por aplicação, máx. 1.000 mg (20 mL) por semana, em SF 0,9%: até 500 mg em no máx. 100 mL (≥ 6 min); 500–1.000 mg em no máx. 250 mL (≥ 15 min).", o: "Observar 30 min. Não usar no 1º trimestre da gestação. Dose repetida: dosar fósforo, que pode cair muito." },
       ]},
     ],
     fontes: ["PSZ"],
@@ -1226,6 +1269,44 @@ export const NOVOS_PS: Condicao[] = [
     notas: [
       { fonte: "PSZ", tipo: "acrescenta", texto: "A lista de base é a do guia, que só traz dose e intervalo. Ajuste renal, alertas e doses para infecção grave foram somados com tabela hospitalar atual (Vanderbilt, 2025)." },
       { fonte: "PSZ", tipo: "diverge", texto: "O guia usa levofloxacino EV 500 mg 1x/dia e cefepima 1 g 12/12 h. Em pneumonia, pielonefrite ou sepse essas doses são baixas: usar levofloxacino 750 mg e cefepima 2 g." },
+    ],
+    fontes: ["PSZ"],
+  },
+  // PS-01-05 (PSZ 2ª ed.)
+  {
+    id: "neutropenia-febril", titulo: "Neutropenia febril", area: "adulto", sistema: "Infecções",
+    tags: ["neutropenia", "quimioterapia", "febre", "mascc", "câncer", "cefepima", "neutrófilos"],
+    resumo: "Febre em quem faz quimioterapia é emergência: culturas e antibiótico em até 1 h, sem esperar o hemograma. MASCC separa quem pode tratar em casa.",
+    manejo: [
+      "Definição: temperatura oral ≥ 38,3 °C, ou ≥ 38 °C por 1 h, com neutrófilos < 500/mm³ (ou queda esperada abaixo disso em 48 h).",
+      "Colher antes do antibiótico, sem atrasar: 2 pares de hemocultura (um de cada via do cateter central, se houver, e um periférico), hemograma, função renal e hepática, eletrólitos, lactato e urina. Imagem conforme o quadro.",
+      "Procurar foco: boca, pele, cateter, pulmão, abdome e região perianal (só olhar). Pode faltar pus, porque faltam neutrófilos.",
+      "Não fazer toque retal, medir temperatura retal nem aplicar injeção IM.",
+      "MASCC (soma até 26): sintomas ausentes/leves 5 ou moderados 3; sem hipotensão 5; sem DPOC 4; tumor sólido ou sem infecção fúngica prévia 4; sem desidratação 3; veio de casa 3; idade < 60 anos 2.",
+      "Alto risco (internar, ATB EV): MASCC < 21, neutropenia esperada > 7 dias, instabilidade, pneumonia, confusão, dor abdominal nova, leucemia em indução ou transplante de medula.",
+      "Baixo risco (MASCC ≥ 21): 1ª dose no PS e observar por pelo menos 4 h. Alta só se come e bebe, mora perto (até 1 h), tem acompanhante 24 h, telefone e reavaliação diária por 3 dias ou mais. Combinar com a oncologia.",
+      "Quem já usa quinolona como profilaxia não deve tratar com quinolona oral.",
+      "Vancomicina não é de rotina: só se cateter ou pele infectados, pneumonia, instabilidade ou MRSA. Parar em 48–72 h se as culturas não mostrarem gram-positivo.",
+      "Febre que persiste após 4–7 dias de antibiótico, com neutropenia longa: investigar e tratar fungo (TC de tórax, galactomanana, infectologista).",
+      "Parar o antibiótico: sem foco, quando afebril e com neutrófilos em alta (> 500/mm³). Com infecção documentada, pelo tempo dela (em geral 10–14 dias).",
+      "G-CSF não é de rotina no tratamento; discutir com a oncologia no caso grave.",
+    ],
+    alarme: ["Hipotensão, lactato alto, confusão ou falta de ar → tratar como sepse (ver Sepse e choque séptico).", "Em casa: febre após 2–3 dias de remédio, vômito, calafrio ou piora → voltar na hora e internar."],
+    rx: [
+      { t: "Alto risco — internação (escolher um)", itens: [
+        { m: "Cefepima 2 g", p: "2 g EV 8/8 h.", o: "Ajustar ao rim: em excesso causa confusão e convulsão." },
+        { m: "Piperacilina + tazobactam 4,5 g", p: "4,5 g EV 6/6 h.", o: "Boa opção se foco abdominal ou perianal." },
+        { m: "Meropenem 1 g", p: "1 g EV 8/8 h.", o: "Germe ESBL prévio, foco abdominal grave ou instabilidade." },
+      ]},
+      { t: "Acrescentar se houver indicação", itens: [
+        { m: "Vancomicina 500 mg", p: "25 mg/kg EV de ataque, depois 15–20 mg/kg EV 12/12 h.", o: "Sempre EV aqui. Ajustar pelo nível e pelo rim." },
+        { m: "Vancomicina oral 125 mg", p: "125 mg VO 6/6 h por 10 dias.", o: "Só para C. difficile. Sem cápsula: usar a solução do frasco-ampola por boca." },
+      ]},
+      { t: "Baixo risco — alta com receita", itens: [
+        { m: "Ciprofloxacino 500 mg", p: "1 cp VO 12/12 h.", o: "Alguns protocolos usam 750 mg 12/12 h." },
+        { m: "Amoxicilina + clavulanato 875/125 mg", p: "1 cp VO 12/12 h, junto com o ciprofloxacino.", o: "Alérgico a penicilina: trocar por clindamicina 600 mg 8/8 h." },
+        { m: "Dipirona 1 g", p: "1 cp VO 6/6 h se febre, depois de medir e anotar a temperatura." },
+      ]},
     ],
     fontes: ["PSZ"],
   },
