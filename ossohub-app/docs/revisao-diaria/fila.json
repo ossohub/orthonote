@@ -1927,7 +1927,10 @@
    "fonte": "INTEG",
    "alvo": "esporte",
    "arquivo": "ESP-04.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-21",
+   "resumo": "Saúde intestinal do atleta (parte 2): duas seções novas (como treinar o intestino; sintomas só após muitas horas de prova, com alerta de hiponatremia) e prevenção ampliada (fibra, adoçantes, vitamina C, rotina). 7 notas INTEG (4 diverge, 3 acrescenta): painel de IgG não recomendado, limites do caso clínico, glutamina, colostro e doping, FODMAP, mais de 90 g/h e excesso de líquido antes da prova.",
+   "ids": ["n-intestino", "n-suplementos", "n-cho", "n-hidratacao"]
   },
   {
    "id": "ESP-05-05",
