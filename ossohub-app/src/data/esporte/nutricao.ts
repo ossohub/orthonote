@@ -45,7 +45,7 @@ export const NUTRICAO: Topico[] = [
     tags: ["gordura", "ferro", "vitamina d", "cálcio", "ômega 3"],
     resumo: "Gordura 20–35% das calorias (não < 20%). Atenção a ferro, vitamina D e cálcio em atletas.",
     secoes: [
-      { t: "Micronutrientes", itens: ["Ferro: risco em mulheres, corredores, vegetarianos e altitude — dosar ferritina; suplementar em dias alternados melhora absorção.", "Vitamina D: dosar em atletas indoor/latitudes altas; manter 25(OH)D > 30 ng/mL.", "Cálcio: 1.000–1.500 mg/dia, especialmente com baixa disponibilidade energética.", "Vitamina B12: suplementar sempre no vegano (só há fontes animais).", "Ômega-3: pode ajudar em recuperação e saúde cardiovascular; evidência modesta para desempenho."] },
+      { t: "Micronutrientes", itens: ["Ferro: risco em mulheres, corredores, vegetarianos e altitude — dosar ferritina; suplementar em dias alternados melhora absorção.", "Vitamina D: dosar em atletas indoor/latitudes altas; manter 25(OH)D > 30 ng/mL.", "Cálcio: 1.000–1.500 mg/dia (adolescente de 9–18 anos: 1.300 mg/dia), mais alto na baixa disponibilidade energética; se precisar suplementar, no máximo ~500 mg por tomada e só até completar a meta (não ultrapassar).", "Vitamina B12: suplementar sempre no vegano (só há fontes animais).", "Ômega-3: pode ajudar em recuperação e saúde cardiovascular; evidência modesta para desempenho."] },
     ],
     fontes: ["NUTRI", "INTEG", "CUT"],
   },
@@ -73,7 +73,7 @@ export const NUTRICAO: Topico[] = [
         ["Proteína em pó (whey)", "20–40 g/dose", "Praticidade para atingir a meta diária"],
       ],
     },
-    secoes: [{ t: "Atenção", itens: ["Contaminação com substâncias proibidas: preferir produtos com certificação de terceira parte.", "Atletas de competição: consultar a lista da WADA/ABCD.", "Responsabilidade objetiva: o atleta responde por qualquer substância achada na amostra, mesmo vinda de suplemento contaminado.", "Fugir de rótulos com 'queima gordura', 'pré-treino', 'esteroide legal', 'aprovado pela WADA' (a WADA não aprova produtos) e de fórmulas com muitos ingredientes.", "Promessa de ganho enorme de músculo, emagrecimento rápido ou salto de desempenho sugere droga escondida (anabolizante, estimulante): além do doping, há risco real à saúde."] }],
+    secoes: [{ t: "Atenção", itens: ["Contaminação com substâncias proibidas: preferir produtos com certificação de terceira parte.", "Atletas de competição: consultar a lista da WADA/ABCD.", "Cafeína como suplemento de desempenho não é indicada para crianças e adolescentes.", "Responsabilidade objetiva: o atleta responde por qualquer substância achada na amostra, mesmo vinda de suplemento contaminado.", "Fugir de rótulos com 'queima gordura', 'pré-treino', 'esteroide legal', 'aprovado pela WADA' (a WADA não aprova produtos) e de fórmulas com muitos ingredientes.", "Promessa de ganho enorme de músculo, emagrecimento rápido ou salto de desempenho sugere droga escondida (anabolizante, estimulante): além do doping, há risco real à saúde."] }],
     fontes: ["NUTRI", "INTEG", "METAB"],
   },
   {
