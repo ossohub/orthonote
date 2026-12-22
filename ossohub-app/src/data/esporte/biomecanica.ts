@@ -17,8 +17,9 @@ export const BIOMECANICA: Topico[] = [
     resumo: "Excêntrica gera mais força com menos custo metabólico; potência máxima a ~30% da velocidade máxima.",
     secoes: [
       { t: "Relações", itens: ["Força–velocidade: quanto mais rápido o encurtamento, menor a força; em ações excêntricas a força supera a isométrica máxima.", "Comprimento–tensão: força máxima em comprimento intermediário de sarcômero.", "Excêntrico: mais dano muscular tardio (DOMS) e forte estímulo de adaptação — útil em tendinopatia e prevenção de lesão de isquiotibiais.", "Cadeia cinética aberta (segmento distal livre) vs fechada (segmento distal fixo, mais co-contração)."] },
+      { t: "Arquitetura e músculos biarticulares", itens: ["Fibras paralelas/fusiformes (ex.: sartório, bíceps braquial): fibras longas → mais amplitude e velocidade de encurtamento.", "Fibras penadas (uni, bi ou multipenadas; ex.: sóleo, vasto lateral, gastrocnêmio): mais fibras por área de secção → mais força, com menos excursão.", "Músculos biarticulares (isquiotibiais, reto femoral, gastrocnêmio, cabeça longa do bíceps): a força depende da posição das duas articulações. Encurtado nas duas, perde força (insuficiência ativa); alongado nas duas, limita o movimento (insuficiência passiva)."] },
     ],
-    fontes: ["SPBIO", "HAFF", "LIPPERT"],
+    fontes: ["SPBIO", "HAFF", "LIPPERT", "EXSCI"],
   },
   {
     id: "b-corrida", titulo: "Biomecânica da corrida", area: "biomecanica", grupo: "Gestos esportivos",

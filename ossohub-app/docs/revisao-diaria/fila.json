@@ -1956,7 +1956,10 @@
    "fonte": "EXSCI",
    "alvo": "esporte",
    "arquivo": "ESP-06.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-21",
+   "resumo": "Acrescentada a seção 'Arquitetura e músculos biarticulares' (penado x paralelo, insuficiência ativa/passiva) em 'Tipos de contração'. Notas: comprimento de fascículo e treino nórdico, biarticulares na prática (isquiotibiais, sóleo x gastrocnêmio), origem/inserção em cadeia fechada e iliopsoas, bíceps como supinador; ordem de recrutamento e efeito de interferência em 'Tipos de fibra'.",
+   "ids": ["b-contracao", "b-fibras"]
   },
   {
    "id": "ESP-07-05",
