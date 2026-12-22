@@ -1995,7 +1995,12 @@
    "fonte": "WOMEN",
    "alvo": "esporte",
    "arquivo": "ESP-09.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-22",
+   "resumo": "Capítulo de gestão esportiva sobre mulheres acima de 50 anos. Nenhum erro encontrado no site. 1 nota WOMEN (acrescenta) em 'Exercício para 50+ e idosos': o que motiva e afasta a mulher 50+, como orientar família e paciente e opções adaptadas (esportes 'caminhando', pickleball, grupos de caminhada, categorias master).",
+   "ids": [
+    "f-idosos"
+   ]
   },
   {
    "id": "ESP-10-05",
