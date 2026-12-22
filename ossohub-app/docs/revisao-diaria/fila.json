@@ -1969,7 +1969,10 @@
    "fonte": "PTR",
    "alvo": "esporte",
    "arquivo": "ESP-07.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-22",
+   "resumo": "Parte técnica do capítulo (sistema de realidade mista com exoesqueleto de mão e discussão); nenhum erro no site. Em 'AVC: membro superior e mão' entrou a assistência conforme a necessidade. 2 notas PTR: 1 diverge (imersiva x não imersiva e robôs — evidência ainda fraca) e 1 acrescenta (cuidados práticos com óculos e exoesqueleto).",
+   "ids": ["f-neuro"]
   },
   {
    "id": "ESP-08-05",
