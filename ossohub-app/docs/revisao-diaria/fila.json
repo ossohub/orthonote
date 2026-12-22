@@ -2023,7 +2023,10 @@
    "fonte": "MOVBODY",
    "alvo": "esporte",
    "arquivo": "ESP-11.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-22",
+   "resumo": "Tópico novo 'Vértebras, ligamentos e articulações da coluna' (partes da vértebra, pars, saída das raízes, atlas/áxis, ligamentos, flexores profundos, palpação). Notas: dente do áxis descrito no lugar errado e medula que termina em L1–L2 (diverge); flexores profundos do pescoço (acrescenta).",
+   "ids": ["a-coluna-estrutura", "a-cervical"]
   },
   {
    "id": "ESP-12-05",
