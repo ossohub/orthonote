@@ -2088,7 +2088,10 @@
    "fonte": "CUT",
    "alvo": "esporte",
    "arquivo": "ESP-17.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-23",
+   "resumo": "Guia Cut (parte 5: tabelas de treino das semanas 5 a 8). Nenhum erro no site; volume de saltos, troca de exercícios, falta de descarga e remada alta/mergulho já tinham notas. 1 nota CUT acrescenta sobre swing com kettlebell e levantamento terra em circuito por tempo (técnica da dobradiça de quadril e quando parar a série).",
+   "ids": ["b-agachamento"]
   },
   {
    "id": "ESP-18-05",
