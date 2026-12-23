@@ -2036,7 +2036,13 @@
    "fonte": "CORE50",
    "alvo": "esporte",
    "arquivo": "ESP-12.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-22",
+   "resumo": "Série de abdominais deitado (curl-ups e contrações isométricas). Nada errado no site. 2 notas CORE50 diverge: em Lombalgia mecânica, técnica do curl-up do livro versus o curl-up modificado de McGill e deixar de lado as versões com torção na intolerância à flexão e na osteoporose; em Exercício para 50+, isometria curta com respiração é aceitável na hipertensão controlada.",
+   "ids": [
+    "r-lombar",
+    "f-idosos"
+   ]
   },
   {
    "id": "ESP-13-05",
