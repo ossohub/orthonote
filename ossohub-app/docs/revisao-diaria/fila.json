@@ -2052,7 +2052,10 @@
    "fonte": "ANTRO",
    "alvo": "esporte",
    "arquivo": "ESP-13.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-23",
+   "resumo": "Artigo sobre precisão do DEXA (GE iDXA): notas sobre variação do exame ao longo de 3 meses e baixa precisão da gordura visceral em magros (só confiável com IMC ≥ 25 ou visceral > 500 g; mudança real > ~260 g); ajuste no item DEXA do tópico. Início do artigo de idosos espanhóis: nota contrapondo a definição antiga de sarcopenia (EWGSOP 2010) ao consenso EWGSOP2 com pontos de corte.",
+   "ids": ["n-composicao", "f-idosos"]
   },
   {
    "id": "ESP-14-05",
