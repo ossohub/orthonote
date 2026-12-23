@@ -2075,7 +2075,10 @@
    "fonte": "SWIM",
    "alvo": "esporte",
    "arquivo": "ESP-16.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-23",
+   "resumo": "Natação: triagem de mobilidade e testes de força do nadador (barra fixa, flexão, afundo isométrico) no corpo e em notas; divergências sobre 'dor do crescimento' x apofisite e termos intra/intermuscular. Recuperação: sono de 8–10 h no adolescente e ressalvas sobre massagem; flexibilidade: dose de rolo no aquecimento e alongamento pós-treino.",
+   "ids": ["f-natacao", "n-recuperacao", "f-flexibilidade"]
   },
   {
    "id": "ESP-17-05",
