@@ -2101,7 +2101,12 @@
    "fonte": "BANDS",
    "alvo": "esporte",
    "arquivo": "ESP-18.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-23",
+   "resumo": "Exercícios com faixa elástica (parte final). Em Exercício no idoso: nota \"concorda\" sobre joelho para dentro com a mini band (faixa pesada demais) e técnica da concha; nota \"diverge\" sobre exercícios em uma perna só (risco de queda, progressão com apoio, coluna neutra no terra). Nota de tronco ampliada com torção russa, inclinação lateral e prancha dosada em tempo.",
+   "ids": [
+    "f-idosos"
+   ]
   },
   {
    "id": "ESP-01-17",
