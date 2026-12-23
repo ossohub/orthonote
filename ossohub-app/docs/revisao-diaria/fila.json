@@ -2065,7 +2065,7 @@
    "fonte": "RUSIN",
    "alvo": "esporte",
    "arquivo": "ESP-14.txt",
-   "status": "pendente"
+   "status": "feito", "data": "2026-12-23", "resumo": "Nota de BFR (RUSIN) aprofundada: a dose do programa (40% de 1RM, 8×15 com 15 s de pausa) é bem maior que o protocolo mais estudado (20–30% de 1RM, 30-15-15-15). Nova nota diverge sobre os tiros opcionais de 30 s com 60 s de pausa (intervalado intenso, não sprint máximo) e progressão de velocidade.", "ids": ["f-modalidades", "f-aerobio"]
   },
   {
    "id": "ESP-16-05",
