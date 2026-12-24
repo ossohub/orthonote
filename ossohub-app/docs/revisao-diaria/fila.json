@@ -2172,7 +2172,14 @@
    "paginas": "91–108",
    "fonte": "MPP",
    "alvo": "ps",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-24",
+   "resumo": "Nova condição pediátrica de intoxicação exógena (abordagem, toxíndromes, descontaminação, cáusticos, cianeto e antídotos com cálculo pelo peso). Notas: carvão em dose única de 1 g/kg (máx. 50 g), sem lavagem de rotina, erro do etanol no manual (mL/kg, não mg/kg), dose de cálcio, NAC EV em 1 h e síndrome intermediária do organofosforado.",
+   "ids": [
+    "p-intoxicacao",
+    "paracetamol-intox",
+    "organofosforado"
+   ]
   },
   {
    "id": "ESP-03-06",

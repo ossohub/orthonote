@@ -104,6 +104,8 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     // PS-04-04 (PSZ 1ª ed.)
     { fonte: "PSZ", tipo: "diverge", texto: "O guia indica NAC a partir de 7,5 g. O consenso EUA/Canadá (2023) usa nível sérico no nomograma e trata sem esperar o exame se > 200 mg/kg ou > 10 g com resultado só depois de 8 h. O site mantém ≥ 150 mg/kg como sinal de risco, mais cauteloso." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "VO e EV funcionam igual. Preferir EV se vômitos, rebaixamento ou sinal de lesão hepática. Começar em até 8 h. Teto de peso (100 kg) e critérios para parar a NAC entraram no site: o erro comum é desligar com 21 h sem reavaliar." },
+    // PED-01-06 (MPP)
+    { fonte: "MPP", tipo: "diverge", texto: "O capítulo de intoxicação do manual corre o ataque EV de NAC (150 mg/kg) em 15 min. Hoje se corre em 1 h, como no site: a infusão rápida dá mais reação (vermelhidão, broncoespasmo, hipotensão) sem tratar melhor. Na criança pequena, diluir em volume menor para não sobrecarregar de água." },
   ],
   "p-vomitos": [
     { fonte: "GPP", tipo: "diverge", texto: "Para vômitos fora do contexto de quimioterapia, o guia usa ondansetrona EV 0,1 mg/kg; o site usa 0,15 mg/kg (máx. 4 mg). As duas faixas são aceitas." },
@@ -797,6 +799,8 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
   "organofosforado": [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia começa com 1–2 ampolas de atropina (0,5–1 mg) e não diz como subir. É pouco no caso grave: as referências de toxicologia usam 1–3 mg e dobram a cada 3–5 min. O alvo é pulmão seco, não a pupila. O site foi ajustado." },
     { fonte: "PSZ", tipo: "concorda", texto: "Não existe dose máxima de atropina: repetir até controlar os sintomas muscarínicos. Pode consumir muitas ampolas; avisar a farmácia cedo." },
+    // PED-01-06 (MPP) — intoxicações na criança
+    { fonte: "MPP", tipo: "acrescenta", texto: "Mesmo depois de melhorar, vigiar 24–96 h: o organofosforado pode dar a síndrome intermediária (fraqueza do pescoço e dos músculos proximais, reflexos baixos e até parada respiratória). Carbamato inibe a enzima de forma reversível e costuma durar menos. Caso suspeito de agrotóxico é de notificação compulsória." },
   ],
   "cocaina": [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia dilui 1 ampola de diazepam em 8 mL de água destilada. O diazepam precipita em pouca água: a bula manda fazer puro e lento, ou diluir em pelo menos 250 mL de SF ou SG 5%. Quem pode ser diluído na seringa é o midazolam." },
@@ -1560,5 +1564,71 @@ export const NOVOS_PS: Condicao[] = [
       { fonte: "PSZ", tipo: "diverge", texto: "O guia varia a glicose pela idade: neonato, SG 10% 2 mL/kg; lactente e criança, glicose 25% 2 mL/kg; adolescente, glicose 50% 1 mL/kg (todos cerca de 0,2–0,5 g/kg). O site usa SG 10% em todas as idades, que lesa menos a veia; glicose 25% ou 50% só em veia calibrosa. Correção VO igual: 0,3 g/kg (10–20 g)." },
     ],
     fontes: ["MPP", "PSZ"],
+  },
+  {
+    id: "p-intoxicacao", titulo: "Intoxicação exógena na criança — abordagem e antídotos", area: "pediatria", sistema: "Toxicologia",
+    tags: ["intoxicação", "envenenamento", "carvão ativado", "antídoto", "toxíndrome", "ciatox", "naloxona", "flumazenil", "cáustico", "água sanitária", "cianeto", "nafazolina", "chumbinho"],
+    resumo: "ABC, glicemia e toxíndrome; carvão ativado 1 g/kg (máx. 50 g) só se ingestão perigosa há ≤ 1 h e via aérea protegida; antídoto quando houver; ligar para o CIATox e notificar.",
+    manejo: [
+      "CIATox/Disque-Intoxicação: 0800-722-6001. Notificação compulsória semanal no Sinan (ficha de intoxicação exógena), inclusive nos casos suspeitos.",
+      "Primeiro estabilizar: via aérea, sinais vitais, consciência, pupilas, pele (seca ou suada), oximetria, glicemia capilar, acesso venoso. Procurar trauma e marcas de agulha.",
+      "Toxíndromes: anticolinérgica (pele seca e quente, midríase, taquicardia, agitação, retenção urinária); colinérgica (miose, suor, saliva, broncorreia, diarreia, bradicardia); simpatomimética (midríase, taquicardia, hipertensão, suor); opioide (miose, depressão respiratória e do SNC); sedativo-hipnótica (BZD, barbitúrico, álcool); extrapiramidal (distonia, trismo, opistótono — metoclopramida, haloperidol).",
+      "Menor de 5 anos: em geral acidente doméstico (remédios, produtos de limpeza, agrotóxicos). Adolescente: pensar em tentativa de suicídio e álcool, perguntar sobre outras substâncias e acionar saúde mental.",
+      "Exames conforme o caso: ECG (QRS e QT), glicemia, eletrólitos, gasometria e lactato, função renal e hepática; paracetamol sérico se a história não for clara. Exame toxicológico de triagem não deve atrasar o antídoto.",
+      "Alto risco mesmo com 1 comprimido ou pouco volume: sulfonilureia, bloqueador de canal de cálcio, betabloqueador, tricíclico, opioide (incl. metadona), salicilato, imidazolina (nafazolina) e álcool.",
+      "Carvão ativado: só se acordada, engolindo bem (ou via aérea protegida) e ingestão de dose perigosa há até 1 h. Não usar em cáusticos, hidrocarbonetos, álcool, ferro e lítio. Dose repetida só para poucos tóxicos (carbamazepina, fenobarbital, teofilina, dapsona), com orientação do CIATox.",
+      "Lavagem gástrica e vômito induzido: não fazer de rotina. Nunca em cáusticos ou solventes.",
+      "Pele: retirar a roupa e lavar com muita água e sabão (cabelos, unhas, dobras); equipe com luvas. Olho: tirar lente, colírio anestésico e irrigar com SF ou água por 30 min ou mais, de dentro para fora; encaminhar ao oftalmologista.",
+      "Inalação: tirar do local, ventilar o ambiente e dar O2. Fumaça de incêndio: pensar em monóxido de carbono e cianeto.",
+      "Cáusticos (água sanitária, soda, desentupidor, limpador de forno): sem antídoto. Proibido vômito, lavagem, neutralizar e carvão. Sem sintomas: observar 2–4 h e oferecer líquido; aceitando bem, alta sem endoscopia (exceto produto muito forte, como desentupidor ou limpador de forno). Com sintomas (baba, recusa, dor, vômito, estridor): internar, jejum e endoscopia em 12–24 h; não fazer entre o 5º e o 15º dia ou se houver suspeita de perfuração.",
+      "Cianeto (fumaça de incêndio, mandioca brava, nitroprussiato): acidose com lactato ≥ 10 mmol/L sem outra causa fala a favor. Antídoto: hidroxocobalamina. Se houver fumaça, evitar nitritos (pioram a oferta de O2 junto com o monóxido).",
+      "Organofosforado/carbamato (chumbinho): ver a condição do adulto; dose da criança abaixo.",
+      "Paracetamol: ver Intoxicação por paracetamol (NAC pelo peso).",
+    ],
+    alarme: [
+      "Rebaixamento, convulsão, arritmia ou QRS > 100 ms, hipotensão ou hipoglicemia → sala de emergência e UTI.",
+      "Ingestão de sulfonilureia, metadona, bloqueador de canal de cálcio ou produto de liberação prolongada: observar pelo menos 24 h, mesmo sem sintomas.",
+      "Suspeita de maus-tratos ou intoxicação repetida: acionar serviço social e Conselho Tutelar.",
+    ],
+    rx: [
+      { t: "Descontaminação", itens: [
+        { m: "Carvão ativado", p: "1 g/kg VO ou por sonda, dose única (máx. 50 g), em água ou suco.", k: { d: 1, u: "g", max: 50 }, o: "Só com via aérea protegida. Não usar com laxante, em RN ou obstrução intestinal." },
+      ]},
+      { t: "Opioide / benzodiazepínico", itens: [
+        { m: "Naloxona 0,4 mg/mL", p: "0,1 mg/kg EV (até 20 kg); acima de 20 kg, 2 mg. Repetir a cada 2–3 min se preciso. IM ou SC se não houver veia.", k: { d: 0.1, max: 2, c: 0.4, f: "mL" }, o: "Usuário crônico de opioide: começar com 0,001–0,01 mg/kg para não precipitar abstinência. O efeito dura menos que o opioide: observar." },
+        { m: "Flumazenil 0,1 mg/mL", p: "0,01 mg/kg EV em 15 s (máx. 0,2 mg); repetir a cada 1 min até total de 0,05 mg/kg ou 1 mg.", k: { d: 0.01, max: 0.2, c: 0.1, f: "mL" }, o: "Não usar se epilepsia, uso crônico de BZD ou suspeita de tricíclico (convulsão). Ventilar costuma bastar." },
+      ]},
+      { t: "Cardiotóxicos", itens: [
+        { m: "Bicarbonato de sódio 8,4% (1 mEq/mL) — tricíclico", p: "1–2 mEq/kg EV em bolus se QRS > 100 ms, arritmia ou hipotensão; repetir até estreitar o QRS, com pH 7,45–7,55.", k: { d: [1, 2], u: "mL" }, o: "Valor calculado = mL. No lactente, diluir 1:1 em água destilada (4,2%)." },
+        { m: "Gluconato de cálcio 10% — bloqueador de canal de cálcio", p: "0,6 mL/kg (60 mg/kg) EV em 10 min (máx. 30 mL = 3 g); pode repetir.", k: { d: 0.6, u: "mL", max: 30 }, o: "Cloreto de cálcio 10%: 0,2 mL/kg, só em veia central." },
+        { m: "Glucagon 1 mg — betabloqueador ou bloqueador de cálcio", p: "0,05–0,15 mg/kg EV em bolus (máx. 10 mg); depois 0,05–0,1 mg/kg/h, ajustando pela resposta.", k: { d: [0.05, 0.15], max: 10 }, o: "Costuma dar vômito: proteger a via aérea." },
+        { m: "Atropina 0,5 mg/mL — bradicardia (ex.: nafazolina)", p: "0,02 mg/kg EV; repetir a cada 5 min se preciso.", k: { d: 0.02, max: 0.5, c: 0.5, f: "mL" } },
+      ]},
+      { t: "Sulfonilureia (hipoglicemia)", itens: [
+        { m: "Soro glicosado 10%", p: "2–3 mL/kg EV; depois manutenção — ver Hipoglicemia na criança.", k: { d: [2, 3], u: "mL" } },
+        { m: "Octreotida 0,1 mg/mL", p: "1–1,25 mcg/kg SC de 6/6 h (máx. 50 mcg por dose).", k: { d: 1, u: "mcg", max: 50 }, o: "Evita a hipoglicemia de rebote que a glicose provoca." },
+      ]},
+      { t: "Cianeto", itens: [
+        { m: "Hidroxocobalamina 5 g", p: "70 mg/kg EV em 15 min (máx. 5 g); pode repetir 1 vez.", k: { d: 70, max: 5000 }, o: "Deixa pele e urina avermelhadas e interfere em exames colorimétricos." },
+        { m: "Tiossulfato de sódio 25%", p: "1,6 mL/kg (400 mg/kg) EV lento, 2,5–5 mL/min (máx. 50 mL).", k: { d: 1.6, u: "mL", max: 50 }, o: "Opção se não houver hidroxocobalamina; nitrito de sódio antes dele só sem fumaça e com metemoglobina monitorada." },
+      ]},
+      { t: "Organofosforado / carbamato", itens: [
+        { m: "Atropina 0,5 mg/mL", p: "0,02–0,05 mg/kg EV; dobrar a cada 5 min até secar as secreções pulmonares.", k: { d: [0.02, 0.05] }, o: "Sem dose máxima: o alvo é pulmão seco, não a pupila." },
+        { m: "Pralidoxima", p: "25–50 mg/kg EV em 30 min (máx. 2 g); depois 10–20 mg/kg/h.", k: { d: [25, 50], max: 2000 }, o: "Só no organofosforado, se disponível." },
+      ]},
+      { t: "Metanol / etilenoglicol", itens: [
+        { m: "Fomepizol (se disponível)", p: "15 mg/kg EV em 30 min; depois 10 mg/kg de 12/12 h.", k: { d: 15 } },
+        { m: "Etanol 10% EV", p: "8–10 mL/kg em 30–60 min (ataque); manutenção 1–2 mL/kg/h, mirando etanol sérico de 100–150 mg/dL.", k: { d: [8, 10], u: "mL" }, o: "Vigiar glicemia (hipoglicemia na criança). Hemodiálise se acidose grave ou dano visual/renal." },
+      ]},
+    ],
+    notas: [
+      { fonte: "MPP", tipo: "diverge", texto: "O manual dá carvão por idade (1 g/kg abaixo de 1 ano; 35–50 g de 1 a 12 anos; 50–100 g acima de 12) e permite repetir a cada 4–6 h. O site usa 1 g/kg com teto de 50 g, em dose única: 35–50 g é muito para uma criança de 1–2 anos, e dose repetida só serve para poucos tóxicos." },
+      { fonte: "MPP", tipo: "diverge", texto: "O manual descreve a descontaminação como lavagem gástrica seguida de carvão. As sociedades de toxicologia não recomendam lavagem de rotina (pouco benefício e risco de aspiração); fica para casos raros, até 1 h, com via aérea protegida e orientação do CIATox." },
+      { fonte: "MPP", tipo: "diverge", texto: "Etanol no metanol/etilenoglicol: o manual escreve ataque de 10 mg/kg. O correto é cerca de 0,8 g/kg, isto é, 8–10 mL/kg de etanol a 10%, com manutenção de 1–2 mL/kg/h. Fomepizol, quando existe, é preferido." },
+      { fonte: "MPP", tipo: "diverge", texto: "Gluconato de cálcio no bloqueador de canal de cálcio: o manual usa 100–200 mg/kg. O site parte de 60 mg/kg (0,6 mL/kg, máx. 3 g) e repete conforme a resposta, como nas referências de reanimação pediátrica." },
+      { fonte: "MPP", tipo: "acrescenta", texto: "Imidazolinas (nafazolina de nariz e colírio): poucas gotas intoxicam o lactente. Começa com agitação, palidez e suor e pode evoluir para sonolência, bradicardia, miose, hipotermia e apneia. Não há antídoto: suporte e atropina se bradicardia com instabilidade." },
+      { fonte: "MPP", tipo: "concorda", texto: "Naloxona 0,1 mg/kg até 20 kg e 2 mg acima disso; bicarbonato 1–2 mEq/kg no tricíclico; octreotida na sulfonilureia; hidroxocobalamina 70 mg/kg (máx. 5 g) no cianeto." },
+    ],
+    fontes: ["MPP"],
   },
 ];
