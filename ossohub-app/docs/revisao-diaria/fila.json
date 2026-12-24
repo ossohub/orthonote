@@ -2146,7 +2146,24 @@
    "paginas": "101–120",
    "fonte": "PSZ",
    "alvo": "ps",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-24",
+   "resumo": "Candidíase recorrente (fluconazol semanal, ácido bórico), herpes grave com troca para via oral até 10 dias e AINE no sangramento uterino entraram na prescrição. Notas PSZ sobre saída da insulina na CAD, glucagon, pielonefrite, tricomoníase na lactante, vaginose citolítica, SUA (estrogênio e tranexâmico), gota sem colchicina, cetoprofeno/tramadol e epididimite.",
+   "ids": [
+    "cad",
+    "hipoglicemia",
+    "p-hipoglicemia",
+    "cistite",
+    "pielo",
+    "candidiase",
+    "vaginose",
+    "herpes-genital",
+    "colica-renal",
+    "orquiepididimite",
+    "sua",
+    "lombalgia",
+    "gota"
+   ]
   },
   {
    "id": "PED-01-06",

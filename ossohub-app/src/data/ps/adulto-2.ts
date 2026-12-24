@@ -488,6 +488,10 @@ export const ADULTO_2: Condicao[] = [
         { m: "Clotrimazol creme vaginal 1% (10 mg/g)", p: "1 aplicador (5 g) à noite, o mais fundo possível, por 6–7 dias." },
         { m: "Itraconazol 100 mg", p: "2 cp VO 12/12 h por 1 dia (400 mg no total).", o: "Opção oral ao fluconazol; não usar na gestante." },
       ]},
+      { t: "Recorrente (3–4 ou mais episódios no ano)", itens: [
+        { m: "Fluconazol 150 mg", p: "Ataque: 1 cp VO nos dias 1, 4 e 7. Manutenção: 1 cp VO 1x/semana por 6 meses.", o: "Confirmar com exame ou cultura antes da manutenção. Não usar na gestante." },
+        { m: "Ácido bórico 600 mg (óvulo manipulado)", p: "1 óvulo vaginal à noite por 14 dias.", o: "Para Candida não-albicans, resistente ao fluconazol ou alergia. Proibido na gestação e por via oral (tóxico)." },
+      ]},
     ],
     fontes: ["PSZ"],
   },
@@ -543,13 +547,13 @@ export const ADULTO_2: Condicao[] = [
     rx: [
       { t: "Alta — receita", itens: [
         { m: "Aciclovir 400 mg", p: "1º episódio: 1 cp VO 8/8 h por 7–10 dias. Recorrência: 1 cp 8/8 h por 5 dias." },
-        { m: "Valaciclovir 500 mg", p: "1º episódio: 1 g 12/12 h por 7–10 dias. Recorrência: 500 mg 12/12 h por 3 dias." },
+        { m: "Valaciclovir 500 mg", p: "1º episódio: 1 g 12/12 h por 7–10 dias. Recorrência: 500 mg 12/12 h por 3 dias ou 1 g 1x/dia por 5 dias.", o: "HIV ou imunossupressão: recorrência com 1 g 12/12 h por 5–10 dias." },
       ]},
       { t: "Supressão", itens: [
         { m: "Aciclovir 400 mg", p: "1 cp VO 12/12 h por até 6 meses; depois reavaliar (pode ir a 2 anos).", o: "Gestante a partir de 36 semanas: 400 mg 8/8 h. Controlar função renal." },
       ]},
       { t: "Grave ou imunossuprimido (internação)", itens: [
-        { m: "Aciclovir 250 mg", p: "5–10 mg/kg EV 8/8 h por 5–7 dias, em 1 h, com hidratação.", o: "Ajustar ao rim.", k: { d: [5, 10] } },
+        { m: "Aciclovir 250 mg", p: "5–10 mg/kg EV 8/8 h, em 1 h, com hidratação, por 2–7 dias ou até melhorar; depois aciclovir 400 mg VO 8/8 h até completar pelo menos 10 dias.", o: "Ajustar ao rim.", k: { d: [5, 10] } },
       ]},
     ],
     fontes: ["PSZ"],
@@ -592,6 +596,7 @@ export const ADULTO_2: Condicao[] = [
       { t: "Alta — receita", itens: [
         { m: "Ácido tranexâmico 250 mg", p: "1,3 g (≈ 5 cp) VO 8/8 h por até 5 dias." },
         { m: "Medroxiprogesterona 10 mg", p: "2 cp VO 8/8 h por 7 dias.", o: "Ou ACO combinado 30 mcg: 1 cp 8/8 h por 7 dias." },
+        { m: "Naproxeno 500 mg", p: "1 cp VO 12/12 h por até 5 dias, junto do hormônio.", o: "Não usar se plaquetopenia, coagulopatia ou suspeita de doença de von Willebrand." },
       ]},
     ],
     fontes: ["PSZ"],

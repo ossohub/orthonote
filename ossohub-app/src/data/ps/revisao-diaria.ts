@@ -438,6 +438,8 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "PSZ", tipo: "diverge", texto: "Volume: depois da 1ª hora, o guia faz 100 mL/kg em 48 h e troca para NaCl 0,45% se Na corrigido > 150. O consenso de 2024 corre 500–1.000 mL/h nas primeiras 2–4 h, aceita Ringer e deixa o 0,45% para quando a osmolaridade não cai." },
     { fonte: "PSZ", tipo: "diverge", texto: "O guia chama HGT de \"hemoglobina glicada\". É a glicemia capilar: é ela que manda reduzir a insulina e entrar com glicose." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "Linha só para a insulina, em veia calibrosa. Sódio corrigido, exemplo: Na 132 com glicemia 300 → soma 3,2 = 135,2 mEq/L." },
+    // PS-01-06 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "Saída da bomba na 2ª edição: insulina regular SC só 30 min antes de desligar. É pouco tempo; o consenso de 2024 sobrepõe a insulina SC 1–2 h antes (basal, se possível), como no site. No diabetes recém-descoberto, o guia usa só NPH 0,5–1 UI/kg/dia (2/3 de manhã, 1/3 às 21 h); o consenso de 2024 começa com 0,5–0,6 UI/kg/dia em basal-bolus (metade basal, metade nas refeições), com menos em idoso ou renal." },
   ],
   hiperglicemia: [
     { fonte: "PRV", tipo: "diverge", texto: "Para a hiperglicemia sem sintomas (descompensação crônica), o guia não recomenda insulina no PS: ajustar o tratamento de casa, reforçar adesão, orientar sinais de alarme de CAD/EHH e encaminhar para a atenção primária. O site traz escala de insulina SC; reservá-la para o paciente sintomático ou desidratado." },
@@ -450,6 +452,8 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
   hipoglicemia: [
     { fonte: "PRV", tipo: "acrescenta", texto: "Exemplos de 15 g de carboidrato: 1 colher de sopa rasa de açúcar ou mel, 150 mL de refrigerante comum ou de suco de laranja, ou 3 balas. Depois de reverter (> 70 mg/dL), oferecer um lanche." },
     { fonte: "PRV", tipo: "diverge", texto: "Hipoglicemia grave = glicemia < 54 mg/dL ou sem condição de engolir. O guia mantém SG 5% a 100 mL/h após a glicose 50%, com glicemia de 15/15 min; o site usa SG 10%, preferível quando a causa é sulfonilureia ou insulina de ação longa." },
+    // PS-01-06 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia dá glicose 50% 4 ampolas (40 mL = 20 g), igual ao site, mas glucagon 1–2 mg IM. A dose de bula no adulto é 1 mg; se não acordar em 15 min, repetir 1 vez e buscar acesso venoso. Tiamina: o guia aceita 100–300 mg." },
   ],
   "colica-abd": [
     { fonte: "PRV", tipo: "acrescenta", texto: "No PS, dá para dar separado: dipirona 1 g + escopolamina 20 mg EV (40 mg se cólica moderada/intensa), cada uma diluída em água destilada até 10–20 mL. Escopolamina: máximo de 100 mg/dia." },
@@ -597,6 +601,9 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "PRV", tipo: "concorda", texto: "Nitrofurantoína 100 mg 6/6 h por 5 dias ou fosfomicina 3 g em dose única como primeiras opções, com fenazopiridina por até 2 dias. Igual ao site." },
     { fonte: "PRV", tipo: "diverge", texto: "O guia põe ciprofloxacino 500 mg 12/12 h por 3 dias ao lado das primeiras opções. O tempo está certo, mas a quinolona deve ficar para quando não houver outra saída: efeitos em tendão e nervo e aumento de resistência." },
     { fonte: "PRV", tipo: "acrescenta", texto: "Alternativa do guia: amoxicilina + clavulanato 875/125 mg 12/12 h por 7 dias. É 2ª linha, útil quando nitrofurantoína e fosfomicina não servem ou a cultura orienta." },
+    // PS-01-06 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "concorda", texto: "A 2ª edição tirou as quinolonas da 1ª linha da cistite (efeitos adversos e resistência), como o site. Sulfametoxazol + trimetoprima 12/12 h por 3–5 dias e fosfomicina em dose única à noite, depois de urinar." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Nitrofurantoína na gestação: o guia libera até a 38ª semana. Perto do parto, evitar (risco de hemólise no recém-nascido); no 1º trimestre, usar só se não houver outra opção. Avisar que a fenazopiridina deixa a urina laranja." },
   ],
   "anemia-ferropriva": [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia dá sulfato ferroso 300 mg (60 mg de ferro) 3x/dia. Estudos de absorção mostram que 1 tomada ao dia ou em dias alternados aproveita o ferro igual ou melhor, com menos náusea e constipação; o site usa 1x/dia." },
@@ -649,14 +656,24 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "PRV", tipo: "concorda", texto: "Ceftriaxona 1 g/dia por 7 dias ou quinolona por 7 dias. A diretriz americana de 2025 vai na mesma linha: 7 dias para quem melhora, 5–7 com quinolona. O site usava 10–14 dias na internação e foi atualizado." },
     { fonte: "PRV", tipo: "acrescenta", texto: "Outras opções do guia, que entraram ou valem conforme a cultura: levofloxacino 750 mg VO 1x/dia por 7 dias e ciprofloxacino 400 mg EV 12/12 h. A ceftriaxona também pode ser feita IM, útil sem acesso venoso." },
     { fonte: "PRV", tipo: "diverge", texto: "Cuidado: o modelo de receita do guia pede ciprofloxacino 500 mg por 7 dias sem escrever o intervalo. O certo é de 12/12 h (14 comprimidos)." },
+    // PS-01-06 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "Na 2ª edição o levofloxacino VO subiu para 750 mg por 7 dias, mas o EV segue 500 mg/dia; na pielonefrite, usar 750 mg nas duas vias. Ciprofloxacino VO segue por 10 dias e os EV por 10–14 dias; o site usa 7 dias se boa resposta (IDSA 2025). Piperacilina + tazobactam 8/8 h só em infusão estendida (4 h); em bolus, 6/6 h, como no site." },
   ],
   candidiase: [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia faz miconazol 2% por 14 dias e itraconazol 200 mg em dose única. O protocolo do Ministério da Saúde usa miconazol por 7 dias e itraconazol 200 mg 12/12 h por 1 dia (400 mg no total). O site segue o Ministério." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "Clotrimazol creme vaginal 1% (5 g à noite por 6–7 dias) é outra opção tópica e entrou na prescrição do site." },
+    // PS-01-06 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "concorda", texto: "A 2ª edição passou a usar miconazol por 7 dias e itraconazol 200 mg 12/12 h por 1 dia, como o site." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Recorrente: fluconazol 150 mg nos dias 1, 4 e 7 e depois 1x/semana por 6 meses. Candida não-albicans ou resistente: ácido bórico 600 mg vaginal por 14 noites (o guia mantém 2–3x/semana por 6 meses); nunca na gestante, que usa nistatina, miconazol ou clotrimazol. Entrou na prescrição do site." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Outras opções tópicas do guia: nistatina creme por 14 dias, butoconazol 2% dose única e terconazol 0,8% por 3 dias (os dois últimos são difíceis de achar no Brasil). Orientar roupa íntima de algodão e evitar duchas." },
   ],
   vaginose: [
     { fonte: "PSZ", tipo: "diverge", texto: "Tricomoníase: o guia põe 2 g em dose única e 7 dias lado a lado. Na mulher, 500 mg 12/12 h por 7 dias cura mais (CDC 2021); a dose única fica para o homem ou quando a adesão é duvidosa. O site passou a separar os dois." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "Vaginose: clindamicina 300 mg VO 12/12 h por 7 dias é opção ao metronidazol e entrou no site. Na recorrência, o guia estende o metronidazol para 10–14 dias; outra saída é o gel vaginal 2x/semana por 4–6 meses." },
+    // PS-01-06 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "Metronidazol 2 g na lactante: o guia manda parar de amamentar 12 h antes da dose. O certo é suspender por 12–24 h depois da dose (CDC 2021), tirando e descartando o leite." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Tricomoníase em dose única, outras opções: tinidazol 2 g (4 cp de 500 mg; a receita do guia pede só 1 cp) ou secnidazol 2 g. Nenhum dos dois na gestante. Com 250 mg de metronidazol, a dose única de 2 g são 8 cp." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Vaginose citolítica (excesso de lactobacilos, pH ácido; parece candidíase, mas não melhora com antifúngico): o guia faz banho de assento com 1–2 colheres de sopa de bicarbonato de sódio em 1–2 L de água, 3x/dia por 7 dias. Sem antibiótico nem antifúngico." },
   ],
   uretrite: [
     { fonte: "PSZ", tipo: "acrescenta", texto: "Uretrite sem gonococo (Gram sem diplococos ou NAAT negativo para gonococo): tratar só clamídia/micoplasma, com azitromicina 1 g dose única ou doxiciclina 100 mg 12/12 h por 7 dias, sem ceftriaxona. Doxiciclina é a preferida na clamídia." },
@@ -667,6 +684,9 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     // PS-02-05 (PRV)
     { fonte: "PRV", tipo: "acrescenta", texto: "Além do cetoprofeno, o guia oferece cetorolaco 15–30 mg EV ou diclofenaco 75 mg IM. Os dois entraram na prescrição. Escolher um AINE só, sempre junto com a dipirona." },
     { fonte: "PRV", tipo: "diverge", texto: "Se a dor não cede, o guia dá morfina 2–5 mg EV; o site titula 2–4 mg e repete a cada 5–10 min. O guia não fala de tansulosina nem dos sinais que pedem o urologista: ver o manejo do site." },
+    // PS-01-06 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "concorda", texto: "A 2ª edição passou a dar tansulosina por até 6 semanas (a 1ª limitava a 10 dias); o site usa até 4 semanas. Cálculo > 10 mm vai para procedimento." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Antiemético alternativo do guia: bromoprida 10–20 mg EV ou IM. Morfina: 1 ampola em 10 mL e dar 4–5 mg EV; o site prefere 2–4 mg e repetir conforme a dor." },
   ],
   lombalgia: [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia usa ciclobenzaprina 10 mg 12/12 h. A dose de 5 mg alivia igual e dá menos sono; o site mantém 5 mg à noite. O guia também lista Torsilax® (diclofenaco + carisoprodol + paracetamol + cafeína) até 8/8 h por 7 dias: são 4 drogas, com risco de somar AINE ou paracetamol de outras receitas." },
@@ -676,6 +696,9 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "PRV", tipo: "acrescenta", texto: "Esquema do guia no PS: dipirona 1 g EV + diclofenaco 75 mg IM + tiocolchicosídeo 4 mg IM. Serve quando não há acesso ou bomba para o cetoprofeno EV. Usar um AINE só: não somar diclofenaco e cetoprofeno. O tiocolchicosídeo entrou na prescrição do site." },
     { fonte: "PRV", tipo: "acrescenta", texto: "Combinados com carisoprodol (Tandene®, Trimusk®, Torsilax®, Mioflex A®): o guia usa 1 cp 12/12 h por até 7 dias. Cada comprimido já leva diclofenaco 50 mg e paracetamol 300 mg: não receitar junto com outro AINE." },
     { fonte: "PRV", tipo: "concorda", texto: "Repouso absoluto é contraindicado. Calor local por 20 min, 4x/dia, e correção de postura e ergonomia." },
+    // PS-01-06 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia receita cetoprofeno 150 mg de 12/12 h. O comprimido de 150 mg é de liberação prolongada e se toma 1x/dia (como na cólica renal do site); de 12/12 h, usar o de 100 mg." },
+    { fonte: "PSZ", tipo: "diverge", texto: "Doses pediátricas do guia: cetoprofeno EV 1 mg/kg (1–6 anos) ou 25 mg (7–11 anos) 8/8 h e tramadol 1 mg/kg 6/6 h. A bula do cetoprofeno injetável é só para adultos, e a FDA contraindica tramadol abaixo de 12 anos (depressão respiratória). Na criança, preferir dipirona, paracetamol ou ibuprofeno VO." },
   ],
   acatisia: [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia deixa o propranolol para quando o benzodiazepínico falha. Na acatisia, o propranolol em dose baixa (10–20 mg 2–3x/dia, máx. 60 mg/dia) costuma ser a 1ª escolha; evitar em asma e DPOC. Mirtazapina 15 mg à noite é outra opção e entrou no site." },
@@ -764,6 +787,9 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
   "herpes-genital": [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia oferece supressão com mais de 5 episódios por ano, por 4–6 meses. O Ministério da Saúde usa 6 ou mais por ano, por até 6 meses (pode ir a 2 anos). A dose é a mesma: aciclovir 400 mg 12/12 h. Entrou na prescrição." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "Aciclovir 200 mg 5x/dia equivale a 400 mg 8/8 h; a segunda é mais fácil de seguir. Caso grave: 5–10 mg/kg EV 8/8 h." },
+    // PS-01-06 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Caso grave ou disseminado: aciclovir EV 5–10 mg/kg 8/8 h por 2–7 dias ou até melhorar, depois 400 mg VO 3x/dia até completar pelo menos 10 dias. HIV ou imunossupressão, recorrência: aciclovir 400 mg 3x/dia, valaciclovir 1 g 12/12 h ou fanciclovir 500 mg 12/12 h por 5–10 dias. Entrou na prescrição do site." },
+    { fonte: "PSZ", tipo: "diverge", texto: "Recorrência no imunocompetente: o guia dá fanciclovir 250 mg 12/12 h por 5 dias; a CDC usa 125 mg 12/12 h por 5 dias. Supressão com valaciclovir: o guia faz 500 mg 12/12 h; no imunocompetente, 500 mg 1x/dia basta (12/12 h é para HIV). Gestante, 1º episódio: aciclovir 400 mg 8/8 h por 7–14 dias." },
   ],
   "anafilaxia": [
     { fonte: "PSZ", tipo: "concorda", texto: "Adrenalina IM no vasto lateral, 0,5 mg (meia ampola) acima de 50 kg. Doses práticas por peso: 25–50 kg, 0,3 mg; 10–25 kg, 0,15 mg; < 10 kg, 0,01 mg/kg (0,01 mL/kg da ampola de 1 mg/mL)." },
@@ -817,6 +843,21 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "PSZ", tipo: "diverge", texto: "C. difficile: o guia usa metronidazol 400 mg VO 8/8 h. Hoje a 1ª escolha é fidaxomicina ou vancomicina VO 125 mg 6/6 h por 10 dias; metronidazol (500 mg 8/8 h) só no caso leve sem outra opção." },
     { fonte: "PSZ", tipo: "diverge", texto: "Duração: o guia fixa 10–14 dias no baixo risco. As diretrizes guiam pela febre, pelas culturas e pela subida dos neutrófilos; 10–14 dias valem para infecção documentada." },
     { fonte: "PSZ", tipo: "concorda", texto: "Escolhas iguais às das diretrizes: ciprofloxacino + amoxicilina-clavulanato no baixo risco; cefepima, piperacilina + tazobactam ou meropenem no alto risco." },
+  ],
+  "orquiepididimite": [
+    // PS-01-06 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia aceita ceftriaxona + azitromicina 1 g em dose única. Para epididimite, a CDC (2021) usa ceftriaxona 500 mg IM + doxiciclina 100 mg 12/12 h por 10 dias, como no site; azitromicina só se não puder usar doxiciclina. Idoso ou causa urinária: levofloxacino 500 mg 1x/dia por 10 dias ou ciprofloxacino 500 mg 12/12 h por 14 dias." },
+  ],
+  "sua": [
+    // PS-01-06 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "Estrogênio conjugado EV: o guia dá 20 mg uma vez; o esquema do ACOG é 25 mg EV a cada 4–6 h por até 24 h. VO, o guia usa 0,625 mg 6/6 h por 21–25 dias, dose bem menor que os 1,25–2,5 mg 6/6 h da literatura; seguir com medroxiprogesterona 10 mg/dia por 10 dias. Evitar estrogênio se risco de trombose." },
+    { fonte: "PSZ", tipo: "diverge", texto: "Ácido tranexâmico EV: o guia (como o ACOG) usa 10 mg/kg, no máximo 600 mg por dose, 8/8 h por até 5 dias. O site dá 1 g EV, dose usada na hemorragia pós-parto; as duas são usadas. VO, o guia faz 1 g 8/8 h (o site, 1,3 g)." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "AINE junto do hormônio ajuda: naproxeno 500 mg 12/12 h ou ácido mefenâmico 500 mg 8/8 h por até 5 dias (entrou no site). Hb < 7 g/dL: transfundir. Manutenção: medroxiprogesterona 10 mg por 10 dias ao mês por 4 meses, ou ACO combinado." },
+  ],
+  "gota": [
+    // PS-01-06 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia não cita colchicina, que é 1ª linha junto com AINE e corticoide (ACR 2020): 1 mg e mais 0,5 mg 1 h depois, como no site. Corticoide: o guia dá prednisona 20 mg/dia por 7–10 dias; o usual é 30–40 mg/dia (0,5 mg/kg) por 5–10 dias." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "AINE na alta, escolher um só por 5–7 dias: naproxeno 500 mg 12/12 h, ibuprofeno 600 mg, meloxicam 15 mg 1x/dia, diclofenaco ou cetoprofeno 50 mg 8/8 h ou etodolaco 400 mg 12/12 h. No PS, dipirona e cetoprofeno EV; tramadol só se a dor for refratária; dimenidrinato se náusea." },
   ],
 };
 
@@ -1516,7 +1557,8 @@ export const NOVOS_PS: Condicao[] = [
       { fonte: "MPP", tipo: "diverge", texto: "O manual deixa a dose do glucagon como variável conforme a glicemia. Ela é fixa pelo peso: 0,5 mg abaixo de 25 kg e 1 mg a partir daí." },
       { fonte: "MPP", tipo: "concorda", texto: "Glicose a 10% EV é a primeira escolha na emergência, como no site." },
       { fonte: "MPP", tipo: "acrescenta", texto: "Glucagon interage com varfarina (sangra mais) e indometacina (perde efeito). Quem usa betabloqueador pode ter pulso e pressão mais altos após a dose." },
+      { fonte: "PSZ", tipo: "diverge", texto: "O guia varia a glicose pela idade: neonato, SG 10% 2 mL/kg; lactente e criança, glicose 25% 2 mL/kg; adolescente, glicose 50% 1 mL/kg (todos cerca de 0,2–0,5 g/kg). O site usa SG 10% em todas as idades, que lesa menos a veia; glicose 25% ou 50% só em veia calibrosa. Correção VO igual: 0,3 g/kg (10–20 g)." },
     ],
-    fontes: ["MPP"],
+    fontes: ["MPP", "PSZ"],
   },
 ];
