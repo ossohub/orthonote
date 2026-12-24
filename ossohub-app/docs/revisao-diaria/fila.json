@@ -2209,7 +2209,16 @@
    "fonte": "INTEG",
    "alvo": "esporte",
    "arquivo": "ESP-04.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-24",
+   "resumo": "Capítulo de 'detoxificação' (parte 1): sem erros a corrigir. Notas sobre sinais inespecíficos de 'carga de detox' (pensar em RED-S, ferro, sono), efeito de remédios comuns nos micronutrientes, suplementos 'detox' sem evidência, mito da janela 22–3 h do sono, poluição/cloro no treino e exercício na esteatose.",
+   "ids": [
+    "n-gordura",
+    "n-suplementos",
+    "n-recuperacao",
+    "f-aerobio",
+    "f-exercicio-remedio"
+   ]
   },
   {
    "id": "ESP-05-06",
