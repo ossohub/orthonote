@@ -2189,7 +2189,17 @@
    "fonte": "KAPOOR",
    "alvo": "esporte",
    "arquivo": "ESP-03.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-24",
+   "resumo": "Tópico novo: fraturas do joelho e da perna (fêmur distal, patela, platô, espinha e tuberosidade da tíbia, diáfise, perna da criança e pilão), com alertas de síndrome compartimental e artéria poplítea e regra de Ottawa do joelho. Notas sobre LCA/LCP, LCM, menisco e coxim de Hoffa (sem gesso nem repouso no leito). Ao todo 10 diverge, 1 acrescenta e 1 concorda; o tornozelo (Pott) fica para a parte 6/6.",
+   "ids": [
+    "l-fraturas-joelho-perna",
+    "l-lca",
+    "l-lcm",
+    "l-menisco",
+    "l-joelho-outras",
+    "l-fraturas-quadril-femur"
+   ]
   },
   {
    "id": "ESP-04-07",
