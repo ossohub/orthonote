@@ -2134,7 +2134,10 @@
    "paginas": "113–142",
    "fonte": "READ",
    "alvo": "esporte",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-24",
+   "resumo": "Dois tópicos novos: dor no quadril e na pelve do atleta (tendinopatia glútea no trocanter, contusão da crista ilíaca, iliopsoas, avulsões de apófise, quadril da criança e do veterano, hematúria e trauma genital) e joelho além das lesões clássicas (tempo do derrame e hemartrose, joelho quente, bursites, Hoffa, plica, Baker roto × TVP, Osgood, osteocondrite, corpo livre, Pellegrini-Stieda, poplíteo, nervo fibular). 14 notas READ (8 diverge, 6 acrescenta), inclusive em LCM, tendinopatia patelar, artrose do joelho, pubalgia, isquiotibiais e trato iliotibial.",
+   "ids": ["l-quadril-dor-atleta", "l-joelho-outras", "l-lcm", "l-tend-patelar", "r-oa-joelho", "l-pubalgia", "l-isquios", "l-iliotibial", "l-lca"]
   },
   {
    "id": "PS-01-06",

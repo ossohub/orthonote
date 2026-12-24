@@ -25,7 +25,7 @@ export const LESOES: Topico[] = [
       { t: "Conduta", itens: ["Pré-habilitação: tirar derrame, recuperar extensão completa e ativação do quadríceps antes da cirurgia.", "Reconstrução indicada em atletas de pivô, instabilidade recorrente ou lesões associadas reparáveis.", "Tratamento conservador possível em pouco ativos sem falseio."] },
       { t: "Retorno ao esporte", itens: ["Não antes de 9 meses após reconstrução (cada mês antes disso aumenta o risco de nova lesão).", "Bateria: força de quadríceps e de isquiotibiais ≥ 90% (LSI), testes de salto ≥ 90%, prontidão psicológica (ACL-RSI)."] },
     ],
-    ver: ["r-lca"],
+    ver: ["r-lca", "l-joelho-outras"],
     fontes: ["REHAB", "SPBIO", "HODLER"],
   },
   {
@@ -102,7 +102,7 @@ export const LESOES: Topico[] = [
       { t: "Avaliação", itens: ["Dor à palpação do adutor longo e à adução resistida (squeeze test).", "Excluir causas de quadril (impacto femoroacetabular — FADIR), hérnia e causas viscerais."] },
       { t: "Conduta", itens: ["Fortalecimento progressivo de adutores (exercício de Copenhagen tem bom efeito preventivo).", "Controle de carga, core e quadril; retorno gradual a chutes e mudanças de direção."] },
     ],
-    ver: ["r-virilha"],
+    ver: ["r-virilha", "l-quadril-dor-atleta"],
     fontes: ["REHAB"],
   },
   {
