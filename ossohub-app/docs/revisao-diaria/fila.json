@@ -2241,7 +2241,14 @@
    "fonte": "EXSCI",
    "alvo": "esporte",
    "arquivo": "ESP-06.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-25",
+   "resumo": "Corrigidos em notas conceitos do livro: pico de força perto do comprimento de repouso, antagonista quase silencioso em movimento lento, limite da força excêntrica, papel real do órgão de Golgi (força e alongamento) e diferença entre atraso eletromecânico e fase de amortização. Acrescentados os papéis funcionais do músculo no corpo de b-contracao e ciclo rápido x lento no salto.",
+   "ids": [
+    "b-contracao",
+    "b-salto",
+    "f-flexibilidade"
+   ]
   },
   {
    "id": "ESP-07-06",
