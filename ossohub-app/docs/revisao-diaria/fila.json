@@ -2294,7 +2294,10 @@
    "fonte": "PTRAIN",
    "alvo": "esporte",
    "arquivo": "ESP-10.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-25",
+   "resumo": "Capítulo sobre a consulta inicial do personal trainer (quase todo de vendas e atendimento); nenhum erro no site. 2 notas PTRAIN acrescenta na triagem pré-participação: quando pedir liberação médica pelo algoritmo ACSM 2015 e pontos práticos da anamnese (cada articulação, remédios, cirurgias prévias).",
+   "ids": ["f-triagem"]
   },
   {
    "id": "ESP-11-06",
