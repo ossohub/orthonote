@@ -2258,7 +2258,10 @@
    "fonte": "PTR",
    "alvo": "esporte",
    "arquivo": "ESP-07.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-25",
+   "resumo": "Parte final do capítulo (tabela de estudos e referências); nenhum erro no site. 1 nota PTR (acrescenta) em 'Exercício nas doenças neurológicas': terapia do espelho com realidade virtual (segura, pode dar formigamento no braço afetado) e uso em casa.",
+   "ids": ["f-neuro"]
   },
   {
    "id": "ESP-08-06",
