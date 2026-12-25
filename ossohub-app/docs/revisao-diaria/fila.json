@@ -2271,7 +2271,10 @@
    "fonte": "SUPPAZ",
    "alvo": "esporte",
    "arquivo": "ESP-08.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-25",
+   "resumo": "Corrigido em nota o erro do livro na ingestão adequada de cromo (são microgramas, não miligramas). Acrescentados na tabela de carboidratos o bochecho/pequenas doses em provas de ~1 h e, em Suplementos, a lista dos sem ganho comprovado; em Osteoartrite do joelho, a posição atual sobre glicosamina/condroitina. 13 notas SUPPAZ (3 diverge, 10 acrescenta): faixas diárias de carboidrato, periodização, conteúdo de géis e barras, L-carnitina, ervas chinesas e Cissus, café/ácido clorogênico, colina, cromo, citrulina, Q10 e colostro.",
+   "ids": ["n-cho", "n-suplementos", "r-oa-joelho"]
   },
   {
    "id": "ESP-09-06",

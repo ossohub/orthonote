@@ -23,6 +23,7 @@ export const NUTRICAO: Topico[] = [
         ["Alta (1–3 h/dia moderada a intensa)", "6–10 g/kg/dia"],
         ["Muito alta (> 4–5 h/dia)", "8–12 g/kg/dia"],
         ["Supercompensação (provas > 90 min)", "10–12 g/kg/dia por 36–48 h"],
+        ["Durante exercício 45–75 min", "pequenas quantidades ou só bochecho com bebida de carboidrato"],
         ["Durante exercício 1–2,5 h", "30–60 g/h"],
         ["Durante exercício > 2,5 h", "até 90 g/h (glicose + frutose)"],
         ["Recuperação rápida (< 8 h entre sessões)", "1–1,2 g/kg/h nas primeiras 4 h"],
@@ -73,7 +74,7 @@ export const NUTRICAO: Topico[] = [
         ["Proteína em pó (whey)", "20–40 g/dose", "Praticidade para atingir a meta diária"],
       ],
     },
-    secoes: [{ t: "Atenção", itens: ["Contaminação com substâncias proibidas: preferir produtos com certificação de terceira parte.", "Atletas de competição: consultar a lista da WADA/ABCD.", "Cafeína como suplemento de desempenho não é indicada para crianças e adolescentes.", "Responsabilidade objetiva: o atleta responde por qualquer substância achada na amostra, mesmo vinda de suplemento contaminado.", "Fugir de rótulos com 'queima gordura', 'pré-treino', 'esteroide legal', 'aprovado pela WADA' (a WADA não aprova produtos) e de fórmulas com muitos ingredientes.", "Promessa de ganho enorme de músculo, emagrecimento rápido ou salto de desempenho sugere droga escondida (anabolizante, estimulante): além do doping, há risco real à saúde."] }],
+    secoes: [{ t: "Atenção", itens: ["Contaminação com substâncias proibidas: preferir produtos com certificação de terceira parte.", "Atletas de competição: consultar a lista da WADA/ABCD.", "Cafeína como suplemento de desempenho não é indicada para crianças e adolescentes.", "Responsabilidade objetiva: o atleta responde por qualquer substância achada na amostra, mesmo vinda de suplemento contaminado.", "Fugir de rótulos com 'queima gordura', 'pré-treino', 'esteroide legal', 'aprovado pela WADA' (a WADA não aprova produtos) e de fórmulas com muitos ingredientes.", "Promessa de ganho enorme de músculo, emagrecimento rápido ou salto de desempenho sugere droga escondida (anabolizante, estimulante): além do doping, há risco real à saúde.", "Sem ganho comprovado de desempenho (não indicar de rotina): L-carnitina, colina, picolinato de cromo, coenzima Q10 e outros antioxidantes em dose alta, ervas chinesas (ginseng, rhodiola, tribulus, cordyceps) e Cissus quadrangularis."] }],
     fontes: ["NUTRI", "INTEG", "METAB"],
   },
   {

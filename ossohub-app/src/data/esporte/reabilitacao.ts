@@ -189,7 +189,7 @@ export const REABILITACAO: Topico[] = [
     id: "r-oa-joelho", titulo: "Osteoartrite do joelho", area: "reabilitacao", grupo: "Joelho",
     tags: ["artrose", "osteoartrite", "exercício", "perda de peso"],
     resumo: "Exercício + educação + controle de peso são 1ª linha; ajustar intensidade pela dor.",
-    secoes: [{ t: "Prescrição", itens: ["Força de quadríceps e quadril 2–3x/semana + aeróbio de baixo impacto (bicicleta, água, caminhada).", "Perda de 5–10% do peso reduz dor e melhora função.", "Dor até 5/10 durante o exercício aceitável se não persistir > 24 h."] }],
+    secoes: [{ t: "Prescrição", itens: ["Força de quadríceps e quadril 2–3x/semana + aeróbio de baixo impacto (bicicleta, água, caminhada).", "Perda de 5–10% do peso reduz dor e melhora função.", "Dor até 5/10 durante o exercício aceitável se não persistir > 24 h.", "Glicosamina/condroitina: seguras, mas sem benefício consistente sobre o placebo; diretrizes atuais (ACR, AAOS) não recomendam — não substituem exercício e controle de peso."] }],
     fases: [
       { nome: "Base", objetivos: ["Confiança e controle"], exercicios: ["Sentar-levantar, extensora leve, ponte, bicicleta"], criterios: ["Tolerância a 30 min de atividade"] },
       { nome: "Progressão", objetivos: ["Força e função"], exercicios: ["Leg press, step-up, agachamento em caixa, caminhada progressiva"], criterios: ["Melhora em testes funcionais (sentar-levantar 30 s, TUG)"] },
