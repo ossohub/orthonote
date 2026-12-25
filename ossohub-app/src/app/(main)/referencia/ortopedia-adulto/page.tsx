@@ -3095,7 +3095,7 @@ export default function OrtopediaAdultoPage() {
         <div>
           <h1 className="text-xl font-bold text-white">Ortopedia Adulto</h1>
           <p className="text-sm text-slate-500 mt-0.5">
-            Resumo baseado em Rockwood & Green — Fraturas em Adultos (10ª ed.) e Campbell's Operative Orthopaedics (15ª ed.)
+            Resumo baseado em Rockwood & Green — Fraturas em Adultos (10ª ed.) e Campbell&apos;s Operative Orthopaedics (15ª ed.)
           </p>
         </div>
       </div>

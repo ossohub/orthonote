@@ -107,7 +107,7 @@ export default async function QuestionRankingPage({ searchParams }: Props) {
                   <div className="h-9 w-9 shrink-0 rounded-full bg-ossohub-navy text-white flex items-center justify-center text-xs font-semibold overflow-hidden">
                     {row.profile?.photo_url ? (
                       // eslint-disable-next-line @next/next/no-img-element
-                      <img src={row.profile.photo_url} alt={row.profile.full_name} className="h-full w-full object-cover" />
+                      <img src={row.profile.photo_url} alt={row.profile.full_name} className="h-full w-full object-cover" loading="lazy" decoding="async" />
                     ) : (
                       getInitials(row.profile?.full_name ?? "U")
                     )}

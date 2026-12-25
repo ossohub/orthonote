@@ -424,7 +424,7 @@ export default function NewPostPage() {
                     {imagePreviews.map((src, i) => (
                       <div key={i} className="relative aspect-square rounded-lg overflow-hidden border border-slate-200">
                         {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img src={src} alt="" className="w-full h-full object-cover" />
+                        <img src={src} alt="" className="w-full h-full object-cover" loading="lazy" decoding="async" />
                         <button type="button" onClick={() => removeImage(i)}
                           className="absolute top-1 right-1 flex h-5 w-5 items-center justify-center rounded-full bg-red-500 text-white shadow">
                           <X className="h-3 w-3" />
