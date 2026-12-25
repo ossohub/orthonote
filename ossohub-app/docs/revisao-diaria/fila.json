@@ -2228,7 +2228,10 @@
    "fonte": "METAB",
    "alvo": "esporte",
    "arquivo": "ESP-05.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-24",
+   "resumo": "Sem erros no site. Notas novas sobre gasto de glicogênio por intensidade, modalidade, músculo e limiar de lactato; supercompensação (~2–3% em provas > 90 min, sem diferença por sexo), carboidrato na prova que não poupa glicogênio e adaptação à gordura; combustível no calor e na altitude.",
+   "ids": ["n-metabolismo", "n-cho", "l-ambiente"]
   },
   {
    "id": "ESP-06-07",
