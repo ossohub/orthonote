@@ -2366,7 +2366,10 @@
    "fonte": "CUT",
    "alvo": "esporte",
    "arquivo": "ESP-17.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-26",
+   "resumo": "Guia Cut (parte 6: tabelas de treino das semanas 8 a 10). Nenhum erro no site. 1 nota CUT nova (diverge: 15 tiros de 30 s na esteira, acima do teto do site, com cuidados de segurança na esteira) e nota de saltos ampliada (saltos unipodais e descida da caixa nas semanas finais).",
+   "ids": ["f-aerobio", "f-pliometria"]
   },
   {
    "id": "ESP-01-18",
