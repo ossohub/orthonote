@@ -2330,7 +2330,10 @@
    "fonte": "ANTRO",
    "alvo": "esporte",
    "arquivo": "ESP-13.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-26",
+   "resumo": "Estudo espanhol com idosos (preensão, teste de agilidade de 8 pés, sarcopenia): 2 notas 'acrescenta' em Exercício para idosos (como aplicar os testes, valores de referência e diferença para o TUG de 3 m; idoso obeso com força normal mas agilidade ruim) e 1 nota 'diverge' em Proteínas sobre a meta do idoso (1,0–1,2 x 1,2–1,5 g/kg/dia).",
+   "ids": ["f-idosos", "n-proteina"]
   },
   {
    "id": "ESP-14-06",
