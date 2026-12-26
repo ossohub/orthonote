@@ -2343,7 +2343,7 @@
    "fonte": "RUSIN",
    "alvo": "esporte",
    "arquivo": "ESP-14.txt",
-   "status": "pendente"
+   "status": "feito", "data": "2026-12-26", "resumo": "Treinos da fase 2 (pernas, empurrar, puxar). Nada errado no site; 5 notas RUSIN: 1 diverge (faixa fixa de FC 110–140 bpm na caminhada leve; individualizar) e 4 acrescenta (Pallof press e carregamento unilateral no tronco; prevenção da ruptura do peitoral maior no alongamento forçado do crucifixo e no supino com elástico; técnica do step-up na dor patelofemoral).", "ids": ["f-aerobio", "r-lombar", "l-torax", "r-pfp"]
   },
   {
    "id": "ESP-16-06",
