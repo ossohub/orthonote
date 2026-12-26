@@ -2307,7 +2307,10 @@
    "fonte": "MOVBODY",
    "alvo": "esporte",
    "arquivo": "ESP-11.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-25",
+   "resumo": "Nada errado no site. O tópico 'Vértebras, ligamentos e articulações da coluna' ganhou seções de disco intervertebral, curvaturas e movimentos, músculos das costas por camadas, suboccipitais e aplicação prática. 4 notas diverge (causa da hérnia, 'subluxação' quiroprática, extensão do multífido e levantadores das costelas, 'músculos posturais não fatigam').",
+   "ids": ["a-coluna-estrutura"]
   },
   {
    "id": "ESP-12-06",
