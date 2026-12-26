@@ -2320,7 +2320,7 @@
    "fonte": "CORE50",
    "alvo": "esporte",
    "arquivo": "ESP-12.txt",
-   "status": "pendente"
+   "status": "feito", "data": "2026-12-26", "resumo": "Série da ponte (elevação da pelve) do CORE50: nota com a progressão em 5 etapas, altura correta, controle da pelve e o que fazer com cãibra de isquiotibiais.", "ids": ["r-lombar"]
   },
   {
    "id": "ESP-13-06",
