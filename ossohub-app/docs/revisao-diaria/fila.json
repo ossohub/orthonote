@@ -2353,7 +2353,10 @@
    "fonte": "SWIM",
    "alvo": "esporte",
    "arquivo": "ESP-16.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-26",
+   "resumo": "Natação: testes finais de força (agachamento, remada deitado, supino no chão) e bateria de potência (saltos, salto horizontal em uma perna com alerta para diferença > 10%, medicine ball) no corpo e em notas; nota de divergência sobre a transferência do salto para o tempo na água.",
+   "ids": ["f-natacao"]
   },
   {
    "id": "ESP-17-06",
