@@ -2421,7 +2421,10 @@
    "paginas": "109–125",
    "fonte": "MPP",
    "alvo": "ps",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-27",
+   "resumo": "Nova condição pediátrica \"Criança ou adolescente em uso de psicofármaco\" (distonia, SNM, síndrome serotoninérgica, estimulantes, lítio, clozapina, carbamazepina, ISRS). 9 notas MPP (3 diverge, 6 acrescenta): erros de classe e nome comercial do manual, TOC e autismo conforme diretrizes, IMAO, meningite asséptica por ibuprofeno no lúpus, prevenção de erro de dose, cefalosporina na alergia à penicilina e sigilo do adolescente.",
+   "ids": ["p-psicofarmacos", "p-febre", "p-oma", "p-intoxicacao"]
   },
   {
    "id": "ESP-03-07",

@@ -97,6 +97,9 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     // PED-01-02 (MPP) — fim do capítulo de anti-inflamatórios
     { fonte: "MPP", tipo: "acrescenta", texto: "Suspeita de alergia a AINE: história detalhada e, quando possível, teste de provocação com especialista (é o padrão-ouro). Confirmada, tratar dor e febre com paracetamol, medidas físicas, corticoide em dose anti-inflamatória, inibidor seletivo da COX-2 (se disponível) ou opioide se preciso." },
     { fonte: "GPP", tipo: "diverge", texto: "O guia escreve paracetamol 750 mg + cafeína (Tylenol®) a 1 gota/kg. A dose de 1 gota/kg vale para as gotas de paracetamol 200 mg/mL, sem cafeína; o comprimido de 750 mg com cafeína é de adulto e não se usa em criança." },
+    // PED-01-07 (MPP) — dúvidas frequentes: uso seguro e ibuprofeno no lúpus
+    { fonte: "MPP", tipo: "acrescenta", texto: "Ibuprofeno é o remédio que mais causa meningite asséptica por droga, e o risco é maior em lúpus e outras doenças autoimunes. Pode surgir após uma dose ou só depois de meses de uso, e repetir a cada nova exposição. Nesses pacientes, preferir paracetamol ou dipirona e perguntar por AINE quando aparecer febre, cefaleia e rigidez de nuca com cultura do líquor negativa." },
+    { fonte: "MPP", tipo: "acrescenta", texto: "Para evitar erro de dose: medir com a seringa dosadora ou o copo da embalagem, nunca com colher de cozinha (a causa mais comum de erro). Prescrever em mg e mL exatos, sem zero depois da vírgula (1 mg, não 1,0 mg, que vira 10 mg) e com zero antes (0,5 mg). O lactente abaixo de 6 meses é o que mais sofre esses erros." },
   ],
   "paracetamol-intox": [
     // PED-01-01 (MPP)
@@ -133,6 +136,8 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     // PS-01-03 (PSZ 2ª ed.) — asma/DPOC, pneumonia, TB, pneumotórax, otorrino
     { fonte: "PSZ", tipo: "concorda", texto: "A SBP reserva amoxicilina + clavulanato para a falha ou para quem usou amoxicilina nos últimos 30 dias, como no site. Ceftriaxona 50 mg/kg IM/EV por 3 dias quando não dá para usar a via oral." },
     { fonte: "PSZ", tipo: "diverge", texto: "O guia lista levofloxacino na criança (8–10 mg/kg/dose 12/12 h de 6 meses a 5 anos; 10 mg/kg 1x/dia acima). Quinolona em criança fica só para alergia grave sem outra saída, por decisão do especialista." },
+    // PED-01-07 (MPP)
+    { fonte: "MPP", tipo: "acrescenta", texto: "Alergia à penicilina não grave (exantema tardio, sem urticária imediata, edema ou anafilaxia): a Academia Americana de Pediatria apoia cefalosporina na otite e na sinusite, como a cefuroxima do site. A reação cruzada com as de 2ª e 3ª geração é baixa; deixar de usá-las por medo empurra para antibióticos piores. Reação imediata ou grave: macrolídeo." },
   ],
   "p-faringo": [
     { fonte: "GPP", tipo: "diverge", texto: "O guia troca a dose da penicilina benzatina em 20 kg (até 20 kg: 600.000 UI; acima: 1.200.000 UI), como muitos protocolos brasileiros. O site usa o corte de 27 kg (AHA). Entre 20 e 27 kg, os dois esquemas são aceitos." },
@@ -1615,6 +1620,7 @@ export const NOVOS_PS: Condicao[] = [
       "Cianeto (fumaça de incêndio, mandioca brava, nitroprussiato): acidose com lactato ≥ 10 mmol/L sem outra causa fala a favor. Antídoto: hidroxocobalamina. Se houver fumaça, evitar nitritos (pioram a oferta de O2 junto com o monóxido).",
       "Organofosforado/carbamato (chumbinho): ver a condição do adulto; dose da criança abaixo.",
       "Paracetamol: ver Intoxicação por paracetamol (NAC pelo peso).",
+      "Psicofármaco de uso da criança ou de alguém da casa (tricíclico, lítio, clozapina, estimulante de TDAH): ver Criança em uso de psicofármaco.",
     ],
     alarme: [
       "Rebaixamento, convulsão, arritmia ou QRS > 100 ms, hipotensão ou hipoglicemia → sala de emergência e UTI.",
@@ -1659,6 +1665,48 @@ export const NOVOS_PS: Condicao[] = [
       { fonte: "MPP", tipo: "diverge", texto: "Gluconato de cálcio no bloqueador de canal de cálcio: o manual usa 100–200 mg/kg. O site parte de 60 mg/kg (0,6 mL/kg, máx. 3 g) e repete conforme a resposta, como nas referências de reanimação pediátrica." },
       { fonte: "MPP", tipo: "acrescenta", texto: "Imidazolinas (nafazolina de nariz e colírio): poucas gotas intoxicam o lactente. Começa com agitação, palidez e suor e pode evoluir para sonolência, bradicardia, miose, hipotermia e apneia. Não há antídoto: suporte e atropina se bradicardia com instabilidade." },
       { fonte: "MPP", tipo: "concorda", texto: "Naloxona 0,1 mg/kg até 20 kg e 2 mg acima disso; bicarbonato 1–2 mEq/kg no tricíclico; octreotida na sulfonilureia; hidroxocobalamina 70 mg/kg (máx. 5 g) no cianeto." },
+      { fonte: "MPP", tipo: "acrescenta", texto: "Adolescente: fazer parte da entrevista sem os pais, num ambiente acolhedor, e explicar o sigilo. O Código de Ética Médica (art. 74) protege o segredo do menor com discernimento, salvo quando calar trouxer dano a ele: risco de suicídio ou de nova intoxicação justifica avisar os responsáveis." },
+    ],
+    fontes: ["MPP"],
+  },
+  {
+    // PED-01-07 (MPP) — psicofármacos na infância
+    id: "p-psicofarmacos", titulo: "Criança ou adolescente em uso de psicofármaco — efeitos adversos e interações", area: "pediatria", sistema: "Psiquiatria",
+    tags: ["psicofármaco", "risperidona", "aripiprazol", "haloperidol", "clozapina", "lítio", "metilfenidato", "ritalina", "lisdexanfetamina", "venvanse", "sertralina", "clomipramina", "carbamazepina", "oxcarbazepina", "distonia", "tdah", "autismo", "toc"],
+    resumo: "Saber o que a criança usa e o que mudou; distonia por antipsicótico ou antiemético → difenidramina; febre e rigidez → SNM; clônus e agitação → síndrome serotoninérgica; não iniciar nem trocar psicofármaco no PS.",
+    manejo: [
+      "Perguntar sempre: quais psicofármacos, dose, mudança recente e remédios novos (antibiótico, antiemético, anti-inflamatório). Ver se há remédios de outras pessoas da casa ao alcance.",
+      "Distonia aguda (torcicolo, olhos virados para cima, trismo, língua para fora) com risperidona, haloperidol, aripiprazol, metoclopramida ou bromoprida: difenidramina EV ou IM; melhora em minutos. Rever o remédio causador com quem prescreveu.",
+      "Febre alta, rigidez, confusão e CPK alta com antipsicótico: pensar em síndrome neuroléptica maligna (ver a condição do adulto). Clônus, tremor, suor, diarreia e agitação com ISRS, clomipramina ou associações (ondansetrona, linezolida, tramadol): síndrome serotoninérgica (ver a condição do adulto).",
+      "Estimulantes do TDAH (metilfenidato, lisdexanfetamina): excesso dá taquicardia, hipertensão, agitação, pupila dilatada e febre. Ambiente calmo, benzodiazepínico e resfriar. Nunca associar a IMAO, nem até 14 dias depois de parar (crise hipertensiva).",
+      "Clomipramina (tricíclico, usada no TOC): poucos comprimidos podem matar uma criança pequena. ECG: QRS > 100 ms pede bicarbonato (ver Intoxicação exógena na criança).",
+      "Lítio: tremor grosseiro, vômito, diarreia, sonolência e marcha instável pedem litemia. Desidratação, ibuprofeno e outros AINE, IECA e tiazídico sobem o nível. O carvão não adsorve lítio: hidratar com SF e falar com o CIATox (diálise nos graves).",
+      "Clozapina: febre ou dor de garganta pede hemograma na hora (agranulocitose). Também pode dar convulsão, miocardite (dor no peito, taquicardia), salivação e constipação grave.",
+      "Carbamazepina e oxcarbazepina: sono, tontura, visão dupla e desequilíbrio sugerem nível alto; a oxcarbazepina também baixa o sódio. Claritromicina e eritromicina sobem o nível da carbamazepina: preferir outro antibiótico. As duas tiram o efeito do anticoncepcional.",
+      "ISRS (sertralina, fluoxetina): nas primeiras semanas ou ao mudar a dose podem surgir inquietação e ideias de suicídio em crianças e jovens: perguntar diretamente. Não parar de uma vez, salvo toxicidade (síndrome de retirada).",
+      "Benzodiazepínico na criança pode causar agitação paradoxal e soma sono com outros sedativos. Antipsicóticos atípicos dão ganho de peso e glicemia alta; cuidado ao somar outros que alongam o QT (ondansetrona, azitromicina, domperidona).",
+      "No PS, manter a dose que a criança já usa e não iniciar nem trocar psicofármaco: encaminhar ao psiquiatra infantil ou a quem prescreveu. Os remédios tratam sintomas (agitação, irritabilidade, desatenção), não o autismo em si.",
+      "Adolescente: parte da entrevista sem os pais e sigilo garantido, salvo risco para ele (ver Intoxicação exógena na criança).",
+    ],
+    alarme: [
+      "Febre com rigidez, temperatura > 39 °C, convulsão, QRS largo ou arritmia → sala de emergência e UTI.",
+      "Clozapina com neutrófilos < 500/mm³ → suspender e internar.",
+      "Ideia de suicídio com plano, ou ingestão intencional → não liberar sem avaliação da psiquiatria.",
+    ],
+    rx: [
+      { t: "Distonia aguda", itens: [
+        { m: "Difenidramina 50 mg/mL (ampola 1 mL)", p: "1 mg/kg EV lento ou IM (máx. 50 mg); se a causa for de longa duração, repetir de 6/6 h por 1–2 dias (máx. 5 mg/kg/dia ou 300 mg/dia).", k: { d: 1, max: 50, c: 50, f: "mL" }, o: "Dá sono. Não usar em menores de 2 anos sem orientação do especialista." },
+      ]},
+      { t: "Agitação ou rigidez (estimulante, síndrome serotoninérgica)", itens: [
+        { m: "Diazepam 5 mg/mL (ampola 2 mL)", p: "0,1–0,2 mg/kg EV lento (máx. 10 mg); repetir conforme a resposta.", k: { d: [0.1, 0.2], max: 10, c: 5, f: "mL" }, o: "Vigiar respiração, sobretudo se houver outros sedativos." },
+      ]},
+    ],
+    notas: [
+      { fonte: "MPP", tipo: "acrescenta", texto: "O manual lista apresentações, efeitos e interações dos psicofármacos (antidepressivos, antipsicóticos, estabilizadores de humor, ansiolíticos, TDAH, autismo e TOC), mas não traz doses pediátricas. Por isso o site não monta receita deles: no PS, manter o que a criança já usa." },
+      { fonte: "MPP", tipo: "diverge", texto: "O manual chama a clorpromazina de butirofenona; ela é uma fenotiazina (a butirofenona é o haloperidol). Também troca nomes comerciais (Rivotril é clonazepam, Frontal é alprazolam) e descreve o metilfenidato como bloqueador de canal de sódio: ele bloqueia a recaptação de dopamina e noradrenalina." },
+      { fonte: "MPP", tipo: "diverge", texto: "TOC: o manual cita sertralina, clomipramina e mirtazapina. As diretrizes começam pela terapia cognitivo-comportamental e, se precisar de remédio, ISRS (sertralina, fluoxetina, fluvoxamina). A clomipramina fica para depois, por ser mais tóxica; a mirtazapina não tem evidência no TOC infantil." },
+      { fonte: "MPP", tipo: "diverge", texto: "Autismo: o manual põe risperidona, clozapina e buspirona. Para irritabilidade e agressividade, os aprovados são risperidona (a partir de 5 anos) e aripiprazol (a partir de 6). A clozapina não é de rotina: exige hemogramas pelo risco de agranulocitose." },
+      { fonte: "MPP", tipo: "acrescenta", texto: "IMAO (tranilcipromina) e mirtazapina quase não têm uso pediátrico. Quem usa IMAO não pode receber estimulantes, ISRS, tricíclicos, tramadol, meperidina nem descongestionantes; com estimulante, esperar 14 dias após parar o IMAO." },
     ],
     fontes: ["MPP"],
   },
