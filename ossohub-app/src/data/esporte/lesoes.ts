@@ -11,7 +11,7 @@ export const LESOES: Topico[] = [
       { t: "Conduta", itens: ["Proteção curta e carga precoce conforme dor; órtese semirrígida é superior ao gesso nos graus I–II.", "Gelo, elevação e analgesia nos primeiros dias.", "Exercício de amplitude, fortalecimento de fibulares e propriocepção desde a 1ª semana.", "Cirurgia: falha do tratamento com instabilidade crônica, lesões osteocondrais ou sindesmose instável."] },
       { t: "Retorno ao esporte", itens: ["Sem dor ao saltitar unipodal, equilíbrio unipodal simétrico, testes de salto e agilidade ≥ 90% do lado sadio.", "Órtese/bandagem por 6–12 meses reduz recidiva."] },
     ],
-    ver: ["r-tornozelo", "l-tornozelo-pe-outras", "l-perna-atleta"],
+    ver: ["r-tornozelo", "l-tornozelo-pe-outras", "l-perna-atleta", "l-fraturas-tornozelo-pe"],
     fontes: ["REHAB", "HODLER", "SPBIO"],
   },
   {

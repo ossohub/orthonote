@@ -142,7 +142,7 @@ export const NOVOS_SRIP: Topico[] = [
       { t: "Conduta", itens: ["Descarga com palmilha (barra retrocapital, apoio para sesamoide), calçado com antepé largo e solado rígido.", "Ajuste de volume de corrida/salto; fortalecimento de musculatura intrínseca do pé.", "Infiltração ou cirurgia nos casos refratários (neuroma)."] },
       { t: "Não esquecer", itens: ["Fratura por estresse do 2º–4º metatarso ('fratura da marcha'): dor focal no dorso, RX normal no início; solado rígido e retorno gradual.", "Freiberg (adolescente, cabeça do 2º metatarso), turf toe, hálux rígido e gota no hálux: ver 'Tornozelo e pé além da entorse'."] },
     ],
-    ver: ["l-tornozelo-pe-outras", "l-canelite"],
+    ver: ["l-tornozelo-pe-outras", "l-canelite", "l-fraturas-tornozelo-pe"],
     fontes: ["SRIP", "HODLER"],
   },
 ];

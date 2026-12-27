@@ -2434,7 +2434,17 @@
    "fonte": "KAPOOR",
    "alvo": "esporte",
    "arquivo": "ESP-03.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-27",
+   "resumo": "Tópico novo: fraturas do tornozelo e do pé (maléolos com critério de estabilidade e Weber, placa de crescimento da criança, tálus com Hawkins, calcâneo, metatarsos, 5º metatarso, dedos e esmagamento), com alertas de pele, síndrome compartimental do pé e coluna na queda de altura. Reabilitação após fraturas ganhou notas sobre pseudartrose hipertrófica × atrófica, retardo de consolidação, carga axial e consolidação viciosa. Ao todo 10 diverge, 4 acrescenta e 1 concorda.",
+   "ids": [
+    "l-fraturas-tornozelo-pe",
+    "r-fratura",
+    "l-fraturas-joelho-perna",
+    "l-tornozelo-pe-outras",
+    "l-entorse-tornozelo",
+    "l-antepe"
+   ]
   },
   {
    "id": "ESP-04-08",
