@@ -2397,7 +2397,10 @@
    "paginas": "143–168",
    "fonte": "READ",
    "alvo": "esporte",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-27",
+   "resumo": "Dois tópicos novos: dor na perna além da canelite (síndrome compartimental crônica, artéria poplítea, panturrilha × trombose, fíbula, tibial posterior, fibulares) e tornozelo e pé além da entorse (entorse que não melhora, deltoide, impactos anterior e posterior, Haglund/Sever, coxim, navicular, Lisfranc, turf toe, hálux rígido, gota). No corpo: avaliar no mesmo dia e imobilizar em equino na suspeita de ruptura do Aquiles; pista de compartimento/artéria na canelite. 28 notas READ (15 diverge, 11 acrescenta, 2 concorda).",
+   "ids": ["l-perna-atleta", "l-tornozelo-pe-outras", "l-aquiles", "l-canelite", "l-entorse-tornozelo", "l-fascite", "l-antepe", "l-queixas-menores"]
   },
   {
    "id": "PS-01-07",

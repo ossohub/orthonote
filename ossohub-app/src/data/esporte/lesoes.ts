@@ -11,7 +11,7 @@ export const LESOES: Topico[] = [
       { t: "Conduta", itens: ["Proteção curta e carga precoce conforme dor; órtese semirrígida é superior ao gesso nos graus I–II.", "Gelo, elevação e analgesia nos primeiros dias.", "Exercício de amplitude, fortalecimento de fibulares e propriocepção desde a 1ª semana.", "Cirurgia: falha do tratamento com instabilidade crônica, lesões osteocondrais ou sindesmose instável."] },
       { t: "Retorno ao esporte", itens: ["Sem dor ao saltitar unipodal, equilíbrio unipodal simétrico, testes de salto e agilidade ≥ 90% do lado sadio.", "Órtese/bandagem por 6–12 meses reduz recidiva."] },
     ],
-    ver: ["r-tornozelo"],
+    ver: ["r-tornozelo", "l-tornozelo-pe-outras", "l-perna-atleta"],
     fontes: ["REHAB", "HODLER", "SPBIO"],
   },
   {
@@ -111,9 +111,9 @@ export const LESOES: Topico[] = [
     resumo: "Tendinopatia: carga progressiva. Ruptura: teste de Thompson; tratamento funcional ou cirúrgico com resultados semelhantes.",
     secoes: [
       { t: "Tendinopatia", itens: ["Porção média (2–6 cm da inserção) ou insercional (evitar dorsiflexão máxima no início).", "Programa de carga: isométricos → elevação de calcanhar pesada/lenta → pliometria. Escala VISA-A."] },
-      { t: "Ruptura aguda", itens: ["Sensação de 'pedrada' na panturrilha; gap palpável; Thompson positivo (sem flexão plantar ao comprimir a panturrilha).", "Tratamento funcional (bota com saltos em equino, carga precoce) ≈ cirurgia em re-ruptura quando bem conduzido; cirurgia em atletas de alto rendimento é frequente."] },
+      { t: "Ruptura aguda", itens: ["Sensação de 'pedrada' na panturrilha; gap palpável; Thompson positivo (sem flexão plantar ao comprimir a panturrilha). Fazer o Thompson em toda 'distensão da panturrilha'.", "Na suspeita: imobilizar já com o pé em ponta (equino) e avaliar no mesmo dia — diagnóstico tardio (> ~4 semanas) piora o resultado e costuma exigir reconstrução.", "Tratamento funcional (bota com saltos em equino, carga precoce) ≈ cirurgia em re-ruptura quando bem conduzido; cirurgia em atletas de alto rendimento é frequente."] },
     ],
-    ver: ["r-aquiles"],
+    ver: ["r-aquiles", "l-perna-atleta", "l-tornozelo-pe-outras"],
     fontes: ["REHAB", "HODLER"],
   },
   {
@@ -131,10 +131,10 @@ export const LESOES: Topico[] = [
     tags: ["canelite", "periostite", "fratura de estresse", "corredor", "red-s"],
     resumo: "Dor difusa na borda medial da tíbia (MTSS) vs dor focal com hiperestesia óssea (fratura por estresse).",
     secoes: [
-      { t: "Diferenciar", itens: ["MTSS: dor difusa > 5 cm na borda posteromedial, melhora com aquecimento.", "Fratura por estresse: dor focal, piora progressiva, dor noturna/em repouso; RM é o exame de escolha (RX normal no início).", "Alto risco (colo femoral lado tensão, cortical anterior da tíbia, navicular, 5º metatarso proximal): sem carga e avaliação ortopédica."] },
+      { t: "Diferenciar", itens: ["MTSS: dor difusa > 5 cm na borda posteromedial, melhora com aquecimento.", "Fratura por estresse: dor focal, piora progressiva, dor noturna/em repouso; RM é o exame de escolha (RX normal no início).", "Alto risco (colo femoral lado tensão, cortical anterior da tíbia, navicular, 5º metatarso proximal): sem carga e avaliação ortopédica.", "Dor que só aparece após certo tempo de corrida e some em minutos de repouso, com exame normal: pensar em síndrome compartimental crônica ou aprisionamento da artéria poplítea (ver 'Dor na perna do atleta')."] },
       { t: "Conduta", itens: ["Reduzir volume/impacto; retorno gradual à corrida (programa de caminhada-corrida).", "Investigar RED-S (disponibilidade energética, menstruação, vitamina D, cálcio)."] },
     ],
-    ver: ["n-reds"],
+    ver: ["n-reds", "l-perna-atleta"],
     fontes: ["REHAB", "HODLER", "NUTRI"],
   },
   {
