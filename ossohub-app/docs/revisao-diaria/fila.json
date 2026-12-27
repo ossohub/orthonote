@@ -2378,7 +2378,17 @@
    "paginas": "359–386",
    "fonte": "SRIP",
    "alvo": "esporte",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-26",
+   "resumo": "Sem erros a corrigir. Tópico novo \"Luxação do cotovelo, pronação dolorosa e ossificação após trauma\" (pulsos, redução, movimento precoce, miosite ossificante, manobra da pronação dolorosa). Notas SRIP em epicondilalgia lateral (fricção/Mills/corticoide × exercício, fatores de risco, túnel radial aprofundado), dor medial (acurácia dos testes do túnel cubital, Little League e reconstrução do LCU), dor posterior (impacto posterior, osteocondrite × Panner), fraturas e anatomia do cotovelo.",
+   "ids": [
+    "l-luxacao-cotovelo",
+    "l-epicondilite",
+    "l-cotovelo-medial",
+    "l-cotovelo-posterior",
+    "l-fraturas-ms",
+    "a-cotovelo"
+   ]
   },
   {
    "id": "ESP-02-07",
