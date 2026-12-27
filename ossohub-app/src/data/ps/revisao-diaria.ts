@@ -326,6 +326,9 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     // PS-04-04 (PSZ 1ª ed.)
     { fonte: "PSZ", tipo: "acrescenta", texto: "Opções VO de alta: naproxeno 500 mg 12/12 h ou cetoprofeno 150 mg de liberação prolongada 12/12 h por até 5 dias. No cetoprofeno, 300 mg/dia é o teto de bula e serve só para o início; depois, 150 mg 1x/dia. Um AINE por vez." },
     { fonte: "PSZ", tipo: "diverge", texto: "Morfina: o guia faz 4–5 mg EV de uma vez. O site titula 2–4 mg a cada 5–10 min, mais seguro em idoso ou em quem nunca usou opioide. Atenção: o guia escreve paracetamol \"750g\"; o certo é 750 mg." },
+    // PS-01-07 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia receita paracetamol 750 mg de 4/4 h: são 4,5 g/dia, acima do teto de 4 g. Com o comprimido de 750 mg, usar no máximo de 6/6 h (3 g/dia), como no site." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Nalbufina 10 mg EV, diluída e lenta, é opção para dor moderada a forte; entrou na prescrição. Não misturar com morfina ou outro opioide forte: ela bloqueia parte do efeito e pode provocar abstinência em usuário crônico." },
   ],
   // PED-02-01 (MPP) — reanimação pediátrica
   "p-iot": [
@@ -701,13 +704,20 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     // PS-01-06 (PSZ 2ª ed.)
     { fonte: "PSZ", tipo: "diverge", texto: "O guia receita cetoprofeno 150 mg de 12/12 h. O comprimido de 150 mg é de liberação prolongada e se toma 1x/dia (como na cólica renal do site); de 12/12 h, usar o de 100 mg." },
     { fonte: "PSZ", tipo: "diverge", texto: "Doses pediátricas do guia: cetoprofeno EV 1 mg/kg (1–6 anos) ou 25 mg (7–11 anos) 8/8 h e tramadol 1 mg/kg 6/6 h. A bula do cetoprofeno injetável é só para adultos, e a FDA contraindica tramadol abaixo de 12 anos (depressão respiratória). Na criança, preferir dipirona, paracetamol ou ibuprofeno VO." },
+    // PS-01-07 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Regra do guia para dor de coluna, torcicolo e entorse: 1 analgésico EV + 1 AINE; opioide só se a dor persistir, sempre infundido devagar para não dar náusea e vômito. Preferir EV a IM; diclofenaco IM só no glúteo, nunca no braço." },
   ],
   acatisia: [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia deixa o propranolol para quando o benzodiazepínico falha. Na acatisia, o propranolol em dose baixa (10–20 mg 2–3x/dia, máx. 60 mg/dia) costuma ser a 1ª escolha; evitar em asma e DPOC. Mirtazapina 15 mg à noite é outra opção e entrou no site." },
+    // PS-01-07 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "concorda", texto: "Na 2ª edição, o guia passa o propranolol a 1ª linha (10 mg 2x/dia), como o site. Ele titula até 40–120 mg/dia; o site para em 60 mg/dia, suficiente na maioria. Em qualquer dose, medir PA e FC deitado e em pé." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Se o propranolol for contraindicado ou não bastar: clonazepam 0,5–1 mg VO 12/12 h (ou lorazepam 0,5 mg 12/12 h) por poucos dias, com retirada planejada. Biperideno 2 mg IM e depois 2 mg VO 2–3x/dia, por pouco tempo, se houver parkinsonismo ou distonia junto. O clonazepam entrou na prescrição." },
   ],
   psicose: [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia põe o haloperidol sob \"antipsicóticos atípicos\": ele é típico (1ª geração). Também cita risperidona até 16 mg/dia; na prática, acima de 6–8 mg/dia só aumenta efeito colateral." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "Olanzapina 10 mg VO (até 20 mg/dia) é opção se intolerância ao haloperidol ou efeito extrapiramidal; entrou na prescrição do site." },
+    // PS-01-07 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Fazer ECG antes do haloperidol e evitar se QTc > 500 ms. As doses baixas do guia para o quadro misto ou hiperativo (haloperidol 0,5 mg, quetiapina 25 mg, risperidona 0,5 mg à noite) servem ao idoso confuso: ver Delirium." },
   ],
   agitacao: [
     { fonte: "PSZ", tipo: "acrescenta", texto: "O guia associa haloperidol 1–4 mg IM com midazolam 7,5 mg IM no paciente que não aceita abordagem verbal; a prometazina pode ser repetida a cada 30 min até 3 vezes. Associação válida, mas exige oxímetro e observação." },
@@ -715,6 +725,8 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     // PS-02-04 (PRV)
     { fonte: "PRV", tipo: "diverge", texto: "O guia repete haloperidol 5 mg IM a cada 30 min até 15–30 mg/dia. O site para em 15–20 mg/dia: acima disso aumentam distonia e QT longo, sem sedar mais. Se 2 doses falharem, trocar a estratégia (midazolam) e rever causa orgânica." },
     { fonte: "PRV", tipo: "concorda", texto: "Haloperidol 5 mg + prometazina 50 mg IM é o esquema de escolha; a prometazina entra em dose única. Fazer ECG assim que der e vigiar pressão e sedação." },
+    // PS-01-07 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Tempo para agir por via oral, segundo o guia: risperidona e diazepam em até 1 h; lorazepam em até 2 h; clonazepam em 1–3 h; olanzapina VO em 4–6 h. Na agitação intensa, a olanzapina VO é lenta demais: preferir IM. Midazolam repetido exige oxímetro e sinais vitais seguidos." },
   ],
   abstinencia: [
     // PS-02-04 (PRV)
@@ -729,10 +741,15 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
   ],
   hipercalemia: [
     { fonte: "PSZ", tipo: "acrescenta", texto: "O guia faz a solução polarizante com 10 UI de insulina regular em 100 mL de glicose 50% ou 500 mL de glicose 10%, em 1 h, e repete até de 4/4 h. Furosemida 0,5–1 mg/kg EV. Diálise se refratária ou com indicação dialítica." },
+    // PS-01-07 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia dá ciclossilicato de zircônio (Lokelma®) 5 g 1x/dia, que é a dose de manutenção. Para baixar o potássio na crise, a bula usa 10 g VO 8/8 h por até 48–72 h, depois 5 g/dia. Entrou na prescrição." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Beta-2 alternativo: salbutamol 5 mg/mL, 40 gotas (10 mg) em 3–5 mL de SF por nebulização, repetível a cada 4 h. Taquicardia é o efeito mais comum." },
   ],
   hipocalemia: [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia dilui 2 ampolas de KCl 10% (cerca de 27 mEq) em 500 mL e corre em 2–3 h na veia periférica: dá ~54 mEq/L e até 13 mEq/h. O site mantém o limite periférico de 40 mEq/L e 10 mEq/h, que irrita menos a veia e é mais seguro sem monitor." },
     { fonte: "PSZ", tipo: "diverge", texto: "O guia chama de leve todo K > 3,0 e trata VO; o site usa VO até 2,5 se não houver sintomas nem ECG alterado. Os dois concordam em ir para EV com sintomas, arritmia ou K muito baixo." },
+    // PS-01-07 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia escreve que o comprimido de KCl 600 mg tem 6 mEq. São 8 mEq por comprimido, como no site; usar 8 mEq na conta da reposição." },
   ],
   hiponatremia: [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia aceita subir o sódio 8–12 mEq/L em 24 h na salina 3% contínua. O site usa no máximo 8–10 (8 em alto risco de desmielinização: etilismo, desnutrição, hipocalemia, cirrose). Na conta da água corporal, o guia usa 0,6 (homem), 0,5 (mulher e homem idoso) e 0,45 (mulher idosa)." },
@@ -743,6 +760,9 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     // PS-04-04 (PSZ 1ª ed.)
     { fonte: "PSZ", tipo: "acrescenta", texto: "Hipermagnesemia ganhou prescrição própria: gluconato de cálcio 10%, furosemida 0,5–1 mg/kg e diálise se refratária." },
     { fonte: "PSZ", tipo: "diverge", texto: "O guia corre o gluconato de cálcio em 3–5 min. O site usa 5–10 min com monitor: rápido demais causa bradicardia e queda de pressão. Em PCR ou parada iminente, pode ser mais rápido." },
+    // PS-01-07 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "Hipocalcemia sintomática: o guia corre a 1ª ampola de gluconato em 1 h. O site faz 10–20 mL em 10–20 min (tetania, convulsão, QT longo) e deixa a infusão lenta para a manutenção. Manutenção prática do guia: 5 ampolas em 500 mL em 5–10 h (≈ 45–90 mg/h de cálcio elementar); entrou no site." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Cuidado com a ampola de magnésio: 10 mL a 50% têm 5 g; 10 mL a 10% têm 1 g. Alguns esquemas do guia (8 ampolas a 10% ou 1 ampola a 50% somadas a outras doses) passam do teto de ~6 g/dia que ele mesmo recomenda: conferir o total do dia." },
   ],
   "hdb": [
     // PS-01-04 (PSZ 2ª ed.)
@@ -860,8 +880,19 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
   ],
   "gota": [
     // PS-01-06 (PSZ 2ª ed.)
-    { fonte: "PSZ", tipo: "diverge", texto: "O guia não cita colchicina, que é 1ª linha junto com AINE e corticoide (ACR 2020): 1 mg e mais 0,5 mg 1 h depois, como no site. Corticoide: o guia dá prednisona 20 mg/dia por 7–10 dias; o usual é 30–40 mg/dia (0,5 mg/kg) por 5–10 dias." },
+    { fonte: "PSZ", tipo: "diverge", texto: "Colchicina (vem logo depois, no mesmo guia): 1 mg em dose única no 1º dia e 0,5 mg 12/12 h a partir do 2º dia, por até 7 dias. O site faz 1 mg + 0,5 mg 1 h depois (esquema de dose baixa do ACR 2020) e segue 0,5 mg 12/12 h; os dois ficam abaixo de 1,8 mg no 1º dia. Corticoide: o guia dá prednisona 20 mg/dia por 7–10 dias; o usual é 30–40 mg/dia (0,5 mg/kg) por 5–10 dias." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "AINE na alta, escolher um só por 5–7 dias: naproxeno 500 mg 12/12 h, ibuprofeno 600 mg, meloxicam 15 mg 1x/dia, diclofenaco ou cetoprofeno 50 mg 8/8 h ou etodolaco 400 mg 12/12 h. No PS, dipirona e cetoprofeno EV; tramadol só se a dor for refratária; dimenidrinato se náusea." },
+    // PS-01-07 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Alopurinol: manter se já usa; se não usa, começar só depois de a dor ceder, com 100 mg/dia (50 mg na DRC moderada a grave) e subir 50–100 mg a cada 2–5 semanas até ácido úrico < 6 mg/dL. Cobrir os primeiros 3–6 meses com colchicina 0,5 mg 1–2x/dia. Entrou na prescrição." },
+  ],
+  "fratura-exposta": [
+    // PS-01-07 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "Nas fraturas Gustilo II e III, o guia usa clindamicina 600 mg + gentamicina 240 mg EV. O site mantém cefazolina como base (com gentamicina no tipo III) e guarda a clindamicina para alergia grave a betalactâmico. Na contaminação rural, o guia soma penicilina 2 milhões UI 4/4 h; o site usa 4–5 milhões UI 4/4 h." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Alternativa à penicilina na contaminação com terra ou fezes: metronidazol 500 mg EV. O guia faz 6/6 h; a dose usual é 8/8 h. Entrou na prescrição." },
+  ],
+  "hipernatremia": [
+    // PS-01-07 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Na hipovolemia, repor primeiro com SF 0,9% ou Ringer lactato e tratar a causa (vômito, diarreia); estimular água VO se possível. Para calcular, o guia usa a fórmula de Adrogué-Madias: queda esperada por litro = (Na da solução − Na do paciente) ÷ (ACT + 1), com SG 5% = 0 e SF 0,45% = 77 mEq/L. Crônica ou de início incerto: não passar de 0,5 mEq/L/h." },
   ],
 };
 

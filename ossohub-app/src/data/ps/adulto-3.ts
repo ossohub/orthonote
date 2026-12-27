@@ -29,6 +29,7 @@ export const ADULTO_3: Condicao[] = [
       { t: "Dor forte", itens: [
         { m: "Morfina 10 mg/mL", p: "1 ampola + 9 mL AD (1 mg/mL): 2–4 mg EV a cada 5–10 min até controle (0,05–0,1 mg/kg).", k: { d: [0.05, 0.1], max: 10, c: 1, f: "mL" } },
         { m: "Fentanil 50 mcg/mL", p: "0,5–1 mcg/kg EV lento; repetir conforme dor.", k: { d: [0.5, 1], u: "mcg", max: 100, c: 50, f: "mL" } },
+        { m: "Nalbufina 10 mg/mL — ampola 1 mL", p: "10 mg (0,1–0,2 mg/kg) EV em 100 mL de SF, lento, até 3/3–6/6 h (máx. 20 mg/dose e 160 mg/dia).", o: "Agonista-antagonista: não associar a morfina/fentanil; pode precipitar abstinência em usuário de opioide." },
         { m: "Naloxona 0,4 mg/mL", p: "Ter à mão: 0,04–0,4 mg EV se depressão respiratória." },
       ]},
       { t: "Alta — receita", itens: [
@@ -86,6 +87,9 @@ export const ADULTO_3: Condicao[] = [
         { m: "Naproxeno 500 mg", p: "1 cp VO 12/12 h por 5–7 dias." },
         { m: "Prednisona 20 mg", p: "30–40 mg VO 1x/dia por 5 dias.", o: "Opção para DRC/contraindicação a AINE." },
       ]},
+      { t: "Após a crise (ambulatório)", itens: [
+        { m: "Alopurinol 100 mg", p: "100 mg VO 1x/dia (50 mg na DRC moderada/grave); subir 50–100 mg a cada 2–5 semanas até ácido úrico < 6 mg/dL.", o: "Não suspender na crise. Cobrir os primeiros 3–6 meses com colchicina 0,5 mg 1–2x/dia." },
+      ]},
     ],
     fontes: ["PSZ"],
   },
@@ -107,6 +111,7 @@ export const ADULTO_3: Condicao[] = [
         { m: "Gentamicina 80 mg/2 mL", p: "5 mg/kg EV 1x/dia (Gustilo III).", k: { d: 5, max: 480, c: 40, f: "mL" } },
         { m: "Clindamicina 600 mg/4 mL", p: "900 mg EV 8/8 h.", o: "Alergia grave a betalactâmico." },
         { m: "Penicilina G cristalina 5.000.000 UI", p: "4–5 milhões UI EV 4/4 h.", o: "Contaminação com terra/fezes (anaeróbios/clostrídio)." },
+        { m: "Metronidazol 500 mg/100 mL", p: "500 mg EV 8/8 h.", o: "Alternativa à penicilina na contaminação rural/fecal." },
         { m: "Vacina dT / soro ou imunoglobulina antitetânica", p: "Conforme história vacinal (ferimento de alto risco)." },
         { m: "Morfina 10 mg/mL", p: "2–4 mg EV para analgesia (diluída 1 mg/mL)." },
       ]},
@@ -205,7 +210,8 @@ export const ADULTO_3: Condicao[] = [
         { m: "Biperideno 5 mg/mL (Akineton®)", p: "2,5–5 mg IM/EV lento; pode repetir em 30 min." },
         { m: "Prometazina 50 mg/2 mL", p: "25–50 mg IM." },
         { m: "Diazepam 10 mg/2 mL", p: "5–10 mg EV lento (acatisia)." },
-        { m: "Propranolol 40 mg", p: "10–20 mg VO 8/8 h (acatisia persistente); máx. 60 mg/dia.", o: "Evitar em asma, DPOC, bradicardia e hipotensão." },
+        { m: "Propranolol 40 mg", p: "10–20 mg VO 8/8 h (acatisia persistente); máx. 60 mg/dia.", o: "Evitar em asma, DPOC, bradicardia, BAV, IC descompensada e hipotensão; no diabético, pode mascarar a hipoglicemia. Medir PA/FC deitado e em pé." },
+        { m: "Clonazepam 0,5 mg", p: "0,5–1 mg VO 12/12 h por poucos dias (acatisia).", o: "Se propranolol contraindicado ou insuficiente; planejar a retirada." },
         { m: "Mirtazapina 15 mg", p: "1 cp VO à noite (acatisia).", o: "Opção se o betabloqueador for contraindicado; dá sono." },
       ]},
     ],
@@ -265,10 +271,11 @@ export const ADULTO_3: Condicao[] = [
       { t: "No PS", itens: [
         { m: "Gluconato de cálcio 10% (10 mL)", p: "10–30 mL EV em 5–10 min; repetir se ECG persistir alterado.", o: "Em digitalizados, infundir em 20–30 min." },
         { m: "Insulina regular + glicose 50%", p: "10 UI de insulina regular + 100 mL de glicose 50% EV em 15–30 min (omitir glicose se glicemia > 250)." },
-        { m: "Fenoterol 5 mg/mL (Berotec®)", p: "10–20 gotas em 5 mL SF por nebulização." },
+        { m: "Fenoterol 5 mg/mL (Berotec®)", p: "10–20 gotas em 5 mL SF por nebulização.", o: "Alternativa: salbutamol 5 mg/mL, 40 gotas (10 mg) em 3–5 mL de SF; repetível a cada 4 h." },
         { m: "Bicarbonato de sódio 8,4%", p: "50–100 mEq EV se acidose metabólica." },
         { m: "Furosemida 20 mg/2 mL", p: "40–80 mg EV se diurese e volemia preservadas." },
         { m: "Poliestirenossulfonato de cálcio (Sorcal®) 30 g", p: "30 g VO em 100 mL de água 8/8 h." },
+        { m: "Ciclossilicato de zircônio sódico (Lokelma®) 5 g / 10 g", p: "10 g VO em água 8/8 h por até 48–72 h; depois 5 g 1x/dia.", o: "Age em cerca de 1 h; pode causar edema (tem sódio)." },
       ]},
     ],
     fontes: ["PSZ"],
@@ -320,6 +327,7 @@ export const ADULTO_3: Condicao[] = [
       "Instabilidade: primeiro SF 0,9% até estabilizar.",
       "Déficit de água livre = ACT × (Na/140 − 1) — ver calculadora.",
       "Preferir VO/SNG água livre; EV com SG 5% ou NaCl 0,45%.",
+      "Queda esperada por litro (Adrogué-Madias) = (Na da solução − Na do paciente) ÷ (ACT + 1); SG 5% = 0, NaCl 0,45% = 77 mEq/L. Crônica ou de início incerto: até 0,5 mEq/L/h.",
     ],
     rx: [
       { t: "Reposição", itens: [
@@ -343,7 +351,7 @@ export const ADULTO_3: Condicao[] = [
     ],
     rx: [
       { t: "Hipocalcemia", itens: [
-        { m: "Gluconato de cálcio 10%", p: "10–20 mL em 100 mL SG 5% EV em 10–20 min; manter 0,5–1,5 mg/kg/h de cálcio elementar." },
+        { m: "Gluconato de cálcio 10%", p: "10–20 mL em 100 mL SG 5% EV em 10–20 min; manter 0,5–1,5 mg/kg/h de cálcio elementar (prático: 5 ampolas em 500 mL de SF ou SG 5% em 5–10 h)." },
         { m: "Carbonato de cálcio 1.250 mg (500 mg Ca)", p: "1–2 cp VO 8/8 h (leve)." },
       ]},
       { t: "Hipercalcemia", itens: [
@@ -352,7 +360,7 @@ export const ADULTO_3: Condicao[] = [
         { m: "Calcitonina 100 UI", p: "4 UI/kg SC/IM 12/12 h por 48 h." },
       ]},
       { t: "Hipomagnesemia", itens: [
-        { m: "Sulfato de magnésio 10% (1 g/10 mL)", p: "1–2 g EV em 1 h (grave/arritmia: 2 g em 10–15 min)." },
+        { m: "Sulfato de magnésio 10% (1 g/10 mL)", p: "1–2 g EV em 1 h (grave/arritmia: 2 g em 10–15 min).", o: "Atenção: a ampola de 50% tem 5 g em 10 mL. Teto de ~6 g/dia na reposição lenta." },
       ]},
       { t: "Hipermagnesemia", itens: [
         { m: "Gluconato de cálcio 10% (10 mL)", p: "Se sintomas ou ECG alterado: 10–20 mL em 50–100 mL de SF EV em 5–10 min, com monitor; repetir se os sintomas voltarem.", o: "Antagoniza o Mg, não o elimina." },

@@ -2409,7 +2409,10 @@
    "paginas": "121–140",
    "fonte": "PSZ",
    "alvo": "ps",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-27",
+   "resumo": "Entraram na prescrição: nalbufina (analgesia), metronidazol (fratura exposta), alopurinol pós-crise (gota), clonazepam e contraindicações completas do propranolol (acatisia), Lokelma em dose de ataque e salbutamol (hipercalemia), manutenção prática do gluconato e alerta da ampola de magnésio a 50%, e fórmula de Adrogué-Madias na hipernatremia. Corrigida a nota da gota (o guia traz colchicina). 16 notas PSZ (5 diverge, 10 acrescenta, 1 concorda).",
+   "ids": ["analgesia", "lombalgia", "gota", "fratura-exposta", "acatisia", "psicose", "agitacao", "hipercalemia", "hipocalemia", "hipernatremia", "calcio-mg"]
   },
   {
    "id": "PED-01-07",
