@@ -2454,7 +2454,14 @@
    "fonte": "INTEG",
    "alvo": "esporte",
    "arquivo": "ESP-04.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-27",
+   "resumo": "Capítulo de 'detoxificação' (parte 2): sem erros a corrigir no site. 5 notas INTEG (diverge): estudos de glutationa/NAC/brócolis (NAC só ajudou quem tinha glutationa baixa), dicas sem prova (orgânico, campos eletromagnéticos, cortar cafeína, beterraba 'pelo ferro'), sauna/suor como detox, caso da atleta vegana (B12 por suplemento, não por ovo; checar RED-S) e uso errado de PCR, VHS, glicada e ferritina como 'carga oxidativa'.",
+   "ids": [
+    "n-suplementos",
+    "n-recuperacao",
+    "n-gordura"
+   ]
   },
   {
    "id": "ESP-05-07",
