@@ -2484,7 +2484,14 @@
    "fonte": "EXSCI",
    "alvo": "esporte",
    "arquivo": "ESP-06.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-28",
+   "resumo": "Notas EXSCI sobre treino de força: carga mínima e falha não são obrigatórias para hipertrofia, especificidade não impede a transferência da força para salto/sprint, recuperação de 24–48 h e prazos neural x hipertrofia. Proteína do livro (~0,9–1,3 g/kg) abaixo do ideal para hipertrofia; fadiga central e sinais práticos de parar o treino.",
+   "ids": [
+    "f-forca",
+    "n-proteina",
+    "b-fibras"
+   ]
   },
   {
    "id": "ESP-07-07",
