@@ -2501,7 +2501,12 @@
    "fonte": "PTR",
    "alvo": "esporte",
    "arquivo": "ESP-07.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-28",
+   "resumo": "Capítulo sobre mãos e coordenação das duas mãos no idoso. Nota PTR sobre queda da destreza após 65–75 anos, tarefas bimanuais do dia a dia e treino das duas mãos; nota diverge sobre o ponto de corte asiático da preensão (< 28/< 18 kg) frente ao europeu usado no site.",
+   "ids": [
+    "f-idosos"
+   ]
   },
   {
    "id": "ESP-08-07",
