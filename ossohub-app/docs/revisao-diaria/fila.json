@@ -2516,7 +2516,7 @@
    "fonte": "SUPPAZ",
    "alvo": "esporte",
    "arquivo": "ESP-08.txt",
-   "status": "pendente"
+   "status": "feito", "data": "2026-12-28", "resumo": "Capítulo de suplementos (CLA a gama-orizanol). Notas SUPPAZ sobre segurança e usos da creatina, DHEA e DMAA (proibidos/perigosos), limites da WADA para efedrina/pseudoefedrina, suplementos sem benefício, equinácea, cobre, gorduras, sódio no suor e divergência no tratamento da hiponatremia (salina 3%). Corpo de Suplementos ganhou alerta sobre DHEA/DMAA e cautela renal com creatina.", "ids": ["n-suplementos", "n-hidratacao", "n-gordura"]
   },
   {
    "id": "ESP-09-07",
