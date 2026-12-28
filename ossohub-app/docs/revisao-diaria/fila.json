@@ -2536,7 +2536,10 @@
    "fonte": "PTRAIN",
    "alvo": "esporte",
    "arquivo": "ESP-10.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-28",
+   "resumo": "Capítulo sobre a avaliação física da 1ª sessão (pressão, FC, composição corporal, testes de campo). Sem erro no site; acrescentados no corpo a medida da pressão em repouso com limites para treinar (triagem) e os cortes de cintura da OMS. 8 notas PTRAIN: 3 diverge (manguito inflado a valor fixo e corte de hipertensão; FC de recuperação; cortes de cintura) e 5 acrescenta (técnica da pressão, teste da fala, carga inicial pela escala de esforço, testes de campo para iniciante, detalhes de dobras e bioimpedância).",
+   "ids": ["f-triagem", "f-aerobio", "f-rpe", "f-testes-fisicos", "n-composicao"]
   },
   {
    "id": "ESP-11-07",
