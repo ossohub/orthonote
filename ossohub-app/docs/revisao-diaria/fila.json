@@ -2471,7 +2471,10 @@
    "fonte": "METAB",
    "alvo": "esporte",
    "arquivo": "ESP-05.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-27",
+   "resumo": "Sem erros no site. Acrescentadas notas sobre por que o glicogênio baixo causa fadiga (cálcio e bomba de sódio-potássio), doença de McArdle, quem se beneficia do estoque cheio (prova longa x esforço curto x musculação) e como aplicar o train low.",
+   "ids": ["n-metabolismo", "n-cho"]
   },
   {
    "id": "ESP-06-08",
