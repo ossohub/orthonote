@@ -2572,7 +2572,13 @@
    "fonte": "ANTRO",
    "alvo": "esporte",
    "arquivo": "ESP-13.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-29",
+   "resumo": "Sem erros a corrigir. 2 notas \"acrescenta\": relação cintura/altura ≥ 0,5 como triagem de risco lipídico na criança (com cortes pediátricos de lipídios e o limite para glicemia) e protocolo da calorimetria indireta com o gasto de repouso na criança com alergia alimentar.",
+   "ids": [
+    "n-composicao",
+    "n-energia"
+   ]
   },
   {
    "id": "ESP-14-07",
