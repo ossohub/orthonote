@@ -2549,7 +2549,10 @@
    "fonte": "MOVBODY",
    "alvo": "esporte",
    "arquivo": "ESP-11.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-28",
+   "resumo": "Nada errado no site. O tópico 'Vértebras, ligamentos e articulações da coluna' ganhou detalhes de trapézio, latíssimo, romboides, levantador, serráteis posteriores e esplênio, e uma seção nova sobre os músculos da frente da lombar (psoas, quadrado lombar, pilares do diafragma). Notas: 2 acrescenta e 3 diverge (inserções imprecisas, 'soltar' as curvas, papel respiratório dos serráteis posteriores).",
+   "ids": ["a-coluna-estrutura"]
   },
   {
    "id": "ESP-12-07",
