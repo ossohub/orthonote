@@ -1,34 +1,30 @@
 export function PostCardSkeleton() {
   return (
-    <div className="ossohub-card p-5 animate-pulse">
-      {/* Header */}
-      <div className="flex items-start gap-3 mb-4">
-        <div className="h-10 w-10 rounded-full bg-slate-200 shrink-0" />
+    <div className="ossohub-card min-w-0 animate-pulse p-5">
+      <div className="mb-4 flex items-start gap-3">
+        <div className="h-10 w-10 shrink-0 rounded-full bg-white/10" />
         <div className="flex-1 space-y-2">
-          <div className="h-4 w-32 bg-slate-200 rounded" />
-          <div className="h-3 w-24 bg-slate-100 rounded" />
+          <div className="h-4 w-32 rounded bg-white/10" />
+          <div className="h-3 w-24 rounded bg-white/[0.06]" />
         </div>
-        <div className="h-6 w-20 bg-slate-100 rounded-full" />
+        <div className="h-6 w-20 rounded-full bg-white/[0.06]" />
       </div>
 
-      {/* Title */}
-      <div className="space-y-2 mb-4">
-        <div className="h-5 w-3/4 bg-slate-200 rounded" />
-        <div className="h-4 w-full bg-slate-100 rounded" />
-        <div className="h-4 w-5/6 bg-slate-100 rounded" />
+      <div className="mb-4 space-y-2">
+        <div className="h-5 w-3/4 rounded bg-white/10" />
+        <div className="h-4 w-full rounded bg-white/[0.06]" />
+        <div className="h-4 w-5/6 rounded bg-white/[0.06]" />
       </div>
 
-      {/* Tags */}
-      <div className="flex gap-2 mb-4">
-        <div className="h-6 w-16 bg-slate-100 rounded-full" />
-        <div className="h-6 w-20 bg-slate-100 rounded-full" />
-        <div className="h-6 w-14 bg-slate-100 rounded-full" />
+      <div className="mb-4 flex gap-2">
+        <div className="h-6 w-16 rounded-full bg-white/[0.06]" />
+        <div className="h-6 w-20 rounded-full bg-white/[0.06]" />
+        <div className="h-6 w-14 rounded-full bg-white/[0.06]" />
       </div>
 
-      {/* Footer */}
-      <div className="flex items-center gap-4 pt-3 border-t border-slate-100">
-        <div className="h-4 w-16 bg-slate-100 rounded" />
-        <div className="h-4 w-20 bg-slate-100 rounded" />
+      <div className="flex items-center gap-4 border-t border-[var(--line)] pt-3">
+        <div className="h-4 w-16 rounded bg-white/[0.06]" />
+        <div className="h-4 w-20 rounded bg-white/[0.06]" />
       </div>
     </div>
   );

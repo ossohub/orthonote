@@ -4,7 +4,7 @@ import { cn } from "@/lib/utils";
 import { TONES, type NavTone } from "@/lib/navigation";
 
 export function PageHeader({
-  marker,
+  marker = "",
   eyebrow,
   title,
   intro,
@@ -14,7 +14,8 @@ export function PageHeader({
   className,
   children,
 }: {
-  marker: string;
+  /** Vazio omite o selo — páginas sem marcador na navegação não inventam um rótulo. */
+  marker?: string;
   eyebrow?: ReactNode;
   title: string;
   intro?: ReactNode;
@@ -25,6 +26,7 @@ export function PageHeader({
   children?: ReactNode;
 }) {
   const t = TONES[tone];
+  const showMarker = marker.length > 0;
 
   return (
     <header
@@ -36,10 +38,12 @@ export function PageHeader({
         background: `radial-gradient(600px 220px at 85% 0%, ${t.glow}, transparent 70%), linear-gradient(180deg, rgba(19,34,57,0.7), rgba(8,17,31,0.9))`,
       }}
     >
-      <div className="mb-4 flex items-center gap-3">
-        <span className={cn("oh-marker", t.chip)}>{marker}</span>
-        {eyebrow != null && <span className="oh-eyebrow">{eyebrow}</span>}
-      </div>
+      {(showMarker || eyebrow != null) && (
+        <div className="mb-4 flex items-center gap-3">
+          {showMarker && <span className={cn("oh-marker", t.chip)}>{marker}</span>}
+          {eyebrow != null && <span className="oh-eyebrow">{eyebrow}</span>}
+        </div>
+      )}
       <div className="flex items-start gap-4">
         {Icon && (
           <span className={cn("hidden h-14 w-14 shrink-0 place-items-center rounded-2xl border sm:grid", t.ring, t.chip)}>
