@@ -2702,7 +2702,10 @@
    "fonte": "EXSCI",
    "alvo": "esporte",
    "arquivo": "ESP-06.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-30",
+   "resumo": "Notas (3 diverge, 1 acrescenta) em Metabolismo energético, Carboidratos e Suplementos: corrige a química do lactato (não é causa da fadiga), carga de carboidrato em g/kg em vez de % da dieta e evidência atual da creatina. Sem erro no corpo dos tópicos.",
+   "ids": ["n-metabolismo", "n-cho", "n-suplementos"]
   },
   {
    "id": "ESP-07-08",
