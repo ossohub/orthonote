@@ -433,6 +433,9 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
   celulite: [
     { fonte: "PRV", tipo: "diverge", texto: "O guia usa cefalexina 500 mg 6/6 h; o site usa 1 g 6/6 h. A dose de 500 mg é a de bula e basta na maioria dos casos; 1 g serve para obesos ou quadros mais extensos." },
     { fonte: "PRV", tipo: "acrescenta", texto: "Outras opções VO por 7 dias: amoxicilina + clavulanato 875/125 mg 12/12 h ou cefadroxila 500 mg 12/12 h. EV: ceftriaxona 1 g 12/12 h ou 2 g 1x/dia (boa para hospital-dia) e clindamicina 600 mg 8/8 h." },
+    // PS-01-08 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia trata por 5–7 dias; o site usava 7–10. A IDSA aceita 5 dias se houver melhora clara e só estende quando a resposta é lenta. Na criança grave, o guia escreve ceftriaxona “50 a 100 mg 12/12 h”: falta o “/kg”. O certo é 50–100 mg/kg/dia (1x/dia ou dividido em 12/12 h; máx. 4 g/dia). Oxacilina 150–200 mg/kg/dia ÷ 6/6 h e clindamicina 40 mg/kg/dia ÷ 8/8 h." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Infecção profunda ou necrosante (fasciíte): desbridamento cirúrgico urgente e cobertura ampla. O guia usa vancomicina (ataque 25–30 mg/kg, depois 15–20 mg/kg 12/12 h; ajustar ao rim) ou linezolida 600 mg 12/12 h, somada a piperacilina + tazobactam 4,5 g 6/6 h ou meropeném 1 g 8/8 h, por 10–14 dias. O site acrescenta clindamicina para frear a toxina do estreptococo. Entrou na prescrição." },
   ],
   cad: [
     { fonte: "PRV", tipo: "acrescenta", texto: "Enquanto espera os exames: SF 0,9% 1.500 mL na 1ª hora, depois 500 mL/h, monitor e glicemia 1/1 h. Pedir gasometria, hemograma, PCR, Na/K/Cl, ureia e creatinina, urina e RX de tórax, e procurar o fator desencadeante." },
@@ -657,6 +660,8 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "PSZ", tipo: "diverge", texto: "Moxifloxacino 0,5%: o guia usa de 4/4 h por 7–14 dias; a bula é 1 gota 3x/dia por 7 dias, como no site. Gatifloxacino 0,3% é outra opção: de 2/2 h acordado (até 8x/dia) nos 2 primeiros dias e até 4x/dia do 3º ao 7º." },
     { fonte: "PSZ", tipo: "diverge", texto: "Na pseudomembrana, o guia acrescenta dexametasona colírio 6/6 h por 5 dias. O site não libera corticoide sem oftalmologista: piora ceratite herpética e úlcera de córnea. Encaminhar no mesmo dia." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "Viral: hialuronato de sódio 0,1%, 1 gota de 4/4 h, é alternativa à carmelose. Compressa gelada 10 min de 6/6 h." },
+    // PS-01-08 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Bacteriana: o guia usa ciprofloxacino 0,3% colírio, 1–2 gotas de 2/2 h acordado nos 2 primeiros dias e de 4/4 h por mais 5 dias. Entrou como opção. O guia também proíbe corticoide tópico, como o site." },
   ],
   // PS-04-03 (PSZ 1ª ed.) — genitourinário, lombalgia, psiquiatria e eletrólitos
   pielo: [
@@ -806,10 +811,15 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "PRV", tipo: "diverge", texto: "Grupo C: o guia prescreve os 20 mL/kg de uma vez, para correr em 2 h. O volume é o mesmo, mas o Ministério divide em 10 mL/kg por hora, com reavaliação ao fim da 1ª hora e Ht em até 2 h. Preferir assim, para não perder piora nem excesso de líquido." },
     { fonte: "PRV", tipo: "diverge", texto: "Albumina a 5%: o guia corre a 3 mL/kg/h (210 mL/h em 70 kg). O fluxograma do Ministério traz a dose e o preparo, mas não fixa a velocidade; os 10 mL/kg/h que aparecem ali são do coloide sintético, usado se faltar albumina. Ajustar pela perfusão, em UTI." },
     { fonte: "PRV", tipo: "acrescenta", texto: "Exemplo para 70 kg: 4.200 mL/dia por boca (1.400 mL de soro oral + 2.800 mL de outros líquidos); no grupo C, 1.750 mL em 6 h (cerca de 97 gotas/min) e depois 1.750 mL em 8 h (cerca de 73 gotas/min)." },
+    // PS-01-08 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Grupo D com sangramento e coagulopatia: vitamina K 2–10 mg EV ou IM por dose (máx. 20 mg/dose e 50 mg/dia), plasma fresco 10 mL/kg e crioprecipitado 1 U a cada 5–10 kg. Hemácias 10–15 mL/kg se hemorragia. UTI por pelo menos 48 h." },
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia receita ciclobenzaprina para a dor muscular nos grupos A/B. O manual do Ministério não traz relaxante muscular: ele dá sono e pode esconder a letargia, que é sinal de alarme. O site fica com dipirona e paracetamol." },
   ],
   "sifilis": [
     { fonte: "PSZ", tipo: "concorda", texto: "Mesmo esquema do site: benzatina 2,4 milhões UI dose única na recente e 3 doses semanais (7,2 milhões) na tardia. Doxiciclina 15 ou 30 dias só para quem não pode usar penicilina, nunca na gestante." },
     { fonte: "PSZ", tipo: "acrescenta", texto: "O guia não fala de dose atrasada. Ministério da Saúde: reiniciar se passar de 14 dias entre as doses; na gestante, se passar de 9 dias (nota técnica de 2023). Isso e a reação de Jarisch-Herxheimer entraram no manejo." },
+    // PS-01-08 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Sem benzatina disponível, o guia (pela diretriz europeia de 2020) usa penicilina procaína 600.000 UI IM 1x/dia por 17–21 dias na sífilis tardia. Parceria sexual: testar e tratar com 2,4 milhões UI de benzatina em dose única mesmo com testes não reagentes. Todo paciente com sífilis faz teste de HIV (e o contrário)." },
   ],
   "herpes-genital": [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia oferece supressão com mais de 5 episódios por ano, por 4–6 meses. O Ministério da Saúde usa 6 ou mais por ano, por até 6 meses (pode ir a 2 anos). A dose é a mesma: aciclovir 400 mg 12/12 h. Entrou na prescrição." },
@@ -898,6 +908,27 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
   "hipernatremia": [
     // PS-01-07 (PSZ 2ª ed.)
     { fonte: "PSZ", tipo: "acrescenta", texto: "Na hipovolemia, repor primeiro com SF 0,9% ou Ringer lactato e tratar a causa (vômito, diarreia); estimular água VO se possível. Para calcular, o guia usa a fórmula de Adrogué-Madias: queda esperada por litro = (Na da solução − Na do paciente) ÷ (ACT + 1), com SG 5% = 0 e SF 0,45% = 77 mEq/L. Crônica ou de início incerto: não passar de 0,5 mEq/L/h." },
+  ],
+  // PS-01-08 (PSZ 2ª ed.) — infecções: sepse, tétano, leptospirose, pele, zoster
+  sepse: [
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia ainda usa metas antigas: PVC 8–12 mmHg (12–15 se ventilado) e SvcO₂ ≥ 70%. A Surviving Sepsis 2021 não usa mais essas metas: guiar o volume por PAM ≥ 65, diurese > 0,5 mL/kg/h, queda do lactato, enchimento capilar e testes de fluido-responsividade." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Hidrocortisona quando a noradrenalina passa de 0,25 mcg/kg/min por pelo menos 4 h: 50 mg EV 6/6 h ou 200 mg/dia em infusão contínua. Os 30 mL/kg entram em alíquotas de 500 mL, reavaliando a perfusão a cada uma." },
+    { fonte: "PSZ", tipo: "diverge", texto: "Vasopressina: o guia titula de 0,01 a 0,04 UI/min pela PAM. A Surviving Sepsis usa dose fixa de cerca de 0,03 UI/min; acima de 0,04 aumenta o risco de isquemia. O site mantém 0,03 UI/min." },
+  ],
+  tetano: [
+    { fonte: "PSZ", tipo: "diverge", texto: "Tétano instalado: o guia usa IGHAT 500 UI IM (dose que OMS e CDC já aceitam) ou SAT 20.000 UI (IM em dois locais ou EV diluído). O site trazia o esquema clássico de 3.000–6.000 UI; as duas faixas são usadas. SAT terapêutico entrou na prescrição." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Antibiótico no tétano: penicilina G cristalina 2 milhões UI EV 4/4 h por 7–10 dias (criança: 50.000–100.000 UI/kg/dia) ou metronidazol. O guia faz metronidazol 500 mg 6/6 h ou 1 g 12/12 h; o site usa 8/8 h. Alternativa: doxiciclina 100 mg EV 12/12 h. Base do tratamento: sedação, neutralizar a toxina, desbridar o foco e suporte." },
+  ],
+  leptospirose: [
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Criança: amoxicilina 25–50 mg/kg/dia ÷ 8/8 h por 7 dias (forma leve); penicilina cristalina 250.000–400.000 UI/kg/dia ÷ 4–6 doses por 7 dias (forma grave). Ceftriaxona do adulto grave: 2 g/dia. Com penicilina, avisar da reação de Jarisch-Herxheimer nas primeiras 24 h." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Profilaxia após exposição de alto risco (ficar submerso, muito tempo na água, água acima da cintura, sem proteção, engolir água de enchente): doxiciclina 200 mg VO dose única (criança 4 mg/kg, máx. 200 mg) ou azitromicina 500 mg (criança 10 mg/kg, máx. 500 mg). Equipes de resgate: repetir 1x/semana enquanto durar a exposição. A evidência é fraca; não é rotina para qualquer contato. Entrou na prescrição." },
+  ],
+  abscesso: [
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia indica antibiótico se a lesão passar de 5 cm, não melhorar ou tiver sinais sistêmicos, por 10 dias. A IDSA também trata abscesso menor quando há celulite em volta, imunossupressão ou local difícil de drenar, por 5–10 dias. Clindamicina: o guia faz 600 mg 6/6 h; o site usa 600 mg 8/8 h, suficiente na maioria. Na criança, 40 mg/kg/dia deve ser dividido em 6/6–8/8 h, não 12/12 h." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Doxiciclina 100 mg 12/12 h é outra opção oral contra MRSA comunitário. Entrou na prescrição." },
+  ],
+  zoster: [
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia soma prednisona 40 mg/dia por 5 dias ao antiviral. O corticoide pode aliviar a dor aguda, mas não evita a neuralgia pós-herpética e piora o controle no diabético: não usar de rotina. O guia também lembra gabapentina 8/8 h, pregabalina 12/12 h ou amitriptilina à noite para a dor neuropática." },
   ],
 };
 
@@ -1334,6 +1365,7 @@ export const NOVOS_PS: Condicao[] = [
       { t: "Crise labial — receita", itens: [
         { m: "Valaciclovir 500 mg", p: "2 g (4 cp) VO 12/12 h por 1 dia (2 doses), no começo dos sintomas.", o: "Reduzir se ClCr < 50." },
         { m: "Aciclovir 200 mg", p: "1 cp VO 5x/dia (pular a dose da madrugada) por 5 dias.", o: "Alternativa: 400 mg 8/8 h por 5 dias." },
+        { m: "Fanciclovir 500 mg", p: "1 g (2 cp) VO 12/12 h por 1 dia (2 doses).", o: "Alternativa de 1 dia; reduzir se ClCr < 60." },
         { m: "Dipirona 1 g", p: "1 cp VO 6/6 h se dor." },
       ]},
       { t: "1ª infecção (boca e gengiva) — receita", itens: [
@@ -1348,9 +1380,11 @@ export const NOVOS_PS: Condicao[] = [
       ]},
     ],
     notas: [
-      { fonte: "PSZ", tipo: "diverge", texto: "O guia usa 20 mg/kg EV 8/8 h para herpes neonatal e para encefalite. Essa dose é a do recém-nascido. No adulto com encefalite são 10 mg/kg 8/8 h: 20 mg/kg aumenta o risco de lesão renal e de confusão pelo remédio." },
+      { fonte: "PSZ", tipo: "diverge", texto: "A 1ª edição do guia usa 20 mg/kg EV 8/8 h para herpes neonatal e para encefalite (a 2ª edição corrigiu para 10–12,5 mg/kg na encefalite). Essa dose é a do recém-nascido. No adulto com encefalite são 10 mg/kg 8/8 h: 20 mg/kg aumenta o risco de lesão renal e de confusão pelo remédio." },
       { fonte: "PSZ", tipo: "diverge", texto: "O guia usa aciclovir por 5–10 dias em qualquer crise. Na recorrência, 5 dias bastam; 7–10 dias ficam para a 1ª infecção. Valaciclovir em 1 dia não está no guia e facilita a adesão." },
       { fonte: "PSZ", tipo: "acrescenta", texto: "Supressão: o guia oferece acima de 5 crises por ano, com aciclovir 400 mg 12/12 h por 4–6 meses." },
+      // PS-01-08 (PSZ 2ª ed.)
+      { fonte: "PSZ", tipo: "acrescenta", texto: "A 2ª edição traz esquemas curtos para a recorrência no imunocompetente: aciclovir 800 mg 8/8 h por 2 dias ou fanciclovir 1 g 12/12 h por 1 dia. Supressão só com mais de 6 crises por ano (aciclovir 400 mg 12/12 h; o mesmo no imunossuprimido). EV: 5 mg/kg 8/8 h por 5–7 dias; encefalite 10–12,5 mg/kg 8/8 h por 14–21 dias; recém-nascido 20 mg/kg 8/8 h. Fanciclovir entrou na prescrição." },
     ],
     fontes: ["PSZ"],
   },

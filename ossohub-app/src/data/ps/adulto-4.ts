@@ -85,6 +85,10 @@ export const ADULTO_4: Condicao[] = [
         { m: "Penicilina G cristalina", p: "1,5 milhão UI EV 6/6 h por 7 dias." },
         { m: "Ceftriaxona 1 g", p: "1–2 g EV 1x/dia por 7 dias (alternativa)." },
       ]},
+      { t: "Profilaxia pós-exposição (alto risco)", itens: [
+        { m: "Doxiciclina 100 mg", p: "2 cp (200 mg) VO dose única.", o: "Equipe de resgate: repetir 1x/semana durante a exposição. Criança: 4 mg/kg (máx. 200 mg)." },
+        { m: "Azitromicina 500 mg", p: "1 cp VO dose única.", o: "Opção na gestante. Criança: 10 mg/kg (máx. 500 mg)." },
+      ]},
     ],
     fontes: ["PSZ"],
   },
@@ -93,6 +97,7 @@ export const ADULTO_4: Condicao[] = [
     tags: ["sífilis", "benzetacil", "ist", "vdrl"],
     resumo: "Recente: benzatina 2,4 milhões UI dose única. Tardia/indeterminada: 3 doses semanais.",
     manejo: [
+      "Testar HIV. Parceria sexual: testar e tratar com benzatina 2,4 milhões UI dose única mesmo com testes não reagentes.",
       "Notificar; tratar parcerias; controle com VDRL em 3, 6, 9 e 12 meses (gestante: todo mês até o parto).",
       "Na dúvida sobre o tempo de infecção, tratar como tardia (3 doses).",
       "Dose semanal atrasada: reiniciar o esquema se passar de 14 dias entre as doses; na gestante, se passar de 9 dias.",
@@ -117,6 +122,7 @@ export const ADULTO_4: Condicao[] = [
       "Zoster oftálmico (lesão na ponta do nariz — sinal de Hutchinson): avaliação oftalmológica.",
       "Disseminado ou imunossuprimido grave: aciclovir EV.",
       "Analgesia potente; considerar gabapentina para dor neuropática.",
+      "Corticoide não previne a neuralgia pós-herpética: não usar de rotina.",
     ],
     rx: [
       { t: "Alta — receita", itens: [
@@ -143,6 +149,7 @@ export const ADULTO_4: Condicao[] = [
         { m: "Compressas frias + lubrificante (carmelose 0,5%)", p: "1 gota 4–6x/dia." },
         { m: "Tobramicina 0,3% colírio", p: "1 gota no olho afetado 4/4 h por 7 dias (bacteriana)." },
         { m: "Ofloxacino 0,3% colírio", p: "1 gota no olho afetado 6/6 h por 7 dias (bacteriana).", o: "Alternativa." },
+        { m: "Ciprofloxacino 0,3% colírio", p: "1–2 gotas de 2/2 h acordado por 2 dias; depois 4/4 h por mais 5 dias (bacteriana).", o: "Alternativa." },
         { m: "Moxifloxacino 0,5% colírio", p: "1 gota 8/8 h por 7 dias (usuário de lente/grave)." },
         { m: "Olopatadina 0,1% colírio", p: "1 gota 12/12 h (alérgica)." },
       ]},
@@ -168,8 +175,10 @@ export const ADULTO_4: Condicao[] = [
         { m: "Soro antitetânico (SAT)", p: "5.000 UI IM (alternativa à IGHAT; risco de reação)." },
       ]},
       { t: "Tétano instalado", itens: [
-        { m: "IGHAT", p: "3.000–6.000 UI IM." },
+        { m: "IGHAT", p: "500 UI IM (OMS/CDC) ou 3.000–6.000 UI IM (esquema clássico)." },
+        { m: "Soro antitetânico (SAT) — terapêutico", p: "20.000 UI IM (dividir em 2 locais) ou EV diluído em SF/SG 5%.", o: "Se não houver IGHAT. Risco de reação: observar." },
         { m: "Metronidazol 500 mg/100 mL", p: "500 mg EV 8/8 h por 7–10 dias." },
+        { m: "Penicilina G cristalina", p: "2 milhões UI EV 4/4 h por 7–10 dias.", o: "Alternativa ao metronidazol." },
         { m: "Diazepam / midazolam", p: "Controle de espasmos em UTI." },
       ]},
     ],
@@ -218,6 +227,11 @@ export const ADULTO_4: Condicao[] = [
         { m: "Clindamicina 600 mg", p: "600–900 mg EV 8/8 h." },
         { m: "Ceftriaxona 1 g", p: "2 g EV/IM 1x/dia (hospital-dia)." },
       ]},
+      { t: "Profunda / necrosante (com desbridamento cirúrgico)", itens: [
+        { m: "Vancomicina 500 mg", p: "Ataque 25–30 mg/kg EV; depois 15–20 mg/kg EV 12/12 h em 250 mL de SF.", o: "Ajustar ao rim; alergia ou lesão renal: linezolida 600 mg EV 12/12 h.", k: { d: [15, 20] } },
+        { m: "Piperacilina + tazobactam 4,5 g", p: "4,5 g EV 6/6 h.", o: "Ou meropeném 1 g EV 8/8 h. Duração: 10–14 dias." },
+        { m: "Clindamicina 600 mg", p: "900 mg EV 8/8 h.", o: "Freia a toxina do estreptococo; suspender quando estável." },
+      ]},
     ],
     fontes: ["PSZ", "PRV"],
   },
@@ -227,6 +241,7 @@ export const ADULTO_4: Condicao[] = [
     resumo: "Drenagem é o tratamento; ATB se celulite extensa, sinais sistêmicos ou imunossupressão.",
     manejo: [
       "Incisão e drenagem com anestesia local; lavar e deixar aberto/curativo.",
+      "ATB também se > 5 cm, celulite em volta, sinais sistêmicos, imunossupressão ou falha da drenagem.",
       "ATB com cobertura para S. aureus (incluindo MRSA comunitário) quando indicado.",
     ],
     rx: [
@@ -234,6 +249,7 @@ export const ADULTO_4: Condicao[] = [
         { m: "Sulfametoxazol + trimetoprima 800/160 mg", p: "1–2 cp VO 12/12 h por 5–7 dias." },
         { m: "Cefalexina 500 mg", p: "1 g VO 6/6 h por 5–7 dias.", o: "Se baixo risco de MRSA." },
         { m: "Clindamicina 300 mg", p: "2 cp VO 8/8 h por 5–7 dias." },
+        { m: "Doxiciclina 100 mg", p: "1 cp VO 12/12 h por 5–10 dias.", o: "Cobre MRSA comunitário. Não usar em gestante." },
         { m: "Ibuprofeno 600 mg", p: "1 cp VO 8/8 h por 3 dias." },
       ]},
     ],

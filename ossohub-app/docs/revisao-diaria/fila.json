@@ -2624,7 +2624,21 @@
    "paginas": "141–160",
    "fonte": "PSZ",
    "alvo": "ps",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-29",
+   "resumo": "Sepse (metas antigas de PVC/SvcO₂, gatilho da hidrocortisona, vasopressina), tétano (IGHAT 500 UI, SAT terapêutico, penicilina cristalina), leptospirose (profilaxia pós-exposição e doses pediátricas), celulite (esquema da fasciíte necrosante, duração, erro de dose da ceftriaxona pediátrica no guia), abscesso (doxiciclina, indicação de ATB), zoster (corticoide não de rotina), herpes simples (esquemas curtos, fanciclovir), conjuntivite (ciprofloxacino), sífilis (procaína, parceria, HIV) e dengue (coagulopatia, ciclobenzaprina).",
+   "ids": [
+    "sepse",
+    "tetano",
+    "leptospirose",
+    "celulite",
+    "abscesso",
+    "zoster",
+    "herpes-simples",
+    "conjuntivite",
+    "sifilis",
+    "dengue"
+   ]
   },
   {
    "id": "ESP-03-08",
