@@ -2689,7 +2689,10 @@
    "fonte": "METAB",
    "alvo": "esporte",
    "arquivo": "ESP-05.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-30",
+   "resumo": "Sem erros no site. Acrescentadas notas sobre quanto o músculo capta de glicose no exercício (até ~100 vezes no esforço máximo), o papel da glicemia e do carboidrato na prova, a queda rápida da captação ao parar e por que o exercício funciona no diabético tipo 2 (via própria, independente da insulina; AMPK não é necessária durante o esforço).",
+   "ids": ["n-metabolismo", "f-exercicio-remedio"]
   },
   {
    "id": "ESP-06-09",
