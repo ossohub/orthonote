@@ -2715,7 +2715,10 @@
    "fonte": "PTR",
    "alvo": "esporte",
    "arquivo": "ESP-07.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-30",
+   "resumo": "Equilíbrio e quedas no idoso: nova seção de avaliação em Exercício para 50+ (triagem rápida em dois degraus, depois Berg ou Mini-BESTest) e 4 notas (3 acrescenta, 1 diverge sobre pontos de corte). Nota sobre ajustes antecipatórios e compensatórios em Propriocepção.",
+   "ids": ["f-idosos", "f-proprio"]
   },
   {
    "id": "ESP-08-08",

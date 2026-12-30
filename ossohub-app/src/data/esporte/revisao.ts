@@ -169,9 +169,10 @@ export const NOVOS: Topico[] = [
     resumo: "Força 2–3x/semana, equilíbrio e potência reduzem sarcopenia e quedas; começar leve e progredir.",
     secoes: [
       { t: "Prescrição", itens: ["Força 2–3x/semana em dias não consecutivos, grandes grupos musculares, 1–3 séries de 8–15 repetições.", "Somar aeróbio de intensidade moderada: pelo menos 150 min por semana (ex.: 30 min, 5 dias), além da força.", "Aquecer 5–10 min antes da força: marcha no lugar e mobilidade, depois 1 série leve dos movimentos do dia; no fim, voltar à calma aos poucos, sem parar de repente.", "Equilíbrio e marcha (prevenção de quedas) e componentes de potência (subir rápido, descer devagar).", "Montar a sessão por padrões de movimento: empurrar, puxar, sentar e levantar, ponte, abdução de quadril, panturrilha e tronco (6–8 exercícios).", "Core: começar pela ativação do transverso e controle pélvico; em quem tem osteoporose, evitar flexões repetidas de tronco e torção com carga (abdominal tradicional, bicicleta, lenhador).", "Faixas elásticas e peso corporal permitem treinar em casa com segurança."] },
+      { t: "Avaliar equilíbrio e risco de queda", itens: ["Perguntar sempre sobre quedas no último ano: uma queda dobra o risco de outra.", "Triagem rápida (minutos): apoio unipodal de olhos abertos, alcance funcional (≤ 15 cm = alto risco; ≥ 25 cm = bom), TUG (≥ 12 s pede atenção) e sentar-levantar 5 vezes (≥ 12 s).", "Triagem alterada ou queda prévia: escala completa — Berg (máx. 56; < 45 = risco) em quem tem função mais baixa; Mini-BESTest (máx. 28) no idoso mais ativo, sem efeito teto.", "Triagem diz quem tem risco, não o porquê: procurar a causa (força, sensibilidade, vestíbulo, visão, remédios, cognição) e treinar o que falha."] },
       { t: "Cuidados", itens: ["Triagem de saúde antes de iniciar (PAR-Q+).", "Ajustar em artrose, osteoporose, hipertensão e uso de betabloqueador (usar escala de esforço em vez de FC)."] },
     ],
-    fontes: ["CORE50", "BANDS", "EXSCI"],
+    fontes: ["CORE50", "BANDS", "EXSCI", "PTR"],
   },
   {
     id: "f-mulher", titulo: "A mulher e a menina no esporte", area: "fisioterapia", grupo: "Populações especiais",
