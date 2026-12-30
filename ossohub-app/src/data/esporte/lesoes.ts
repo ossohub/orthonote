@@ -69,7 +69,7 @@ export const LESOES: Topico[] = [
       { t: "Quadro", itens: ["Sinal do cinema (dor ao ficar sentado longo tempo), dor em escadas e agachamento.", "Fatores: aumento brusco de carga, fraqueza de abdutores/rotadores externos do quadril, valgo dinâmico."] },
       { t: "Conduta", itens: ["Educação e ajuste de carga.", "Fortalecimento combinado de quadril (abdutores/extensores) e quadríceps — melhor evidência.", "Bandagem patelar e órteses de pé como adjuntos de curto prazo."] },
     ],
-    ver: ["r-pfp"],
+    ver: ["r-pfp", "l-luxacoes"],
     fontes: ["REHAB", "SPBIO"],
   },
   {
@@ -144,8 +144,9 @@ export const LESOES: Topico[] = [
     secoes: [
       { t: "Avaliação", itens: ["Testar nervo axilar (sensibilidade da face lateral do ombro) antes e depois da redução.", "RX em 2 incidências antes e após redução (incluir axilar ou perfil escapular: a luxação posterior passa despercebida no AP); RM/artro-RM para Bankart e Hill-Sachs.", "Acima de 40 anos, fraqueza para elevar ou rodar o braço para fora após a redução: investigar ruptura do manguito (USG/RM), além da lesão do nervo axilar.", "Testes de apreensão e recolocação."] },
       { t: "Conduta", itens: ["Redução (ex.: Cunningham, Milch, tração-contratração) e tipoia por curto período.", "< 25 anos em esporte de contato/arremesso: discutir estabilização cirúrgica após 1º episódio (recidiva > 50%).", "Reabilitação: estabilizadores escapulares e manguito, propriocepção, progressão para posições de risco."] },
+      { t: "Luxação com fratura", itens: ["Luxação com fratura do colo do úmero: não tentar reduzir na emergência — a manobra pode desviar a fratura e prejudicar a irrigação da cabeça. Reduzir no centro cirúrgico, com radioscopia; em geral precisa de fixação ou prótese.", "Luxação com fratura da tuberosidade maior (mais comum acima dos 40 anos): costuma voltar ao lugar com a redução. RX depois: desvio que persiste (cerca de 5 mm ou mais; menos tolerado no atleta de arremesso) → cirurgião."] },
     ],
-    ver: ["r-ombro-instab", "l-acromioclavicular"],
+    ver: ["r-ombro-instab", "l-acromioclavicular", "l-luxacoes"],
     fontes: ["REHAB", "HODLER"],
   },
   {

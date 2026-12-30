@@ -2648,7 +2648,21 @@
    "fonte": "KAPOOR",
    "alvo": "esporte",
    "arquivo": "ESP-03.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-30",
+   "resumo": "Tópico novo de luxações traumáticas (princípios, quadril, joelho, patela, semilunar/perilunar, mandíbula e outras), com tabela do que checar em cada uma. Ombro ganhou seção de luxação com fratura (não reduzir na emergência com fratura do colo). Notas: 11 diverge, 2 acrescenta e 1 concorda (tração do quadril e gesso do joelho ultrapassados, semilunar não é tipoia, AC, cotovelo, esternoclavicular, Monteggia/Galeazzi, Bennett).",
+   "ids": [
+    "l-luxacoes",
+    "l-ombro-instab",
+    "l-acromioclavicular",
+    "l-luxacao-cotovelo",
+    "l-torax",
+    "l-fraturas-antebraco-mao",
+    "l-fraturas-quadril-femur",
+    "l-fraturas-joelho-perna",
+    "l-joelho-outras",
+    "l-pfp"
+   ]
   },
   {
    "id": "ESP-04-09",
