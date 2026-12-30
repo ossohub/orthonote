@@ -2672,7 +2672,14 @@
    "fonte": "INTEG",
    "alvo": "esporte",
    "arquivo": "ESP-04.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-30",
+   "resumo": "Tópico novo 'Imunidade, infecção respiratória e nutrição do atleta' (carga x risco, fatores de risco, IL-6 pós-esforço, princípios e tabela de estratégias: carboidrato, proteína, vitaminas C e D, zinco, polifenóis, probióticos, colostro). Notas: 3 diverge (meta e toxicidade da vitamina D, vitamina C contínua, quercetina para alergia) e 4 acrescenta (pastilha de zinco, probióticos, vitamina D e proteína na imunidade).",
+   "ids": [
+    "n-imunidade",
+    "n-gordura",
+    "n-proteina"
+   ]
   },
   {
    "id": "ESP-05-08",
