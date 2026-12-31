@@ -2764,7 +2764,10 @@
    "fonte": "MOVBODY",
    "alvo": "esporte",
    "arquivo": "ESP-11.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-31",
+   "resumo": "Nada errado no site. Tópico novo de anatomia \"Tórax, costelas e músculos da respiração\" (tipos de costela, articulações, movimento das costelas, diafragma com frênico e hiatos, intercostais, transverso do tórax, escalenos e acessórios). 4 notas MOVBODY: 3 diverge (tubérculo x colo da costela, papel dos escalenos, rigidez torácica e espondiloartrite) e 1 acrescenta.",
+   "ids": ["a-torax", "l-torax"]
   },
   {
    "id": "ESP-12-08",
