@@ -2777,7 +2777,10 @@
    "fonte": "CORE50",
    "alvo": "esporte",
    "arquivo": "ESP-12.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-31",
+   "resumo": "Nada errado no site. 2 notas CORE50 em Lombalgia: acrescenta (progressão do bird-dog em quatro apoios) e diverge (variação que leva a mão ao joelho por baixo da barriga flexiona a lombar; incluída a progressão inicial no rolo de espuma).",
+   "ids": ["r-lombar"]
   },
   {
    "id": "ESP-13-08",
