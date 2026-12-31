@@ -2728,7 +2728,10 @@
    "fonte": "SUPPAZ",
    "alvo": "esporte",
    "arquivo": "ESP-08.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-30",
+   "resumo": "Ômega-3 ajustado no corpo de Gorduras e micronutrientes (evidência inconsistente para desempenho; possível benefício no broncoespasmo do exercício). 6 notas: óleo de peixe, folato, glutamina, quercetina, outros sem efeito (alho, gengibre, ginkgo, glandulares, glucuronolactona) e glicerol (diverge: saiu da lista proibida da WADA em 2018).",
+   "ids": ["n-gordura", "n-suplementos", "n-imunidade"]
   },
   {
    "id": "ESP-09-08",

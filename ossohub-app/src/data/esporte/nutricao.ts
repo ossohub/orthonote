@@ -43,10 +43,10 @@ export const NUTRICAO: Topico[] = [
   },
   {
     id: "n-gordura", titulo: "Gorduras e micronutrientes-chave", area: "nutricao", grupo: "Macronutrientes",
-    tags: ["gordura", "ferro", "vitamina d", "cálcio", "ômega 3"],
+    tags: ["gordura", "ferro", "vitamina d", "cálcio", "ômega 3", "óleo de peixe", "folato"],
     resumo: "Gordura 20–35% das calorias (não < 20%). Atenção a ferro, vitamina D e cálcio em atletas.",
     secoes: [
-      { t: "Micronutrientes", itens: ["Ferro: risco em mulheres, corredores, vegetarianos e altitude — dosar ferritina; suplementar em dias alternados melhora absorção.", "Vitamina D: dosar em atletas indoor/latitudes altas; manter 25(OH)D > 30 ng/mL.", "Cálcio: 1.000–1.500 mg/dia (adolescente de 9–18 anos: 1.300 mg/dia), mais alto na baixa disponibilidade energética; se precisar suplementar, no máximo ~500 mg por tomada e só até completar a meta (não ultrapassar).", "Vitamina B12: suplementar sempre no vegano (só há fontes animais).", "Ômega-3: pode ajudar em recuperação e saúde cardiovascular; evidência modesta para desempenho."] },
+      { t: "Micronutrientes", itens: ["Ferro: risco em mulheres, corredores, vegetarianos e altitude — dosar ferritina; suplementar em dias alternados melhora absorção.", "Vitamina D: dosar em atletas indoor/latitudes altas; manter 25(OH)D > 30 ng/mL.", "Cálcio: 1.000–1.500 mg/dia (adolescente de 9–18 anos: 1.300 mg/dia), mais alto na baixa disponibilidade energética; se precisar suplementar, no máximo ~500 mg por tomada e só até completar a meta (não ultrapassar).", "Vitamina B12: suplementar sempre no vegano (só há fontes animais).", "Ômega-3 (EPA + DHA, meta ~500 mg/dia): pode ajudar na saúde cardiovascular; para desempenho e dor muscular tardia a evidência é inconsistente; possível benefício no broncoespasmo induzido pelo exercício."] },
     ],
     fontes: ["NUTRI", "INTEG", "CUT"],
   },
@@ -61,7 +61,7 @@ export const NUTRICAO: Topico[] = [
   },
   {
     id: "n-suplementos", titulo: "Suplementos com evidência", area: "nutricao", grupo: "Suplementos",
-    tags: ["creatina", "cafeína", "beta-alanina", "bicarbonato", "nitrato", "beterraba", "doping"],
+    tags: ["creatina", "cafeína", "beta-alanina", "bicarbonato", "nitrato", "beterraba", "doping", "glicerol", "glutamina"],
     resumo: "Poucos suplementos têm boa evidência: creatina, cafeína, beta-alanina, bicarbonato e nitrato.",
     tabela: {
       cab: ["Suplemento", "Dose usual", "Para quê"],
