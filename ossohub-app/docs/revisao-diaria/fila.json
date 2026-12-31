@@ -2790,7 +2790,7 @@
    "fonte": "ANTRO",
    "alvo": "esporte",
    "arquivo": "ESP-13.txt",
-   "status": "pendente"
+   "status": "feito", "data": "2026-12-31", "resumo": "Fim do estudo de alergia alimentar e estudo de validação de 45 equações de metabolismo de repouso em adultos jovens. Nada errado no site; 1 nota diverge em Necessidade energética (melhor equação muda com sexo e faixa de peso, erro individual grande) e nota anterior de alergia alimentar aprofundada (exclusões evitáveis).", "ids": ["n-energia"]
   },
   {
    "id": "ESP-14-08",
