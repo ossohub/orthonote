@@ -2863,7 +2863,15 @@
    "fonte": "KAPOOR",
    "alvo": "esporte",
    "arquivo": "ESP-03.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2027-01-01",
+   "resumo": "Luxações traumáticas ganhou seções de tálus e tibiofibular proximal, luxação antiga (não reduzida por semanas, incluindo a luxação posterior do ombro perdida) e luxação que se repete. Ombro ganhou a indicação de Latarjet/remplissage na perda óssea. Notas: 7 diverge e 1 acrescenta (Putti-Platt e Hauser abandonados, instabilidade crônica do tornozelo, instabilidade posterolateral do cotovelo, redução forçada de luxação antiga, artrodese tibiofibular, recursos passivos na instabilidade).",
+   "ids": [
+    "l-luxacoes",
+    "l-ombro-instab",
+    "l-entorse-tornozelo",
+    "l-luxacao-cotovelo"
+   ]
   },
   {
    "id": "ESP-04-10",
