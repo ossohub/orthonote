@@ -250,6 +250,9 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     // PED-01-04 (MPP) — sulfas, tetraciclinas, nitroimidazóis, corticoides e anti-histamínicos
     { fonte: "MPP", tipo: "acrescenta", texto: "Cetirizina 1 mg/mL (≥ 2 anos), pouco sedativa: 2–6 anos 2,5 mL de 12/12 h; 6–12 anos 5 mL de 12/12 h; > 12 anos 10 mg 1x/dia. Levocetirizina gotas 5 mg/mL (20 gotas = 5 mg): 2–6 anos 5 gotas de 12/12 h; ≥ 6 anos 20 gotas (ou 1 cp de 5 mg) 1x/dia. Ritonavir aumenta o efeito da cetirizina." },
     { fonte: "MPP", tipo: "concorda", texto: "Hidroxizina: o manual usa 0,7 mg/kg 3x/dia (cerca de 2 mg/kg/dia), o topo da faixa do site. Dá sono e boca seca; soma sedação com outros depressores do SNC. Dexclorfeniramina e desloratadina por idade, como no site." },
+    // PS-01-09 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "acrescenta", texto: "O guia lembra duas opções pouco sedativas que o site não tinha: bilastina (6–11 anos, 10 mg 1x/dia; 12 anos ou mais, 20 mg 1x/dia, em jejum) e ebastina xarope 1 mg/mL (2–5 anos 2,5 mL; 6–11 anos 5 mL; 12 anos ou mais 10 mL, 1x/dia)." },
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia dá desloratadina 2 mL de 6 meses a 2 anos. Pela bula, 2 mL é só até 11 meses; de 1 a 5 anos são 2,5 mL, como no site." },
   ],
   "p-impetigo": [
     { fonte: "GPP", tipo: "acrescenta", texto: "Alternativa tópica à mupirocina: ácido fusídico 2% creme 2–3x/dia por 5–7 dias." },
@@ -743,6 +746,9 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
     { fonte: "PRV", tipo: "diverge", texto: "O guia limita o diazepam a 40 mg/dia VO e 20 mg/dia EV, e o lorazepam a 10 mg/dia. Na abstinência grave ou no delirium tremens isso pode ser pouco: a ASAM não fixa teto e guia a dose pelos sintomas. O site segue a CIWA-Ar, com monitor, oxímetro e material de via aérea à mão. Precisou de muito? UTI." },
     { fonte: "PRV", tipo: "acrescenta", texto: "O esquema do guia não cita tiamina. Ela é obrigatória: dar antes da glicose a todo paciente em abstinência, como no site." },
     { fonte: "PRV", tipo: "concorda", texto: "Abstinência moderada: diazepam 10 mg VO ou lorazepam 2 mg VO de 1/1 h até melhorar. Grave: diazepam 10–20 mg EV, repetindo a cada 10 min. EV lento (máx. 5 mg/min)." },
+    // PS-01-09 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Refratário a doses altas de benzodiazepínico: o guia usa fenobarbital 130 mg EV diluído em 100 mL de SF, ou propofol 1 mg/kg EV lento. O fenobarbital entrou na prescrição. Propofol só com via aérea garantida, em UTI." },
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia dilui o diazepam em 8 mL de água destilada e faz 5 mg EV. O diazepam precipita em pouca água: fazer puro e lento (ver Cocaína). Midazolam 2 mg IM e lorazepam 2 mg VO (hepatopata) são opções válidas." },
   ],
   ansiedade: [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia começa com clonazepam 2 mg VO. No PS basta 0,5–1 mg, como no site; doses altas sedam demais, sobretudo em idoso. Lorazepam 0,5–2 mg é opção no idoso e no hepatopata." },
@@ -830,6 +836,10 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
   ],
   "anafilaxia": [
     { fonte: "PSZ", tipo: "concorda", texto: "Adrenalina IM no vasto lateral, 0,5 mg (meia ampola) acima de 50 kg. Doses práticas por peso: 25–50 kg, 0,3 mg; 10–25 kg, 0,15 mg; < 10 kg, 0,01 mg/kg (0,01 mL/kg da ampola de 1 mg/mL)." },
+    // PS-01-09 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia traz adrenalina EV em bolus de 0,1 mg (1 ampola em 9 mL de SF). Fora da parada cardíaca, bolus EV causa arritmia e pico de pressão: quando a IM repetida falhar, preferir a infusão contínua titulada. Bolus só em choque quase parando, por quem tem experiência e com monitor." },
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia exige acesso central e PAI para a adrenalina em bomba. É o ideal, mas a infusão diluída pode começar em veia periférica calibrosa enquanto se passa o cateter: não atrasar. Ritmo inicial do guia em 70 kg: 4 mL/h da solução de 0,1 mg/mL (cerca de 0,1 mcg/kg/min)." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Broncoespasmo que não cede com adrenalina e salbutamol: sulfato de magnésio 2 g EV no adulto (25–50 mg/kg na criança). Entrou na prescrição. Corticoide começa a agir só após 4–6 h: nunca no lugar da adrenalina." },
   ],
   "organofosforado": [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia começa com 1–2 ampolas de atropina (0,5–1 mg) e não diz como subir. É pouco no caso grave: as referências de toxicologia usam 1–3 mg e dobram a cada 3–5 min. O alvo é pulmão seco, não a pupila. O site foi ajustado." },
@@ -929,6 +939,34 @@ export const NOTAS_PS: Record<string, NotaPS[]> = {
   ],
   zoster: [
     { fonte: "PSZ", tipo: "diverge", texto: "O guia soma prednisona 40 mg/dia por 5 dias ao antiviral. O corticoide pode aliviar a dor aguda, mas não evita a neuralgia pós-herpética e piora o controle no diabético: não usar de rotina. O guia também lembra gabapentina 8/8 h, pregabalina 12/12 h ou amitriptilina à noite para a dor neuropática." },
+  ],
+  // PS-01-09 — PS Zerado 2ª ed.: dermatologia, anafilaxia, intoxicações, mordedura e ofídico
+  "pe-diabetico": [
+    // PS-01-09 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "Na infecção leve, o guia usa clindamicina 300–450 mg 8/8 h e ciprofloxacino 750 mg 12/12 h por 10–14 dias. A IWGDF/IDSA 2023 cobre só Gram-positivos na infecção leve (cefalexina, amoxicilina + clavulanato ou clindamicina) por 1–2 semanas; quinolona só se houver risco de Gram-negativo. Clindamicina entrou como opção na alergia." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Grave (infecção extensa, toxicidade, necrose ou risco de amputação): o guia interna com ceftriaxona 1–2 g 1x/dia + clindamicina 600 mg 6/6 h. Entrou na prescrição. Voltou sem melhora: pensar em germe resistente, pedir RM ou TC atrás de osteomielite e chamar a cirurgia para desbridar. Descarga do pé (palmilha, muleta) é parte do tratamento." },
+  ],
+  descontaminacao: [
+    // PS-01-09 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia dilui o carvão em catártico (sorbitol ou manitol). As sociedades de toxicologia não usam catártico de rotina: não acelera a melhora e pode causar desidratação e distúrbio de sódio, sobretudo na criança. Diluir em água." },
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia indica lavagem gástrica até 1 h após grande ingestão de tóxico sem antídoto. Hoje ela é excepcional: só em ingestão com risco de morte, em até 1 h, por equipe treinada. Técnica, se indicada: decúbito lateral esquerdo com a cabeça baixa, sonda calibrosa, ciclos de 100–250 mL de SF até retorno limpo." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Não fazer carvão nem lavagem: via aérea sem proteção (intubar antes), cáusticos, hidrocarbonetos, risco de sangramento ou perfuração, obstrução intestinal ou cirurgia abdominal recente. Carvão não adsorve ferro, lítio, álcoois e metais. Vômito atrapalha: antiemético antes." },
+  ],
+  "opioide-bzd": [
+    // PS-01-09 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia começa a naloxona com 0,4 mg e sobe até 15 mg; o site usa até 10 mg. Sem resposta a 10 mg, o quadro quase nunca é só opioide: rever o diagnóstico. No usuário crônico, começar com 0,04–0,1 mg para não provocar abstinência brusca." },
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia mantém o flumazenil em infusão de 0,2–1 mg/h. As bulas e referências usam 0,1–0,4 mg/h, e só para ressedação. Criança: 0,01 mg/kg (máx. 0,2 mg por dose; total 1 mg). Dose de teste do guia no adulto: 0,3 mg, até 3 mg acumulados." },
+  ],
+  "intox-alcool": [
+    // PS-01-09 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "O guia dá glicose 50% (4 ampolas) ou SG 5% a todos. O site só faz glicose se a glicemia estiver baixa, e sempre com tiamina antes. O guia mantém tiamina 100 mg EV 8/8 h: razoável em etilista crônico desnutrido." },
+    { fonte: "PSZ", tipo: "diverge", texto: "Para a agitação na embriaguez, o guia começa com benzodiazepínico (diazepam 5 mg EV, midazolam 2 mg IM ou lorazepam 2 mg VO) e deixa haloperidol 5 mg IM para os refratários. Na intoxicação aguda o BZD soma depressão respiratória; o site prefere haloperidol. BZD é a escolha na abstinência, não na embriaguez." },
+  ],
+  ofidico: [
+    // PS-01-09 (PSZ 2ª ed.)
+    { fonte: "PSZ", tipo: "diverge", texto: "Botrópico: o guia usa 4 ampolas no leve (edema em 1 segmento), 8 no moderado (2 segmentos) e 12 no grave (3 ou mais, ou sangramento). O Ministério da Saúde dá faixas: leve 2–4, moderado 4–8, grave 12. O guia fica no topo das faixas; a contagem por segmentos ajuda a classificar." },
+    { fonte: "PSZ", tipo: "diverge", texto: "Erro do guia: cita soro antibotrópico-laquético como alternativa ao antielapídico no acidente por coral. Ele não neutraliza o veneno da coral. Só o SAE serve (10 frascos EV); sem ele, transferir e garantir a ventilação." },
+    { fonte: "PSZ", tipo: "acrescenta", texto: "Diluir o soro 1:4 em SF ou SG 5% e correr em 20–60 min, mais devagar no cardiopata. Crotálico: hidratar antes (SF 10–20 mL/kg) e manter diurese de 30–40 mL/h no adulto e 1–2 mL/kg/h na criança. Antibiótico só se infecção clara após 48 h. Nunca garrote, gelo ou incisão." },
   ],
 };
 
@@ -1385,6 +1423,8 @@ export const NOVOS_PS: Condicao[] = [
       { fonte: "PSZ", tipo: "acrescenta", texto: "Supressão: o guia oferece acima de 5 crises por ano, com aciclovir 400 mg 12/12 h por 4–6 meses." },
       // PS-01-08 (PSZ 2ª ed.)
       { fonte: "PSZ", tipo: "acrescenta", texto: "A 2ª edição traz esquemas curtos para a recorrência no imunocompetente: aciclovir 800 mg 8/8 h por 2 dias ou fanciclovir 1 g 12/12 h por 1 dia. Supressão só com mais de 6 crises por ano (aciclovir 400 mg 12/12 h; o mesmo no imunossuprimido). EV: 5 mg/kg 8/8 h por 5–7 dias; encefalite 10–12,5 mg/kg 8/8 h por 14–21 dias; recém-nascido 20 mg/kg 8/8 h. Fanciclovir entrou na prescrição." },
+      // PS-01-09 (PSZ 2ª ed.)
+      { fonte: "PSZ", tipo: "diverge", texto: "O guia lista aciclovir creme 5x/dia por 5 dias como 1ª opção. O creme encurta a crise em cerca de meio dia: serve para crise leve e isolada. Crise extensa, dolorosa ou frequente: antiviral VO." },
     ],
     fontes: ["PSZ"],
   },
@@ -1743,5 +1783,135 @@ export const NOVOS_PS: Condicao[] = [
       { fonte: "MPP", tipo: "acrescenta", texto: "IMAO (tranilcipromina) e mirtazapina quase não têm uso pediátrico. Quem usa IMAO não pode receber estimulantes, ISRS, tricíclicos, tramadol, meperidina nem descongestionantes; com estimulante, esperar 14 dias após parar o IMAO." },
     ],
     fontes: ["MPP"],
+  },
+  // PS-01-09 (PSZ 2ª ed.) — condições que o site ainda não tinha
+  {
+    id: "dermatofitose", titulo: "Micoses de pele — tinea corporis e pitiríase versicolor", area: "adulto", sistema: "Pele e partes moles",
+    tags: ["micose", "tinea", "tínea", "dermatofitose", "impinge", "pano branco", "pitiríase versicolor", "terbinafina", "cetoconazol"],
+    resumo: "Lesão localizada: antifúngico tópico até 1–2 semanas após sumir. Extensa ou que não responde: via oral.",
+    manejo: [
+      "Tinea corporis: placa redonda, borda avermelhada e descamativa, centro mais claro, coça. Pitiríase versicolor: manchas claras ou acastanhadas com descamação fina no tronco.",
+      "Não usar creme com corticoide (mascara e espalha a micose) nem cetoconazol oral (tóxico ao fígado).",
+      "Secar bem a pele e as dobras; não dividir toalha; examinar pés e unhas (foco de reinfecção). Animal com falha de pelo pode ser a fonte.",
+      "Pitiríase versicolor: a mancha clara demora meses para repigmentar mesmo curada; volta com facilidade no calor.",
+      "Terbinafina oral: evitar na doença hepática; pedir TGO/TGP se o uso passar de 4–6 semanas.",
+    ],
+    rx: [
+      { t: "Tinea corporis — tópico", itens: [
+        { m: "Terbinafina 1% creme", p: "Aplicar na lesão e 2 cm em volta 1–2x/dia por 1–2 semanas, e mais 1 semana após sumir." },
+        { m: "Miconazol 2% creme", p: "Aplicar 2x/dia por 2–4 semanas, até 1 semana após sumir.", o: "Ou clotrimazol 1% creme." },
+      ]},
+      { t: "Tinea corporis extensa — via oral", itens: [
+        { m: "Terbinafina 250 mg", p: "1 cp VO 1x/dia por 2 semanas (até 4 se lenta).", o: "Criança (≥ 4 anos, pelo guia): < 20 kg 62,5 mg; 20–40 kg 125 mg; > 40 kg 250 mg 1x/dia." },
+        { m: "Itraconazol 100 mg", p: "200 mg VO 1x/dia por 7 dias, após a refeição.", o: "Muitas interações (estatinas, antiarrítmicos). Evitar na insuficiência cardíaca." },
+        { m: "Fluconazol 150 mg", p: "150–300 mg VO 1x/semana por 2–4 semanas." },
+      ]},
+      { t: "Pitiríase versicolor", itens: [
+        { m: "Cetoconazol 2% xampu", p: "Espalhar na pele molhada, deixar 5 min e enxaguar, 1x/dia por 5 dias.", o: "Prevenir recaída: 1x por mês nos meses quentes." },
+        { m: "Cetoconazol 2% creme", p: "Aplicar 1x/dia por 2 semanas (área pequena).", o: "Ou miconazol, clotrimazol ou terbinafina creme." },
+        { m: "Fluconazol 150 mg", p: "300 mg VO 1x/semana por 2 semanas (área extensa ou recaída)." },
+      ]},
+    ],
+    notas: [
+      { fonte: "PSZ", tipo: "diverge", texto: "O guia dá terbinafina oral por 2 a 6 semanas na tinea corporis. Na pele sem unha, 2 semanas costumam bastar; 6 semanas é tempo de tratar unha da mão. Itraconazol 200 mg/dia por 7 dias, como no guia." },
+      { fonte: "PSZ", tipo: "diverge", texto: "O guia aplica cetoconazol creme 3x/dia por 7 a 17 dias na pitiríase versicolor. A bula usa 1x/dia por cerca de 2 semanas: aplicar mais vezes só irrita a pele. O xampu de cetoconazol, prático para área grande, não aparece no guia." },
+      { fonte: "PSZ", tipo: "acrescenta", texto: "Segundo o guia, a Sociedade Brasileira de Pediatria reserva o tratamento oral da tinea corporis para casos disseminados; terbinafina por faixa de peso a partir de 4 anos." },
+    ],
+    fontes: ["PSZ"],
+  },
+  {
+    id: "escabiose", titulo: "Escabiose (sarna) no adulto", area: "adulto", sistema: "Pele e partes moles",
+    tags: ["sarna", "escabiose", "ivermectina", "permetrina", "prurido noturno", "sarna crostosa"],
+    resumo: "Ivermectina 200 mcg/kg VO ou permetrina 5%, repetindo em 7–14 dias; tratar todos da casa no mesmo dia.",
+    manejo: [
+      "Coceira pior à noite, lesões entre os dedos, punhos, axilas, cintura e genitais; outras pessoas da casa com coceira.",
+      "Tratar todos os contactantes ao mesmo tempo, com ou sem sintomas.",
+      "Roupas, toalhas e lençóis dos últimos 3 dias: lavar em água quente ou guardar em saco fechado por 3 dias.",
+      "A coceira pode durar 2–4 semanas após a cura: não é falha. Anti-histamínico à noite.",
+      "Gestante, lactante e criança < 15 kg: não usar ivermectina (ver Escabiose / pediculose na pediatria).",
+      "Sarna crostosa (idoso acamado, imunossuprimido): muito contagiosa — isolamento de contato e ivermectina em várias doses com permetrina.",
+    ],
+    rx: [
+      { t: "Receita", itens: [
+        { m: "Ivermectina 6 mg", p: "200 mcg/kg VO (1 cp a cada 30 kg) em dose única, com alimento; repetir em 7–14 dias.", o: "60 kg: 2 cp; 90 kg: 3 cp." },
+        { m: "Permetrina 5% loção", p: "Aplicar do pescoço aos pés (unhas, dobras e genitais) à noite e lavar após 8–14 h; repetir em 7 dias.", o: "Idoso e imunossuprimido: incluir couro cabeludo e rosto." },
+        { m: "Enxofre precipitado 6–10% em vaselina", p: "Aplicar no corpo todo à noite por 3 noites seguidas.", o: "Opção segura na gestante que não pode usar permetrina." },
+        { m: "Hidroxizina 25 mg", p: "1 cp VO à noite enquanto durar a coceira." },
+      ]},
+      { t: "Sarna crostosa", itens: [
+        { m: "Ivermectina 6 mg", p: "200 mcg/kg VO nos dias 1, 2, 8, 9 e 15 (casos graves: também 22 e 29), com permetrina 5% diária por 7 dias e depois 2x/semana." },
+      ]},
+    ],
+    notas: [
+      { fonte: "PSZ", tipo: "diverge", texto: "O guia dá ivermectina em dose única e não fala em repetir. Ela não mata os ovos: a segunda dose em 7–14 dias é o que evita a recaída. Permetrina também se repete em 7 dias." },
+      { fonte: "PSZ", tipo: "concorda", texto: "Ivermectina de 200 mcg/kg (1 comprimido de 6 mg a cada 30 kg; criança de 15–24 kg ½ cp, 25–35 kg 1 cp, 36–50 kg 1½ cp, 51–65 kg 2 cp). Permetrina para gestantes e abaixo de 15 kg." },
+    ],
+    fontes: ["PSZ"],
+  },
+  {
+    id: "mordedura", titulo: "Mordedura de cão, gato ou humana", area: "adulto", sistema: "Acidentes por animais",
+    tags: ["mordida", "mordedura", "cachorro", "gato", "raiva", "antirrábica", "pasteurella", "mão", "lesão de soco"],
+    resumo: "Lavar muito, desbridar, decidir antibiótico, tétano e raiva. Mão, gato e mordida humana infectam mais.",
+    manejo: [
+      "Lavar com água e sabão em abundância e irrigar com SF; retirar tecido morto. RX se perto de osso ou articulação ou se pode haver dente dentro.",
+      "Não fechar ferida na mão, punctiforme (gato) ou com mais de 12 h. Rosto pode ser suturado (estética) após boa limpeza.",
+      "Antibiótico preventivo por 3–5 dias se: mão, pé, rosto ou genital; perto de articulação; punctiforme; ferida que precisou de sutura; edema; imunossupressão, diabetes, cirrose ou sem baço.",
+      "Corte no nó dos dedos após soco em boca (mordida humana) → explorar, pensar em lesão de tendão e articulação e chamar o cirurgião de mão.",
+      "Tétano: ver Profilaxia do tétano (mordedura é ferida de alto risco).",
+      "Raiva: conduta pelo animal (cão ou gato que pode ser observado por 10 dias, ou não) e pela gravidade (mão, pé, cabeça, ferida profunda ou múltipla = grave). Morcego e animal silvestre: sempre soro + vacina. Seguir a ficha do Ministério da Saúde e notificar.",
+    ],
+    alarme: [
+      "Dedo inchado por igual, em flexão, com dor ao estender → tenossinovite: antibiótico EV e cirurgia de mão.",
+      "Febre, celulite que avança, dor desproporcional ou paciente sem baço/etilista com sinais de sepse → internar.",
+    ],
+    rx: [
+      { t: "Alta — receita", itens: [
+        { m: "Amoxicilina + clavulanato 875/125 mg", p: "1 cp VO 12/12 h: 3–5 dias se preventivo; 7–10 dias se já infectada.", o: "1ª escolha para cão, gato e humana." },
+        { m: "Doxiciclina 100 mg + metronidazol 400 mg", p: "Doxiciclina 1 cp 12/12 h + metronidazol 1 cp 8/8 h, pelo mesmo tempo.", o: "Alergia à penicilina. Outras bases: sulfametoxazol + trimetoprima 800/160 mg ou ciprofloxacino 500 mg 12/12 h, sempre com metronidazol ou clindamicina." },
+        { m: "Dipirona 1 g", p: "1 cp VO 6/6 h se dor." },
+      ]},
+      { t: "Internação (infecção grave, mão com tenossinovite)", itens: [
+        { m: "Ampicilina + sulbactam 3 g", p: "3 g EV 6/6 h." },
+        { m: "Ceftriaxona 1 g + metronidazol 500 mg", p: "Ceftriaxona 1–2 g EV 1x/dia + metronidazol 500 mg EV 8/8 h." },
+      ]},
+      { t: "Raiva — quando indicada", itens: [
+        { m: "Vacina antirrábica", p: "1 dose IM nos dias 0, 3, 7 e 14 (esquema do Ministério da Saúde)." },
+        { m: "Soro antirrábico (SAR) ou imunoglobulina (IGHAR)", p: "SAR 40 UI/kg ou IGHAR 20 UI/kg, infiltrando ao redor das lesões, junto com a 1ª dose da vacina.", o: "Só nos casos que a ficha do MS indica." },
+      ]},
+    ],
+    notas: [
+      { fonte: "PSZ", tipo: "diverge", texto: "O guia trata toda mordedura por 14 dias (EV 7–14 dias). Na ferida sem infecção, a prevenção dura 3–5 dias (IDSA); ferida infectada, 7–10 dias. Prazos longos ficam para osso, articulação ou tendão." },
+      { fonte: "PSZ", tipo: "diverge", texto: "O guia usa ceftriaxona 1 g 12/12 h + metronidazol. A ceftriaxona age o dia todo: 1–2 g 1x/dia basta. Amoxicilina + clavulanato EV de 8/8 h ou ampicilina + sulbactam 3 g 6/6 h dispensam o metronidazol, como diz o guia." },
+      { fonte: "PSZ", tipo: "acrescenta", texto: "Na via oral para alérgicos, o guia usa ciprofloxacino 500 mg 12/12 h + metronidazol 500 mg 8/8 h por 14 dias. O guia não fala em lavar, desbridar, quando não suturar nem na mão: entraram no manejo. Sempre revisar tétano e raiva." },
+    ],
+    fontes: ["PSZ"],
+  },
+  {
+    id: "p-dermatite-atopica", titulo: "Dermatite atópica (crise de eczema)", area: "pediatria", sistema: "Pele",
+    tags: ["eczema", "dermatite atópica", "atopia", "hidratante", "corticoide tópico", "hidrocortisona", "prurido"],
+    resumo: "Hidratar a pele todo dia e corticoide tópico de baixa potência no rosto e média no corpo por até 1–2 semanas na crise.",
+    manejo: [
+      "Banho morno e curto, sabonete suave só nas dobras; secar sem esfregar e passar hidratante sem perfume logo após (pelo menos 2x/dia).",
+      "Corticoide tópico 1–2x/dia só nas lesões ativas; parar ao melhorar. Rosto, dobras e fralda: baixa potência.",
+      "Unhas curtas; roupa de algodão; evitar lã e amaciante.",
+      "Crostas amarelas ou pus: infecção por estafilococo — tratar como impetigo.",
+      "Crises frequentes ou graves: dermatologista (tratamento de manutenção).",
+    ],
+    alarme: [
+      "Bolhas e feridas em saca-bocado agrupadas, com febre, sobre o eczema → eczema herpético: aciclovir e internar.",
+      "Pele toda vermelha (eritrodermia), febre ou criança prostrada → internar.",
+    ],
+    rx: [
+      { t: "Receita", itens: [
+        { m: "Hidrocortisona 1% creme", p: "Aplicar fino 1–2x/dia nas lesões do rosto e dobras por até 7–14 dias." },
+        { m: "Mometasona 0,1% creme", p: "Aplicar fino 1x/dia nas lesões do corpo por até 14 dias (≥ 2 anos).", o: "Não usar no rosto nem na área da fralda." },
+        { m: "Hidratante (emoliente) sem perfume", p: "Passar no corpo todo 2x/dia ou mais, todos os dias, mesmo sem crise." },
+        { m: "Hidroxizina 2 mg/mL", p: "0,5–1 mg/kg VO à noite se a coceira tirar o sono (máx. 25 mg).", k: { d: [0.5, 1], max: 25, c: 2, f: "mL" }, o: "Age pelo sono; não trata o eczema." },
+      ]},
+    ],
+    notas: [
+      { fonte: "PSZ", tipo: "diverge", texto: "O guia usa hidrocortisona creme 2,5% 2x/dia por 2 semanas. No Brasil, a hidrocortisona creme comum é 1%; a potência média no corpo costuma vir de mometasona ou similar 1x/dia. O guia não cita o hidratante, que é a base do tratamento e da prevenção da crise." },
+    ],
+    fontes: ["PSZ"],
   },
 ];

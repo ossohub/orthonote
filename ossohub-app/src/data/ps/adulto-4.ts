@@ -269,10 +269,12 @@ export const ADULTO_4: Condicao[] = [
       { t: "Leve (ambulatorial)", itens: [
         { m: "Amoxicilina + clavulanato 875/125 mg", p: "1 cp VO 12/12 h por 1–2 semanas." },
         { m: "Cefalexina 500 mg", p: "1 g VO 6/6 h por 1–2 semanas." },
+        { m: "Clindamicina 300 mg", p: "300–450 mg VO 8/8 h por 1–2 semanas.", o: "Opção na alergia à penicilina. Só cobre Gram-positivos e anaeróbios." },
       ]},
       { t: "Moderada/grave (internação)", itens: [
         { m: "Ampicilina + sulbactam 3 g", p: "3 g EV 6/6 h." },
         { m: "Ceftriaxona 2 g + metronidazol 500 mg", p: "Ceftriaxona 2 g EV 1x/dia + metronidazol 500 mg EV 8/8 h." },
+        { m: "Ceftriaxona 1 g + clindamicina 600 mg", p: "Ceftriaxona 1–2 g EV 1x/dia + clindamicina 600 mg EV 6/6–8/8 h.", o: "Outra opção para infecção extensa, necrose ou toxicidade." },
         { m: "Piperacilina + tazobactam 4,5 g", p: "4,5 g EV 6/6 h (grave / Pseudomonas) ± vancomicina se MRSA." },
       ]},
     ],
@@ -300,6 +302,7 @@ export const ADULTO_4: Condicao[] = [
         { m: "Ranitidina 50 mg/2 mL", p: "50 mg EV (bloqueio H2 adjuvante), se disponível." },
         { m: "Metilprednisolona 125 mg", p: "125 mg EV.", o: "Ou hidrocortisona 200 mg EV." },
         { m: "Salbutamol 100 mcg/jato", p: "4–8 jatos se broncoespasmo." },
+        { m: "Sulfato de magnésio 50%", p: "2 g EV em 20 min se o broncoespasmo não cede com adrenalina e salbutamol.", o: "Criança: 25–50 mg/kg (máx. 2 g)." },
         { m: "Glucagon 1 mg", p: "1–5 mg EV em 5 min se em uso de betabloqueador e refratário." },
       ]},
     ],
@@ -442,6 +445,8 @@ export const ADULTO_4: Condicao[] = [
       "Crotálico (cascavel): fácies miastênica, mialgia, urina escura, pouco local. Leve 5 amp; moderado 10; grave 20 (SAC).",
       "Laquético (surucucu): botrópico + vagal; elapídico (coral): ptose/paralisia — 10 amp de SAE.",
       "Pré-medicação não é obrigatória; ter adrenalina pronta (reação ao soro). Profilaxia antitetânica.",
+      "Antibiótico não é profilático: só se houver sinal claro de infecção ou abscesso. Crotálico: diurese alvo de 30–40 mL/h no adulto; suspeitar de lesão renal se urinar < 300 mL em 3 h.",
+      "Coral: só o soro antielapídico (SAE) neutraliza o veneno. Sem SAE, transferir e dar suporte ventilatório.",
     ],
     rx: [
       { t: "No PS", itens: [

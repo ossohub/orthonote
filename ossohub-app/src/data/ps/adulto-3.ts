@@ -233,6 +233,7 @@ export const ADULTO_3: Condicao[] = [
         { m: "Diazepam 10 mg", p: "10–20 mg VO de 1/1 h se CIWA ≥ 10 (máx. ~60 mg/6 h) — ou 10 mg EV lento a cada 5–10 min no DT." },
         { m: "Lorazepam 2 mg", p: "1–2 mg VO de 1/1–2/2 h se CIWA ≥ 10.", o: "Hepatopatas/idosos." },
         { m: "Soro glicosado 5% + polivitamínico", p: "1.000 mL EV 8/8–12/12 h após tiamina." },
+        { m: "Fenobarbital 100 mg/mL", p: "Refratário a doses altas de BZD: 130–260 mg EV, diluído em 100 mL de SF, em 15–30 min; repetir se preciso, com monitor e oxímetro.", o: "Soma depressão respiratória ao BZD: material de via aérea pronto e vaga de UTI." },
       ]},
     ],
     fontes: ["PSZ"],

@@ -2850,7 +2850,10 @@
    "paginas": "161–180",
    "fonte": "PSZ",
    "alvo": "ps",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2027-01-01",
+   "resumo": "Novas condições: micoses de pele (tinea corporis e pitiríase versicolor), escabiose do adulto, mordedura (cão, gato, humana; raiva e tétano) e dermatite atópica na criança. Entraram na prescrição: clindamicina e ceftriaxona + clindamicina no pé diabético, sulfato de magnésio na anafilaxia e fenobarbital na abstinência refratária; ofídico com alerta de que só o SAE serve na coral. 29 notas PSZ (20 diverge, 8 acrescenta, 1 concorda).",
+   "ids": ["dermatofitose", "escabiose", "mordedura", "p-dermatite-atopica", "pe-diabetico", "anafilaxia", "abstinencia", "ofidico", "descontaminacao", "opioide-bzd", "intox-alcool", "p-alergia", "herpes-simples"]
   },
   {
    "id": "ESP-03-09",
