@@ -99,8 +99,8 @@ export const LESOES: Topico[] = [
     tags: ["adutor", "groin", "pubalgia", "copenhagen"],
     resumo: "Classificação de Doha: adutor, iliopsoas, inguinal e púbica; adutor é a mais comum.",
     secoes: [
-      { t: "Avaliação", itens: ["Dor à palpação do adutor longo e à adução resistida (squeeze test).", "Excluir causas de quadril (impacto femoroacetabular — FADIR), hérnia e causas viscerais."] },
-      { t: "Conduta", itens: ["Fortalecimento progressivo de adutores (exercício de Copenhagen tem bom efeito preventivo).", "Controle de carga, core e quadril; retorno gradual a chutes e mudanças de direção."] },
+      { t: "Avaliação", itens: ["Dor à palpação do adutor longo e à adução resistida (squeeze test).", "Inguinal: dor no canal inguinal ou no tubérculo púbico, pior com tosse, espirro, Valsalva e abdominal contra resistência; anel inguinal superficial dilatado e doloroso ao toque.", "Excluir causas de quadril (impacto femoroacetabular — FADIR), hérnia e causas viscerais.", "Sangue na urina, dor abdominal forte, vômitos ou inchaço na virilha após pancada: avaliação médica no mesmo dia."] },
+      { t: "Conduta", itens: ["Fortalecimento progressivo de adutores (exercício de Copenhagen tem bom efeito preventivo).", "Controle de carga, core e quadril; retorno gradual a chutes e mudanças de direção.", "Sem melhora após alguns meses de reabilitação bem feita: reavaliar o diagnóstico e discutir cirurgia (reparo inguinal, tenotomia do adutor) com especialista."] },
     ],
     ver: ["r-virilha", "l-quadril-dor-atleta"],
     fontes: ["REHAB"],
