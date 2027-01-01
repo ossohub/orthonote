@@ -2881,7 +2881,12 @@
    "fonte": "INTEG",
    "alvo": "esporte",
    "arquivo": "ESP-04.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2027-01-01",
+   "resumo": "Imunidade (parte 2): tópico 'Imunidade, infecção respiratória e nutrição do atleta' ampliado com seção sobre carga total (estresse, sono, descanso e monitoramento) e 3 linhas novas na tabela (cogumelos, equinácea, ômega-3); dose do colostro ajustada para 10–20 g/dia por ≥ 2 semanas, com alerta de lactose. 5 notas INTEG: 4 diverge (equinácea, cogumelos, autoimunidade e 'intestino permeável', caso da triatleta) e 1 concorda (ômega-3 sem efeito nas infecções).",
+   "ids": [
+    "n-imunidade"
+   ]
   },
   {
    "id": "ESP-05-09",
