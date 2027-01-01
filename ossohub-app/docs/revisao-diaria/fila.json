@@ -2800,7 +2800,10 @@
    "fonte": "RUSIN",
    "alvo": "esporte",
    "arquivo": "ESP-14.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2026-12-31",
+   "resumo": "Aprofundada a nota sobre restrição de fluxo (BFR): a fase final do programa eleva a dose (rosca 8×20 + mergulho 8×8 com o manguito sem tirar) e foi acrescentado o alerta de rabdomiólise. Nova nota sobre o alongamento pendurado na barra em ombro instável ou operado.",
+   "ids": ["f-modalidades", "l-ombro-instab"]
   },
   {
    "id": "ESP-01-20",
