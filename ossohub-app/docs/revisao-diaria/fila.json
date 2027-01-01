@@ -2828,7 +2828,20 @@
    "paginas": "190–217",
    "fonte": "READ",
    "alvo": "esporte",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2027-01-01",
+   "resumo": "Tópico 'Lesões técnicas por modalidade esportiva' aprofundado: de 7 para 13 grupos de esportes (futebol, quadra, ciclismo, esqui/snowboard, lutas, musculação e outros), com lesões típicas e correções de técnica. 9 notas READ (6 diverge, 2 acrescenta, 1 concorda): corticoide para seguir jogando, pubalgia, prazos fixos na concussão, números da desidratação, bola curva no jovem e cicatriz do supercílio; críquete e tornozelo do snowboarder.",
+   "ids": [
+    "b-modalidades",
+    "l-pubalgia",
+    "l-concussao",
+    "n-hidratacao",
+    "l-entorse-tornozelo",
+    "l-lombar-atleta",
+    "l-tornozelo-pe-outras",
+    "l-face-olho-dente-ouvido",
+    "l-cotovelo-medial"
+   ]
   },
   {
    "id": "PS-01-09",
