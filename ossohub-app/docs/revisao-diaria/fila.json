@@ -2925,7 +2925,7 @@
    "fonte": "PTR",
    "alvo": "esporte",
    "arquivo": "ESP-07.txt",
-   "status": "pendente"
+   "status": "feito", "data": "2027-01-02", "resumo": "Fragilidade cognitiva (PTR): acrescentadas as três formas de triar fragilidade física (Fried, índice de fragilidade, CFS) e a definição de fragilidade cognitiva com conduta prática; nota diverge sobre a taxa de conversão do CCL e o teste de toque de dedos ainda experimental. Novo item de triagem nos cuidados do tópico de idosos.", "ids": ["f-idosos"]
   },
   {
    "id": "ESP-08-09",
