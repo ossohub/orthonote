@@ -2912,7 +2912,10 @@
    "fonte": "EXSCI",
    "alvo": "esporte",
    "arquivo": "ESP-06.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2027-01-02",
+   "resumo": "Notas EXSCI em Metabolismo energético: dieta sem carboidrato não impede queimar gordura nem causa perda de músculo com proteína adequada, cetose x cetoacidose (alerta com insulina/gliflozina), vitaminas B e cadeia respiratória, gasto calórico pelo VO₂. Em Treino aeróbio: VO₂máx deve ser classificado por idade e sexo.",
+   "ids": ["n-metabolismo", "f-aerobio"]
   },
   {
    "id": "ESP-07-09",
