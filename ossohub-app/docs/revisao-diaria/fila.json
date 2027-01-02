@@ -2896,7 +2896,13 @@
    "fonte": "METAB",
    "alvo": "esporte",
    "arquivo": "ESP-05.txt",
-   "status": "pendente"
+   "status": "feito",
+   "data": "2027-01-01",
+   "resumo": "Acrescentadas 3 notas em Metabolismo (de onde vem a gordura queimada e papel da intensidade; efeito da refeição pré-treino/insulina; ganho de queima de gordura com o treino vem do músculo) e 1 em Composição corporal (queimar gordura no treino não é perder gordura; gordura abdominal x quadril/coxa; benefício mesmo sem perda de peso).",
+   "ids": [
+    "n-metabolismo",
+    "n-composicao"
+   ]
   },
   {
    "id": "ESP-06-10",
